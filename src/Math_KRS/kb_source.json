@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "Math_KRS",
   "name": "数学知识库",
   "anchoring": {
@@ -13,7 +13,24 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
-  "cppPluginProject": "Constant_Base",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "Math/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_Math.h",
+    "h.cpp/Data.cpp",
+    "h.cpp/Data.h",
+    "h.cpp/Expression_Base.cpp",
+    "h.cpp/Expression_Base.h",
+    "h.cpp/Linear_Algebra.cpp",
+    "h.cpp/Linear_Algebra.h",
+    "h.cpp/MathIntentionalitySuperIndex.h",
+    "h.cpp/MathKRSData.cpp",
+    "h.cpp/MathKRSData.h",
+    "h.cpp/Math_Base.cpp",
+    "h.cpp/Math_Base.h",
+    "h.cpp/Set_Base.cpp",
+    "h.cpp/Set_Base.h"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -44,7 +61,8 @@
   "specFiles": [
     "spec/domain_debug_kbs_gen.py",
     "spec/krs_manual_gen.py",
-    "spec/map_overview_tool.py"
+    "spec/map_overview_tool.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

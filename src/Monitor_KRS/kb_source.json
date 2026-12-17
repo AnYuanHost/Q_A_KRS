@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "Monitor_KRS",
   "name": "监控知识库",
   "anchoring": {
@@ -21,7 +21,17 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
-  "cppPluginProject": "Monitor_Base",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "Monitor_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_Monitor_Base.h",
+    "h.cpp/Monitor.cpp",
+    "h.cpp/Monitor.h",
+    "h.cpp/MonitorIntentionalitySuperIndex.h",
+    "h.cpp/MonitorKRSData.cpp",
+    "h.cpp/MonitorTest.cpp",
+    "h.cpp/MonitorTestMain.cpp"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -78,7 +88,8 @@
     "spec/map_overview_tool.py",
     "spec/plugin_map_docs_gen.py",
     "spec/sandbox_debug_kb.spec.json",
-    "spec/sandbox_debug_kb_gen.py"
+    "spec/sandbox_debug_kb_gen.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

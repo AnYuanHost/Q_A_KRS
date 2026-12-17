@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "SolutionOverview_KRS",
   "name": "解决方案概述知识库",
   "anchoring": {
@@ -29,7 +29,12 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
-  "cppPluginProject": "",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "Service_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/SolutionOverview_Base.cpp",
+    "h.cpp/SolutionOverview_Base.h"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -40,7 +45,10 @@
     "SolutionOverviewMaintainSource",
     "SolutionOverviewResolveStep"
   ],
-  "specFiles": [],
+  "specFiles": [
+    "spec/solution_overview_tool.py",
+    "spec/solution_overview_verify.py"
+  ],
   "version": {
     "rev": 1,
     "semver": "1.0.0"

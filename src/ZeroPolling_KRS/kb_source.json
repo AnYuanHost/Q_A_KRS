@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "ZeroPolling_KRS",
   "name": "零轮询机概念知识库",
   "anchoring": {
@@ -17,7 +17,15 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
-  "cppPluginProject": "",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "ZeroPolling_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_ZeroPolling_Base.h",
+    "h.cpp/ZeroPolling.h",
+    "h.cpp/ZeroPollingIntentionalitySuperIndex.h",
+    "h.cpp/ZeroPollingKRSData.cpp",
+    "h.cpp/ZeroPollingTestMain.cpp"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],

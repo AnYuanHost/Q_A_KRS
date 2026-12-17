@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "ImGuiTheme_KRS",
   "name": "ImGui主题知识库",
   "anchoring": {
@@ -21,13 +21,23 @@
   },
   "loadProfile": "PluginDll",
   "hasDll": true,
-  "cppPluginProject": "ImGuiTheme_Base",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "ImGuiTheme_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_ImGuiTheme_Base.h",
+    "h.cpp/ImGuiTheme.cpp",
+    "h.cpp/ImGuiTheme.h",
+    "h.cpp/ImGuiThemeIntentionalitySuperIndex.h",
+    "h.cpp/ImGuiThemeKRSData.cpp",
+    "h.cpp/ImGuiThemeTestMain.cpp"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
     "spec/domain_debug_kbs_gen.py",
-    "spec/map_overview_tool.py"
+    "spec/map_overview_tool.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

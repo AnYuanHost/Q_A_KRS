@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "SubAgent_KRS",
   "name": "子智能体知识库",
   "anchoring": {
@@ -21,7 +21,16 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
-  "cppPluginProject": "SubAgent_Base",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "SubAgent_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_SubAgent_Base.h",
+    "h.cpp/SubAgent.cpp",
+    "h.cpp/SubAgent.h",
+    "h.cpp/SubAgentIntentionalitySuperIndex.h",
+    "h.cpp/SubAgentKRSData.cpp",
+    "h.cpp/SubAgentTestMain.cpp"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -42,7 +51,8 @@
     "spec/map_overview_tool.py",
     "spec/plugin_map_docs_gen.py",
     "spec/sandbox_debug_kb.spec.json",
-    "spec/sandbox_debug_kb_gen.py"
+    "spec/sandbox_debug_kb_gen.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "MapOverview_KRS",
   "name": "映射概述知识库",
   "anchoring": {
@@ -27,7 +27,12 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
-  "cppPluginProject": "",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "Service_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/MapOverview_Base.cpp",
+    "h.cpp/MapOverview_Base.h"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -41,7 +46,8 @@
   "specFiles": [
     "spec/map_overview_curated.py",
     "spec/map_overview_tool.py",
-    "spec/map_overview_verify.py"
+    "spec/map_overview_verify.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "ZeroPollingRun_KRS",
   "name": "零轮询机运行知识库",
   "anchoring": {
@@ -19,7 +19,16 @@
   },
   "loadProfile": "PluginDll",
   "hasDll": true,
-  "cppPluginProject": "ZeroPollingRun_Base",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "ZeroPollingRun_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_ZeroPollingRun_Base.h",
+    "h.cpp/ZeroPollingRun.cpp",
+    "h.cpp/ZeroPollingRun.h",
+    "h.cpp/ZeroPollingRunIntentionalitySuperIndex.h",
+    "h.cpp/ZeroPollingRunKRSData.cpp",
+    "h.cpp/ZeroPollingRunTestMain.cpp"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -28,7 +37,8 @@
     "spec/map_overview_tool.py",
     "spec/plugin_map_docs_gen.py",
     "spec/sandbox_debug_kb.spec.json",
-    "spec/sandbox_debug_kb_gen.py"
+    "spec/sandbox_debug_kb_gen.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

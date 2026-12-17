@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "UiFrame_KRS",
   "name": "界面框架知识库",
   "anchoring": {
@@ -19,7 +19,17 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
-  "cppPluginProject": "UiFrame_Base",
+  "cppSourceDir": "h.cpp",
+  "cppOrigin": "UiFrame_Base/h.cpp",
+  "cppFiles": [
+    "h.cpp/All_UiFrame_Base.h",
+    "h.cpp/UiFrame.cpp",
+    "h.cpp/UiFrame.h",
+    "h.cpp/UiFrameIntentionalitySuperIndex.h",
+    "h.cpp/UiFrameKRSData.cpp",
+    "h.cpp/UiFrameTest.cpp",
+    "h.cpp/UiFrameTestMain.cpp"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -50,7 +60,8 @@
   ],
   "specFiles": [
     "spec/domain_debug_kbs_gen.py",
-    "spec/map_overview_tool.py"
+    "spec/map_overview_tool.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,

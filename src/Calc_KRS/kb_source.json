@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 1,
+  "sourceFormatVersion": 2,
   "kbId": "Calc_KRS",
   "name": "Calc_KRS",
   "anchoring": {
@@ -13,7 +13,9 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
-  "cppPluginProject": "",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": true,
   "ownedSolutions": [
@@ -45,7 +47,8 @@
   "specFiles": [
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
-    "spec/map_overview_tool.py"
+    "spec/map_overview_tool.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
     "rev": 1,
