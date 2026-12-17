@@ -5,8 +5,12 @@
 	Pending
 }
 {
-	UIntAdd
-	( InVal ConstAddend )
-	OutVal
+	UIntFromStream
+	( AddendTxt )
+	AddendU
 	Tractable
+	UIntAdd
+	( InVal AddendU )
+	OutVal
+	TraUntractable
 }
