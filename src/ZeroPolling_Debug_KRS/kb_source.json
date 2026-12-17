@@ -1,0 +1,48 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ZeroPolling_Debug_KRS",
+  "name": "零轮询调试知识库",
+  "anchoring": {
+    "anchorUid": 66220,
+    "isiOffset": "0x6D0000",
+    "dictSI": 7143427
+  },
+  "dependencies": {
+    "depends": [
+      66192,
+      66191,
+      66206
+    ],
+    "dependKBIds": [
+      "ZeroPollingRun_KRS",
+      "ZeroPolling_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ZeroPollingVerifyChild",
+    "ZeroPollingVerifyChild_DbgReplace",
+    "ZeroPollingVerifyParent",
+    "ZeroPollingVerifyParentSource"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "零轮询调试知识库",
+    "keywordsText": "ZeroPolling_Debug_KRS 零轮询调试知识库 dom.debug ZeroPollingDebugSim"
+  }
+}

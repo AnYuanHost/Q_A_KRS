@@ -1,0 +1,44 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Paradigm_Registry_KRS",
+  "name": "范式登记知识库",
+  "anchoring": {
+    "anchorUid": 66198,
+    "isiOffset": "0x3F0000",
+    "dictSI": 4128771
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66197
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Paradigm_Core_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ParadigmMatch",
+    "ParadigmRegister",
+    "ParadigmRetire"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/paradigm_kb_gen.py",
+    "spec/paradigm_p02_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "范式登记知识库：负责可用范式条目的注册表维护、按领域/能力检索与候选范式元数据供给方案。",
+    "keywordsText": "Paradigm_Registry_KRS 范式登记知识库 dom.paradigm_doc"
+  }
+}

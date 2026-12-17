@@ -1,0 +1,43 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Calc_Service_KRS",
+  "name": "计算器前后端服务知识库",
+  "anchoring": {
+    "anchorUid": 66175,
+    "isiOffset": "0x340000",
+    "dictSI": 3407875
+  },
+  "dependencies": {
+    "depends": [
+      66139,
+      65623
+    ],
+    "dependKBIds": [
+      "Calc_KRS",
+      "Service_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "CalcResultError",
+    "CalcResultForm",
+    "CalculatorStart"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/mk_calc_service_krs.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "计算器前后端服务知识库：衔接前端计算表单请求、调用 Calc_KRS 表达式求值并经 ServiceFormSubmit/Receipt 输出结果或错误回执。",
+    "keywordsText": "Calc_Service_KRS 计算器前后端服务知识库 dom.formal ServiceFormSubmit ServiceFormReceipt"
+  }
+}

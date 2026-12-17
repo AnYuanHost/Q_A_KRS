@@ -1,0 +1,40 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Explorer_KRS",
+  "name": "认识论探索知识库",
+  "anchoring": {
+    "anchorUid": 65991,
+    "isiOffset": "0x1D0000",
+    "dictSI": 1900547
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65819,
+      65997
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Questions_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_a0_spec.json",
+    "spec/epi_p2_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "认识论知识图谱跨库导览、专题检索入口与比较路径组织",
+    "keywordsText": "Epi_Explorer_KRS 认识论探索知识库 dom.epistemology"
+  }
+}

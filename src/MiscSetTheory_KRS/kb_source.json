@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "MiscSetTheory_KRS",
+  "name": "庞杂系统集合论知识库",
+  "anchoring": {
+    "anchorUid": 66085,
+    "isiOffset": "0x270000",
+    "dictSI": 2555907
+  },
+  "dependencies": {
+    "depends": [
+      66080
+    ],
+    "dependKBIds": [
+      "SetTheory_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/esm_spec.json",
+    "spec/st_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "杂项集合论知识库：承载扩展集合构造、基数/序数性质、归纳结构与特殊集合族补充概念。",
+    "keywordsText": "MiscSetTheory_KRS 庞杂系统集合论知识库 dom.formal"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ZeroPolling_KRS",
+  "name": "零轮询机概念知识库",
+  "anchoring": {
+    "anchorUid": 66191,
+    "isiOffset": "0x380000",
+    "dictSI": 3670019
+  },
+  "dependencies": {
+    "depends": [
+      65595
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.engine",
+    "summary": "零轮询机概念知识库：定义 KRSPollingDrivenZero 问答流图驱动引擎的四相位状态迁移模型、链结构与并发不变量概念体系。",
+    "keywordsText": "ZeroPolling_KRS 零轮询机概念知识库 dom.engine"
+  }
+}

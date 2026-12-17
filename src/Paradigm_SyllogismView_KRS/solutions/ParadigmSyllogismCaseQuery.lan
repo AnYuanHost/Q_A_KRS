@@ -1,0 +1,27 @@
+{
+	ParadigmSyllogismCaseQuery
+	( Index )
+	FigureCode
+	Pending
+}
+{
+	UIntDiv
+	( Index Code64 )
+	FigM1
+	Tractable
+
+	UIntMod
+	( Index Code64 )
+	MoodCode
+	TraUntractable
+
+	UIntAdd
+	( FigM1 One )
+	FigureCode
+	TraUntractable
+
+	CopyElement
+	MoodCode
+	MoodCodeOut
+	TraUntractable
+}

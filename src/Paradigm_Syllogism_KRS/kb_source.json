@@ -1,0 +1,48 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Paradigm_Syllogism_KRS",
+  "name": "范式三段论知识库",
+  "anchoring": {
+    "anchorUid": 66200,
+    "isiOffset": "0x410000",
+    "dictSI": 4259843
+  },
+  "dependencies": {
+    "depends": [
+      66168,
+      66197,
+      66198,
+      66199,
+      66201
+    ],
+    "dependKBIds": [
+      "Logic_Syllogism_KRS",
+      "Paradigm_Core_KRS",
+      "Paradigm_Registry_KRS",
+      "Paradigm_Dispatch_KRS",
+      "Paradigm_Conclusion_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ParadigmSyllogismRun"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/paradigm_p04_spec.json",
+    "spec/paradigm_syllogism_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "范式三段论知识库：将通用范式框架特化到三段论推理场景，衔接范式前提绑定与 Logic_Syllogism_KRS 形式有效性检验方案。",
+    "keywordsText": "Paradigm_Syllogism_KRS 范式三段论知识库 dom.paradigm_doc"
+  }
+}

@@ -1,0 +1,20 @@
+{
+SubAgentMailbox
+( Engine )
+MailDone
+Pending
+}
+{
+SubAgentProbe
+( AgentId )
+ProbeDone
+Untractable
+SubAgentFetch
+( AgentId TaskId )
+FetchDone
+Untractable
+CopyElement
+MailDoneS
+MailDone
+TraUntractable
+}

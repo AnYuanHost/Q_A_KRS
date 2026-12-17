@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Sources_KRS",
+  "name": "认识论来源知识库",
+  "anchoring": {
+    "anchorUid": 65796,
+    "isiOffset": "0x0D0000",
+    "dictSI": 851971
+  },
+  "dependencies": {
+    "depends": [
+      65791
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_b1_gen.py",
+    "spec/epi_b1_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "中西方认识论经典原典、作者、年代与文献引证索引",
+    "keywordsText": "Epi_Sources_KRS 认识论来源知识库 dom.epistemology"
+  }
+}

@@ -1,0 +1,4214 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/AnYuanHost/Q_A_KRS",
+  "packageStandardVersion": "1.0",
+  "entries": [
+    {
+      "kbId": "Epi_Schema_KRS",
+      "name": "认识论模式知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65791,
+        "isiOffset": "0x0C0000",
+        "dictSI": 786435
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Schema_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [],
+        "dependKBIds": []
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "e8851009da8fb210a764920f834fca5cb5c8215efd9b0a7ce8f09ac0f2f825e9",
+        "originChannel": "github",
+        "packageSha256": "b8b330216fd0d46106a9b038092859cd256ab02adf493ddd0fa4d93674792f50",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Schema_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Schema_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Schema_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "认识论顶层元模式（类型、质性、关系谓词与集合构造契约）",
+        "keywordsText": "Epi_Schema_KRS 认识论模式知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Sources_KRS",
+      "name": "认识论来源知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65796,
+        "isiOffset": "0x0D0000",
+        "dictSI": 851971
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Sources_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "90c371d050c60348efca19fd46188ca2e3e8bdb01a2741fead07e299ed4cbf82",
+        "originChannel": "github",
+        "packageSha256": "bf0406dd2834adaed73f123334d3377ac20eace903db52b244b01dc07dd1c90e",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Sources_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Sources_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Sources_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "中西方认识论经典原典、作者、年代与文献引证索引",
+        "keywordsText": "Epi_Sources_KRS 认识论来源知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Arguments_KRS",
+      "name": "认识论论证知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65807,
+        "isiOffset": "0x0F0000",
+        "dictSI": 983043
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Arguments_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65796
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Sources_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "baa1d49684739da2768a65d24094a072a23a9c7a878471e61de312966b03b644",
+        "originChannel": "github",
+        "packageSha256": "d96ce3c5ab4937d0c7d0ab4946ed673715d1ca5e56473e9fe950eda0ce1ea5e3",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Arguments_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Arguments_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Arguments_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "经典认识论论证结构（前提-推论-反例-盖梯尔问题等论证链）",
+        "keywordsText": "Epi_Arguments_KRS 认识论论证知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Concepts_KRS",
+      "name": "认识论概念知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65913,
+        "isiOffset": "0x0E0000",
+        "dictSI": 917507
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Concepts_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "a1bd12498a3544dd871245374d45177f179fb589073670b4df49326f83749918",
+        "originChannel": "github",
+        "packageSha256": "ab509fe945a3b259e62dbcb33ffd1d45679a9804106b401268b7076549227b87",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Concepts_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Concepts_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Concepts_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "知识、信念、真理、辩护、怀疑论等核心认识论基础概念定义",
+        "keywordsText": "Epi_Concepts_KRS 认识论概念知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Rationalism_KRS",
+      "name": "认识论理性主义知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65919,
+        "isiOffset": "0x110000",
+        "dictSI": 1114115
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Rationalism_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65796,
+          65807,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Sources_KRS",
+          "Epi_Arguments_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "70d77f688499c164165efff96e67a117df28889af8a6eab6e7bdb0ff4840aca5",
+        "originChannel": "github",
+        "packageSha256": "be8a901df6e57ecc6e8aa8db6e9aa2df3c1c664d427fb56c42d720689343ef5b",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Rationalism_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Rationalism_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Rationalism_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "大陆唯理论传统（笛卡尔天赋观念、斯宾诺莎、莱布尼茨理性直观与演绎）",
+        "keywordsText": "Epi_Rationalism_KRS 认识论理性主义知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Empiricism_KRS",
+      "name": "认识论经验主义知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65925,
+        "isiOffset": "0x120000",
+        "dictSI": 1179651
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Empiricism_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65796,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Sources_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "b9c4073129a28d069b6dc913ec7740f1d3bff2f82e9be2820d10a0b8eea63d4d",
+        "originChannel": "github",
+        "packageSha256": "4213c8ac32786a40fac5eea9d8604155d27c107f1c8f5d75e475a239e467de19",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Empiricism_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Empiricism_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Empiricism_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "英国经验论传统（洛克白板说、贝克莱、休谟印象与观念及归纳问题）",
+        "keywordsText": "Epi_Empiricism_KRS 认识论经验主义知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Kant_KRS",
+      "name": "认识论康德知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65931,
+        "isiOffset": "0x130000",
+        "dictSI": 1245187
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Kant_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65796
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Sources_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "ac74bc6f23c8706f40f897e26a41f464eb650eef8d77fb666785c7975d161e64",
+        "originChannel": "github",
+        "packageSha256": "79c2407f03834cf16ae259d5fbd2f57a09f22a57991de7cda2051fd19b9c61f1",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Kant_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Kant_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Kant_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "康德批判哲学与先验认识论（感性直观形式、知性十二范畴、先验统觉与物自体界限）",
+        "keywordsText": "Epi_Kant_KRS 认识论康德知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_ChineseClassical_KRS",
+      "name": "认识论先秦知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65937,
+        "isiOffset": "0x140000",
+        "dictSI": 1310723
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_ChineseClassical_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "43ef4f64290fba44112ff0a00b168ae0cf7e865e356277795e40d4e051d83582",
+        "originChannel": "github",
+        "packageSha256": "2fb5ce6f7da8f94c70e7d20074b7ce2dc2f6453d806f5dd511dc586ec8cf4c4e",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_ChineseClassical_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_ChineseClassical_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_ChineseClassical_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "中国古典认识论（墨家三表法、名实之辨、荀子解蔽、格物致知与知行合一）",
+        "keywordsText": "Epi_ChineseClassical_KRS 认识论先秦知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Nyaya_KRS",
+      "name": "认识论正理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65943,
+        "isiOffset": "0x150000",
+        "dictSI": 1376259
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Nyaya_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65796,
+          65807,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Sources_KRS",
+          "Epi_Arguments_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "d5b8b67e99f8589e9e0f3437edd4449f9175d49d5a4d07ef82cdd888ff4a03a7",
+        "originChannel": "github",
+        "packageSha256": "822fabdaec2a712c829fc8ee71a6eaa5079b8a4af5271e228cc678fe602109b5",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Nyaya_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Nyaya_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Nyaya_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "印度正理派量论（现量、比量、譬喻量、圣言量四量与五支作法论式）",
+        "keywordsText": "Epi_Nyaya_KRS 认识论正理知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Buddhist_KRS",
+      "name": "认识论佛教知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65949,
+        "isiOffset": "0x160000",
+        "dictSI": 1441795
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Buddhist_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "27362866c0bafad0c77aa474e2432ed9690e0629c0546f64580ff9e98f012973",
+        "originChannel": "github",
+        "packageSha256": "42ca9fda74f6ff1777ff3c2fd496b6a2580d3039338492137f62c86914c26a7d",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Buddhist_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Buddhist_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Buddhist_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "佛教因明与量论（陈那、法称现量与比量二分、自相与共相、三分说）",
+        "keywordsText": "Epi_Buddhist_KRS 认识论佛教知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Knowledge_KRS",
+      "name": "认识论知识分析知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65955,
+        "isiOffset": "0x170000",
+        "dictSI": 1507331
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Knowledge_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65807,
+          65819,
+          65913,
+          65997
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Arguments_KRS",
+          "Epi_Concepts_KRS",
+          "Epi_Questions_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "3f3822bbd40ce1c716e207873af2c21031301ef65cd947dbdbeab2423fb2eb92",
+        "originChannel": "github",
+        "packageSha256": "6f110973812c055038bb8f8fe593c56eadf67925caca459afd9c36cb6a26faab",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Knowledge_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Knowledge_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Knowledge_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "知识三要素分析（JTB 定义、盖梯尔反例、第四条件与知识归赋语境）",
+        "keywordsText": "Epi_Knowledge_KRS 认识论知识分析知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Justification_KRS",
+      "name": "认识论证成知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65961,
+        "isiOffset": "0x180000",
+        "dictSI": 1572867
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Justification_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65807,
+          65819,
+          65913,
+          65997
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Arguments_KRS",
+          "Epi_Concepts_KRS",
+          "Epi_Questions_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "35a0ceeaba8fea4825bd89ca5d6d94774f88d144cd802deaeace991c15cf7c72",
+        "originChannel": "github",
+        "packageSha256": "d4e76feae0ca740d2b52e1e81a01ce5acad23d07cff7c8ebf63f52a71ddff428",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Justification_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Justification_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Justification_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "认知辩护理论（基础主义、融贯主义、外在主义可靠论与德性认识论）",
+        "keywordsText": "Epi_Justification_KRS 认识论证成知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_SourcesOfKnowing_KRS",
+      "name": "认识论认识来源知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65967,
+        "isiOffset": "0x190000",
+        "dictSI": 1638403
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_SourcesOfKnowing_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65819,
+          65913,
+          65997
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS",
+          "Epi_Questions_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "a9b2e0a34085f4f467e2647e1643759af83c800432728bddac6eb91e12f51915",
+        "originChannel": "github",
+        "packageSha256": "268da36d7a3131c1468c10c5f30fd67cd88b73401929fc487965a55a8cf4b2ee",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_SourcesOfKnowing_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_SourcesOfKnowing_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_SourcesOfKnowing_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "知识来源分类（知觉、记忆、内省、理性推理与证言认知机制）",
+        "keywordsText": "Epi_SourcesOfKnowing_KRS 认识论认识来源知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Naturalized_KRS",
+      "name": "认识论自然化知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65973,
+        "isiOffset": "0x1A0000",
+        "dictSI": 1703939
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Naturalized_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65819,
+          65913,
+          65997
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS",
+          "Epi_Questions_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "ae9fb0689b7741a65facf2bf2d25384bdd9ddcd0b2e3435cb94537fabbb0e24b",
+        "originChannel": "github",
+        "packageSha256": "c8579bf27024b00ae8277b7c776b40c546254c52b638746ef00275eb63f4780c",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Naturalized_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Naturalized_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Naturalized_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "自然化认识论（蒯因自然主义转向、认知科学与进化认识论接口）",
+        "keywordsText": "Epi_Naturalized_KRS 认识论自然化知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_CompareJustification_KRS",
+      "name": "认识论证成比较知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65979,
+        "isiOffset": "0x1B0000",
+        "dictSI": 1769475
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_CompareJustification_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65955,
+          65919,
+          65925,
+          65931,
+          65961
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Knowledge_KRS",
+          "Epi_Rationalism_KRS",
+          "Epi_Empiricism_KRS",
+          "Epi_Kant_KRS",
+          "Epi_Justification_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "8faf7453d84d09af9ce2685bb9e28dbed82db46028462e02bf8c0b00cfc09e8f",
+        "originChannel": "github",
+        "packageSha256": "9065687e992949019261b50b5e50772cb9ae1e6391e7586499eb3602f6d464f8",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_CompareJustification_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_CompareJustification_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_CompareJustification_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "跨传统认知辩护比较（融贯/基础主义与墨家三表、正理派及因明量果跨文化对照）",
+        "keywordsText": "Epi_CompareJustification_KRS 认识论证成比较知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_CompareSources_KRS",
+      "name": "认识论来源比较知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65985,
+        "isiOffset": "0x1C0000",
+        "dictSI": 1835011
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_CompareSources_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65943,
+          65967,
+          65949,
+          65937,
+          65973
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Nyaya_KRS",
+          "Epi_SourcesOfKnowing_KRS",
+          "Epi_Buddhist_KRS",
+          "Epi_ChineseClassical_KRS",
+          "Epi_Naturalized_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "d121ba58947c9492d5c70d4c2df88388545d2f69cdcf93a8d1f6b4a802bcca54",
+        "originChannel": "github",
+        "packageSha256": "a54b45d567d89c5e27cf80c190da8ad80ef1dae31c17ba225ef22669496a5d22",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_CompareSources_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_CompareSources_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_CompareSources_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "跨传统知识来源比较（西方知觉/理性与印度现比量、中国闻见知行跨体系映射）",
+        "keywordsText": "Epi_CompareSources_KRS 认识论来源比较知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Explorer_KRS",
+      "name": "认识论探索知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65991,
+        "isiOffset": "0x1D0000",
+        "dictSI": 1900547
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Explorer_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65819,
+          65997
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Questions_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "0e5b3cf75f32cd45ddb4a555bc26e857376d51cff885b84521c4bff213cbde3e",
+        "originChannel": "github",
+        "packageSha256": "1b2d713b8e4b38586970026450add82fbe78d544f3410dce9e19799985249fe9",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Explorer_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Explorer_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Explorer_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "认识论知识图谱跨库导览、专题检索入口与比较路径组织",
+        "keywordsText": "Epi_Explorer_KRS 认识论探索知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_Questions_KRS",
+      "name": "认识论问题知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 65997,
+        "isiOffset": "0x100000",
+        "dictSI": 1048579
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_Questions_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "93953bd21a4148e49c29378cf6a62ddf4fc1aa90fdd5ce025c1430de2579fe82",
+        "originChannel": "github",
+        "packageSha256": "1ca73d9adb1e4e0186179eeab18d53874cd71fc759aa28378cff7b63e640f462",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_Questions_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_Questions_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_Questions_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "认识论核心问题域（知识可能性、界限、来源与辩护结构问题谱系）",
+        "keywordsText": "Epi_Questions_KRS 认识论问题知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_IntentionalSchema_KRS",
+      "name": "意向性模式知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66003,
+        "isiOffset": "0x1E0000",
+        "dictSI": 1966083
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_IntentionalSchema_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "de173fb3366abeac2e1de721c2182a07b3f26946034f59a9cf2c53cf20ad690c",
+        "originChannel": "github",
+        "packageSha256": "03c5db7e752d5e859f0ce5e1957fd2e46d56060b9fffda46102989949eb81d09",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_IntentionalSchema_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_IntentionalSchema_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_IntentionalSchema_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "意向性认知理论元模式（意向行为、意向内容、指向对象、满足条件与适应方向质性）",
+        "keywordsText": "Epi_IntentionalSchema_KRS 意向性模式知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_CognitiveActs_KRS",
+      "name": "意向性认识活动知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66009,
+        "isiOffset": "0x1F0000",
+        "dictSI": 2031619
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_CognitiveActs_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          66003,
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_IntentionalSchema_KRS",
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "fc488001a7dfa94b755b739c7d33974af64d768b53b6d639290109b4f4d39d97",
+        "originChannel": "github",
+        "packageSha256": "c06c55a6d171c2c1f08ef773f500966f2af409e3363576f3faaf70a450b59bb5",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_CognitiveActs_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_CognitiveActs_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_CognitiveActs_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "认知与意向行为分类（判断、知觉、设想、怀疑、悬搁与反思行为结构）",
+        "keywordsText": "Epi_CognitiveActs_KRS 意向性认识活动知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_EvidenceJudgment_KRS",
+      "name": "意向性证据判断知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66015,
+        "isiOffset": "0x200000",
+        "dictSI": 2097155
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_EvidenceJudgment_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          66003,
+          66009,
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_IntentionalSchema_KRS",
+          "Epi_CognitiveActs_KRS",
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "e84b668baa3292b96c74d39b56d9de8d352e01bec995bc1b9eb9596f6174fd1e",
+        "originChannel": "github",
+        "packageSha256": "e0f55107ddec30d806f2bc076fec2faebbd66a170a4339838fdbd0b2b959488e",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_EvidenceJudgment_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_EvidenceJudgment_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_EvidenceJudgment_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "证据权重、似真度评估与认知判断形成规则",
+        "keywordsText": "Epi_EvidenceJudgment_KRS 意向性证据判断知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_BeliefRevision_KRS",
+      "name": "意向性信念修正知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66021,
+        "isiOffset": "0x210000",
+        "dictSI": 2162691
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_BeliefRevision_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          66003,
+          66015,
+          65791,
+          66009
+        ],
+        "dependKBIds": [
+          "Epi_IntentionalSchema_KRS",
+          "Epi_EvidenceJudgment_KRS",
+          "Epi_Schema_KRS",
+          "Epi_CognitiveActs_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "9c5a697eabfbcd8e88139599e0fb9cb802166da3ae21ddc81eee947fb568bbea",
+        "originChannel": "github",
+        "packageSha256": "997ef9f3969fe66335dd4cbd491c40e0b47b383b28920379e954e24312e27277",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_BeliefRevision_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_BeliefRevision_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_BeliefRevision_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "信念修正理论（AGM 扩展/收缩/修正公设、认知承诺与反例更新机制）",
+        "keywordsText": "Epi_BeliefRevision_KRS 意向性信念修正知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_InquiryMethods_KRS",
+      "name": "意向性探究方法知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66027,
+        "isiOffset": "0x220000",
+        "dictSI": 2228227
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_InquiryMethods_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66003,
+          65997,
+          65791,
+          66021
+        ],
+        "dependKBIds": [
+          "Epi_IntentionalSchema_KRS",
+          "Epi_Questions_KRS",
+          "Epi_Schema_KRS",
+          "Epi_BeliefRevision_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "17562449d8582d116c175e2e8bb7f1b19579408b332985790d1d029cb7e6a7ad",
+        "originChannel": "github",
+        "packageSha256": "ed33b8f2ff97f7ff0d37d7fb0a0d97e1aad7ef937bb46ea9c22f4ff8e4f146b2",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_InquiryMethods_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_InquiryMethods_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_InquiryMethods_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "意向性探究方法论（苏格拉底追问、假设演绎、溯因推理与概念澄清方案）",
+        "keywordsText": "Epi_InquiryMethods_KRS 意向性探究方法知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_InquiryCases_KRS",
+      "name": "意向性探究案例知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66033,
+        "isiOffset": "0x230000",
+        "dictSI": 2293763
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_InquiryCases_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66003,
+          66009,
+          66021,
+          66027
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_IntentionalSchema_KRS",
+          "Epi_CognitiveActs_KRS",
+          "Epi_BeliefRevision_KRS",
+          "Epi_InquiryMethods_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "2b54efc4a4225de064a983ad0da969e69933996f6c9fd8ac2764fb95efb18fa9",
+        "originChannel": "github",
+        "packageSha256": "f6dfe02675d520ae60a59c34f1441c0350a004590c192609d8f8fcc93c75b43f",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_InquiryCases_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_InquiryCases_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_InquiryCases_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "认识论与意向性探究教学/验证案例库（跨流派问题拆解实例）",
+        "keywordsText": "Epi_InquiryCases_KRS 意向性探究案例知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Epi_CompareIntentionality_KRS",
+      "name": "意向性模型比较知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66039,
+        "isiOffset": "0x240000",
+        "dictSI": 2359299
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Epi_CompareIntentionality_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66003,
+          65973
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_IntentionalSchema_KRS",
+          "Epi_Naturalized_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "53fef9f18dd0534046aaeb894c37422530e07ba3a548409af89f3ba99924c858",
+        "originChannel": "github",
+        "packageSha256": "ee3d259e47f97ca5550d0a4c55738c07287fad7437ff9b3cf2f1504d12e9535c",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Epi_CompareIntentionality_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Epi_CompareIntentionality_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Epi_CompareIntentionality_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.epistemology",
+        "summary": "中西印意向性与心物指向比较（布伦塔诺/胡塞尔意向性与唯识见相二分、名实指向对照）",
+        "keywordsText": "Epi_CompareIntentionality_KRS 意向性模型比较知识库 dom.epistemology"
+      }
+    },
+    {
+      "kbId": "Math_KRS",
+      "name": "数学知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66055,
+        "isiOffset": "0x2A0000",
+        "dictSI": 2752515
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Math_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\Constant_Base.dll",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "FullFeatured"
+      },
+      "dependencies": {
+        "depends": [],
+        "dependKBIds": []
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "af42496da8d9ec82eba9fc1483d948f9d446d1f1e5edab9c0548aee49c8cac0f",
+        "originChannel": "github",
+        "packageSha256": "050ef7d567a03af8e5cd711812b6504deeb339ca6962de4bfdb251c2af62949f",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Math_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Math_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Math_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "数学知识库：提供 UInt/Int/Double 四则、取模、幂运算及 BoolAnd/BoolOr/BoolNot 布尔代数原语与基础数学运算解决方案。",
+        "keywordsText": "Math_KRS 数学知识库 dom.formal UIntAdd UIntSub UIntMul UIntDiv UIntMod UIntPow TwoIntAdd TwoIntSub TwoIntMul TwoIntDiv IntMod IntPow DoubleAdd DoubleSub DoubleMul DoubleDiv DoublePow DoubleMod BoolAnd BoolOr BoolNot"
+      }
+    },
+    {
+      "kbId": "SetTheory_KRS",
+      "name": "基础集合论知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66080,
+        "isiOffset": "0x260000",
+        "dictSI": 2490371
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\SetTheory_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66085
+        ],
+        "dependKBIds": [
+          "MiscSetTheory_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "6e023bb05e2ef7d7bf6e94bf79f4739fd03b418c3007cb4de841c140eb2f73e9",
+        "originChannel": "github",
+        "packageSha256": "ed4be8b7f5d42bc10bbc601bf9cb0ec10b7c3d2f48e2597efa0d0143739c8c97",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "SetTheory_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SetTheory_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/SetTheory_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "集合论知识库：承载基础集合论公理、元素归属、子集包含、并交差补、笛卡尔积、序偶、等价关系与映射集合概念体系。",
+        "keywordsText": "SetTheory_KRS 基础集合论知识库 dom.formal"
+      }
+    },
+    {
+      "kbId": "MiscSetTheory_KRS",
+      "name": "庞杂系统集合论知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66085,
+        "isiOffset": "0x270000",
+        "dictSI": 2555907
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\MiscSetTheory_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66080
+        ],
+        "dependKBIds": [
+          "SetTheory_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "d7558edd4980d022cf68cc15e28672efb2d1f23898c3ffbd665c3a611fa40349",
+        "originChannel": "github",
+        "packageSha256": "46bef48a8ec45e808b79a6da9a88d945e29dced2b8003645e83a88301e0ea441",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "MiscSetTheory_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/MiscSetTheory_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/MiscSetTheory_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "杂项集合论知识库：承载扩展集合构造、基数/序数性质、归纳结构与特殊集合族补充概念。",
+        "keywordsText": "MiscSetTheory_KRS 庞杂系统集合论知识库 dom.formal"
+      }
+    },
+    {
+      "kbId": "DocManage_KRS",
+      "name": "文档管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66092,
+        "isiOffset": "0x280000",
+        "dictSI": 2621443
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocManage_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66080
+        ],
+        "dependKBIds": [
+          "SetTheory_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "4521c42c5683e4cd74f96e5661a26766cd995d83f1d2b23074dc8fef4702fa37",
+        "originChannel": "github",
+        "packageSha256": "88341154b4d397d706b7af1d5e307ecd678f5a4e11b7ca5003e585ee9fd19979",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocManage_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocManage_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocManage_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "平台文档总索引、知识库分类导航与跨册检索总控导览",
+        "keywordsText": "DocManage_KRS 文档管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "DocKernel_KRS",
+      "name": "内核文档管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66098,
+        "isiOffset": "0x290000",
+        "dictSI": 2686979
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocKernel_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66092
+        ],
+        "dependKBIds": [
+          "DocManage_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "ef86d54b78dcb007f2972fb338cad05d38731b5bdddb222d505476fc05930ee7",
+        "originChannel": "github",
+        "packageSha256": "be3448f6170a28db323cf9d05bd324ed0291066af4dbe45af4286ac6d9aa3e0b",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocKernel_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocKernel_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocKernel_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "C++ 内核 15 个基础工程模块与 800+ 函数/结构体/映射接口规范镜像对象库",
+        "keywordsText": "DocKernel_KRS 内核文档管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "DocManual_KRS",
+      "name": "手册文档管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66104,
+        "isiOffset": "0x2B0000",
+        "dictSI": 2818051
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocManual_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66092
+        ],
+        "dependKBIds": [
+          "DocManage_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "cf05e715d0543244dea214deca5280a46a02a0fe6c5bce4c0e83ffd0e46379cc",
+        "originChannel": "github",
+        "packageSha256": "07e6f4180dba4fcac75554928527871c5e98df4d1a00f28f8e5710707610ee49",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocManual_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocManual_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocManual_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "Q_A 脚本语言手册（.lan/.pi 语法）、前端工作台操作指南与工具链使用手册对象库",
+        "keywordsText": "DocManual_KRS 手册文档管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "DocNotes_KRS",
+      "name": "笔记文档管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66110,
+        "isiOffset": "0x2C0000",
+        "dictSI": 2883587
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocNotes_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66092
+        ],
+        "dependKBIds": [
+          "DocManage_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "29c43d8a1e909d3adf18bd1899349da02e0a16766be244874934137aba52d1da",
+        "originChannel": "github",
+        "packageSha256": "d744c7964ab888c5fc9c4f1ff545beaf4f71d9724f07f7a0449803a144eb0446",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocNotes_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocNotes_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocNotes_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "非公理演绎问答理论、意向性网络哲学基础与 Obsidian 概念图谱笔记对象库",
+        "keywordsText": "DocNotes_KRS 笔记文档管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "DocApp_KRS",
+      "name": "生态文档管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66116,
+        "isiOffset": "0x2D0000",
+        "dictSI": 2949123
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocApp_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66092
+        ],
+        "dependKBIds": [
+          "DocManage_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "e637f1ff699769fb0f7ed2b98f4581814befeff5d8eb552b29032c013b273e96",
+        "originChannel": "github",
+        "packageSha256": "4b5a59bc8f1a479c902f2828561983d399b1adde2ff017205cd09a5d4f24774c",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocApp_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocApp_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocApp_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "前端 Web 控制台、REST/TLV 适配接口与内置工作台插件说明对象库",
+        "keywordsText": "DocApp_KRS 生态文档管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "DocProject_KRS",
+      "name": "项目文档管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66122,
+        "isiOffset": "0x2E0000",
+        "dictSI": 3014659
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocProject_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          66092
+        ],
+        "dependKBIds": [
+          "DocManage_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "3991edb6be06337770a21aa2a6272dc631ceb1040487e2a44f444a94057ce0f6",
+        "originChannel": "github",
+        "packageSha256": "8b571a3602ac407811dbfe7b55a0b681d2e370ef4e58134e02429e2785ebaaaa",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocProject_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocProject_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocProject_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "专题知识库群架构设计方案、分离标准规程与阶段性工程报告对象库",
+        "keywordsText": "DocProject_KRS 项目文档管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "DocEntries_KRS",
+      "name": "知识条目管理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66128,
+        "isiOffset": "0x2F0000",
+        "dictSI": 3080195
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DocEntries_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          66092
+        ],
+        "dependKBIds": [
+          "DocManage_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "12317c8c587211f90645f5466f85a0f05c0b3a53e7de2815cfb9d7913958ea34",
+        "originChannel": "github",
+        "packageSha256": "a2ac8daed190368bfcca6c4d075bb20eab0af7e12c2a1ac5883eb46b4e229891",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "DocEntries_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/DocEntries_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/DocEntries_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "全平台文档快速入口词条与高频检索锚点目录库",
+        "keywordsText": "DocEntries_KRS 知识条目管理知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Form_KRS",
+      "name": "Form_KRS",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66135,
+        "isiOffset": "0x0C0000",
+        "dictSI": 786435
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "../../KRS/Form_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [],
+        "dependKBIds": []
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "299b976640d33f68116ad730cff542fcc4e00ff52b78983dad9b67c71375e1bb",
+        "originChannel": "github",
+        "packageSha256": "ccd5a3f9133e3a5b41e6782c531a1b7ab38833090f994761fb642aa9519f942c",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Form_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Form_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Form_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "形式知识库：定义抽象形式符号、语法结构与形式化表达规范，作为逻辑与数学知识库的概念底座。",
+        "keywordsText": "Form_KRS Form_KRS dom.formal"
+      }
+    },
+    {
+      "kbId": "MathInit_KRS",
+      "name": "MathInit_KRS",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66136,
+        "isiOffset": "0x0D0000",
+        "dictSI": 851971
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "../../KRS/MathInit_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [],
+        "dependKBIds": []
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "24a5626c21e29a651b481bc87639e2e78ec78e77cf426f94480dc3463496ee14",
+        "originChannel": "github",
+        "packageSha256": "48c37f52ffb8dae4930aa6aa7c03cf50fec905ee20aba6a836f1c7390f0c05af",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "MathInit_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/MathInit_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/MathInit_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "数学初始化知识库：负责算术类型基础常量、数值语境预热与基础算术自检初始化方案。",
+        "keywordsText": "MathInit_KRS MathInit_KRS dom.formal"
+      }
+    },
+    {
+      "kbId": "Calc_KRS",
+      "name": "Calc_KRS",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66139,
+        "isiOffset": "0x0E0000",
+        "dictSI": 917507
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "../../KRS/Calc_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": true,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [],
+        "dependKBIds": []
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "9b5ef1372349d6f4b9396d0ed871ede79a98d3cef9b13ea19a23947e7e696498",
+        "originChannel": "github",
+        "packageSha256": "d6a5091ad6150c0d5597d3c967decc459144e962d8ed936c77d4db77189d80f8",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Calc_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Calc_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Calc_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "计算器核心知识库：负责算术表达式词法解析（CalcParseExpr）、按运算符分支任务拆分（加减乘除模幂及除零守卫）与字符串数值互转方案。",
+        "keywordsText": "Calc_KRS Calc_KRS dom.formal CalcParseExpr CalcPostKeyedTask CalcPostKeyedIf UIntFromStream IntFromStream DoubleFromStream CalcUIntStr CalcIntStr IntIsZero CalcWaitItem"
+      }
+    },
+    {
+      "kbId": "Logic_Term_KRS",
+      "name": "词项逻辑知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66166,
+        "isiOffset": "0x300000",
+        "dictSI": 3145731
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Logic_Term_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "aca6590ccdf464dd1078c38d7876aa4cad934ec55a3376221489a33587eca6a5",
+        "originChannel": "github",
+        "packageSha256": "163b72e9bd06f7d3c4c5f2c79501512ed386f2bb1b5b58a32083475d77908995",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Logic_Term_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Logic_Term_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Logic_Term_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "词项逻辑知识库：定义主项、谓项、中项、周延性、外延与内涵等传统词项逻辑基础概念与槽结构。",
+        "keywordsText": "Logic_Term_KRS 词项逻辑知识库 dom.formal"
+      }
+    },
+    {
+      "kbId": "Logic_Categorical_KRS",
+      "name": "直言命题逻辑知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66167,
+        "isiOffset": "0x310000",
+        "dictSI": 3211267
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Logic_Categorical_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "3ad3a8f362bc24b51b62290894fe544ce2d16dce9d1c454f7a66b72d997174f3",
+        "originChannel": "github",
+        "packageSha256": "fad1057aa412ff9ca3bd061bf8d7dbd9a835dd728e47f32fe32a7707703cc6fc",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Logic_Categorical_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Logic_Categorical_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Logic_Categorical_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "直言命题逻辑知识库：定义全称肯定(A)、全称否定(E)、特称肯定(I)、特称否定(O)四类直言命题编码、质与量及对当方阵关系。",
+        "keywordsText": "Logic_Categorical_KRS 直言命题逻辑知识库 dom.formal"
+      }
+    },
+    {
+      "kbId": "Logic_Syllogism_KRS",
+      "name": "三段论逻辑知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66168,
+        "isiOffset": "0x320000",
+        "dictSI": 3276803
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Logic_Syllogism_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65807,
+          65913
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Arguments_KRS",
+          "Epi_Concepts_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "3c36a523ff19ff61f24081ace591e394bbb86859041ee5ca2e7b6db68e7508a0",
+        "originChannel": "github",
+        "packageSha256": "164b92dbeca506b81c2a12826b143319f52394cbb59dd85e69d9f09d98a09fc6",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Logic_Syllogism_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Logic_Syllogism_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Logic_Syllogism_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "三段论逻辑知识库：负责定言三段论四格与式解码（SyllogismDecode）及两阶段六条三段论形式有效性规则判定解决方案（SyllogismStage1/Stage2）。",
+        "keywordsText": "Logic_Syllogism_KRS 三段论逻辑知识库 dom.formal"
+      }
+    },
+    {
+      "kbId": "Logic_Deduction_KRS",
+      "name": "演绎推理知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66169,
+        "isiOffset": "0x330000",
+        "dictSI": 3342339
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Logic_Deduction_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          65807,
+          65961
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Epi_Arguments_KRS",
+          "Epi_Justification_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "62dbdc32c0879ec567b48f1bf77a12ffa267f2724805be257d77b14342d84c54",
+        "originChannel": "github",
+        "packageSha256": "5168141a18c6db932780d0611e698a7a20d52afe37c9896fbd80dc3eea44854a",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Logic_Deduction_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Logic_Deduction_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Logic_Deduction_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "演绎推理知识库：承载一般形式演绎有效性与保真性准则、推理规则抽象及三段论向通用演绎体系的衔接概念。",
+        "keywordsText": "Logic_Deduction_KRS 演绎推理知识库 dom.formal"
+      }
+    },
+    {
+      "kbId": "Calc_Service_KRS",
+      "name": "计算器前后端服务知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66175,
+        "isiOffset": "0x340000",
+        "dictSI": 3407875
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Calc_Service_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66139,
+          65623
+        ],
+        "dependKBIds": [
+          "Calc_KRS",
+          "Service_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "b51e04ba1b9d45b6210221b6c4661782700101d4fb4cd06dd5a4f365ae4cbbf3",
+        "originChannel": "github",
+        "packageSha256": "657cc6791438419f001534c99da4740585f50495b9a4ffc5f00ca44de50a925d",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Calc_Service_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Calc_Service_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Calc_Service_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.formal",
+        "summary": "计算器前后端服务知识库：衔接前端计算表单请求、调用 Calc_KRS 表达式求值并经 ServiceFormSubmit/Receipt 输出结果或错误回执。",
+        "keywordsText": "Calc_Service_KRS 计算器前后端服务知识库 dom.formal ServiceFormSubmit ServiceFormReceipt"
+      }
+    },
+    {
+      "kbId": "ImGuiCore_KRS",
+      "name": "ImGui核心知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66176,
+        "isiOffset": "0x350000",
+        "dictSI": 3473411
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ImGuiCore_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\ImGuiCore_Base.dll",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "FullFeatured"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          65633
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "Workshop_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "4669a6b36b5981670880d6c3cee98c22d17b14e358117b844d753b31f3a14653",
+        "originChannel": "github",
+        "packageSha256": "71be5bbd9543b4733f6bea688b0ddac3d987b9d16b9017464f829e66ac11afe6",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ImGuiCore_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ImGuiCore_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ImGuiCore_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.ui",
+        "summary": "ImGui 核心知识库：提供即时模式 GUI 上下文生命周期、帧状态机、窗口/表格/树布局、基础交互控件、矢量画布绘制及无头测试输入注入共 54 个底层原语。",
+        "keywordsText": "ImGuiCore_KRS ImGui核心知识库 dom.ui ImGuiInit ImGuiDestroy ImGuiIsValid ImGuiNewFrame ImGuiRender ImGuiFrameStats ImGuiBegin ImGuiEnd ImGuiText ImGuiButton ImGuiInputText ImGuiCheckbox ImGuiSliderInt ImGuiSliderFloat ImGuiTable ImGuiTree ImGuiDrawLine ImGuiInjectClick"
+      }
+    },
+    {
+      "kbId": "ImGuiWidget_KRS",
+      "name": "ImGui控件知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66181,
+        "isiOffset": "0x360000",
+        "dictSI": 3538947
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ImGuiWidget_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\ImGuiWidget_Base.dll",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PluginDll"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66176
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "ImGuiCore_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "0d0d6f93de2af71a720dbd0b484b70b707dfefae5f930f27deff4f2c4a3420f7",
+        "originChannel": "github",
+        "packageSha256": "d456e1995fbf0a00e40af2f054be4d8a2477714871cb31cd7a6f2aca70e1a13a",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ImGuiWidget_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ImGuiWidget_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ImGuiWidget_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.ui",
+        "summary": "ImGui 控件知识库：提供与渲染后端解耦的二进制控件指令流编码与解码（WidgetEncodeCmd / WidgetDecodeCmd）代数原语。",
+        "keywordsText": "ImGuiWidget_KRS ImGui控件知识库 dom.ui WidgetEncodeCmd WidgetDecodeCmd ImGuiWidgetVersion"
+      }
+    },
+    {
+      "kbId": "ImGuiTheme_KRS",
+      "name": "ImGui主题知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66186,
+        "isiOffset": "0x370000",
+        "dictSI": 3604483
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ImGuiTheme_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\ImGuiTheme_Base.dll",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PluginDll"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66176,
+          66181
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "ImGuiCore_KRS",
+          "ImGuiWidget_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "4d8dac5303e5ff51bba3c09522780c6601f4dda49d80a478de36ee3b684b1cc7",
+        "originChannel": "github",
+        "packageSha256": "6d54e956b08ee3d3f732aa40888cd4c5d641dd40f3686368b33e5bb1901c5c83",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ImGuiTheme_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ImGuiTheme_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ImGuiTheme_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.ui",
+        "summary": "ImGui 主题知识库：管理 Dark / Light / HighContrast 三套预设配色表与样式变量表的构造及按槽检索服务。",
+        "keywordsText": "ImGuiTheme_KRS ImGui主题知识库 dom.ui ThemePresetApply ThemeColorLookup ImGuiThemeVersion"
+      }
+    },
+    {
+      "kbId": "ZeroPolling_KRS",
+      "name": "零轮询机概念知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66191,
+        "isiOffset": "0x380000",
+        "dictSI": 3670019
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ZeroPolling_KRS\\",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PureData"
+      },
+      "dependencies": {
+        "depends": [
+          65595
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "5b0f4e93d65ac406e0aa95e8db21c61b36ac0c7edc44e3d95d28e588a773917f",
+        "originChannel": "github",
+        "packageSha256": "ce4fab963ef979f26dca8d23410e6817548fe16541e09bb5e0f5fdbe19987cb4",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ZeroPolling_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ZeroPolling_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ZeroPolling_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.engine",
+        "summary": "零轮询机概念知识库：定义 KRSPollingDrivenZero 问答流图驱动引擎的四相位状态迁移模型、链结构与并发不变量概念体系。",
+        "keywordsText": "ZeroPolling_KRS 零轮询机概念知识库 dom.engine"
+      }
+    },
+    {
+      "kbId": "ZeroPollingRun_KRS",
+      "name": "零轮询机运行知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66192,
+        "isiOffset": "0x390000",
+        "dictSI": 3735555
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ZeroPollingRun_KRS\\",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\ZeroPollingRun_Base.dll",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PluginDll"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66191
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "ZeroPolling_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "52739c7b043b35904be0ac7dfd9e5b6bebf5bcdec480d101dcf2b1ebb6f54baf",
+        "originChannel": "github",
+        "packageSha256": "0ea09f6f3e2cb02411010ce32062dd803d67da21c4dda1e82b0f39fc517ba693",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ZeroPollingRun_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ZeroPollingRun_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ZeroPollingRun_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.engine",
+        "summary": "零轮询机运行知识库：提供受主智能体管控的子零轮询机（SubZpd）创建、启停、单步驱动、双通道语境共享/独立挂载及运行态指标查询原语与编排方案。",
+        "keywordsText": "ZeroPollingRun_KRS 零轮询机运行知识库 dom.engine ZeroPollingAttachHost SubZpdCreate SubZpdStart SubZpdStop SubZpdStep SubZpdDestroy SubZpdIsValid SubZpdShareContext SubZpdMountKRS SubZpdListContexts SubZpdPrivateMap SubZpdStatus SubZpdMetric SubZpdList ZeroPollingRunVersion"
+      }
+    },
+    {
+      "kbId": "SubAgent_KRS",
+      "name": "子智能体知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66193,
+        "isiOffset": "0x3A0000",
+        "dictSI": 3801091
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\SubAgent_KRS\\",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\SubAgent_Base.dll",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "FullFeatured"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66191,
+          66192
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "ZeroPolling_KRS",
+          "ZeroPollingRun_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "f67536b38c7285f22e11b1c0b54f2236ba2223a6278073f8ff48457b595d3b25",
+        "originChannel": "github",
+        "packageSha256": "31bf80f52b5986ef1a224a3e4f62037744838cf9c6b0fd4d7192c050b0b34f5a",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "SubAgent_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SubAgent_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/SubAgent_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.agent_monitor",
+        "summary": "子智能体知识库：基于子零轮询机载体提供子智能体身份能力登记、启停编排、点对点/广播信箱投递（SubAgentPost/Broadcast）、结果提取与心跳巡检服务。",
+        "keywordsText": "SubAgent_KRS 子智能体知识库 dom.agent_monitor SubAgentAttachHost SubAgentRegister SubAgentUnregister SubAgentStart SubAgentStop SubAgentPost SubAgentBroadcast SubAgentTake SubAgentHeartbeat SubAgentList SubAgentVersion"
+      }
+    },
+    {
+      "kbId": "Monitor_KRS",
+      "name": "监控知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66194,
+        "isiOffset": "0x3B0000",
+        "dictSI": 3866627
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Monitor_KRS\\",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\Monitor_Base.dll",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "FullFeatured"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66191,
+          66192
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "ZeroPolling_KRS",
+          "ZeroPollingRun_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "36d8c81100626b03253c7dbfd23e91fb9b1be5d18091a598423fa88f37e74000",
+        "originChannel": "github",
+        "packageSha256": "7b07e05eec37c6fbeb03fe438a4094fc3bce2884c304f9ac4eddd33f1007e475",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Monitor_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Monitor_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Monitor_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.agent_monitor",
+        "summary": "监控知识库：提供宿主指标提供者挂接、采集计划与筛选规则配置、按需采样（MonitorSample）、阈值评估与增量告警报告生成服务。",
+        "keywordsText": "Monitor_KRS 监控知识库 dom.agent_monitor MonitorAttachProvider MonitorSetPlan MonitorGetPlan MonitorSetSelect MonitorGetSelect MonitorSample MonitorEvaluate MonitorReport MonitorStatus MonitorReset MonitorVersion"
+      }
+    },
+    {
+      "kbId": "UiFrame_KRS",
+      "name": "界面框架知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66195,
+        "isiOffset": "0x3C0000",
+        "dictSI": 3932163
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\UiFrame_KRS\\",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\UiFrame_Base.dll",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "FullFeatured"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66191
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "ZeroPolling_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "5c50b4b2bcb43bef75e3f8da658b0717dfc01cbbd560d3b86a4a6f00dbdbca26",
+        "originChannel": "github",
+        "packageSha256": "f54d27da68bba10f75c83acfb2238c1dbce39ff688331edb3ae501c78b511639",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "UiFrame_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/UiFrame_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/UiFrame_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.ui",
+        "summary": "界面框架知识库：提供零渲染耦合的声明式界面结构树构造（IDE 骨架/缩进 DSL/DSV 数据表转换）、结构校验、节点检索及向流图投递 ui/<Kind>/<Id> 启发交互问题与多分页工作台方案。",
+        "keywordsText": "UiFrame_KRS 界面框架知识库 dom.ui UiFrameIde UiFrameFromSpec UiFrameFromTable UiFrameValidate UiFrameFlatten UiFrameFind UiFrameInspire UiFrameVersion"
+      }
+    },
+    {
+      "kbId": "UiRender_KRS",
+      "name": "界面渲染知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66196,
+        "isiOffset": "0x3D0000",
+        "dictSI": 3997699
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\UiRender_KRS\\",
+        "relativeEntry": "merged.txt",
+        "hasDll": true,
+        "dllPath": "..\\..\\x64\\Debug\\UiRender_Base.dll",
+        "hasSolutions": false,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "PluginDll"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          66195
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "UiFrame_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "38f1d0816935bedce342b7de5e8107ffa7eebf85732086bbf51ea3d2e24832f1",
+        "originChannel": "github",
+        "packageSha256": "58cff77537d0064786f36d0ad01b1a44b8e05a8653cd263d0aa56e33eb9c804f",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "UiRender_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/UiRender_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/UiRender_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.ui",
+        "summary": "界面渲染知识库：作为 UiFrame 声明树到 ImGuiCore 绘制原语的解释桥，负责整树遍历渲染、交互命令队列收集清空与控件屏幕矩形反查。",
+        "keywordsText": "UiRender_KRS 界面渲染知识库 dom.ui UiRenderTree UiRenderStatus UiRenderCommands UiRenderClearCmds UiRenderItemRect UiRenderVersion"
+      }
+    },
+    {
+      "kbId": "Paradigm_Core_KRS",
+      "name": "范式本体知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66197,
+        "isiOffset": "0x3E0000",
+        "dictSI": 4063235
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_Core_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "07cc2397c16bdf09553789952300484017d4b83d1c7a3ae721ae774135aeed45",
+        "originChannel": "github",
+        "packageSha256": "6115fbf1c4f77d9470aff8736df8b9d8f1c1288002783d4b925f9f4f81750dbd",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_Core_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_Core_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_Core_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式本体知识库：定义通用管理/推理范式的核心元概念、阶段契约、输入前提槽与结论输出槽规范。",
+        "keywordsText": "Paradigm_Core_KRS 范式本体知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Paradigm_Registry_KRS",
+      "name": "范式登记知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66198,
+        "isiOffset": "0x3F0000",
+        "dictSI": 4128771
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_Registry_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66197
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Paradigm_Core_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "aee444401ed6b4ce50277548c7d1d6f6fb1bd25c83b9e885db74e8fe673118af",
+        "originChannel": "github",
+        "packageSha256": "84f43f146e750c2e29b98f8a9b5c6c9f8758fb650fba76b4a427fad044876916",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_Registry_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_Registry_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_Registry_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式登记知识库：负责可用范式条目的注册表维护、按领域/能力检索与候选范式元数据供给方案。",
+        "keywordsText": "Paradigm_Registry_KRS 范式登记知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Paradigm_Dispatch_KRS",
+      "name": "范式调度知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66199,
+        "isiOffset": "0x400000",
+        "dictSI": 4194307
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_Dispatch_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66197,
+          66198,
+          65595
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Paradigm_Core_KRS",
+          "Paradigm_Registry_KRS",
+          "Bootstrap_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "d68aa287bfa725a71abb0433098d847bd3525d354c98a032587618c6e1f596df",
+        "originChannel": "github",
+        "packageSha256": "fdc84e5f2cb527f077ced7be02c88041c3a488e47bd978008c3c9581c7b6cc16",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_Dispatch_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_Dispatch_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_Dispatch_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式调度知识库：负责根据输入问题特征从范式登记表选择目标范式并拆解派发执行阶段的编排方案。",
+        "keywordsText": "Paradigm_Dispatch_KRS 范式调度知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Paradigm_Syllogism_KRS",
+      "name": "范式三段论知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66200,
+        "isiOffset": "0x410000",
+        "dictSI": 4259843
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_Syllogism_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66168,
+          66197,
+          66198,
+          66199,
+          66201
+        ],
+        "dependKBIds": [
+          "Logic_Syllogism_KRS",
+          "Paradigm_Core_KRS",
+          "Paradigm_Registry_KRS",
+          "Paradigm_Dispatch_KRS",
+          "Paradigm_Conclusion_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "e12e87f1433f5288d78b4866f7490922999f3c22c56b11838d935fdea837d85b",
+        "originChannel": "github",
+        "packageSha256": "5a7faac14b5f8ddc130ad5f33d4c09c4d0eace986dc38006abb0e2777a21e490",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_Syllogism_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_Syllogism_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_Syllogism_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式三段论知识库：将通用范式框架特化到三段论推理场景，衔接范式前提绑定与 Logic_Syllogism_KRS 形式有效性检验方案。",
+        "keywordsText": "Paradigm_Syllogism_KRS 范式三段论知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Paradigm_Conclusion_KRS",
+      "name": "范式结论知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66201,
+        "isiOffset": "0x420000",
+        "dictSI": 4325379
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_Conclusion_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66197,
+          66199,
+          65961
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Paradigm_Core_KRS",
+          "Paradigm_Dispatch_KRS",
+          "Epi_Justification_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "994cb92b5da663d681132c372e00ae63ea67e135965d196e288f75732ec2b406",
+        "originChannel": "github",
+        "packageSha256": "6efd4884b0c4c47188c3d640183145629abaa17dc905e96f49a471acd6daf167",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_Conclusion_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_Conclusion_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_Conclusion_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式结论知识库：负责汇总范式推理阶段产出、生成有效结论陈述或违规诊断摘要（ParadigmConclusionDerive 等方案）。",
+        "keywordsText": "Paradigm_Conclusion_KRS 范式结论知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Paradigm_SyllogismCase_KRS",
+      "name": "范式三段论案例知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66202,
+        "isiOffset": "0x430000",
+        "dictSI": 4390915
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_SyllogismCase_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66197,
+          66198,
+          66200,
+          66201
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Paradigm_Core_KRS",
+          "Paradigm_Registry_KRS",
+          "Paradigm_Syllogism_KRS",
+          "Paradigm_Conclusion_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "253d15e6016bd34c171d947e682173e152fb03a1b9b6ae01fb0f0f346b1a25cf",
+        "originChannel": "github",
+        "packageSha256": "57909d2bb3acff41c354af043a7d3c9e9f006e55bdecd5c8d997636cfb352125",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_SyllogismCase_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_SyllogismCase_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_SyllogismCase_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式三段论案例知识库：承载标准有效式（如 Barbara/Celarent/Darii/Ferio）与典型谬误反例的结构化案例拆解与批量核验方案。",
+        "keywordsText": "Paradigm_SyllogismCase_KRS 范式三段论案例知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "Paradigm_SyllogismView_KRS",
+      "name": "范式三段论案例展示知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66203,
+        "isiOffset": "0x440000",
+        "dictSI": 4456451
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_SyllogismView_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66197,
+          66200,
+          66201,
+          66202
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Paradigm_Core_KRS",
+          "Paradigm_Syllogism_KRS",
+          "Paradigm_Conclusion_KRS",
+          "Paradigm_SyllogismCase_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "47f1e977eaf0e3d12e0fdcee2542d8950e3e289ef5bdb2f12b3ed705f0816a72",
+        "originChannel": "github",
+        "packageSha256": "33fab15d3b7c3dacb51489c34b4f00a8f28ef2ff98a7c24fb5816fd7b66f5b99",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_SyllogismView_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_SyllogismView_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_SyllogismView_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "范式三段论案例展示知识库：负责将范式三段论案例的前提、中项周延分析与结论校验结果组织为面向用户的展示回执与表单视图方案。",
+        "keywordsText": "Paradigm_SyllogismView_KRS 范式三段论案例展示知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "CaseFixture_KRS",
+      "name": "测试样例知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66205,
+        "isiOffset": "0x440000",
+        "dictSI": 4456451
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\CaseFixture_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65791,
+          66197,
+          66198,
+          66200,
+          66202
+        ],
+        "dependKBIds": [
+          "Epi_Schema_KRS",
+          "Paradigm_Core_KRS",
+          "Paradigm_Registry_KRS",
+          "Paradigm_Syllogism_KRS",
+          "Paradigm_SyllogismCase_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "d7137ea5b170730eae5fa761e3f2f11a9245858a8ed28ee5a4590405b16d0287",
+        "originChannel": "github",
+        "packageSha256": "2fceaf80aedcf87ca378ad3b1e0cee355c4510464777698b267f9662b30caf08",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "CaseFixture_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/CaseFixture_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/CaseFixture_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.paradigm_doc",
+        "summary": "测试样例知识库：提供跨领域可复现的基准测试靶标对象、期望断言夹具（CaseFixture* 方案）与结构化回归输入样本。",
+        "keywordsText": "CaseFixture_KRS 测试样例知识库 dom.paradigm_doc"
+      }
+    },
+    {
+      "kbId": "SandboxDebug_KRS",
+      "name": "沙盒调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66206,
+        "isiOffset": "0x550000",
+        "dictSI": 5570563
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\SandboxDebug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [],
+        "dependKBIds": []
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "95072cd5a2c424b2afdf3ff0ca2df268bfa06365b6ce8b0629b053049c412ef5",
+        "originChannel": "github",
+        "packageSha256": "f5f5f0b0c4c43d92ff04529eeeb65bf0e0007ae22cab097b3516092a7e0ce938",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "SandboxDebug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SandboxDebug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/SandboxDebug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "沙盒调试知识库：把 13 个 sandbox.* 调试操作、8 个调试阶段、L1/L2/L3 三层故障归因及 SolutionReplace 子图替换检验链封装为可审计的一等意向性对象体系。",
+        "keywordsText": "SandboxDebug_KRS 沙盒调试知识库 dom.debug"
+      }
+    },
+    {
+      "kbId": "Calc_Debug_KRS",
+      "name": "计算调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66207,
+        "isiOffset": "0x600000",
+        "dictSI": 6291459
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Calc_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66139,
+          66175,
+          66206
+        ],
+        "dependKBIds": [
+          "Calc_KRS",
+          "Calc_Service_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "7d1f3e047b9f23faf3004a80412638ac0e14c7f78f7149d56aa59091d875c964",
+        "originChannel": "github",
+        "packageSha256": "1c43093bc1042a644913c17b942b1973b9eed35237a9a6d7a266c534e763ec34",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Calc_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Calc_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Calc_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "计算调试知识库",
+        "keywordsText": "Calc_Debug_KRS 计算调试知识库 dom.debug CalcDebugSim"
+      }
+    },
+    {
+      "kbId": "Math_Debug_KRS",
+      "name": "数学调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66208,
+        "isiOffset": "0x610000",
+        "dictSI": 6356995
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Math_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66055,
+          66136,
+          66206
+        ],
+        "dependKBIds": [
+          "Math_KRS",
+          "MathInit_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "8f2d53dcac450318a2eed28f75580181f43056ac65989b24b62f89e0eceb8f4e",
+        "originChannel": "github",
+        "packageSha256": "4f3955c47e25438ba0b47cccc660c63c0a4456fb93b028baa636681aa7d096f6",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Math_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Math_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Math_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "数学调试知识库",
+        "keywordsText": "Math_Debug_KRS 数学调试知识库 dom.debug MathDebugSim"
+      }
+    },
+    {
+      "kbId": "LogicSyllogism_Debug_KRS",
+      "name": "三段论逻辑调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66209,
+        "isiOffset": "0x620000",
+        "dictSI": 6422531
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\LogicSyllogism_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66168,
+          66166,
+          66167,
+          66169,
+          66206
+        ],
+        "dependKBIds": [
+          "Logic_Syllogism_KRS",
+          "Logic_Term_KRS",
+          "Logic_Categorical_KRS",
+          "Logic_Deduction_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "6a0b965e2c1ba02da04eb004a1142b1064a65d438225621fa821724378f24984",
+        "originChannel": "github",
+        "packageSha256": "9af958cede6a0aa1b4c1c84e2100b68ed73d8a03ef1c52b68e60487f34c50fa8",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "LogicSyllogism_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/LogicSyllogism_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/LogicSyllogism_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "三段论逻辑调试知识库",
+        "keywordsText": "LogicSyllogism_Debug_KRS 三段论逻辑调试知识库 dom.debug LogicDebugSim"
+      }
+    },
+    {
+      "kbId": "Paradigm_Debug_KRS",
+      "name": "管理范式调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66210,
+        "isiOffset": "0x630000",
+        "dictSI": 6488067
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Paradigm_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66197,
+          66198,
+          66199,
+          66200,
+          66201,
+          66202,
+          66203,
+          66205,
+          66206
+        ],
+        "dependKBIds": [
+          "Paradigm_Core_KRS",
+          "Paradigm_Registry_KRS",
+          "Paradigm_Dispatch_KRS",
+          "Paradigm_Syllogism_KRS",
+          "Paradigm_Conclusion_KRS",
+          "Paradigm_SyllogismCase_KRS",
+          "Paradigm_SyllogismView_KRS",
+          "CaseFixture_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "88e9b1c977574b772cf80352bcc4187b22356181d286abbbb4ea543b9660b9b7",
+        "originChannel": "github",
+        "packageSha256": "87e049d1fbb36095edd1d5d6a36adb2f548090fd2e0c13af3cdbb3875bca6f7e",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Paradigm_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Paradigm_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Paradigm_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "管理范式调试知识库",
+        "keywordsText": "Paradigm_Debug_KRS 管理范式调试知识库 dom.debug ParadigmDebugSim"
+      }
+    },
+    {
+      "kbId": "SubAgent_Debug_KRS",
+      "name": "子智能体调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66211,
+        "isiOffset": "0x640000",
+        "dictSI": 6553603
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\SubAgent_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66193,
+          66192,
+          66206
+        ],
+        "dependKBIds": [
+          "SubAgent_KRS",
+          "ZeroPollingRun_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "796625b10d18ca75680c746d89957d0115f5d1d6328ab5dda6b8ea1aa36034f2",
+        "originChannel": "github",
+        "packageSha256": "1405c70cec572bbc3efe58d46a404d7da5ff569f513a97497b1fa989cdd623e3",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "SubAgent_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SubAgent_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/SubAgent_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "子智能体调试知识库",
+        "keywordsText": "SubAgent_Debug_KRS 子智能体调试知识库 dom.debug SubAgentDebugSim"
+      }
+    },
+    {
+      "kbId": "ImGui_Debug_KRS",
+      "name": "ImGui调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66212,
+        "isiOffset": "0x650000",
+        "dictSI": 6619139
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ImGui_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66176,
+          66181,
+          66186,
+          66206
+        ],
+        "dependKBIds": [
+          "ImGuiCore_KRS",
+          "ImGuiWidget_KRS",
+          "ImGuiTheme_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "59c65dec06c85560cfdd9dc28e763accfedde897eb49b9142eeccc87f18e8583",
+        "originChannel": "github",
+        "packageSha256": "4e875a33608ed8dabc2d13d11dbc5c7621a8fbefac4f1625e9339ee1bc365bf8",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ImGui_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ImGui_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ImGui_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "ImGui调试知识库",
+        "keywordsText": "ImGui_Debug_KRS ImGui调试知识库 dom.debug ImGuiDebugSim"
+      }
+    },
+    {
+      "kbId": "UiFrame_Debug_KRS",
+      "name": "界面框架调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66213,
+        "isiOffset": "0x660000",
+        "dictSI": 6684675
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\UiFrame_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66195,
+          66196,
+          66176,
+          66206
+        ],
+        "dependKBIds": [
+          "UiFrame_KRS",
+          "UiRender_KRS",
+          "ImGuiCore_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "8867a49501dc68e108bee5a3292684fe1daece596bbd7788b3d63de21358dcce",
+        "originChannel": "github",
+        "packageSha256": "a0ae537097ea9e70c1f52a15779b3d2e461e71abffae705e1ec98b0a9a55a0c7",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "UiFrame_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/UiFrame_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/UiFrame_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "界面框架调试知识库",
+        "keywordsText": "UiFrame_Debug_KRS 界面框架调试知识库 dom.debug UiFrameDebugSim"
+      }
+    },
+    {
+      "kbId": "Monitor_Debug_KRS",
+      "name": "监控调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66214,
+        "isiOffset": "0x670000",
+        "dictSI": 6750211
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Monitor_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66194,
+          66206
+        ],
+        "dependKBIds": [
+          "Monitor_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "1aacbbfb1cafa6e381a4bfa126253e651835c124630f6dec94b112316044c2e7",
+        "originChannel": "github",
+        "packageSha256": "2364cf9bac14201f19952e4e0d61105f8ae268db77928d027e4ae4a5148218bc",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Monitor_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Monitor_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Monitor_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "监控调试知识库",
+        "keywordsText": "Monitor_Debug_KRS 监控调试知识库 dom.debug MonitorDebugSim"
+      }
+    },
+    {
+      "kbId": "Context_Debug_KRS",
+      "name": "语境调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66215,
+        "isiOffset": "0x680000",
+        "dictSI": 6815747
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Context_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65628,
+          66206
+        ],
+        "dependKBIds": [
+          "Context_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "0ea2b616ebc364deb51be655eb498cc17ac04e96ddb642453035c06126019664",
+        "originChannel": "github",
+        "packageSha256": "9a03c49089a06d1f982acc811fa0608c3380f60a9a430cce775f1c113d400c97",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Context_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Context_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Context_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "语境调试知识库",
+        "keywordsText": "Context_Debug_KRS 语境调试知识库 dom.debug ContextDebugSim"
+      }
+    },
+    {
+      "kbId": "Filter_Debug_KRS",
+      "name": "筛选调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66216,
+        "isiOffset": "0x690000",
+        "dictSI": 6881283
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Filter_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66050,
+          66206
+        ],
+        "dependKBIds": [
+          "Filter_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "98358912ff806d34c44129c1f08342a26320c731db464886eea84e42515d4e2c",
+        "originChannel": "github",
+        "packageSha256": "9000a04725bdc60e5218a7b7a58cc6e8214e8ab6d85a7c49ade17dade991033b",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Filter_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Filter_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Filter_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "筛选调试知识库",
+        "keywordsText": "Filter_Debug_KRS 筛选调试知识库 dom.debug FilterDebugSim"
+      }
+    },
+    {
+      "kbId": "Assist_Debug_KRS",
+      "name": "辅助调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66217,
+        "isiOffset": "0x6A0000",
+        "dictSI": 6946819
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Assist_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65638,
+          66206
+        ],
+        "dependKBIds": [
+          "Assist_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "499b6e682e1990dc64bdf0a53eca3d2ce6dbce8ffee473a70be07c6be9d08ef5",
+        "originChannel": "github",
+        "packageSha256": "504e7967bdf082afd001761b0c67061a791ac1aec04866e8d8a8e2826b9b17c3",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Assist_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Assist_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Assist_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "辅助调试知识库",
+        "keywordsText": "Assist_Debug_KRS 辅助调试知识库 dom.debug AssistDebugSim"
+      }
+    },
+    {
+      "kbId": "Workshop_Debug_KRS",
+      "name": "工作坊调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66218,
+        "isiOffset": "0x6B0000",
+        "dictSI": 7012355
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Workshop_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65633,
+          66206
+        ],
+        "dependKBIds": [
+          "Workshop_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "07374f77633b355ff1f9a71a171a4c06e88162daabc05ec6bebd02e41192671f",
+        "originChannel": "github",
+        "packageSha256": "85af66e3cd90cb51f6486dc8b26a7fa34687a2cebce8a83372020f5f96a48cc8",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Workshop_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Workshop_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Workshop_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "工作坊调试知识库",
+        "keywordsText": "Workshop_Debug_KRS 工作坊调试知识库 dom.debug WorkshopDebugSim"
+      }
+    },
+    {
+      "kbId": "Service_Debug_KRS",
+      "name": "服务调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66219,
+        "isiOffset": "0x6C0000",
+        "dictSI": 7077891
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Service_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65623,
+          66206
+        ],
+        "dependKBIds": [
+          "Service_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "498de40e7177e4d9991101f3574d871732531b5a024d357a769ec25a26b0f170",
+        "originChannel": "github",
+        "packageSha256": "48a4f8ef1c10645f6ffda14735c5f483f80527e24fefc75837ab2c9e9c93542c",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Service_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Service_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Service_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "服务调试知识库",
+        "keywordsText": "Service_Debug_KRS 服务调试知识库 dom.debug ServiceDebugSim"
+      }
+    },
+    {
+      "kbId": "ZeroPolling_Debug_KRS",
+      "name": "零轮询调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66220,
+        "isiOffset": "0x6D0000",
+        "dictSI": 7143427
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\ZeroPolling_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66192,
+          66191,
+          66206
+        ],
+        "dependKBIds": [
+          "ZeroPollingRun_KRS",
+          "ZeroPolling_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "a9ea966d87ded1538a87c0faf3eb5b379c41b56b828cffc1e354806d4ee94301",
+        "originChannel": "github",
+        "packageSha256": "35a1a61d38c3e5b9584d0f4c331af010f8b4fca5426fee25ecc6377bbefd19e6",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "ZeroPolling_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/ZeroPolling_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/ZeroPolling_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "零轮询调试知识库",
+        "keywordsText": "ZeroPolling_Debug_KRS 零轮询调试知识库 dom.debug ZeroPollingDebugSim"
+      }
+    },
+    {
+      "kbId": "QuestionFlowMaintain_Debug_KRS",
+      "name": "流图维护调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66221,
+        "isiOffset": "0x6E0000",
+        "dictSI": 7208963
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\QuestionFlowMaintain_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66204,
+          66206
+        ],
+        "dependKBIds": [
+          "QuestionFlowMaintain_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "79c3e36c5d808c0da44c248ed4797ec083b1fa48b2689e27f778e2e9030a2018",
+        "originChannel": "github",
+        "packageSha256": "a903634f4ced1523e0943535f610568e546b879b72ab7dc4b5fbd0b438992aaf",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "QuestionFlowMaintain_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/QuestionFlowMaintain_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/QuestionFlowMaintain_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "流图维护调试知识库",
+        "keywordsText": "QuestionFlowMaintain_Debug_KRS 流图维护调试知识库 dom.debug QfmDebugSim"
+      }
+    },
+    {
+      "kbId": "Constant_Debug_KRS",
+      "name": "常量调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66222,
+        "isiOffset": "0x6F0000",
+        "dictSI": 7274499
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\Constant_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65618,
+          66206
+        ],
+        "dependKBIds": [
+          "Constant_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "f0f4a8082e87cadf61862cc55db69b90da3b115ca4015896eaf3c22035e23432",
+        "originChannel": "github",
+        "packageSha256": "c21f20bf7596ff5159645911f1d25ea282f95210d86e8774e3b2d4de5209e9de",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "Constant_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/Constant_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/Constant_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "常量调试知识库",
+        "keywordsText": "Constant_Debug_KRS 常量调试知识库 dom.debug ConstantDebugSim"
+      }
+    },
+    {
+      "kbId": "CategoryService_Debug_KRS",
+      "name": "范畴服务调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66232,
+        "isiOffset": "0x700000",
+        "dictSI": 7340035
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\CategoryService_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66231,
+          66206
+        ],
+        "dependKBIds": [
+          "CategoryService_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "1ce747d9c39206811b8a4a8422e6c251261050b5eb98b77533cf0fcbc18c5baf",
+        "originChannel": "github",
+        "packageSha256": "686d22e6d4ca8f8f830a86128fdb54d9364980e2428e674017f08210c708063f",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "CategoryService_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/CategoryService_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/CategoryService_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "范畴服务调试知识库",
+        "keywordsText": "CategoryService_Debug_KRS 范畴服务调试知识库 dom.debug CategoryDebugSim"
+      }
+    },
+    {
+      "kbId": "KBEntry_Debug_KRS",
+      "name": "条目维护调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66242,
+        "isiOffset": "0x710000",
+        "dictSI": 7405571
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBEntry_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66234,
+          66206
+        ],
+        "dependKBIds": [
+          "KBEntry_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "4b2f4a5c8cf84abb85bea9e933f042a5c8bcaa934117b86329375c50a0f8b58e",
+        "originChannel": "github",
+        "packageSha256": "51ffc7dc4480a8766946cc8d06b59829a01c4e9d7159ef0de0fabf0c91fcfe59",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBEntry_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBEntry_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBEntry_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "条目维护调试知识库：针对 KBEntry_KRS 提供子图替换模拟原语 KBEntryDebugSim 与拆分检验案例。",
+        "keywordsText": "KBEntry_Debug_KRS 条目维护调试知识库 dom.debug KBEntryDebugSim"
+      }
+    },
+    {
+      "kbId": "KBComm_Debug_KRS",
+      "name": "通信调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66243,
+        "isiOffset": "0x740000",
+        "dictSI": 7602179
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBComm_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66235,
+          66206
+        ],
+        "dependKBIds": [
+          "KBComm_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "1e06d65463652cf8808e5ed6276a06e94aac207e7b92211c26b9781617229d1f",
+        "originChannel": "github",
+        "packageSha256": "181a1a8b0763f8a5d764b533b3b51025b8e6d6bc0fc6a7169820f5089b6ef8b5",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBComm_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBComm_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBComm_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "通信调试知识库：针对 KBComm_KRS 提供子图替换模拟原语 KBCommDebugSim 与拆分检验案例。",
+        "keywordsText": "KBComm_Debug_KRS 通信调试知识库 dom.debug KBCommDebugSim"
+      }
+    },
+    {
+      "kbId": "KBSync_Debug_KRS",
+      "name": "本地化与同步调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66244,
+        "isiOffset": "0x750000",
+        "dictSI": 7667715
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBSync_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66236,
+          66206
+        ],
+        "dependKBIds": [
+          "KBSync_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "60c0dff31b32d6042b01b7e2179c86e21f6f17750fd855be0f40e1d6acc9cf41",
+        "originChannel": "github",
+        "packageSha256": "bb091753730036b65322f4ee3fffb4802dec2a5086a5a8d22a2aedf185abd855",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBSync_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBSync_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBSync_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "本地化与同步调试知识库：针对 KBSync_KRS 提供子图替换模拟原语 KBSyncDebugSim 与拆分检验案例。",
+        "keywordsText": "KBSync_Debug_KRS 本地化与同步调试知识库 dom.debug KBSyncDebugSim"
+      }
+    },
+    {
+      "kbId": "KBDepend_Debug_KRS",
+      "name": "知识库依赖分析调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66245,
+        "isiOffset": "0x730000",
+        "dictSI": 7536643
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBDepend_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66237,
+          66206
+        ],
+        "dependKBIds": [
+          "KBDepend_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "89d28989d1e6634de1ff50e2977bbc4adb57e8fa426ab80abee7df197ffd4125",
+        "originChannel": "github",
+        "packageSha256": "9994db741f1b6899f124f463a2b0006b5978606230a7f7f93155c6a6ab1d9b3c",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBDepend_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBDepend_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBDepend_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "知识库依赖分析调试知识库：针对 KBDepend_KRS 提供子图替换模拟原语 KBDependDebugSim 与拆分检验案例。",
+        "keywordsText": "KBDepend_Debug_KRS 知识库依赖分析调试知识库 dom.debug KBDependDebugSim"
+      }
+    },
+    {
+      "kbId": "KBLoadFlow_Debug_KRS",
+      "name": "加载流程调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66246,
+        "isiOffset": "0x720000",
+        "dictSI": 7471107
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBLoadFlow_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66238,
+          66206
+        ],
+        "dependKBIds": [
+          "KBLoadFlow_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "d92e4bdc574eeda1a78328fbdcdf7d18c8b6bb4abbd917bff0d34a19cc540d98",
+        "originChannel": "github",
+        "packageSha256": "497b884196c5e3fcafe138e7676aa9791c421975a49d12be5defa1263d25424a",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBLoadFlow_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBLoadFlow_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBLoadFlow_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "加载流程调试知识库：针对 KBLoadFlow_KRS 提供子图替换模拟原语 KBLoadFlowDebugSim 与拆分检验案例。",
+        "keywordsText": "KBLoadFlow_Debug_KRS 加载流程调试知识库 dom.debug KBLoadFlowDebugSim"
+      }
+    },
+    {
+      "kbId": "KBUnloadFlow_Debug_KRS",
+      "name": "卸载流程调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66247,
+        "isiOffset": "0x780000",
+        "dictSI": 7864323
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBUnloadFlow_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66239,
+          66206
+        ],
+        "dependKBIds": [
+          "KBUnloadFlow_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "2118d555d7d57c17db17c727dc37d0450986e9a8deee6d4334560cca8ea6d5d8",
+        "originChannel": "github",
+        "packageSha256": "0d85f3b48e5952df2b2da171d7b828f1cc78807a30c2145f4b4e2c11be02590b",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBUnloadFlow_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBUnloadFlow_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBUnloadFlow_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "卸载流程调试知识库：针对 KBUnloadFlow_KRS 提供子图替换模拟原语 KBUnloadFlowDebugSim 与拆分检验案例。",
+        "keywordsText": "KBUnloadFlow_Debug_KRS 卸载流程调试知识库 dom.debug KBUnloadFlowDebugSim"
+      }
+    },
+    {
+      "kbId": "KBVersion_Debug_KRS",
+      "name": "版本控制调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66248,
+        "isiOffset": "0x760000",
+        "dictSI": 7733251
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBVersion_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66240,
+          66206
+        ],
+        "dependKBIds": [
+          "KBVersion_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "a0b3e26f0df40044175e266a3364dd859563b12d1c12e569572b18abf8e0f2c9",
+        "originChannel": "github",
+        "packageSha256": "2de4e849df79bcc64912f986dacb51c2c03f0ae4b319159115521511fdd8fff3",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBVersion_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBVersion_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBVersion_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "版本控制调试知识库：针对 KBVersion_KRS 提供子图替换模拟原语 KBVersionDebugSim 与拆分检验案例。",
+        "keywordsText": "KBVersion_Debug_KRS 版本控制调试知识库 dom.debug KBVersionDebugSim"
+      }
+    },
+    {
+      "kbId": "KBPublish_Debug_KRS",
+      "name": "发布调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 66249,
+        "isiOffset": "0x770000",
+        "dictSI": 7798787
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\\\..\\\\KRS\\\\KBPublish_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          66241,
+          66206
+        ],
+        "dependKBIds": [
+          "KBPublish_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.0.0",
+        "manifestSha256": "29eafddd7ea95f9ddcf2e75e6445c875bc3975a76c7f8f083e05207138ca50cc",
+        "originChannel": "github",
+        "packageSha256": "0e062f4e7282003186a860f19083ce22c99277c2ae15602e76d20e6213660109",
+        "releaseTag": "kb-bundle-v1.0.0",
+        "releaseAssetName": "KBPublish_Debug_KRS-v1.0.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBPublish_Debug_KRS-v1.0.0-r1.krs.zip",
+        "sourcePath": "src/KBPublish_Debug_KRS"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "发布调试知识库：针对 KBPublish_KRS 提供子图替换模拟原语 KBPublishDebugSim 与拆分检验案例。",
+        "keywordsText": "KBPublish_Debug_KRS 发布调试知识库 dom.debug KBPublishDebugSim"
+      }
+    }
+  ]
+}

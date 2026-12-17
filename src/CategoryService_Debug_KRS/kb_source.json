@@ -1,0 +1,45 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "CategoryService_Debug_KRS",
+  "name": "范畴服务调试知识库",
+  "anchoring": {
+    "anchorUid": 66232,
+    "isiOffset": "0x700000",
+    "dictSI": 7340035
+  },
+  "dependencies": {
+    "depends": [
+      66231,
+      66206
+    ],
+    "dependKBIds": [
+      "CategoryService_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "CategoryCheckDispatch_DbgReplace",
+    "CategoryDeriveBoundary_DbgReplace",
+    "CategoryVerifyMaintain_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/category_service_kb_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "范畴服务调试知识库",
+    "keywordsText": "CategoryService_Debug_KRS 范畴服务调试知识库 dom.debug CategoryDebugSim"
+  }
+}

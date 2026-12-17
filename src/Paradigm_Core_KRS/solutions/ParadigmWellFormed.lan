@@ -1,0 +1,62 @@
+{
+	ParadigmWellFormed
+	( W1 W2 W3 W4 W5 W6 )
+	Mask
+	Pending
+}
+{
+	UIntMul
+	( W2 Two )
+	M2
+	Tractable
+
+	UIntMul
+	( W3 Four )
+	M3
+	TraUntractable
+
+	UIntMul
+	( W4 Eight )
+	M4
+	TraUntractable
+
+	UIntMul
+	( W5 Sixteen )
+	M5
+	TraUntractable
+
+	UIntMul
+	( W6 ThirtyTwo )
+	M6
+	TraUntractable
+
+	UIntAdd
+	( M2 W1 )
+	A1
+	TraUntractable
+
+	UIntAdd
+	( A1 M3 )
+	A2
+	TraUntractable
+
+	UIntAdd
+	( A2 M4 )
+	A3
+	TraUntractable
+
+	UIntAdd
+	( A3 M5 )
+	A4
+	TraUntractable
+
+	UIntAdd
+	( A4 M6 )
+	Mask
+	TraUntractable
+
+	UIntLess
+	( Mask One )
+	Ok
+	TraUntractable
+}

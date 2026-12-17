@@ -1,0 +1,39 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_ChineseClassical_KRS",
+  "name": "认识论先秦知识库",
+  "anchoring": {
+    "anchorUid": 65937,
+    "isiOffset": "0x140000",
+    "dictSI": 1310723
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_p2_gen.py",
+    "spec/epi_t18_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "中国古典认识论（墨家三表法、名实之辨、荀子解蔽、格物致知与知行合一）",
+    "keywordsText": "Epi_ChineseClassical_KRS 认识论先秦知识库 dom.epistemology"
+  }
+}

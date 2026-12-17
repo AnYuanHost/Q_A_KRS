@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Concepts_KRS",
+  "name": "认识论概念知识库",
+  "anchoring": {
+    "anchorUid": 65913,
+    "isiOffset": "0x0E0000",
+    "dictSI": 917507
+  },
+  "dependencies": {
+    "depends": [
+      65791
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_b2_spec.json",
+    "spec/epi_p1_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "知识、信念、真理、辩护、怀疑论等核心认识论基础概念定义",
+    "keywordsText": "Epi_Concepts_KRS 认识论概念知识库 dom.epistemology"
+  }
+}

@@ -1,0 +1,17 @@
+{
+	CalcIntDivBody
+	( OperandA OperandB )
+	OperandResult
+	Pending
+}
+{
+	TwoIntDiv
+	( OperandA OperandB )
+	OperandResult
+	Tractable
+
+	CalcResultForm
+	( Engine )
+	ResultDone
+	Untractable
+}

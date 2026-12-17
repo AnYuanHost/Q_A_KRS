@@ -1,0 +1,17 @@
+{
+	ParadigmRetire
+	( State )
+	Allowed
+	Pending
+}
+{
+	UIntGE
+	( State Three )
+	Retired
+	Tractable
+
+	BoolNot
+	Retired
+	Allowed
+	TraUntractable
+}

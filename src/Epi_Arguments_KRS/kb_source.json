@@ -1,0 +1,39 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Arguments_KRS",
+  "name": "认识论论证知识库",
+  "anchoring": {
+    "anchorUid": 65807,
+    "isiOffset": "0x0F0000",
+    "dictSI": 983043
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65796
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Sources_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_b3_spec.json",
+    "spec/epi_p1_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "经典认识论论证结构（前提-推论-反例-盖梯尔问题等论证链）",
+    "keywordsText": "Epi_Arguments_KRS 认识论论证知识库 dom.epistemology"
+  }
+}

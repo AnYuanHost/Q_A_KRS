@@ -1,0 +1,48 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Logic_Syllogism_KRS",
+  "name": "三段论逻辑知识库",
+  "anchoring": {
+    "anchorUid": 66168,
+    "isiOffset": "0x320000",
+    "dictSI": 3276803
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65807,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Arguments_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "SyllogismDecode",
+    "SyllogismStage1",
+    "SyllogismStage2"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/logic_kb_gen.py",
+    "spec/logic_l03_spec.json",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "三段论逻辑知识库：负责定言三段论四格与式解码（SyllogismDecode）及两阶段六条三段论形式有效性规则判定解决方案（SyllogismStage1/Stage2）。",
+    "keywordsText": "Logic_Syllogism_KRS 三段论逻辑知识库 dom.formal"
+  }
+}

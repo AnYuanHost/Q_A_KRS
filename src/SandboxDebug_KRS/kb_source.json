@@ -1,0 +1,36 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "SandboxDebug_KRS",
+  "name": "沙盒调试知识库",
+  "anchoring": {
+    "anchorUid": 66206,
+    "isiOffset": "0x550000",
+    "dictSI": 5570563
+  },
+  "dependencies": {
+    "depends": [],
+    "dependKBIds": []
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/category_service_kb_gen.py",
+    "spec/domain_debug_kbs_gen.py",
+    "spec/kb_lifecycle_suite_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "沙盒调试知识库：把 13 个 sandbox.* 调试操作、8 个调试阶段、L1/L2/L3 三层故障归因及 SolutionReplace 子图替换检验链封装为可审计的一等意向性对象体系。",
+    "keywordsText": "SandboxDebug_KRS 沙盒调试知识库 dom.debug"
+  }
+}

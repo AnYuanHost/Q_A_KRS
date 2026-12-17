@@ -1,0 +1,68 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "UiFrame_Debug_KRS",
+  "name": "界面框架调试知识库",
+  "anchoring": {
+    "anchorUid": 66213,
+    "isiOffset": "0x660000",
+    "dictSI": 6684675
+  },
+  "dependencies": {
+    "depends": [
+      66195,
+      66196,
+      66176,
+      66206
+    ],
+    "dependKBIds": [
+      "UiFrame_KRS",
+      "UiRender_KRS",
+      "ImGuiCore_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "UiFrameA_DbgReplace",
+    "UiFrameB_DbgReplace",
+    "UiFrameLoopA_DbgReplace",
+    "UiFrameLoopB_DbgReplace",
+    "UiFramePage_DbgReplace",
+    "UiFrameSelf2_DbgReplace",
+    "UiFrameSelf_DbgReplace",
+    "UiGateTick2_DbgReplace",
+    "UiGateTick_DbgReplace",
+    "UiLoopGate2_DbgReplace",
+    "UiLoopGate_DbgReplace",
+    "UiLoopOnce_DbgReplace",
+    "UiLoopQ2_DbgReplace",
+    "UiLoopQ_DbgReplace",
+    "UiLoopSelf2_DbgReplace",
+    "UiLoopSelf_DbgReplace",
+    "UiLoopTest_DbgReplace",
+    "UiPageDashOne_DbgReplace",
+    "UiPageDash_DbgReplace",
+    "UiPageKbase_DbgReplace",
+    "UiPageSols_DbgReplace",
+    "UiPageWork_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "界面框架调试知识库",
+    "keywordsText": "UiFrame_Debug_KRS 界面框架调试知识库 dom.debug UiFrameDebugSim"
+  }
+}

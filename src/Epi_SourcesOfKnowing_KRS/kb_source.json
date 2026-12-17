@@ -1,0 +1,42 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_SourcesOfKnowing_KRS",
+  "name": "认识论认识来源知识库",
+  "anchoring": {
+    "anchorUid": 65967,
+    "isiOffset": "0x190000",
+    "dictSI": 1638403
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65819,
+      65913,
+      65997
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS",
+      "Epi_Questions_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_d03_spec.json",
+    "spec/epi_p2_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "知识来源分类（知觉、记忆、内省、理性推理与证言认知机制）",
+    "keywordsText": "Epi_SourcesOfKnowing_KRS 认识论认识来源知识库 dom.epistemology"
+  }
+}

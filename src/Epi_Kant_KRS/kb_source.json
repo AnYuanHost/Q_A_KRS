@@ -1,0 +1,39 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Kant_KRS",
+  "name": "认识论康德知识库",
+  "anchoring": {
+    "anchorUid": 65931,
+    "isiOffset": "0x130000",
+    "dictSI": 1245187
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65796
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Sources_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_p2_gen.py",
+    "spec/epi_t08_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "康德批判哲学与先验认识论（感性直观形式、知性十二范畴、先验统觉与物自体界限）",
+    "keywordsText": "Epi_Kant_KRS 认识论康德知识库 dom.epistemology"
+  }
+}

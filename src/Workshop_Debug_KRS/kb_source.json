@@ -1,0 +1,46 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Workshop_Debug_KRS",
+  "name": "工作坊调试知识库",
+  "anchoring": {
+    "anchorUid": 66218,
+    "isiOffset": "0x6B0000",
+    "dictSI": 7012355
+  },
+  "dependencies": {
+    "depends": [
+      65633,
+      66206
+    ],
+    "dependKBIds": [
+      "Workshop_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "WorkshopVerifyChild",
+    "WorkshopVerifyChild_DbgReplace",
+    "WorkshopVerifyParent",
+    "WorkshopVerifyParentSource"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "工作坊调试知识库",
+    "keywordsText": "Workshop_Debug_KRS 工作坊调试知识库 dom.debug WorkshopDebugSim"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Monitor_KRS",
+  "name": "监控知识库",
+  "anchoring": {
+    "anchorUid": 66194,
+    "isiOffset": "0x3B0000",
+    "dictSI": 3866627
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      66191,
+      66192
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "ZeroPolling_KRS",
+      "ZeroPollingRun_KRS"
+    ]
+  },
+  "loadProfile": "FullFeatured",
+  "hasDll": true,
+  "cppPluginProject": "Monitor_Base",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "CounterWindow",
+    "FormInput",
+    "GuiProbeLeaf",
+    "ImGuiAppDashboard",
+    "ImGuiAppDashboardSource",
+    "ImGuiDemoTrio",
+    "ImGuiShellFrame",
+    "ImGuiStageFrame",
+    "ImGuiStageInit",
+    "ImGuiStageTeardown",
+    "ListPanel",
+    "MonitorRound",
+    "SubAgentBootstrap",
+    "SubAgentCollectResult",
+    "SubAgentDispatchTask",
+    "SubAgentEnroll",
+    "SubAgentFetch",
+    "SubAgentKick",
+    "SubAgentLifecycle",
+    "SubAgentLifecycleSource",
+    "SubAgentMailbox",
+    "SubAgentProbe",
+    "SubAgentRetire",
+    "UiFrameA",
+    "UiFrameB",
+    "UiFrameLoopA",
+    "UiFrameLoopB",
+    "UiFrameSelf",
+    "UiFrameSelf2",
+    "UiLifecycleBegin",
+    "UiLifecycleEnd",
+    "UiLifecycleFrame",
+    "UiLifecycleRun",
+    "UiLifecycleRunV2",
+    "UiLifecycleRunV3",
+    "UiLoopGate",
+    "UiLoopGate2",
+    "UiLoopOnce",
+    "UiLoopQ",
+    "UiLoopQ2",
+    "UiLoopSelf",
+    "UiLoopSelf2",
+    "UiLoopTest",
+    "UiMinTest",
+    "UiMinTest2",
+    "UiMinTest3",
+    "UiMinTest4"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.agent_monitor",
+    "summary": "监控知识库：提供宿主指标提供者挂接、采集计划与筛选规则配置、按需采样（MonitorSample）、阈值评估与增量告警报告生成服务。",
+    "keywordsText": "Monitor_KRS 监控知识库 dom.agent_monitor MonitorAttachProvider MonitorSetPlan MonitorGetPlan MonitorSetSelect MonitorGetSelect MonitorSample MonitorEvaluate MonitorReport MonitorStatus MonitorReset MonitorVersion"
+  }
+}

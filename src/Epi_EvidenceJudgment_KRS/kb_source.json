@@ -1,0 +1,43 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_EvidenceJudgment_KRS",
+  "name": "意向性证据判断知识库",
+  "anchoring": {
+    "anchorUid": 66015,
+    "isiOffset": "0x200000",
+    "dictSI": 2097155
+  },
+  "dependencies": {
+    "depends": [
+      66003,
+      66009,
+      65791,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_IntentionalSchema_KRS",
+      "Epi_CognitiveActs_KRS",
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_e1_gen.py",
+    "spec/epi_i2_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "证据权重、似真度评估与认知判断形成规则",
+    "keywordsText": "Epi_EvidenceJudgment_KRS 意向性证据判断知识库 dom.epistemology"
+  }
+}

@@ -1,0 +1,17 @@
+{
+	CalcIntModBody
+	( OperandA OperandB )
+	OperandResult
+	Pending
+}
+{
+	IntMod
+	( OperandA OperandB )
+	OperandResult
+	Tractable
+
+	CalcResultForm
+	( Engine )
+	ResultDone
+	Untractable
+}

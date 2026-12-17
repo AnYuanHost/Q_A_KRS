@@ -1,0 +1,53 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Paradigm_SyllogismView_KRS",
+  "name": "范式三段论案例展示知识库",
+  "anchoring": {
+    "anchorUid": 66203,
+    "isiOffset": "0x440000",
+    "dictSI": 4456451
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66197,
+      66200,
+      66201,
+      66202
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Paradigm_Core_KRS",
+      "Paradigm_Syllogism_KRS",
+      "Paradigm_Conclusion_KRS",
+      "Paradigm_SyllogismCase_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ParadigmSyllogismCaseForm",
+    "ParadigmSyllogismCaseQuery",
+    "ParadigmSyllogismCaseReport",
+    "ParadigmSyllogismCaseResultForm",
+    "ParadigmSyllogismCaseView",
+    "ParadigmSyllogismCaseViewSource"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/paradigm_case_view_gen.py",
+    "spec/paradigm_p07_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "范式三段论案例展示知识库：负责将范式三段论案例的前提、中项周延分析与结论校验结果组织为面向用户的展示回执与表单视图方案。",
+    "keywordsText": "Paradigm_SyllogismView_KRS 范式三段论案例展示知识库 dom.paradigm_doc"
+  }
+}

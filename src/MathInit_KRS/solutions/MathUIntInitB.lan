@@ -1,0 +1,33 @@
+{
+	MathUIntInitB
+	( InitSourceB )
+	InitResultB
+	Pending
+}
+{
+	ServiceOrderItem
+	( Engine One )
+	EESEleB
+	Tractable
+
+	UIntFromStream
+	( InitSourceB )
+	NumValB
+	TraUntractable
+
+	ConstantLoginUInt
+	( DefCtxSI InitKeySB NumValB EESEleB )
+	RegOkB
+	TraUntractable
+
+	CopyElement
+	NumValB
+	InitResultB
+	TraUntractable
+
+	CopyElement
+	NumValB
+	OperandB
+	TraUntractable
+
+}

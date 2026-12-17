@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ImGuiWidget_KRS",
+  "name": "ImGui控件知识库",
+  "anchoring": {
+    "anchorUid": 66181,
+    "isiOffset": "0x360000",
+    "dictSI": 3538947
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      66176
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "ImGuiCore_KRS"
+    ]
+  },
+  "loadProfile": "PluginDll",
+  "hasDll": true,
+  "cppPluginProject": "ImGuiWidget_Base",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.ui",
+    "summary": "ImGui 控件知识库：提供与渲染后端解耦的二进制控件指令流编码与解码（WidgetEncodeCmd / WidgetDecodeCmd）代数原语。",
+    "keywordsText": "ImGuiWidget_KRS ImGui控件知识库 dom.ui WidgetEncodeCmd WidgetDecodeCmd ImGuiWidgetVersion"
+  }
+}

@@ -1,0 +1,27 @@
+{
+	CalcIntMod
+	( OperandA OperandB )
+	OperandResult
+	Pending
+}
+{
+	IntIsZero
+	( OperandB )
+	BIsZero
+	Tractable
+
+	ServiceNot
+	( BIsZero )
+	BNotZero
+	TraUntractable
+
+	CalcPostKeyedIf
+	( Engine BNotZero BodyKeyS )
+	PostB
+	TraUntractable
+
+	CalcPostKeyedIf
+	( Engine BIsZero EmptyKeyS )
+	PostE
+	TraUntractable
+}

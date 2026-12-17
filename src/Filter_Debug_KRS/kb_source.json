@@ -1,0 +1,46 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Filter_Debug_KRS",
+  "name": "筛选调试知识库",
+  "anchoring": {
+    "anchorUid": 66216,
+    "isiOffset": "0x690000",
+    "dictSI": 6881283
+  },
+  "dependencies": {
+    "depends": [
+      66050,
+      66206
+    ],
+    "dependKBIds": [
+      "Filter_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "FilterVerifyChild",
+    "FilterVerifyChild_DbgReplace",
+    "FilterVerifyParent",
+    "FilterVerifyParentSource"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "筛选调试知识库",
+    "keywordsText": "Filter_Debug_KRS 筛选调试知识库 dom.debug FilterDebugSim"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Calc_KRS",
+  "name": "Calc_KRS",
+  "anchoring": {
+    "anchorUid": 66139,
+    "isiOffset": "0x0E0000",
+    "dictSI": 917507
+  },
+  "dependencies": {
+    "depends": [],
+    "dependKBIds": []
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": true,
+  "ownedSolutions": [
+    "CalcCompute",
+    "CalcComputeSource",
+    "CalcIntAdd",
+    "CalcIntDiv",
+    "CalcIntDivBody",
+    "CalcIntDivBodySource",
+    "CalcIntEmpty",
+    "CalcIntEmptySource",
+    "CalcIntInit",
+    "CalcIntInitB",
+    "CalcIntMod",
+    "CalcIntModBody",
+    "CalcIntModBodySource",
+    "CalcIntMul",
+    "CalcIntSub",
+    "CalcResultError",
+    "CalcResultForm",
+    "CalculatorStart",
+    "RealCalc",
+    "RealCalcToIntAdd",
+    "RealCalcToIntDiv",
+    "RealCalcToIntMod",
+    "RealCalcToIntMul",
+    "RealCalcToIntSub"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "计算器核心知识库：负责算术表达式词法解析（CalcParseExpr）、按运算符分支任务拆分（加减乘除模幂及除零守卫）与字符串数值互转方案。",
+    "keywordsText": "Calc_KRS Calc_KRS dom.formal CalcParseExpr CalcPostKeyedTask CalcPostKeyedIf UIntFromStream IntFromStream DoubleFromStream CalcUIntStr CalcIntStr IntIsZero CalcWaitItem"
+  }
+}

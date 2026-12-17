@@ -1,0 +1,41 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_CognitiveActs_KRS",
+  "name": "意向性认识活动知识库",
+  "anchoring": {
+    "anchorUid": 66009,
+    "isiOffset": "0x1F0000",
+    "dictSI": 2031619
+  },
+  "dependencies": {
+    "depends": [
+      66003,
+      65791,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_IntentionalSchema_KRS",
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_e1_gen.py",
+    "spec/epi_i1_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "认知与意向行为分类（判断、知觉、设想、怀疑、悬搁与反思行为结构）",
+    "keywordsText": "Epi_CognitiveActs_KRS 意向性认识活动知识库 dom.epistemology"
+  }
+}

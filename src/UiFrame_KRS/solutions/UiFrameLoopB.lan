@@ -1,0 +1,28 @@
+{
+	UiFrameLoopB
+	( Engine )
+	LoopBDone
+	Pending
+}
+{
+	ImGuiNewFrame
+	( GuiCtx )
+	FrameOkB
+	Tractable
+
+	ImGuiRender
+	( GuiCtx )
+	RenderedB
+	TraUntractable
+	[
+			UiFrameLoopA
+			( Engine )
+			LoopADone
+			Untractable
+	][
+			CopyElement
+			DoneB
+			LoopBDone
+			TraUntractable
+	]
+}

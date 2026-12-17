@@ -1,0 +1,47 @@
+{
+	ParadigmSyllogismCaseView
+	( CaseIndex ExpectedValid )
+	Report
+	Pending
+}
+{
+	ParadigmSyllogismCaseQuery
+	( CaseIndex )
+	FigureCode
+	Untractable
+
+	CopyElement
+	MoodCodeOut
+	MoodIn
+	TraUntractable
+
+	ParadigmSyllogismCaseRun
+	( CaseIndex ExpectedValid )
+	Match
+	Untractable
+
+	CopyElement
+	MoodCode
+	MoodIn2
+	TraUntractable
+
+	CopyElement
+	FigureCode
+	FigIn2
+	TraUntractable
+
+	CopyElement
+	Verdict
+	VerdictIn2
+	TraUntractable
+
+	ParadigmSyllogismCaseResultForm
+	( CaseIndex MoodIn2 FigIn2 VerdictIn2 ExpectedValid Match )
+	FormDone
+	Untractable
+
+	ParadigmSyllogismCaseReport
+	( FormDone ExpectedValid Verdict )
+	Report
+	Untractable
+}

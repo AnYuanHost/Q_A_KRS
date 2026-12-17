@@ -1,0 +1,38 @@
+{
+	UiLoopQ
+	( Engine )
+	LoopQDone
+	Pending
+}
+{
+	ImGuiInit
+	( LqW LqH LqTitle LqFlag )
+	LqCtx
+	Tractable
+
+	ImGuiNewFrame
+	( LqCtx )
+	LqFrameOk
+	TraUntractable
+
+	ImGuiRender
+	( LqCtx )
+	LqRendered
+	TraUntractable
+	[
+			UiLoopQ2
+			( Engine )
+			LoopQ2Done
+			Untractable
+	][
+			ImGuiDestroy
+			( LqCtx )
+			LqDestroyed
+			TraUntractable
+		
+			CopyElement
+			DoneS
+			LoopQDone
+			TraUntractable
+	]
+}

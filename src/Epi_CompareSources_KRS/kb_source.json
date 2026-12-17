@@ -1,0 +1,47 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_CompareSources_KRS",
+  "name": "认识论来源比较知识库",
+  "anchoring": {
+    "anchorUid": 65985,
+    "isiOffset": "0x1C0000",
+    "dictSI": 1835011
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65943,
+      65967,
+      65949,
+      65937,
+      65973
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Nyaya_KRS",
+      "Epi_SourcesOfKnowing_KRS",
+      "Epi_Buddhist_KRS",
+      "Epi_ChineseClassical_KRS",
+      "Epi_Naturalized_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_p2_gen.py",
+    "spec/epi_x02_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "跨传统知识来源比较（西方知觉/理性与印度现比量、中国闻见知行跨体系映射）",
+    "keywordsText": "Epi_CompareSources_KRS 认识论来源比较知识库 dom.epistemology"
+  }
+}

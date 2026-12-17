@@ -1,0 +1,45 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_InquiryCases_KRS",
+  "name": "意向性探究案例知识库",
+  "anchoring": {
+    "anchorUid": 66033,
+    "isiOffset": "0x230000",
+    "dictSI": 2293763
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66003,
+      66009,
+      66021,
+      66027
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_IntentionalSchema_KRS",
+      "Epi_CognitiveActs_KRS",
+      "Epi_BeliefRevision_KRS",
+      "Epi_InquiryMethods_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_e1_gen.py",
+    "spec/epi_i5_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "认识论与意向性探究教学/验证案例库（跨流派问题拆解实例）",
+    "keywordsText": "Epi_InquiryCases_KRS 意向性探究案例知识库 dom.epistemology"
+  }
+}

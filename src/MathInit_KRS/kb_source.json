@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "MathInit_KRS",
+  "name": "MathInit_KRS",
+  "anchoring": {
+    "anchorUid": 66136,
+    "isiOffset": "0x0D0000",
+    "dictSI": 851971
+  },
+  "dependencies": {
+    "depends": [],
+    "dependKBIds": []
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "MathDoubleInit",
+    "MathIntInit",
+    "MathUIntInit",
+    "MathUIntInitB"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "数学初始化知识库：负责算术类型基础常量、数值语境预热与基础算术自检初始化方案。",
+    "keywordsText": "MathInit_KRS MathInit_KRS dom.formal"
+  }
+}

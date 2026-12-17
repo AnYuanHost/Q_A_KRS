@@ -1,0 +1,39 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_IntentionalSchema_KRS",
+  "name": "意向性模式知识库",
+  "anchoring": {
+    "anchorUid": 66003,
+    "isiOffset": "0x1E0000",
+    "dictSI": 1966083
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_e1_gen.py",
+    "spec/epi_i0_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "意向性认知理论元模式（意向行为、意向内容、指向对象、满足条件与适应方向质性）",
+    "keywordsText": "Epi_IntentionalSchema_KRS 意向性模式知识库 dom.epistemology"
+  }
+}

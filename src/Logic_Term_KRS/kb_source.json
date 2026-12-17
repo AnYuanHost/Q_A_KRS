@@ -1,0 +1,40 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Logic_Term_KRS",
+  "name": "词项逻辑知识库",
+  "anchoring": {
+    "anchorUid": 66166,
+    "isiOffset": "0x300000",
+    "dictSI": 3145731
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/logic_kb_gen.py",
+    "spec/logic_l01_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "词项逻辑知识库：定义主项、谓项、中项、周延性、外延与内涵等传统词项逻辑基础概念与槽结构。",
+    "keywordsText": "Logic_Term_KRS 词项逻辑知识库 dom.formal"
+  }
+}

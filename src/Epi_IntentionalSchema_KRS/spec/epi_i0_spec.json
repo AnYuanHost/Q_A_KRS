@@ -1,0 +1,2654 @@
+{
+ "lib": {
+  "name": "意向性模式知识库",
+  "folder": "..\\..\\KRS\\Epi_IntentionalSchema_KRS",
+  "offset": 1966080
+ },
+ "objects": [
+  {
+   "id": "epi:intent:type:subject",
+   "name": "epi:intent:type:subject"
+  },
+  {
+   "id": "epi:intent:type:activity",
+   "name": "epi:intent:type:activity"
+  },
+  {
+   "id": "epi:intent:type:presentation",
+   "name": "epi:intent:type:presentation"
+  },
+  {
+   "id": "epi:intent:type:situation",
+   "name": "epi:intent:type:situation"
+  },
+  {
+   "id": "epi:intent:type:judgment",
+   "name": "epi:intent:type:judgment"
+  },
+  {
+   "id": "epi:intent:type:evidence-item",
+   "name": "epi:intent:type:evidence-item"
+  },
+  {
+   "id": "epi:intent:type:evidence-rel",
+   "name": "epi:intent:type:evidence-rel"
+  },
+  {
+   "id": "epi:intent:type:assessment",
+   "name": "epi:intent:type:assessment"
+  },
+  {
+   "id": "epi:intent:type:revision",
+   "name": "epi:intent:type:revision"
+  },
+  {
+   "id": "epi:intent:type:criterion",
+   "name": "epi:intent:type:criterion"
+  },
+  {
+   "id": "epi:intent:type:q-rule",
+   "name": "epi:intent:type:q-rule"
+  },
+  {
+   "id": "epi:intent:type:attitude",
+   "name": "epi:intent:type:attitude"
+  },
+  {
+   "id": "epi:intent:type:refstatus",
+   "name": "epi:intent:type:refstatus"
+  },
+  {
+   "id": "epi:intent:type:case",
+   "name": "epi:intent:type:case"
+  },
+  {
+   "id": "epi:intent:type:referent-object",
+   "name": "epi:intent:type:referent-object"
+  },
+  {
+   "id": "epi:intent:type:conflict",
+   "name": "epi:intent:type:conflict"
+  },
+  {
+   "id": "epi:intent:type:revision-kind",
+   "name": "epi:intent:type:revision-kind"
+  },
+  {
+   "id": "epi:intent:type:trigger-role",
+   "name": "epi:intent:type:trigger-role"
+  },
+  {
+   "id": "epi:intent:type:lineage",
+   "name": "epi:intent:type:lineage"
+  },
+  {
+   "id": "epi:intent:type:contract",
+   "name": "epi:intent:type:contract"
+  },
+  {
+   "id": "epi:intent:type:method-instance",
+   "name": "epi:intent:type:method-instance"
+  },
+  {
+   "id": "epi:intent:type:inquiry-plan",
+   "name": "epi:intent:type:inquiry-plan"
+  },
+  {
+   "id": "epi:intent:type:case-package",
+   "name": "epi:intent:type:case-package"
+  },
+  {
+   "id": "epi:intent:type:review",
+   "name": "epi:intent:type:review"
+  },
+  {
+   "id": "epi:intent:type:acceptance",
+   "name": "epi:intent:type:acceptance"
+  },
+  {
+   "id": "epi:intent:type:case-kind",
+   "name": "epi:intent:type:case-kind"
+  },
+  {
+   "id": "epi:intent:q:case-member",
+   "name": "epi:intent:q:case-member"
+  },
+  {
+   "id": "epi:intent:q:act-subject",
+   "name": "epi:intent:q:act-subject"
+  },
+  {
+   "id": "epi:intent:q:act-mode",
+   "name": "epi:intent:q:act-mode"
+  },
+  {
+   "id": "epi:intent:q:act-content",
+   "name": "epi:intent:q:act-content"
+  },
+  {
+   "id": "epi:intent:q:act-presentation",
+   "name": "epi:intent:q:act-presentation"
+  },
+  {
+   "id": "epi:intent:q:act-situation",
+   "name": "epi:intent:q:act-situation"
+  },
+  {
+   "id": "epi:intent:q:at-time",
+   "name": "epi:intent:q:at-time"
+  },
+  {
+   "id": "epi:intent:q:pres-content",
+   "name": "epi:intent:q:pres-content"
+  },
+  {
+   "id": "epi:intent:q:pres-mode",
+   "name": "epi:intent:q:pres-mode"
+  },
+  {
+   "id": "epi:intent:q:referent-status",
+   "name": "epi:intent:q:referent-status"
+  },
+  {
+   "id": "epi:intent:q:referent",
+   "name": "epi:intent:q:referent"
+  },
+  {
+   "id": "epi:intent:q:jdg-subject",
+   "name": "epi:intent:q:jdg-subject"
+  },
+  {
+   "id": "epi:intent:q:jdg-proposition",
+   "name": "epi:intent:q:jdg-proposition"
+  },
+  {
+   "id": "epi:intent:q:jdg-attitude",
+   "name": "epi:intent:q:jdg-attitude"
+  },
+  {
+   "id": "epi:intent:q:jdg-basis",
+   "name": "epi:intent:q:jdg-basis"
+  },
+  {
+   "id": "epi:intent:q:jdg-criterion",
+   "name": "epi:intent:q:jdg-criterion"
+  },
+  {
+   "id": "epi:intent:q:ev-content",
+   "name": "epi:intent:q:ev-content"
+  },
+  {
+   "id": "epi:intent:q:ev-source",
+   "name": "epi:intent:q:ev-source"
+  },
+  {
+   "id": "epi:intent:q:ev-scope",
+   "name": "epi:intent:q:ev-scope"
+  },
+  {
+   "id": "epi:intent:q:ev-status",
+   "name": "epi:intent:q:ev-status"
+  },
+  {
+   "id": "epi:intent:q:rel-criterion",
+   "name": "epi:intent:q:rel-criterion"
+  },
+  {
+   "id": "epi:intent:q:rel-situation",
+   "name": "epi:intent:q:rel-situation"
+  },
+  {
+   "id": "epi:intent:q:asm-target",
+   "name": "epi:intent:q:asm-target"
+  },
+  {
+   "id": "epi:intent:q:asm-criterion",
+   "name": "epi:intent:q:asm-criterion"
+  },
+  {
+   "id": "epi:intent:q:asm-evidence",
+   "name": "epi:intent:q:asm-evidence"
+  },
+  {
+   "id": "epi:intent:q:asm-conclusion",
+   "name": "epi:intent:q:asm-conclusion"
+  },
+  {
+   "id": "epi:intent:q:asm-limit",
+   "name": "epi:intent:q:asm-limit"
+  },
+  {
+   "id": "epi:intent:q:rev-before",
+   "name": "epi:intent:q:rev-before"
+  },
+  {
+   "id": "epi:intent:q:rev-after",
+   "name": "epi:intent:q:rev-after"
+  },
+  {
+   "id": "epi:intent:q:rev-trigger",
+   "name": "epi:intent:q:rev-trigger"
+  },
+  {
+   "id": "epi:intent:q:rev-reason",
+   "name": "epi:intent:q:rev-reason"
+  },
+  {
+   "id": "epi:intent:q:rev-kind",
+   "name": "epi:intent:q:rev-kind"
+  },
+  {
+   "id": "epi:intent:q:rev-executor",
+   "name": "epi:intent:q:rev-executor"
+  },
+  {
+   "id": "epi:intent:q:trigger-role",
+   "name": "epi:intent:q:trigger-role"
+  },
+  {
+   "id": "epi:intent:q:version-member",
+   "name": "epi:intent:q:version-member"
+  },
+  {
+   "id": "epi:intent:q:version-current",
+   "name": "epi:intent:q:version-current"
+  },
+  {
+   "id": "epi:intent:q:contract-input",
+   "name": "epi:intent:q:contract-input"
+  },
+  {
+   "id": "epi:intent:q:contract-output",
+   "name": "epi:intent:q:contract-output"
+  },
+  {
+   "id": "epi:intent:q:exe-status",
+   "name": "epi:intent:q:exe-status"
+  },
+  {
+   "id": "epi:intent:q:m-contract",
+   "name": "epi:intent:q:m-contract"
+  },
+  {
+   "id": "epi:intent:q:m-condition",
+   "name": "epi:intent:q:m-condition"
+  },
+  {
+   "id": "epi:intent:q:m-impl",
+   "name": "epi:intent:q:m-impl"
+  },
+  {
+   "id": "epi:intent:q:plan-goal",
+   "name": "epi:intent:q:plan-goal"
+  },
+  {
+   "id": "epi:intent:q:plan-step",
+   "name": "epi:intent:q:plan-step"
+  },
+  {
+   "id": "epi:intent:q:case-question",
+   "name": "epi:intent:q:case-question"
+  },
+  {
+   "id": "epi:intent:q:accept-expect",
+   "name": "epi:intent:q:accept-expect"
+  },
+  {
+   "id": "epi:intent:q:accept-evidence",
+   "name": "epi:intent:q:accept-evidence"
+  },
+  {
+   "id": "epi:intent:q:review-scope",
+   "name": "epi:intent:q:review-scope"
+  },
+  {
+   "id": "epi:intent:q:review-conclusion",
+   "name": "epi:intent:q:review-conclusion"
+  },
+  {
+   "id": "epi:intent:q:reviewer",
+   "name": "epi:intent:q:reviewer"
+  },
+  {
+   "id": "epi:intent:q:use-context",
+   "name": "epi:intent:q:use-context"
+  },
+  {
+   "id": "epi:intent:q:case-kind",
+   "name": "epi:intent:q:case-kind"
+  },
+  {
+   "id": "epi:intent:q:pending-ref",
+   "name": "epi:intent:q:pending-ref"
+  },
+  {
+   "id": "epi:intent:q:rule-host-type",
+   "name": "epi:intent:q:rule-host-type"
+  },
+  {
+   "id": "epi:intent:q:rule-quality",
+   "name": "epi:intent:q:rule-quality"
+  },
+  {
+   "id": "epi:intent:q:rule-material-type",
+   "name": "epi:intent:q:rule-material-type"
+  },
+  {
+   "id": "epi:intent:q:rule-cardinality",
+   "name": "epi:intent:q:rule-cardinality"
+  },
+  {
+   "id": "epi:intent:q:rule-reading",
+   "name": "epi:intent:q:rule-reading"
+  },
+  {
+   "id": "epi:intent:att:accept",
+   "name": "epi:intent:att:accept"
+  },
+  {
+   "id": "epi:intent:att:reject",
+   "name": "epi:intent:att:reject"
+  },
+  {
+   "id": "epi:intent:att:suspend",
+   "name": "epi:intent:att:suspend"
+  },
+  {
+   "id": "epi:intent:ref:identified",
+   "name": "epi:intent:ref:identified"
+  },
+  {
+   "id": "epi:intent:ref:pending",
+   "name": "epi:intent:ref:pending"
+  },
+  {
+   "id": "epi:intent:ref:hypothetical",
+   "name": "epi:intent:ref:hypothetical"
+  },
+  {
+   "id": "epi:intent:ref:fictional",
+   "name": "epi:intent:ref:fictional"
+  },
+  {
+   "id": "epi:intent:rvk:maintain",
+   "name": "epi:intent:rvk:maintain"
+  },
+  {
+   "id": "epi:intent:rvk:revise",
+   "name": "epi:intent:rvk:revise"
+  },
+  {
+   "id": "epi:intent:rvk:withdraw",
+   "name": "epi:intent:rvk:withdraw"
+  },
+  {
+   "id": "epi:intent:rvk:suspend",
+   "name": "epi:intent:rvk:suspend"
+  },
+  {
+   "id": "epi:intent:trg:new-evidence",
+   "name": "epi:intent:trg:new-evidence"
+  },
+  {
+   "id": "epi:intent:trg:counterexample",
+   "name": "epi:intent:trg:counterexample"
+  },
+  {
+   "id": "epi:intent:trg:conflict-detected",
+   "name": "epi:intent:trg:conflict-detected"
+  },
+  {
+   "id": "epi:intent:exe:described",
+   "name": "epi:intent:exe:described"
+  },
+  {
+   "id": "epi:intent:exe:implemented",
+   "name": "epi:intent:exe:implemented"
+  },
+  {
+   "id": "epi:intent:exe:archived",
+   "name": "epi:intent:exe:archived"
+  },
+  {
+   "id": "epi:intent:ck:synthetic",
+   "name": "epi:intent:ck:synthetic"
+  },
+  {
+   "id": "epi:intent:ck:real",
+   "name": "epi:intent:ck:real"
+  },
+  {
+   "id": "epi:intent:pred:weakens",
+   "name": "epi:intent:pred:weakens"
+  },
+  {
+   "id": "epi:intent:rule:concept-knowledge",
+   "name": "epi:intent:rule:concept-knowledge"
+  },
+  {
+   "id": "epi:intent:rule:concept-justification",
+   "name": "epi:intent:rule:concept-justification"
+  },
+  {
+   "id": "epi:intent:rule:subject-viewpoint",
+   "name": "epi:intent:rule:subject-viewpoint"
+  }
+ ],
+ "puts": [
+  {
+   "obj": "epi:intent:type:subject",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:subject",
+   "q": 786463,
+   "data": "epi:intent:type:subject"
+  },
+  {
+   "obj": "epi:intent:type:subject",
+   "q": 786464,
+   "data": "认识主体"
+  },
+  {
+   "obj": "epi:intent:type:subject",
+   "q": 786466,
+   "data": "认知活动的发起者：历史人物、案例角色或机构"
+  },
+  {
+   "obj": "epi:intent:type:activity",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:activity",
+   "q": 786463,
+   "data": "epi:intent:type:activity"
+  },
+  {
+   "obj": "epi:intent:type:activity",
+   "q": 786464,
+   "data": "认识活动"
+  },
+  {
+   "obj": "epi:intent:type:activity",
+   "q": 786466,
+   "data": "感知/记忆/推理等具意向内容的认识活动实例"
+  },
+  {
+   "obj": "epi:intent:type:presentation",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:presentation",
+   "q": 786463,
+   "data": "epi:intent:type:presentation"
+  },
+  {
+   "obj": "epi:intent:type:presentation",
+   "q": 786464,
+   "data": "呈现实例"
+  },
+  {
+   "obj": "epi:intent:type:presentation",
+   "q": 786466,
+   "data": "对象在活动中向主体呈现的方式与内容"
+  },
+  {
+   "obj": "epi:intent:type:situation",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:situation",
+   "q": 786463,
+   "data": "epi:intent:type:situation"
+  },
+  {
+   "obj": "epi:intent:type:situation",
+   "q": 786464,
+   "data": "情境"
+  },
+  {
+   "obj": "epi:intent:type:situation",
+   "q": 786466,
+   "data": "持久语义背景：时间/条件/有效范围，非运行 context"
+  },
+  {
+   "obj": "epi:intent:type:judgment",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:judgment",
+   "q": 786463,
+   "data": "epi:intent:type:judgment"
+  },
+  {
+   "obj": "epi:intent:type:judgment",
+   "q": 786464,
+   "data": "判断实例"
+  },
+  {
+   "obj": "epi:intent:type:judgment",
+   "q": 786466,
+   "data": "主体对命题的接受/拒绝/悬置及依据"
+  },
+  {
+   "obj": "epi:intent:type:evidence-item",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:evidence-item",
+   "q": 786463,
+   "data": "epi:intent:type:evidence-item"
+  },
+  {
+   "obj": "epi:intent:type:evidence-item",
+   "q": 786464,
+   "data": "证据项"
+  },
+  {
+   "obj": "epi:intent:type:evidence-item",
+   "q": 786466,
+   "data": "带来源链与核验状态的证据记录"
+  },
+  {
+   "obj": "epi:intent:type:evidence-rel",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:evidence-rel",
+   "q": 786463,
+   "data": "epi:intent:type:evidence-rel"
+  },
+  {
+   "obj": "epi:intent:type:evidence-rel",
+   "q": 786464,
+   "data": "证据关系实例"
+  },
+  {
+   "obj": "epi:intent:type:evidence-rel",
+   "q": 786466,
+   "data": "证据间支持/削弱/反驳等关系实例"
+  },
+  {
+   "obj": "epi:intent:type:assessment",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:assessment",
+   "q": 786463,
+   "data": "epi:intent:type:assessment"
+  },
+  {
+   "obj": "epi:intent:type:assessment",
+   "q": 786464,
+   "data": "评估实例"
+  },
+  {
+   "obj": "epi:intent:type:assessment",
+   "q": 786466,
+   "data": "按标准对判断/证据/论证的评估"
+  },
+  {
+   "obj": "epi:intent:type:revision",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:revision",
+   "q": 786463,
+   "data": "epi:intent:type:revision"
+  },
+  {
+   "obj": "epi:intent:type:revision",
+   "q": 786464,
+   "data": "修正事件"
+  },
+  {
+   "obj": "epi:intent:type:revision",
+   "q": 786466,
+   "data": "判断的维持/修正/撤回/悬置事件"
+  },
+  {
+   "obj": "epi:intent:type:criterion",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:criterion",
+   "q": 786463,
+   "data": "epi:intent:type:criterion"
+  },
+  {
+   "obj": "epi:intent:type:criterion",
+   "q": 786464,
+   "data": "评价标准"
+  },
+  {
+   "obj": "epi:intent:type:criterion",
+   "q": 786466,
+   "data": "评估所依据的标准对象"
+  },
+  {
+   "obj": "epi:intent:type:q-rule",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:q-rule",
+   "q": 786463,
+   "data": "epi:intent:type:q-rule"
+  },
+  {
+   "obj": "epi:intent:type:q-rule",
+   "q": 786464,
+   "data": "质性使用规则"
+  },
+  {
+   "obj": "epi:intent:type:q-rule",
+   "q": 786466,
+   "data": "声明某对象可作质性用于某宿主类型的规则"
+  },
+  {
+   "obj": "epi:intent:type:attitude",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:attitude",
+   "q": 786463,
+   "data": "epi:intent:type:attitude"
+  },
+  {
+   "obj": "epi:intent:type:attitude",
+   "q": 786464,
+   "data": "判断态度"
+  },
+  {
+   "obj": "epi:intent:type:attitude",
+   "q": 786466,
+   "data": "接受/拒绝/悬置枚举类型"
+  },
+  {
+   "obj": "epi:intent:type:refstatus",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:refstatus",
+   "q": 786463,
+   "data": "epi:intent:type:refstatus"
+  },
+  {
+   "obj": "epi:intent:type:refstatus",
+   "q": 786464,
+   "data": "指称状态"
+  },
+  {
+   "obj": "epi:intent:type:refstatus",
+   "q": 786466,
+   "data": "已识别/待定/假设/虚构枚举类型"
+  },
+  {
+   "obj": "epi:intent:type:case",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:case",
+   "q": 786463,
+   "data": "epi:intent:type:case"
+  },
+  {
+   "obj": "epi:intent:type:case",
+   "q": 786464,
+   "data": "案例"
+  },
+  {
+   "obj": "epi:intent:type:case",
+   "q": 786466,
+   "data": "完整案例包根对象"
+  },
+  {
+   "obj": "epi:intent:type:referent-object",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:referent-object",
+   "q": 786463,
+   "data": "epi:intent:type:referent-object"
+  },
+  {
+   "obj": "epi:intent:type:referent-object",
+   "q": 786464,
+   "data": "所指对象"
+  },
+  {
+   "obj": "epi:intent:type:referent-object",
+   "q": 786466,
+   "data": "呈现所指的对象物"
+  },
+  {
+   "obj": "epi:intent:type:conflict",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:conflict",
+   "q": 786463,
+   "data": "epi:intent:type:conflict"
+  },
+  {
+   "obj": "epi:intent:type:conflict",
+   "q": 786464,
+   "data": "冲突实例"
+  },
+  {
+   "obj": "epi:intent:type:conflict",
+   "q": 786466,
+   "data": "判断与证据/命题间显式记录的冲突，不覆盖任一方"
+  },
+  {
+   "obj": "epi:intent:type:revision-kind",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:revision-kind",
+   "q": 786463,
+   "data": "epi:intent:type:revision-kind"
+  },
+  {
+   "obj": "epi:intent:type:revision-kind",
+   "q": 786464,
+   "data": "修正方式"
+  },
+  {
+   "obj": "epi:intent:type:revision-kind",
+   "q": 786466,
+   "data": "维持/修正/撤回/悬置枚举类型"
+  },
+  {
+   "obj": "epi:intent:type:trigger-role",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:trigger-role",
+   "q": 786463,
+   "data": "epi:intent:type:trigger-role"
+  },
+  {
+   "obj": "epi:intent:type:trigger-role",
+   "q": 786464,
+   "data": "触发角色"
+  },
+  {
+   "obj": "epi:intent:type:trigger-role",
+   "q": 786466,
+   "data": "触发修正的证据角色：新证据/反例/冲突证据"
+  },
+  {
+   "obj": "epi:intent:type:lineage",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:lineage",
+   "q": 786463,
+   "data": "epi:intent:type:lineage"
+  },
+  {
+   "obj": "epi:intent:type:lineage",
+   "q": 786464,
+   "data": "版本谱系"
+  },
+  {
+   "obj": "epi:intent:type:lineage",
+   "q": 786466,
+   "data": "同一信念的判断版本+修正事件谱系根对象"
+  },
+  {
+   "obj": "epi:intent:type:contract",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:contract",
+   "q": 786463,
+   "data": "epi:intent:type:contract"
+  },
+  {
+   "obj": "epi:intent:type:contract",
+   "q": 786464,
+   "data": "问题契约"
+  },
+  {
+   "obj": "epi:intent:type:contract",
+   "q": 786466,
+   "data": "发布的输入/输出/兜底契约；契约名非可调用映射"
+  },
+  {
+   "obj": "epi:intent:type:method-instance",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:method-instance",
+   "q": 786463,
+   "data": "epi:intent:type:method-instance"
+  },
+  {
+   "obj": "epi:intent:type:method-instance",
+   "q": 786464,
+   "data": "方法实例"
+  },
+  {
+   "obj": "epi:intent:type:method-instance",
+   "q": 786466,
+   "data": "探究方法：条件/契约/实现位置/可执行状态"
+  },
+  {
+   "obj": "epi:intent:type:inquiry-plan",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:inquiry-plan",
+   "q": 786463,
+   "data": "epi:intent:type:inquiry-plan"
+  },
+  {
+   "obj": "epi:intent:type:inquiry-plan",
+   "q": 786464,
+   "data": "探究计划"
+  },
+  {
+   "obj": "epi:intent:type:inquiry-plan",
+   "q": 786466,
+   "data": "计划目标+步骤集合+适用条件"
+  },
+  {
+   "obj": "epi:intent:type:case-package",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:case-package",
+   "q": 786463,
+   "data": "epi:intent:type:case-package"
+  },
+  {
+   "obj": "epi:intent:type:case-package",
+   "q": 786464,
+   "data": "案例包"
+  },
+  {
+   "obj": "epi:intent:type:case-package",
+   "q": 786466,
+   "data": "I5 完整案例包：成员/问题入口/语境/验收/审核"
+  },
+  {
+   "obj": "epi:intent:type:review",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:review",
+   "q": 786463,
+   "data": "epi:intent:type:review"
+  },
+  {
+   "obj": "epi:intent:type:review",
+   "q": 786464,
+   "data": "审核记录"
+  },
+  {
+   "obj": "epi:intent:type:review",
+   "q": 786466,
+   "data": "人工或自动审核结论记录，非无限运行日志"
+  },
+  {
+   "obj": "epi:intent:type:acceptance",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:acceptance",
+   "q": 786463,
+   "data": "epi:intent:type:acceptance"
+  },
+  {
+   "obj": "epi:intent:type:acceptance",
+   "q": 786464,
+   "data": "验收样例"
+  },
+  {
+   "obj": "epi:intent:type:acceptance",
+   "q": 786466,
+   "data": "查询验收样例：预期与实测路径"
+  },
+  {
+   "obj": "epi:intent:type:case-kind",
+   "q": 786462,
+   "dataXref": "65791 786439"
+  },
+  {
+   "obj": "epi:intent:type:case-kind",
+   "q": 786463,
+   "data": "epi:intent:type:case-kind"
+  },
+  {
+   "obj": "epi:intent:type:case-kind",
+   "q": 786464,
+   "data": "案例性质"
+  },
+  {
+   "obj": "epi:intent:type:case-kind",
+   "q": 786466,
+   "data": "合成/实证枚举类型"
+  },
+  {
+   "obj": "epi:intent:q:case-member",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:case-member",
+   "q": 786463,
+   "data": "epi:intent:q:case-member"
+  },
+  {
+   "obj": "epi:intent:q:case-member",
+   "q": 786464,
+   "data": "案例成员"
+  },
+  {
+   "obj": "epi:intent:q:case-member",
+   "q": 786466,
+   "data": "案例 -> 组成对象集合"
+  },
+  {
+   "obj": "epi:intent:q:act-subject",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:act-subject",
+   "q": 786463,
+   "data": "epi:intent:q:act-subject"
+  },
+  {
+   "obj": "epi:intent:q:act-subject",
+   "q": 786464,
+   "data": "活动主体"
+  },
+  {
+   "obj": "epi:intent:q:act-subject",
+   "q": 786466,
+   "data": "认识活动 -> 主体"
+  },
+  {
+   "obj": "epi:intent:q:act-mode",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:act-mode",
+   "q": 786463,
+   "data": "epi:intent:q:act-mode"
+  },
+  {
+   "obj": "epi:intent:q:act-mode",
+   "q": 786464,
+   "data": "活动方式"
+  },
+  {
+   "obj": "epi:intent:q:act-mode",
+   "q": 786466,
+   "data": "认识活动 -> 方式（概念对象，如感知/推理）"
+  },
+  {
+   "obj": "epi:intent:q:act-content",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:act-content",
+   "q": 786463,
+   "data": "epi:intent:q:act-content"
+  },
+  {
+   "obj": "epi:intent:q:act-content",
+   "q": 786464,
+   "data": "意向内容"
+  },
+  {
+   "obj": "epi:intent:q:act-content",
+   "q": 786466,
+   "data": "认识活动 -> 命题内容"
+  },
+  {
+   "obj": "epi:intent:q:act-presentation",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:act-presentation",
+   "q": 786463,
+   "data": "epi:intent:q:act-presentation"
+  },
+  {
+   "obj": "epi:intent:q:act-presentation",
+   "q": 786464,
+   "data": "呈现实例"
+  },
+  {
+   "obj": "epi:intent:q:act-presentation",
+   "q": 786466,
+   "data": "认识活动 -> 呈现实例"
+  },
+  {
+   "obj": "epi:intent:q:act-situation",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:act-situation",
+   "q": 786463,
+   "data": "epi:intent:q:act-situation"
+  },
+  {
+   "obj": "epi:intent:q:act-situation",
+   "q": 786464,
+   "data": "所处情境"
+  },
+  {
+   "obj": "epi:intent:q:act-situation",
+   "q": 786466,
+   "data": "对象 -> 情境"
+  },
+  {
+   "obj": "epi:intent:q:at-time",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:at-time",
+   "q": 786463,
+   "data": "epi:intent:q:at-time"
+  },
+  {
+   "obj": "epi:intent:q:at-time",
+   "q": 786464,
+   "data": "发生时间"
+  },
+  {
+   "obj": "epi:intent:q:at-time",
+   "q": 786466,
+   "data": "活动/判断 -> 时间标注（bytes）"
+  },
+  {
+   "obj": "epi:intent:q:pres-content",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:pres-content",
+   "q": 786463,
+   "data": "epi:intent:q:pres-content"
+  },
+  {
+   "obj": "epi:intent:q:pres-content",
+   "q": 786464,
+   "data": "呈现内容"
+  },
+  {
+   "obj": "epi:intent:q:pres-content",
+   "q": 786466,
+   "data": "呈现实例 -> 内容描述"
+  },
+  {
+   "obj": "epi:intent:q:pres-mode",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:pres-mode",
+   "q": 786463,
+   "data": "epi:intent:q:pres-mode"
+  },
+  {
+   "obj": "epi:intent:q:pres-mode",
+   "q": 786464,
+   "data": "呈现方式"
+  },
+  {
+   "obj": "epi:intent:q:pres-mode",
+   "q": 786466,
+   "data": "呈现实例 -> 感知通道/方式"
+  },
+  {
+   "obj": "epi:intent:q:referent-status",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:referent-status",
+   "q": 786463,
+   "data": "epi:intent:q:referent-status"
+  },
+  {
+   "obj": "epi:intent:q:referent-status",
+   "q": 786464,
+   "data": "指称状态"
+  },
+  {
+   "obj": "epi:intent:q:referent-status",
+   "q": 786466,
+   "data": "呈现/命题 -> 指称状态枚举"
+  },
+  {
+   "obj": "epi:intent:q:referent",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:referent",
+   "q": 786463,
+   "data": "epi:intent:q:referent"
+  },
+  {
+   "obj": "epi:intent:q:referent",
+   "q": 786464,
+   "data": "所指"
+  },
+  {
+   "obj": "epi:intent:q:referent",
+   "q": 786466,
+   "data": "呈现 -> 所指对象"
+  },
+  {
+   "obj": "epi:intent:q:jdg-subject",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:jdg-subject",
+   "q": 786463,
+   "data": "epi:intent:q:jdg-subject"
+  },
+  {
+   "obj": "epi:intent:q:jdg-subject",
+   "q": 786464,
+   "data": "判断主体"
+  },
+  {
+   "obj": "epi:intent:q:jdg-subject",
+   "q": 786466,
+   "data": "判断 -> 主体"
+  },
+  {
+   "obj": "epi:intent:q:jdg-proposition",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:jdg-proposition",
+   "q": 786463,
+   "data": "epi:intent:q:jdg-proposition"
+  },
+  {
+   "obj": "epi:intent:q:jdg-proposition",
+   "q": 786464,
+   "data": "判断命题"
+  },
+  {
+   "obj": "epi:intent:q:jdg-proposition",
+   "q": 786466,
+   "data": "判断 -> 命题"
+  },
+  {
+   "obj": "epi:intent:q:jdg-attitude",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:jdg-attitude",
+   "q": 786463,
+   "data": "epi:intent:q:jdg-attitude"
+  },
+  {
+   "obj": "epi:intent:q:jdg-attitude",
+   "q": 786464,
+   "data": "判断态度"
+  },
+  {
+   "obj": "epi:intent:q:jdg-attitude",
+   "q": 786466,
+   "data": "判断 -> 接受/拒绝/悬置"
+  },
+  {
+   "obj": "epi:intent:q:jdg-basis",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:jdg-basis",
+   "q": 786463,
+   "data": "epi:intent:q:jdg-basis"
+  },
+  {
+   "obj": "epi:intent:q:jdg-basis",
+   "q": 786464,
+   "data": "判断依据"
+  },
+  {
+   "obj": "epi:intent:q:jdg-basis",
+   "q": 786466,
+   "data": "判断 -> 证据集合"
+  },
+  {
+   "obj": "epi:intent:q:jdg-criterion",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:jdg-criterion",
+   "q": 786463,
+   "data": "epi:intent:q:jdg-criterion"
+  },
+  {
+   "obj": "epi:intent:q:jdg-criterion",
+   "q": 786464,
+   "data": "判断标准"
+  },
+  {
+   "obj": "epi:intent:q:jdg-criterion",
+   "q": 786466,
+   "data": "判断 -> 评价标准"
+  },
+  {
+   "obj": "epi:intent:q:ev-content",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:ev-content",
+   "q": 786463,
+   "data": "epi:intent:q:ev-content"
+  },
+  {
+   "obj": "epi:intent:q:ev-content",
+   "q": 786464,
+   "data": "证据内容"
+  },
+  {
+   "obj": "epi:intent:q:ev-content",
+   "q": 786466,
+   "data": "证据项 -> 内容/测量值"
+  },
+  {
+   "obj": "epi:intent:q:ev-source",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:ev-source",
+   "q": 786463,
+   "data": "epi:intent:q:ev-source"
+  },
+  {
+   "obj": "epi:intent:q:ev-source",
+   "q": 786464,
+   "data": "证据来源"
+  },
+  {
+   "obj": "epi:intent:q:ev-source",
+   "q": 786466,
+   "data": "证据项 -> 来源对象"
+  },
+  {
+   "obj": "epi:intent:q:ev-scope",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:ev-scope",
+   "q": 786463,
+   "data": "epi:intent:q:ev-scope"
+  },
+  {
+   "obj": "epi:intent:q:ev-scope",
+   "q": 786464,
+   "data": "适用范围"
+  },
+  {
+   "obj": "epi:intent:q:ev-scope",
+   "q": 786466,
+   "data": "证据项 -> 适用范围说明"
+  },
+  {
+   "obj": "epi:intent:q:ev-status",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:ev-status",
+   "q": 786463,
+   "data": "epi:intent:q:ev-status"
+  },
+  {
+   "obj": "epi:intent:q:ev-status",
+   "q": 786464,
+   "data": "核验状态"
+  },
+  {
+   "obj": "epi:intent:q:ev-status",
+   "q": 786466,
+   "data": "证据项 -> 核验状态枚举"
+  },
+  {
+   "obj": "epi:intent:q:rel-criterion",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rel-criterion",
+   "q": 786463,
+   "data": "epi:intent:q:rel-criterion"
+  },
+  {
+   "obj": "epi:intent:q:rel-criterion",
+   "q": 786464,
+   "data": "关系标准"
+  },
+  {
+   "obj": "epi:intent:q:rel-criterion",
+   "q": 786466,
+   "data": "关系实例 -> 评价标准"
+  },
+  {
+   "obj": "epi:intent:q:rel-situation",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rel-situation",
+   "q": 786463,
+   "data": "epi:intent:q:rel-situation"
+  },
+  {
+   "obj": "epi:intent:q:rel-situation",
+   "q": 786464,
+   "data": "关系情境"
+  },
+  {
+   "obj": "epi:intent:q:rel-situation",
+   "q": 786466,
+   "data": "关系实例 -> 适用情境"
+  },
+  {
+   "obj": "epi:intent:q:asm-target",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:asm-target",
+   "q": 786463,
+   "data": "epi:intent:q:asm-target"
+  },
+  {
+   "obj": "epi:intent:q:asm-target",
+   "q": 786464,
+   "data": "被评估对象"
+  },
+  {
+   "obj": "epi:intent:q:asm-target",
+   "q": 786466,
+   "data": "评估 -> 目标对象"
+  },
+  {
+   "obj": "epi:intent:q:asm-criterion",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:asm-criterion",
+   "q": 786463,
+   "data": "epi:intent:q:asm-criterion"
+  },
+  {
+   "obj": "epi:intent:q:asm-criterion",
+   "q": 786464,
+   "data": "评估标准"
+  },
+  {
+   "obj": "epi:intent:q:asm-criterion",
+   "q": 786466,
+   "data": "评估 -> 评价标准"
+  },
+  {
+   "obj": "epi:intent:q:asm-evidence",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:asm-evidence",
+   "q": 786463,
+   "data": "epi:intent:q:asm-evidence"
+  },
+  {
+   "obj": "epi:intent:q:asm-evidence",
+   "q": 786464,
+   "data": "评估证据"
+  },
+  {
+   "obj": "epi:intent:q:asm-evidence",
+   "q": 786466,
+   "data": "评估 -> 证据集合"
+  },
+  {
+   "obj": "epi:intent:q:asm-conclusion",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:asm-conclusion",
+   "q": 786463,
+   "data": "epi:intent:q:asm-conclusion"
+  },
+  {
+   "obj": "epi:intent:q:asm-conclusion",
+   "q": 786464,
+   "data": "评估结论"
+  },
+  {
+   "obj": "epi:intent:q:asm-conclusion",
+   "q": 786466,
+   "data": "评估 -> 结论文本"
+  },
+  {
+   "obj": "epi:intent:q:asm-limit",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:asm-limit",
+   "q": 786463,
+   "data": "epi:intent:q:asm-limit"
+  },
+  {
+   "obj": "epi:intent:q:asm-limit",
+   "q": 786464,
+   "data": "评估限制"
+  },
+  {
+   "obj": "epi:intent:q:asm-limit",
+   "q": 786466,
+   "data": "评估 -> 适用限制/未决项"
+  },
+  {
+   "obj": "epi:intent:q:rev-before",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rev-before",
+   "q": 786463,
+   "data": "epi:intent:q:rev-before"
+  },
+  {
+   "obj": "epi:intent:q:rev-before",
+   "q": 786464,
+   "data": "修正前"
+  },
+  {
+   "obj": "epi:intent:q:rev-before",
+   "q": 786466,
+   "data": "修正事件 -> 修正前判断"
+  },
+  {
+   "obj": "epi:intent:q:rev-after",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rev-after",
+   "q": 786463,
+   "data": "epi:intent:q:rev-after"
+  },
+  {
+   "obj": "epi:intent:q:rev-after",
+   "q": 786464,
+   "data": "修正后"
+  },
+  {
+   "obj": "epi:intent:q:rev-after",
+   "q": 786466,
+   "data": "修正事件 -> 修正后判断/悬置"
+  },
+  {
+   "obj": "epi:intent:q:rev-trigger",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rev-trigger",
+   "q": 786463,
+   "data": "epi:intent:q:rev-trigger"
+  },
+  {
+   "obj": "epi:intent:q:rev-trigger",
+   "q": 786464,
+   "data": "触发证据"
+  },
+  {
+   "obj": "epi:intent:q:rev-trigger",
+   "q": 786466,
+   "data": "修正事件 -> 触发证据"
+  },
+  {
+   "obj": "epi:intent:q:rev-reason",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rev-reason",
+   "q": 786463,
+   "data": "epi:intent:q:rev-reason"
+  },
+  {
+   "obj": "epi:intent:q:rev-reason",
+   "q": 786464,
+   "data": "修正理由"
+  },
+  {
+   "obj": "epi:intent:q:rev-reason",
+   "q": 786466,
+   "data": "修正事件 -> 理由说明"
+  },
+  {
+   "obj": "epi:intent:q:rev-kind",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rev-kind",
+   "q": 786463,
+   "data": "epi:intent:q:rev-kind"
+  },
+  {
+   "obj": "epi:intent:q:rev-kind",
+   "q": 786464,
+   "data": "修正方式"
+  },
+  {
+   "obj": "epi:intent:q:rev-kind",
+   "q": 786466,
+   "data": "修正事件 -> 维持/修正/撤回/悬置"
+  },
+  {
+   "obj": "epi:intent:q:rev-executor",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rev-executor",
+   "q": 786463,
+   "data": "epi:intent:q:rev-executor"
+  },
+  {
+   "obj": "epi:intent:q:rev-executor",
+   "q": 786464,
+   "data": "修正执行者"
+  },
+  {
+   "obj": "epi:intent:q:rev-executor",
+   "q": 786466,
+   "data": "修正事件 -> 执行修正的主体"
+  },
+  {
+   "obj": "epi:intent:q:trigger-role",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:trigger-role",
+   "q": 786463,
+   "data": "epi:intent:q:trigger-role"
+  },
+  {
+   "obj": "epi:intent:q:trigger-role",
+   "q": 786464,
+   "data": "触发角色"
+  },
+  {
+   "obj": "epi:intent:q:trigger-role",
+   "q": 786466,
+   "data": "修正事件/证据 -> 新证据/反例/冲突证据角色"
+  },
+  {
+   "obj": "epi:intent:q:version-member",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:version-member",
+   "q": 786463,
+   "data": "epi:intent:q:version-member"
+  },
+  {
+   "obj": "epi:intent:q:version-member",
+   "q": 786464,
+   "data": "谱系成员"
+  },
+  {
+   "obj": "epi:intent:q:version-member",
+   "q": 786466,
+   "data": "版本谱系 -> 判断版本/修正事件集合"
+  },
+  {
+   "obj": "epi:intent:q:version-current",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:version-current",
+   "q": 786463,
+   "data": "epi:intent:q:version-current"
+  },
+  {
+   "obj": "epi:intent:q:version-current",
+   "q": 786464,
+   "data": "当前版本"
+  },
+  {
+   "obj": "epi:intent:q:version-current",
+   "q": 786466,
+   "data": "版本谱系 -> 当前有效判断"
+  },
+  {
+   "obj": "epi:intent:q:contract-input",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:contract-input",
+   "q": 786463,
+   "data": "epi:intent:q:contract-input"
+  },
+  {
+   "obj": "epi:intent:q:contract-input",
+   "q": 786464,
+   "data": "契约输入"
+  },
+  {
+   "obj": "epi:intent:q:contract-input",
+   "q": 786466,
+   "data": "问题契约 -> 输入参数集合"
+  },
+  {
+   "obj": "epi:intent:q:contract-output",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:contract-output",
+   "q": 786463,
+   "data": "epi:intent:q:contract-output"
+  },
+  {
+   "obj": "epi:intent:q:contract-output",
+   "q": 786464,
+   "data": "契约输出"
+  },
+  {
+   "obj": "epi:intent:q:contract-output",
+   "q": 786466,
+   "data": "问题契约 -> 输出结构集合"
+  },
+  {
+   "obj": "epi:intent:q:exe-status",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:exe-status",
+   "q": 786463,
+   "data": "epi:intent:q:exe-status"
+  },
+  {
+   "obj": "epi:intent:q:exe-status",
+   "q": 786464,
+   "data": "执行状态"
+  },
+  {
+   "obj": "epi:intent:q:exe-status",
+   "q": 786466,
+   "data": "方法/契约 -> 仅描述/有实现/已归档"
+  },
+  {
+   "obj": "epi:intent:q:m-contract",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:m-contract",
+   "q": 786463,
+   "data": "epi:intent:q:m-contract"
+  },
+  {
+   "obj": "epi:intent:q:m-contract",
+   "q": 786464,
+   "data": "关联契约"
+  },
+  {
+   "obj": "epi:intent:q:m-contract",
+   "q": 786466,
+   "data": "方法/计划 -> 实现的问题契约"
+  },
+  {
+   "obj": "epi:intent:q:m-condition",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:m-condition",
+   "q": 786463,
+   "data": "epi:intent:q:m-condition"
+  },
+  {
+   "obj": "epi:intent:q:m-condition",
+   "q": 786464,
+   "data": "适用条件"
+  },
+  {
+   "obj": "epi:intent:q:m-condition",
+   "q": 786466,
+   "data": "方法/计划 -> 适用条件说明"
+  },
+  {
+   "obj": "epi:intent:q:m-impl",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:m-impl",
+   "q": 786463,
+   "data": "epi:intent:q:m-impl"
+  },
+  {
+   "obj": "epi:intent:q:m-impl",
+   "q": 786464,
+   "data": "实现位置"
+  },
+  {
+   "obj": "epi:intent:q:m-impl",
+   "q": 786466,
+   "data": "方法 -> 实现载体（REST/归档引用等）"
+  },
+  {
+   "obj": "epi:intent:q:plan-goal",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:plan-goal",
+   "q": 786463,
+   "data": "epi:intent:q:plan-goal"
+  },
+  {
+   "obj": "epi:intent:q:plan-goal",
+   "q": 786464,
+   "data": "计划目标"
+  },
+  {
+   "obj": "epi:intent:q:plan-goal",
+   "q": 786466,
+   "data": "探究计划 -> 目标说明"
+  },
+  {
+   "obj": "epi:intent:q:plan-step",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:plan-step",
+   "q": 786463,
+   "data": "epi:intent:q:plan-step"
+  },
+  {
+   "obj": "epi:intent:q:plan-step",
+   "q": 786464,
+   "data": "计划步骤"
+  },
+  {
+   "obj": "epi:intent:q:plan-step",
+   "q": 786466,
+   "data": "探究计划 -> 步骤集合"
+  },
+  {
+   "obj": "epi:intent:q:case-question",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:case-question",
+   "q": 786463,
+   "data": "epi:intent:q:case-question"
+  },
+  {
+   "obj": "epi:intent:q:case-question",
+   "q": 786464,
+   "data": "问题入口"
+  },
+  {
+   "obj": "epi:intent:q:case-question",
+   "q": 786466,
+   "data": "案例包 -> 可回答的问题对象集合"
+  },
+  {
+   "obj": "epi:intent:q:accept-expect",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:accept-expect",
+   "q": 786463,
+   "data": "epi:intent:q:accept-expect"
+  },
+  {
+   "obj": "epi:intent:q:accept-expect",
+   "q": 786464,
+   "data": "预期结果"
+  },
+  {
+   "obj": "epi:intent:q:accept-expect",
+   "q": 786466,
+   "data": "验收样例 -> 预期路径/结论"
+  },
+  {
+   "obj": "epi:intent:q:accept-evidence",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:accept-evidence",
+   "q": 786463,
+   "data": "epi:intent:q:accept-evidence"
+  },
+  {
+   "obj": "epi:intent:q:accept-evidence",
+   "q": 786464,
+   "data": "验收证据"
+  },
+  {
+   "obj": "epi:intent:q:accept-evidence",
+   "q": 786466,
+   "data": "验收样例 -> 实测观察路径记录"
+  },
+  {
+   "obj": "epi:intent:q:review-scope",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:review-scope",
+   "q": 786463,
+   "data": "epi:intent:q:review-scope"
+  },
+  {
+   "obj": "epi:intent:q:review-scope",
+   "q": 786464,
+   "data": "审核范围"
+  },
+  {
+   "obj": "epi:intent:q:review-scope",
+   "q": 786466,
+   "data": "审核记录 -> 被审核对象"
+  },
+  {
+   "obj": "epi:intent:q:review-conclusion",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:review-conclusion",
+   "q": 786463,
+   "data": "epi:intent:q:review-conclusion"
+  },
+  {
+   "obj": "epi:intent:q:review-conclusion",
+   "q": 786464,
+   "data": "审核结论"
+  },
+  {
+   "obj": "epi:intent:q:review-conclusion",
+   "q": 786466,
+   "data": "审核记录 -> 结论枚举/说明"
+  },
+  {
+   "obj": "epi:intent:q:reviewer",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:reviewer",
+   "q": 786463,
+   "data": "epi:intent:q:reviewer"
+  },
+  {
+   "obj": "epi:intent:q:reviewer",
+   "q": 786464,
+   "data": "审核者"
+  },
+  {
+   "obj": "epi:intent:q:reviewer",
+   "q": 786466,
+   "data": "审核记录 -> 审核主体（人或流程）"
+  },
+  {
+   "obj": "epi:intent:q:use-context",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:use-context",
+   "q": 786463,
+   "data": "epi:intent:q:use-context"
+  },
+  {
+   "obj": "epi:intent:q:use-context",
+   "q": 786464,
+   "data": "应用语境"
+  },
+  {
+   "obj": "epi:intent:q:use-context",
+   "q": 786466,
+   "data": "案例包 -> 适用语境集合"
+  },
+  {
+   "obj": "epi:intent:q:case-kind",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:case-kind",
+   "q": 786463,
+   "data": "epi:intent:q:case-kind"
+  },
+  {
+   "obj": "epi:intent:q:case-kind",
+   "q": 786464,
+   "data": "案例性质"
+  },
+  {
+   "obj": "epi:intent:q:case-kind",
+   "q": 786466,
+   "data": "案例包 -> 合成/实证标记"
+  },
+  {
+   "obj": "epi:intent:q:pending-ref",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:pending-ref",
+   "q": 786463,
+   "data": "epi:intent:q:pending-ref"
+  },
+  {
+   "obj": "epi:intent:q:pending-ref",
+   "q": 786464,
+   "data": "待解析引用"
+  },
+  {
+   "obj": "epi:intent:q:pending-ref",
+   "q": 786466,
+   "data": "对象 -> 未安装库的 stable-id 文本，非已解析SI"
+  },
+  {
+   "obj": "epi:intent:q:rule-host-type",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rule-host-type",
+   "q": 786463,
+   "data": "epi:intent:q:rule-host-type"
+  },
+  {
+   "obj": "epi:intent:q:rule-host-type",
+   "q": 786464,
+   "data": "适用宿主类型"
+  },
+  {
+   "obj": "epi:intent:q:rule-host-type",
+   "q": 786466,
+   "data": "规则 -> 宿主类型对象"
+  },
+  {
+   "obj": "epi:intent:q:rule-quality",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rule-quality",
+   "q": 786463,
+   "data": "epi:intent:q:rule-quality"
+  },
+  {
+   "obj": "epi:intent:q:rule-quality",
+   "q": 786464,
+   "data": "质性对象"
+  },
+  {
+   "obj": "epi:intent:q:rule-quality",
+   "q": 786466,
+   "data": "规则 -> 可作质性的对象"
+  },
+  {
+   "obj": "epi:intent:q:rule-material-type",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rule-material-type",
+   "q": 786463,
+   "data": "epi:intent:q:rule-material-type"
+  },
+  {
+   "obj": "epi:intent:q:rule-material-type",
+   "q": 786464,
+   "data": "质料类型"
+  },
+  {
+   "obj": "epi:intent:q:rule-material-type",
+   "q": 786466,
+   "data": "规则 -> 质料类型对象"
+  },
+  {
+   "obj": "epi:intent:q:rule-cardinality",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rule-cardinality",
+   "q": 786463,
+   "data": "epi:intent:q:rule-cardinality"
+  },
+  {
+   "obj": "epi:intent:q:rule-cardinality",
+   "q": 786464,
+   "data": "基数"
+  },
+  {
+   "obj": "epi:intent:q:rule-cardinality",
+   "q": 786466,
+   "data": "规则 -> 基数标注（bytes）"
+  },
+  {
+   "obj": "epi:intent:q:rule-reading",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:q:rule-reading",
+   "q": 786463,
+   "data": "epi:intent:q:rule-reading"
+  },
+  {
+   "obj": "epi:intent:q:rule-reading",
+   "q": 786464,
+   "data": "读取含义"
+  },
+  {
+   "obj": "epi:intent:q:rule-reading",
+   "q": 786466,
+   "data": "规则 -> 该质性读取含义说明"
+  },
+  {
+   "obj": "epi:intent:att:accept",
+   "q": 786462,
+   "dataSI": "epi:intent:type:attitude"
+  },
+  {
+   "obj": "epi:intent:att:accept",
+   "q": 786463,
+   "data": "epi:intent:att:accept"
+  },
+  {
+   "obj": "epi:intent:att:accept",
+   "q": 786464,
+   "data": "接受"
+  },
+  {
+   "obj": "epi:intent:att:accept",
+   "q": 786466,
+   "data": "判断态度枚举：接受"
+  },
+  {
+   "obj": "epi:intent:att:reject",
+   "q": 786462,
+   "dataSI": "epi:intent:type:attitude"
+  },
+  {
+   "obj": "epi:intent:att:reject",
+   "q": 786463,
+   "data": "epi:intent:att:reject"
+  },
+  {
+   "obj": "epi:intent:att:reject",
+   "q": 786464,
+   "data": "拒绝"
+  },
+  {
+   "obj": "epi:intent:att:reject",
+   "q": 786466,
+   "data": "判断态度枚举：拒绝"
+  },
+  {
+   "obj": "epi:intent:att:suspend",
+   "q": 786462,
+   "dataSI": "epi:intent:type:attitude"
+  },
+  {
+   "obj": "epi:intent:att:suspend",
+   "q": 786463,
+   "data": "epi:intent:att:suspend"
+  },
+  {
+   "obj": "epi:intent:att:suspend",
+   "q": 786464,
+   "data": "悬置"
+  },
+  {
+   "obj": "epi:intent:att:suspend",
+   "q": 786466,
+   "data": "判断态度枚举：悬置"
+  },
+  {
+   "obj": "epi:intent:ref:identified",
+   "q": 786462,
+   "dataSI": "epi:intent:type:refstatus"
+  },
+  {
+   "obj": "epi:intent:ref:identified",
+   "q": 786463,
+   "data": "epi:intent:ref:identified"
+  },
+  {
+   "obj": "epi:intent:ref:identified",
+   "q": 786464,
+   "data": "已识别"
+  },
+  {
+   "obj": "epi:intent:ref:identified",
+   "q": 786466,
+   "data": "指称状态枚举：已识别"
+  },
+  {
+   "obj": "epi:intent:ref:pending",
+   "q": 786462,
+   "dataSI": "epi:intent:type:refstatus"
+  },
+  {
+   "obj": "epi:intent:ref:pending",
+   "q": 786463,
+   "data": "epi:intent:ref:pending"
+  },
+  {
+   "obj": "epi:intent:ref:pending",
+   "q": 786464,
+   "data": "待定"
+  },
+  {
+   "obj": "epi:intent:ref:pending",
+   "q": 786466,
+   "data": "指称状态枚举：待定"
+  },
+  {
+   "obj": "epi:intent:ref:hypothetical",
+   "q": 786462,
+   "dataSI": "epi:intent:type:refstatus"
+  },
+  {
+   "obj": "epi:intent:ref:hypothetical",
+   "q": 786463,
+   "data": "epi:intent:ref:hypothetical"
+  },
+  {
+   "obj": "epi:intent:ref:hypothetical",
+   "q": 786464,
+   "data": "假设"
+  },
+  {
+   "obj": "epi:intent:ref:hypothetical",
+   "q": 786466,
+   "data": "指称状态枚举：假设"
+  },
+  {
+   "obj": "epi:intent:ref:fictional",
+   "q": 786462,
+   "dataSI": "epi:intent:type:refstatus"
+  },
+  {
+   "obj": "epi:intent:ref:fictional",
+   "q": 786463,
+   "data": "epi:intent:ref:fictional"
+  },
+  {
+   "obj": "epi:intent:ref:fictional",
+   "q": 786464,
+   "data": "虚构"
+  },
+  {
+   "obj": "epi:intent:ref:fictional",
+   "q": 786466,
+   "data": "指称状态枚举：虚构"
+  },
+  {
+   "obj": "epi:intent:rvk:maintain",
+   "q": 786462,
+   "dataSI": "epi:intent:type:revision-kind"
+  },
+  {
+   "obj": "epi:intent:rvk:maintain",
+   "q": 786463,
+   "data": "epi:intent:rvk:maintain"
+  },
+  {
+   "obj": "epi:intent:rvk:maintain",
+   "q": 786464,
+   "data": "维持"
+  },
+  {
+   "obj": "epi:intent:rvk:maintain",
+   "q": 786466,
+   "data": "修正方式枚举：维持"
+  },
+  {
+   "obj": "epi:intent:rvk:revise",
+   "q": 786462,
+   "dataSI": "epi:intent:type:revision-kind"
+  },
+  {
+   "obj": "epi:intent:rvk:revise",
+   "q": 786463,
+   "data": "epi:intent:rvk:revise"
+  },
+  {
+   "obj": "epi:intent:rvk:revise",
+   "q": 786464,
+   "data": "修正"
+  },
+  {
+   "obj": "epi:intent:rvk:revise",
+   "q": 786466,
+   "data": "修正方式枚举：修正"
+  },
+  {
+   "obj": "epi:intent:rvk:withdraw",
+   "q": 786462,
+   "dataSI": "epi:intent:type:revision-kind"
+  },
+  {
+   "obj": "epi:intent:rvk:withdraw",
+   "q": 786463,
+   "data": "epi:intent:rvk:withdraw"
+  },
+  {
+   "obj": "epi:intent:rvk:withdraw",
+   "q": 786464,
+   "data": "撤回"
+  },
+  {
+   "obj": "epi:intent:rvk:withdraw",
+   "q": 786466,
+   "data": "修正方式枚举：撤回"
+  },
+  {
+   "obj": "epi:intent:rvk:suspend",
+   "q": 786462,
+   "dataSI": "epi:intent:type:revision-kind"
+  },
+  {
+   "obj": "epi:intent:rvk:suspend",
+   "q": 786463,
+   "data": "epi:intent:rvk:suspend"
+  },
+  {
+   "obj": "epi:intent:rvk:suspend",
+   "q": 786464,
+   "data": "悬置"
+  },
+  {
+   "obj": "epi:intent:rvk:suspend",
+   "q": 786466,
+   "data": "修正方式枚举：悬置"
+  },
+  {
+   "obj": "epi:intent:trg:new-evidence",
+   "q": 786462,
+   "dataSI": "epi:intent:type:trigger-role"
+  },
+  {
+   "obj": "epi:intent:trg:new-evidence",
+   "q": 786463,
+   "data": "epi:intent:trg:new-evidence"
+  },
+  {
+   "obj": "epi:intent:trg:new-evidence",
+   "q": 786464,
+   "data": "新证据"
+  },
+  {
+   "obj": "epi:intent:trg:new-evidence",
+   "q": 786466,
+   "data": "触发角色枚举：新证据"
+  },
+  {
+   "obj": "epi:intent:trg:counterexample",
+   "q": 786462,
+   "dataSI": "epi:intent:type:trigger-role"
+  },
+  {
+   "obj": "epi:intent:trg:counterexample",
+   "q": 786463,
+   "data": "epi:intent:trg:counterexample"
+  },
+  {
+   "obj": "epi:intent:trg:counterexample",
+   "q": 786464,
+   "data": "反例"
+  },
+  {
+   "obj": "epi:intent:trg:counterexample",
+   "q": 786466,
+   "data": "触发角色枚举：反例"
+  },
+  {
+   "obj": "epi:intent:trg:conflict-detected",
+   "q": 786462,
+   "dataSI": "epi:intent:type:trigger-role"
+  },
+  {
+   "obj": "epi:intent:trg:conflict-detected",
+   "q": 786463,
+   "data": "epi:intent:trg:conflict-detected"
+  },
+  {
+   "obj": "epi:intent:trg:conflict-detected",
+   "q": 786464,
+   "data": "冲突证据"
+  },
+  {
+   "obj": "epi:intent:trg:conflict-detected",
+   "q": 786466,
+   "data": "触发角色枚举：冲突证据"
+  },
+  {
+   "obj": "epi:intent:exe:described",
+   "q": 786462,
+   "dataXref": "65791 786441"
+  },
+  {
+   "obj": "epi:intent:exe:described",
+   "q": 786463,
+   "data": "epi:intent:exe:described"
+  },
+  {
+   "obj": "epi:intent:exe:described",
+   "q": 786464,
+   "data": "仅描述"
+  },
+  {
+   "obj": "epi:intent:exe:described",
+   "q": 786466,
+   "data": "执行状态枚举：仅描述（未归档不得标可执行）"
+  },
+  {
+   "obj": "epi:intent:exe:implemented",
+   "q": 786462,
+   "dataXref": "65791 786441"
+  },
+  {
+   "obj": "epi:intent:exe:implemented",
+   "q": 786463,
+   "data": "epi:intent:exe:implemented"
+  },
+  {
+   "obj": "epi:intent:exe:implemented",
+   "q": 786464,
+   "data": "有实现未归档"
+  },
+  {
+   "obj": "epi:intent:exe:implemented",
+   "q": 786466,
+   "data": "执行状态枚举：有实现未归档（未归档不得标可执行）"
+  },
+  {
+   "obj": "epi:intent:exe:archived",
+   "q": 786462,
+   "dataXref": "65791 786441"
+  },
+  {
+   "obj": "epi:intent:exe:archived",
+   "q": 786463,
+   "data": "epi:intent:exe:archived"
+  },
+  {
+   "obj": "epi:intent:exe:archived",
+   "q": 786464,
+   "data": "已归档可执行"
+  },
+  {
+   "obj": "epi:intent:exe:archived",
+   "q": 786466,
+   "data": "执行状态枚举：已归档可执行（未归档不得标可执行）"
+  },
+  {
+   "obj": "epi:intent:ck:synthetic",
+   "q": 786462,
+   "dataSI": "epi:intent:type:case-kind"
+  },
+  {
+   "obj": "epi:intent:ck:synthetic",
+   "q": 786463,
+   "data": "epi:intent:ck:synthetic"
+  },
+  {
+   "obj": "epi:intent:ck:synthetic",
+   "q": 786464,
+   "data": "合成案例"
+  },
+  {
+   "obj": "epi:intent:ck:synthetic",
+   "q": 786466,
+   "data": "案例性质枚举：合成案例"
+  },
+  {
+   "obj": "epi:intent:ck:real",
+   "q": 786462,
+   "dataSI": "epi:intent:type:case-kind"
+  },
+  {
+   "obj": "epi:intent:ck:real",
+   "q": 786463,
+   "data": "epi:intent:ck:real"
+  },
+  {
+   "obj": "epi:intent:ck:real",
+   "q": 786464,
+   "data": "实证案例"
+  },
+  {
+   "obj": "epi:intent:ck:real",
+   "q": 786466,
+   "data": "案例性质枚举：实证案例"
+  },
+  {
+   "obj": "epi:intent:pred:weakens",
+   "q": 786462,
+   "dataXref": "65791 786440"
+  },
+  {
+   "obj": "epi:intent:pred:weakens",
+   "q": 786463,
+   "data": "epi:intent:pred:weakens"
+  },
+  {
+   "obj": "epi:intent:pred:weakens",
+   "q": 786464,
+   "data": "削弱"
+  },
+  {
+   "obj": "epi:intent:pred:weakens",
+   "q": 786466,
+   "data": "证据关系谓词：来源可靠性被新证据削弱"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": 786462,
+   "dataSI": "epi:intent:type:q-rule"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": 786463,
+   "data": "epi:intent:rule:concept-knowledge"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": 786464,
+   "data": "规则·知识概念作质性"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": 786466,
+   "data": "概念限定用法：B2「知识」作判断实例的质性"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": "epi:intent:q:rule-host-type",
+   "dataSI": "epi:intent:type:judgment"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": "epi:intent:q:rule-quality",
+   "dataXref": "65913 917512"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": "epi:intent:q:rule-material-type",
+   "dataSI": "epi:intent:type:assessment"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": "epi:intent:q:rule-cardinality",
+   "data": "0..1"
+  },
+  {
+   "obj": "epi:intent:rule:concept-knowledge",
+   "q": "epi:intent:q:rule-reading",
+   "data": "当前判断在知识标准下的评估，而非声称该判断等于知识"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": 786462,
+   "dataSI": "epi:intent:type:q-rule"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": 786463,
+   "data": "epi:intent:rule:concept-justification"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": 786464,
+   "data": "规则·证成概念作质性"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": 786466,
+   "data": "概念限定用法：B2「证成」作判断实例的质性"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": "epi:intent:q:rule-host-type",
+   "dataSI": "epi:intent:type:judgment"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": "epi:intent:q:rule-quality",
+   "dataXref": "65913 917515"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": "epi:intent:q:rule-material-type",
+   "dataSI": "epi:intent:type:assessment"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": "epi:intent:q:rule-cardinality",
+   "data": "0..1"
+  },
+  {
+   "obj": "epi:intent:rule:concept-justification",
+   "q": "epi:intent:q:rule-reading",
+   "data": "当前判断在证成标准下的评估"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": 786462,
+   "dataSI": "epi:intent:type:q-rule"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": 786463,
+   "data": "epi:intent:rule:subject-viewpoint"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": 786464,
+   "data": "规则·主体作质性"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": 786466,
+   "data": "主体限定用法：主体对象在对照宿主中作质性，质料为该视角判断集合"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": "epi:intent:q:rule-host-type",
+   "dataXref": "65791 786454"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": "epi:intent:q:rule-quality",
+   "dataSI": "epi:intent:type:subject"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": "epi:intent:q:rule-material-type",
+   "dataXref": "65791 786526"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": "epi:intent:q:rule-cardinality",
+   "data": "0..n"
+  },
+  {
+   "obj": "epi:intent:rule:subject-viewpoint",
+   "q": "epi:intent:q:rule-reading",
+   "data": "该主体视角下的判断集合；一主体多判断时挂集合，不重复写同一质性"
+  }
+ ]
+}

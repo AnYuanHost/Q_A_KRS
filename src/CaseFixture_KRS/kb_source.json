@@ -1,0 +1,51 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "CaseFixture_KRS",
+  "name": "测试样例知识库",
+  "anchoring": {
+    "anchorUid": 66205,
+    "isiOffset": "0x440000",
+    "dictSI": 4456451
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66197,
+      66198,
+      66200,
+      66202
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Paradigm_Core_KRS",
+      "Paradigm_Registry_KRS",
+      "Paradigm_Syllogism_KRS",
+      "Paradigm_SyllogismCase_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "CaseFixtureCase",
+    "CaseFixtureExpect",
+    "CaseFixtureInit",
+    "CaseFixturePick"
+  ],
+  "specFiles": [
+    "spec/case_fixture_kb_gen.py",
+    "spec/case_fixture_p07_spec.json",
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "测试样例知识库：提供跨领域可复现的基准测试靶标对象、期望断言夹具（CaseFixture* 方案）与结构化回归输入样本。",
+    "keywordsText": "CaseFixture_KRS 测试样例知识库 dom.paradigm_doc"
+  }
+}

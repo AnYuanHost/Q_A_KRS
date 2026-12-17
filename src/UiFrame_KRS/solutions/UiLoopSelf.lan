@@ -1,0 +1,38 @@
+{
+	UiLoopSelf
+	( Engine )
+	LoopSelfDone
+	Pending
+}
+{
+	ImGuiInit
+	( LsW LsH LsTitle LsFlag )
+	LsCtx
+	Tractable
+
+	ImGuiNewFrame
+	( LsCtx )
+	LsFrameOk
+	TraUntractable
+
+	ImGuiRender
+	( LsCtx )
+	LsRendered
+	TraUntractable
+	[
+			UiLoopSelf2
+			( Engine )
+			LoopSelf2Done
+			Untractable
+	][
+			ImGuiDestroy
+			( LsCtx )
+			LsDestroyed
+			TraUntractable
+		
+			CopyElement
+			DoneS
+			LoopSelfDone
+			TraUntractable
+	]
+}

@@ -1,0 +1,42 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Logic_Deduction_KRS",
+  "name": "演绎推理知识库",
+  "anchoring": {
+    "anchorUid": 66169,
+    "isiOffset": "0x330000",
+    "dictSI": 3342339
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65807,
+      65961
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Arguments_KRS",
+      "Epi_Justification_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/logic_kb_gen.py",
+    "spec/logic_l04_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "演绎推理知识库：承载一般形式演绎有效性与保真性准则、推理规则抽象及三段论向通用演绎体系的衔接概念。",
+    "keywordsText": "Logic_Deduction_KRS 演绎推理知识库 dom.formal"
+  }
+}

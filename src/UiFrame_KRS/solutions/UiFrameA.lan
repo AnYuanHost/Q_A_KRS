@@ -1,0 +1,28 @@
+{
+	UiFrameA
+	( Engine )
+	FrameADone
+	Pending
+}
+{
+	ImGuiNewFrame
+	( GuiCtx )
+	FrameOkA
+	Tractable
+
+	ImGuiRender
+	( GuiCtx )
+	RenderedA
+	TraUntractable
+	[
+			UiFrameB
+			( Engine )
+			FrameBDone
+			Untractable
+	][
+			CopyElement
+			DoneA
+			FrameADone
+			TraUntractable
+	]
+}

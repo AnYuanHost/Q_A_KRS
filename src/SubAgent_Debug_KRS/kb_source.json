@@ -1,0 +1,53 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "SubAgent_Debug_KRS",
+  "name": "子智能体调试知识库",
+  "anchoring": {
+    "anchorUid": 66211,
+    "isiOffset": "0x640000",
+    "dictSI": 6553603
+  },
+  "dependencies": {
+    "depends": [
+      66193,
+      66192,
+      66206
+    ],
+    "dependKBIds": [
+      "SubAgent_KRS",
+      "ZeroPollingRun_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "SubAgentBootstrap_DbgReplace",
+    "SubAgentCollectResult_DbgReplace",
+    "SubAgentDispatchTask_DbgReplace",
+    "SubAgentEnroll_DbgReplace",
+    "SubAgentFetch_DbgReplace",
+    "SubAgentKick_DbgReplace",
+    "SubAgentMailbox_DbgReplace",
+    "SubAgentProbe_DbgReplace",
+    "SubAgentRetire_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "子智能体调试知识库",
+    "keywordsText": "SubAgent_Debug_KRS 子智能体调试知识库 dom.debug SubAgentDebugSim"
+  }
+}

@@ -1,0 +1,57 @@
+{
+	ParadigmCaseRun
+	( CaseNo )
+	Done
+	Pending
+}
+{
+	CaseFixtureCase
+	( CaseNo )
+	Index
+	Untractable
+
+	UIntDiv
+	( Index Code64 )
+	FigZero
+	TraUntractable
+
+	UIntAdd
+	( FigZero One )
+	FigureCode
+	TraUntractable
+
+	UIntDiv
+	( Index Code64 )
+	MoodBase
+	TraUntractable
+
+	UIntMul
+	( MoodBase Code64 )
+	MoodBack
+	TraUntractable
+
+	UIntSub
+	( Index MoodBack )
+	MoodCode
+	TraUntractable
+
+	ParadigmCaseAnnounce
+	( CaseNo Expected )
+	CaseLabel
+	Untractable
+
+	ParadigmSyllogismRun
+	( MoodCode FigureCode )
+	Verdict
+	Untractable
+
+	ParadigmCaseVerdict
+	( CaseNo MoodCode FigureCode Verdict Expected )
+	Match
+	Untractable
+
+	CopyElement
+	Match
+	Done
+	TraUntractable
+}

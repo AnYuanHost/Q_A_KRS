@@ -1,0 +1,68 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ImGuiCore_KRS",
+  "name": "ImGui核心知识库",
+  "anchoring": {
+    "anchorUid": 66176,
+    "isiOffset": "0x350000",
+    "dictSI": 3473411
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65633
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Workshop_KRS"
+    ]
+  },
+  "loadProfile": "FullFeatured",
+  "hasDll": true,
+  "cppPluginProject": "ImGuiCore_Base",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "CheckboxInteract",
+    "CounterWindow",
+    "FormInput",
+    "ImGuiAppDashboard",
+    "ImGuiAppDashboardSource",
+    "ImGuiDemoTrio",
+    "ImGuiShellFrame",
+    "ImGuiStageFrame",
+    "ImGuiStageInit",
+    "ImGuiStageTeardown",
+    "InteractDemo",
+    "LayoutDemo",
+    "ListPanel",
+    "SliderInteract",
+    "UiAppRun",
+    "UiCnProbe",
+    "UiCnProbeGbk",
+    "UiFrameOne",
+    "UiFramePage",
+    "UiGateTick",
+    "UiGateTick2",
+    "UiPageDash",
+    "UiPageDashOne",
+    "UiPageDashboard",
+    "UiPageKbase",
+    "UiPageSols",
+    "UiPageWork",
+    "WidgetsDemo",
+    "_copy"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.ui",
+    "summary": "ImGui 核心知识库：提供即时模式 GUI 上下文生命周期、帧状态机、窗口/表格/树布局、基础交互控件、矢量画布绘制及无头测试输入注入共 54 个底层原语。",
+    "keywordsText": "ImGuiCore_KRS ImGui核心知识库 dom.ui ImGuiInit ImGuiDestroy ImGuiIsValid ImGuiNewFrame ImGuiRender ImGuiFrameStats ImGuiBegin ImGuiEnd ImGuiText ImGuiButton ImGuiInputText ImGuiCheckbox ImGuiSliderInt ImGuiSliderFloat ImGuiTable ImGuiTree ImGuiDrawLine ImGuiInjectClick"
+  }
+}

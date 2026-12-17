@@ -1,0 +1,40 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ImGuiTheme_KRS",
+  "name": "ImGui主题知识库",
+  "anchoring": {
+    "anchorUid": 66186,
+    "isiOffset": "0x370000",
+    "dictSI": 3604483
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      66176,
+      66181
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "ImGuiCore_KRS",
+      "ImGuiWidget_KRS"
+    ]
+  },
+  "loadProfile": "PluginDll",
+  "hasDll": true,
+  "cppPluginProject": "ImGuiTheme_Base",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.ui",
+    "summary": "ImGui 主题知识库：管理 Dark / Light / HighContrast 三套预设配色表与样式变量表的构造及按槽检索服务。",
+    "keywordsText": "ImGuiTheme_KRS ImGui主题知识库 dom.ui ThemePresetApply ThemeColorLookup ImGuiThemeVersion"
+  }
+}

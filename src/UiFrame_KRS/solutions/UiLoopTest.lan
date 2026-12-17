@@ -1,0 +1,23 @@
+{
+	UiLoopTest
+	( Engine )
+	LoopDone
+	Pending
+}
+{
+	ImGuiIsValid
+	( RepostAddr )
+	ValidFlag
+	Tractable
+	[
+			UiLoopTest
+			( Engine )
+			LoopDone
+			Untractable
+	][
+			CopyElement
+			DoneS
+			LoopDone
+			TraUntractable
+	]
+}

@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "DocManage_KRS",
+  "name": "文档管理知识库",
+  "anchoring": {
+    "anchorUid": 66092,
+    "isiOffset": "0x280000",
+    "dictSI": 2621443
+  },
+  "dependencies": {
+    "depends": [
+      66080
+    ],
+    "dependKBIds": [
+      "SetTheory_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/dm_kb_gen.py",
+    "spec/dm_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "平台文档总索引、知识库分类导航与跨册检索总控导览",
+    "keywordsText": "DocManage_KRS 文档管理知识库 dom.paradigm_doc"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Justification_KRS",
+  "name": "认识论证成知识库",
+  "anchoring": {
+    "anchorUid": 65961,
+    "isiOffset": "0x180000",
+    "dictSI": 1572867
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65807,
+      65819,
+      65913,
+      65997
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Arguments_KRS",
+      "Epi_Concepts_KRS",
+      "Epi_Questions_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_d02_spec.json",
+    "spec/epi_p2_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "认知辩护理论（基础主义、融贯主义、外在主义可靠论与德性认识论）",
+    "keywordsText": "Epi_Justification_KRS 认识论证成知识库 dom.epistemology"
+  }
+}

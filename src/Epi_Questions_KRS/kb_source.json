@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Questions_KRS",
+  "name": "认识论问题知识库",
+  "anchoring": {
+    "anchorUid": 65997,
+    "isiOffset": "0x100000",
+    "dictSI": 1048579
+  },
+  "dependencies": {
+    "depends": [
+      65791
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_p1_gen.py",
+    "spec/epi_q0_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "认识论核心问题域（知识可能性、界限、来源与辩护结构问题谱系）",
+    "keywordsText": "Epi_Questions_KRS 认识论问题知识库 dom.epistemology"
+  }
+}

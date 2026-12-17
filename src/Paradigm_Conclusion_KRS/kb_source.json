@@ -1,0 +1,48 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Paradigm_Conclusion_KRS",
+  "name": "范式结论知识库",
+  "anchoring": {
+    "anchorUid": 66201,
+    "isiOffset": "0x420000",
+    "dictSI": 4325379
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66197,
+      66199,
+      65961
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Paradigm_Core_KRS",
+      "Paradigm_Dispatch_KRS",
+      "Epi_Justification_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ParadigmConclusionDerive",
+    "ParadigmConclusionLegality",
+    "ParadigmConclusionTrace"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/paradigm_conclusion_gen.py",
+    "spec/paradigm_p05_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "范式结论知识库：负责汇总范式推理阶段产出、生成有效结论陈述或违规诊断摘要（ParadigmConclusionDerive 等方案）。",
+    "keywordsText": "Paradigm_Conclusion_KRS 范式结论知识库 dom.paradigm_doc"
+  }
+}

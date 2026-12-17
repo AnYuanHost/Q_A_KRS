@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "UiRender_KRS",
+  "name": "界面渲染知识库",
+  "anchoring": {
+    "anchorUid": 66196,
+    "isiOffset": "0x3D0000",
+    "dictSI": 3997699
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      66195
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "UiFrame_KRS"
+    ]
+  },
+  "loadProfile": "PluginDll",
+  "hasDll": true,
+  "cppPluginProject": "UiRender_Base",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.ui",
+    "summary": "界面渲染知识库：作为 UiFrame 声明树到 ImGuiCore 绘制原语的解释桥，负责整树遍历渲染、交互命令队列收集清空与控件屏幕矩形反查。",
+    "keywordsText": "UiRender_KRS 界面渲染知识库 dom.ui UiRenderTree UiRenderStatus UiRenderCommands UiRenderClearCmds UiRenderItemRect UiRenderVersion"
+  }
+}

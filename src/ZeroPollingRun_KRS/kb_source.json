@@ -1,0 +1,41 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ZeroPollingRun_KRS",
+  "name": "零轮询机运行知识库",
+  "anchoring": {
+    "anchorUid": 66192,
+    "isiOffset": "0x390000",
+    "dictSI": 3735555
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      66191
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "ZeroPolling_KRS"
+    ]
+  },
+  "loadProfile": "PluginDll",
+  "hasDll": true,
+  "cppPluginProject": "ZeroPollingRun_Base",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.engine",
+    "summary": "零轮询机运行知识库：提供受主智能体管控的子零轮询机（SubZpd）创建、启停、单步驱动、双通道语境共享/独立挂载及运行态指标查询原语与编排方案。",
+    "keywordsText": "ZeroPollingRun_KRS 零轮询机运行知识库 dom.engine ZeroPollingAttachHost SubZpdCreate SubZpdStart SubZpdStop SubZpdStep SubZpdDestroy SubZpdIsValid SubZpdShareContext SubZpdMountKRS SubZpdListContexts SubZpdPrivateMap SubZpdStatus SubZpdMetric SubZpdList ZeroPollingRunVersion"
+  }
+}

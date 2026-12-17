@@ -1,0 +1,20 @@
+{
+	UiGateTick
+	( Engine )
+	TickDone
+	Pending
+}
+{
+
+	[
+			UiGateTick
+			( Engine )
+			TickDone
+			Untractable
+	][
+			CopyElement
+			TickS
+			TickOut
+			Tractable
+	]
+}

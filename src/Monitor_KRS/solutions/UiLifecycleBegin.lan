@@ -1,0 +1,17 @@
+{
+	UiLifecycleBegin
+	( WinW WinH TitleS WinFlag )
+	GuiCtx
+	Pending
+}
+{
+	ImGuiInit
+	( WinW WinH TitleS WinFlag )
+	GuiCtx
+	Tractable
+
+	CopyElement
+	GuiCtx
+	GuiCtxOut
+	TraUntractable
+}

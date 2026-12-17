@@ -1,0 +1,63 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "UiFrame_KRS",
+  "name": "界面框架知识库",
+  "anchoring": {
+    "anchorUid": 66195,
+    "isiOffset": "0x3C0000",
+    "dictSI": 3932163
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      66191
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "ZeroPolling_KRS"
+    ]
+  },
+  "loadProfile": "FullFeatured",
+  "hasDll": true,
+  "cppPluginProject": "UiFrame_Base",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "UiAppRun",
+    "UiAppRunSource",
+    "UiDataProbe",
+    "UiFrameA",
+    "UiFrameB",
+    "UiFrameLoopA",
+    "UiFrameLoopB",
+    "UiFrameSelf",
+    "UiFrameSelf2",
+    "UiGateTick",
+    "UiGateTick2",
+    "UiLoopGate",
+    "UiLoopGate2",
+    "UiLoopOnce",
+    "UiLoopQ",
+    "UiLoopQ2",
+    "UiLoopSelf",
+    "UiLoopSelf2",
+    "UiLoopTest",
+    "UiPageDash",
+    "UiPageDashOne",
+    "UiPageKbase",
+    "UiPageSols",
+    "UiPageWork"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.ui",
+    "summary": "界面框架知识库：提供零渲染耦合的声明式界面结构树构造（IDE 骨架/缩进 DSL/DSV 数据表转换）、结构校验、节点检索及向流图投递 ui/<Kind>/<Id> 启发交互问题与多分页工作台方案。",
+    "keywordsText": "UiFrame_KRS 界面框架知识库 dom.ui UiFrameIde UiFrameFromSpec UiFrameFromTable UiFrameValidate UiFrameFlatten UiFrameFind UiFrameInspire UiFrameVersion"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Buddhist_KRS",
+  "name": "认识论佛教知识库",
+  "anchoring": {
+    "anchorUid": 65949,
+    "isiOffset": "0x160000",
+    "dictSI": 1441795
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_p2_gen.py",
+    "spec/epi_t23_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "佛教因明与量论（陈那、法称现量与比量二分、自相与共相、三分说）",
+    "keywordsText": "Epi_Buddhist_KRS 认识论佛教知识库 dom.epistemology"
+  }
+}

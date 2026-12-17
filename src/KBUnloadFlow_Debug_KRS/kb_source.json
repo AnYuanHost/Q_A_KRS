@@ -1,0 +1,42 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "KBUnloadFlow_Debug_KRS",
+  "name": "卸载流程调试知识库",
+  "anchoring": {
+    "anchorUid": 66247,
+    "isiOffset": "0x780000",
+    "dictSI": 7864323
+  },
+  "dependencies": {
+    "depends": [
+      66239,
+      66206
+    ],
+    "dependKBIds": [
+      "KBUnloadFlow_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "KBUnloadExecute_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/kb_lifecycle_suite_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "卸载流程调试知识库：针对 KBUnloadFlow_KRS 提供子图替换模拟原语 KBUnloadFlowDebugSim 与拆分检验案例。",
+    "keywordsText": "KBUnloadFlow_Debug_KRS 卸载流程调试知识库 dom.debug KBUnloadFlowDebugSim"
+  }
+}

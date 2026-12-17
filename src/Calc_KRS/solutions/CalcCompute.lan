@@ -1,0 +1,22 @@
+{
+	CalcCompute
+	( AInS BInS OpInS )
+	ComputeDone
+	Pending
+}
+{
+	CopyElement
+	DoneS
+	PostOk
+	Tractable
+
+	CopyElement
+	DoneS
+	ComputeDone
+	TraUntractable
+
+	RealCalc
+	( AInS BInS OpInS )
+	RealCalcDone
+	Untractable
+}

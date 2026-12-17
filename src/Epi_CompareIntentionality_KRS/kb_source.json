@@ -1,0 +1,41 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_CompareIntentionality_KRS",
+  "name": "意向性模型比较知识库",
+  "anchoring": {
+    "anchorUid": 66039,
+    "isiOffset": "0x240000",
+    "dictSI": 2359299
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66003,
+      65973
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_IntentionalSchema_KRS",
+      "Epi_Naturalized_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_e1_gen.py",
+    "spec/epi_x05_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "中西印意向性与心物指向比较（布伦塔诺/胡塞尔意向性与唯识见相二分、名实指向对照）",
+    "keywordsText": "Epi_CompareIntentionality_KRS 意向性模型比较知识库 dom.epistemology"
+  }
+}

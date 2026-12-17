@@ -1,0 +1,43 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Nyaya_KRS",
+  "name": "认识论正理知识库",
+  "anchoring": {
+    "anchorUid": 65943,
+    "isiOffset": "0x150000",
+    "dictSI": 1376259
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65796,
+      65807,
+      65913
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Sources_KRS",
+      "Epi_Arguments_KRS",
+      "Epi_Concepts_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_p2_gen.py",
+    "spec/epi_t21_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "印度正理派量论（现量、比量、譬喻量、圣言量四量与五支作法论式）",
+    "keywordsText": "Epi_Nyaya_KRS 认识论正理知识库 dom.epistemology"
+  }
+}

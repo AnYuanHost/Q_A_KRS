@@ -1,0 +1,43 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_BeliefRevision_KRS",
+  "name": "意向性信念修正知识库",
+  "anchoring": {
+    "anchorUid": 66021,
+    "isiOffset": "0x210000",
+    "dictSI": 2162691
+  },
+  "dependencies": {
+    "depends": [
+      66003,
+      66015,
+      65791,
+      66009
+    ],
+    "dependKBIds": [
+      "Epi_IntentionalSchema_KRS",
+      "Epi_EvidenceJudgment_KRS",
+      "Epi_Schema_KRS",
+      "Epi_CognitiveActs_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_e1_gen.py",
+    "spec/epi_i3_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "信念修正理论（AGM 扩展/收缩/修正公设、认知承诺与反例更新机制）",
+    "keywordsText": "Epi_BeliefRevision_KRS 意向性信念修正知识库 dom.epistemology"
+  }
+}

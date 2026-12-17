@@ -1,0 +1,44 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Epi_Knowledge_KRS",
+  "name": "认识论知识分析知识库",
+  "anchoring": {
+    "anchorUid": 65955,
+    "isiOffset": "0x170000",
+    "dictSI": 1507331
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      65807,
+      65819,
+      65913,
+      65997
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Epi_Arguments_KRS",
+      "Epi_Concepts_KRS",
+      "Epi_Questions_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/epi_d01_spec.json",
+    "spec/epi_p2_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.epistemology",
+    "summary": "知识三要素分析（JTB 定义、盖梯尔反例、第四条件与知识归赋语境）",
+    "keywordsText": "Epi_Knowledge_KRS 认识论知识分析知识库 dom.epistemology"
+  }
+}

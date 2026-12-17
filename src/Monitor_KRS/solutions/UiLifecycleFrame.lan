@@ -1,0 +1,22 @@
+{
+	UiLifecycleFrame
+	( GuiCtx )
+	FrameAlive
+	Pending
+}
+{
+	ImGuiNewFrame
+	( GuiCtx )
+	FrameOk
+	Tractable
+
+	ImGuiRender
+	( GuiCtx )
+	Rendered
+	TraUntractable
+
+	CopyElement
+	FrameOk
+	FrameAlive
+	TraUntractable
+}

@@ -1,0 +1,28 @@
+{
+SubAgentLifecycle
+( Engine )
+LifeDone
+Pending
+}
+{
+SubAgentBootstrap
+( Engine )
+BootDone
+Untractable
+SubAgentDispatchTask
+( Engine )
+DispatchDone
+Untractable
+SubAgentCollectResult
+( Engine )
+CollectDone
+Untractable
+SubAgentRetire
+( AgentId )
+RetireDone
+Untractable
+CopyElement
+LifeDoneS
+LifeDone
+TraUntractable
+}

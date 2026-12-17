@@ -1,0 +1,51 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Paradigm_Dispatch_KRS",
+  "name": "范式调度知识库",
+  "anchoring": {
+    "anchorUid": 66199,
+    "isiOffset": "0x400000",
+    "dictSI": 4194307
+  },
+  "dependencies": {
+    "depends": [
+      65791,
+      66197,
+      66198,
+      65595
+    ],
+    "dependKBIds": [
+      "Epi_Schema_KRS",
+      "Paradigm_Core_KRS",
+      "Paradigm_Registry_KRS",
+      "Bootstrap_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ParadigmArithStep",
+    "ParadigmEmptyClose",
+    "ParadigmEmptyMathUIntAdd",
+    "ParadigmInspire",
+    "ParadigmStep",
+    "ParadigmTrace"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/paradigm_kb_gen.py",
+    "spec/paradigm_p03_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.paradigm_doc",
+    "summary": "范式调度知识库：负责根据输入问题特征从范式登记表选择目标范式并拆解派发执行阶段的编排方案。",
+    "keywordsText": "Paradigm_Dispatch_KRS 范式调度知识库 dom.paradigm_doc"
+  }
+}

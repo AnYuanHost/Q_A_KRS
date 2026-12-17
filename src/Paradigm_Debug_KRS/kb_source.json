@@ -1,0 +1,72 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Paradigm_Debug_KRS",
+  "name": "管理范式调试知识库",
+  "anchoring": {
+    "anchorUid": 66210,
+    "isiOffset": "0x630000",
+    "dictSI": 6488067
+  },
+  "dependencies": {
+    "depends": [
+      66197,
+      66198,
+      66199,
+      66200,
+      66201,
+      66202,
+      66203,
+      66205,
+      66206
+    ],
+    "dependKBIds": [
+      "Paradigm_Core_KRS",
+      "Paradigm_Registry_KRS",
+      "Paradigm_Dispatch_KRS",
+      "Paradigm_Syllogism_KRS",
+      "Paradigm_Conclusion_KRS",
+      "Paradigm_SyllogismCase_KRS",
+      "Paradigm_SyllogismView_KRS",
+      "CaseFixture_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "CaseFixtureCase_DbgReplace",
+    "ParadigmCaseAnnounce_DbgReplace",
+    "ParadigmCaseField_DbgReplace",
+    "ParadigmCaseVerdict_DbgReplace",
+    "ParadigmConclusionDerive_DbgReplace",
+    "ParadigmConclusionTrace_DbgReplace",
+    "ParadigmEmptyTask_DbgReplace",
+    "ParadigmStep_DbgReplace",
+    "ParadigmSyllogismCaseCheck_DbgReplace",
+    "ParadigmSyllogismCaseGenerate_DbgReplace",
+    "ParadigmSyllogismCaseQuery_DbgReplace",
+    "ParadigmSyllogismCaseReport_DbgReplace",
+    "ParadigmSyllogismCaseResultForm_DbgReplace",
+    "ParadigmSyllogismCaseRun_DbgReplace",
+    "ParadigmSyllogismRun_DbgReplace",
+    "ParadigmTrace_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/domain_debug_kbs_gen.py",
+    "spec/plugin_map_docs_gen.py",
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "管理范式调试知识库",
+    "keywordsText": "Paradigm_Debug_KRS 管理范式调试知识库 dom.debug ParadigmDebugSim"
+  }
+}

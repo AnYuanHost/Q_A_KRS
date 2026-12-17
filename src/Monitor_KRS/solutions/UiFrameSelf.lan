@@ -1,0 +1,38 @@
+{
+	UiFrameSelf
+	( Engine )
+	SelfDone
+	Pending
+}
+{
+	ImGuiInit
+	( FsW FsH FsTitle FsFlag )
+	FsCtx
+	Tractable
+
+	ImGuiNewFrame
+	( FsCtx )
+	FsFrameOk
+	TraUntractable
+
+	ImGuiRender
+	( FsCtx )
+	FsRendered
+	TraUntractable
+	[
+			UiFrameSelf2
+			( Engine )
+			Self2Done
+			Untractable
+	][
+			ImGuiDestroy
+			( FsCtx )
+			FsDestroyed
+			TraUntractable
+		
+			CopyElement
+			DoneS
+			SelfDone
+			TraUntractable
+	]
+}

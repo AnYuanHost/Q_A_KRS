@@ -1,0 +1,37 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "SetTheory_KRS",
+  "name": "基础集合论知识库",
+  "anchoring": {
+    "anchorUid": 66080,
+    "isiOffset": "0x260000",
+    "dictSI": 2490371
+  },
+  "dependencies": {
+    "depends": [
+      66085
+    ],
+    "dependKBIds": [
+      "MiscSetTheory_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/st_kb_gen.py",
+    "spec/st_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.formal",
+    "summary": "集合论知识库：承载基础集合论公理、元素归属、子集包含、并交差补、笛卡尔积、序偶、等价关系与映射集合概念体系。",
+    "keywordsText": "SetTheory_KRS 基础集合论知识库 dom.formal"
+  }
+}
