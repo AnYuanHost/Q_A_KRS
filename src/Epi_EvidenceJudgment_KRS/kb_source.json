@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Epi_EvidenceJudgment_KRS",
   "name": "意向性证据判断知识库",
   "anchoring": {
@@ -23,9 +23,14 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 27,
+  "mergedSha256": "a87c2c1223493dee737da1524dbccf43775d28b45c738e43d57a68b9b93f5a1c",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -34,8 +39,8 @@
     "spec/epi_i2_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.epistemology",

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "SolutionOverview_KRS",
   "name": "解决方案概述知识库",
   "anchoring": {
@@ -27,13 +27,28 @@
       "MapOverview_KRS"
     ]
   },
-  "loadProfile": "SolutionLib",
-  "hasDll": false,
+  "loadProfile": "FullFeatured",
+  "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\SolutionOverview_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 1452,
+  "mergedSha256": "92ef268b7193851d126134a9b0f995ee7bacad00a9ca1688ffd49c3da11b30e3",
   "cppSourceDir": "h.cpp",
-  "cppOrigin": "Service_Base/h.cpp",
+  "cppOrigin": "SolutionOverview_Base/h.cpp",
   "cppFiles": [
+    "h.cpp/CMakeLists.txt",
+    "h.cpp/OverviewPluginABI.h",
+    "h.cpp/SolutionOverviewTestMain.cpp",
     "h.cpp/SolutionOverview_Base.cpp",
-    "h.cpp/SolutionOverview_Base.h"
+    "h.cpp/SolutionOverview_Base.h",
+    "h.cpp/SolutionOverview_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/解决方案概述体系-设计方案.md",
+    "docs/maps/SolutionCatalogEnum.md",
+    "docs/maps/SolutionOverviewAudit.md",
+    "docs/maps/SolutionOverviewQuery.md",
+    "docs/maps/SolutionOverviewSync.md"
   ],
   "hasSolutions": true,
   "hasBranchFilters": false,
@@ -50,8 +65,8 @@
     "spec/solution_overview_verify.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.service",

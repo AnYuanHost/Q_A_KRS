@@ -1,0 +1,2114 @@
+{
+  "formatVersion": 1,
+  "kbId": "Logic_Deduction_KRS",
+  "isiOffset": "0x330000",
+  "objectCount": 50,
+  "mergedSha256": "ebb91bde96b67994dbb8883e55d16b592a50d8605dda88a94aa92662d352108d",
+  "objects": [
+    {
+      "si": 3342336,
+      "siHex": "0x330000",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3342338,
+          "qHex": "0x330002",
+          "kind": "hex",
+          "hex": "010000000300000031ff03"
+        }
+      ]
+    },
+    {
+      "si": 3342337,
+      "siHex": "0x330001",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3342338,
+          "qHex": "0x330002",
+          "kind": "hex",
+          "hex": "010000000300000031ff030300000031ff020300000031ff07"
+        }
+      ]
+    },
+    {
+      "si": 3342338,
+      "siHex": "0x330002",
+      "showName": "",
+      "slots": []
+    },
+    {
+      "si": 3342339,
+      "siHex": "0x330003",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3342338,
+          "qHex": "0x330002",
+          "kind": "hex",
+          "hex": "010000000300000031ff020300000031ff33"
+        }
+      ]
+    },
+    {
+      "si": 3342340,
+      "siHex": "0x330004",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3342374,
+          "qHex": "0x330026",
+          "kind": "hex",
+          "hex": "31ff02",
+          "siHint": 3342336,
+          "siHintHex": "0x330000"
+        },
+        {
+          "q": 3342412,
+          "qHex": "0x33004c",
+          "kind": "hex",
+          "hex": "31ff07",
+          "siHint": 3342341,
+          "siHintHex": "0x330005"
+        }
+      ]
+    },
+    {
+      "si": 3342341,
+      "siHex": "0x330005",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3342338,
+          "qHex": "0x330002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 3342342,
+      "siHex": "0x330006",
+      "showName": "逻辑类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:logic-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "逻辑类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "本库类型元类型：一切本库类型对象的归属类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "逻辑类型"
+        }
+      ]
+    },
+    {
+      "si": 3342343,
+      "siHex": "0x330007",
+      "showName": "质性类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:quality-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以本库模式登记的质性对象所归属的类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        }
+      ]
+    },
+    {
+      "si": 3342344,
+      "siHex": "0x330008",
+      "showName": "演绎类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:deduction-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "演绎类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "演绎、有效性、可靠性等元逻辑概念的类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "演绎类型"
+        }
+      ]
+    },
+    {
+      "si": 3342345,
+      "siHex": "0x330009",
+      "showName": "证明类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:proof-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证明类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证明、证明方法、反例的类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "证明类型"
+        }
+      ]
+    },
+    {
+      "si": 3342346,
+      "siHex": "0x33000a",
+      "showName": "推理步骤类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:step-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "推理步骤类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "单个推理步骤及其理由的类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "推理步骤类型"
+        }
+      ]
+    },
+    {
+      "si": 3342347,
+      "siHex": "0x33000b",
+      "showName": "证明链类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:chain-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证明链类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "多步推理链（多段论、连锁推理）的类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "证明链类型"
+        }
+      ]
+    },
+    {
+      "si": 3342348,
+      "siHex": "0x33000c",
+      "showName": "桥接类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff08",
+          "siHint": 3342342,
+          "siHintHex": "0x330006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:type:bridge-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "桥接类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "与认识论证成链/知识分析桥接对象的类型。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "桥接类型"
+        }
+      ]
+    },
+    {
+      "si": 3342349,
+      "siHex": "0x33000d",
+      "showName": "含步骤",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:has-step"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "含步骤"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证明链包含的步骤。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "含步骤"
+        }
+      ]
+    },
+    {
+      "si": 3342350,
+      "siHex": "0x33000e",
+      "showName": "步骤理由为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:step-justification"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤理由为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "该步骤的推理依据（换位/图1式/前提引用）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "步骤理由为"
+        }
+      ]
+    },
+    {
+      "si": 3342351,
+      "siHex": "0x33000f",
+      "showName": "步骤由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:step-from"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤由"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "步骤的输入命题。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "步骤由"
+        }
+      ]
+    },
+    {
+      "si": 3342352,
+      "siHex": "0x330010",
+      "showName": "步骤得",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:step-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤得"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "步骤的输出命题。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "步骤得"
+        }
+      ]
+    },
+    {
+      "si": 3342353,
+      "siHex": "0x330011",
+      "showName": "证明方法为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:proof-method"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证明方法为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "直接证明或归谬证明。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "证明方法为"
+        }
+      ]
+    },
+    {
+      "si": 3342354,
+      "siHex": "0x330012",
+      "showName": "反驳",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:refutes"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反驳"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "反例反驳的结论形式。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "反驳"
+        }
+      ]
+    },
+    {
+      "si": 3342355,
+      "siHex": "0x330013",
+      "showName": "桥接于",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:bridges-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "桥接于"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "与认识论库的桥接引用（跨库）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "桥接于"
+        }
+      ]
+    },
+    {
+      "si": 3342356,
+      "siHex": "0x330014",
+      "showName": "依赖于",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:depends-on"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "依赖于"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内容硬依赖的库对象。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "依赖于"
+        }
+      ]
+    },
+    {
+      "si": 3342357,
+      "siHex": "0x330015",
+      "showName": "例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:example"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "实例。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "例"
+        }
+      ]
+    },
+    {
+      "si": 3342358,
+      "siHex": "0x330016",
+      "showName": "希腊术语",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:greek-term"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "希腊术语"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "亚里士多德原文术语。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "希腊术语"
+        }
+      ]
+    },
+    {
+      "si": 3342359,
+      "siHex": "0x330017",
+      "showName": "注释",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff09",
+          "siHint": 3342343,
+          "siHintHex": "0x330007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:q:note"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "注释"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "补充说明。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "注释"
+        }
+      ]
+    },
+    {
+      "si": 3342360,
+      "siHex": "0x330018",
+      "showName": "演绎",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0a",
+          "siHint": 3342344,
+          "siHintHex": "0x330008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:deduction"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "演绎"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Deduction"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "在某些东西被设定后，由它们必然得出与设定不同的东西的论说（《前分析篇》I.2, 24b18–20）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "sullogismos"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "演绎"
+        }
+      ]
+    },
+    {
+      "si": 3342361,
+      "siHex": "0x330019",
+      "showName": "演绎有效性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0a",
+          "siHint": 3342344,
+          "siHintHex": "0x330008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:validity"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "演绎有效性"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Validity"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "前提真时结论不可能假；亚里士多德以\"必然得出\"表述。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "演绎有效性"
+        }
+      ]
+    },
+    {
+      "si": 3342362,
+      "siHex": "0x33001a",
+      "showName": "可靠性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0a",
+          "siHint": 3342344,
+          "siHintHex": "0x330008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:soundness"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "可靠性"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Soundness"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "有效且前提皆真的论证；本库只登记概念，不声称已完成可靠性证明。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "可靠性"
+        }
+      ]
+    },
+    {
+      "si": 3342363,
+      "siHex": "0x33001b",
+      "showName": "完全性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0a",
+          "siHint": 3342344,
+          "siHintHex": "0x330008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:completeness"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "完全性"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Completeness"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "所有有效式都能由初始式经归约得到——亚里士多德以\"全部三段论可归约为第一格两式\"表述（I.45）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "完全性"
+        }
+      ]
+    },
+    {
+      "si": 3342364,
+      "siHex": "0x33001c",
+      "showName": "证明",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0b",
+          "siHint": 3342345,
+          "siHintHex": "0x330009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:proof"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证明"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Proof"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "从前提经合法步骤到达结论的序列（本库指三段论式证明，区别于《后分析篇》的科学证明）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "deixis"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "证明"
+        }
+      ]
+    },
+    {
+      "si": 3342365,
+      "siHex": "0x33001d",
+      "showName": "直接证明",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0b",
+          "siHint": 3342345,
+          "siHintHex": "0x330009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:proof-direct"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "直接证明"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Direct proof"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "经换位把待证式归约为第一格完全三段论（deiktikos）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "deiktikos"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "直接证明"
+        },
+        {
+          "q": 3342356,
+          "qHex": "0x330014",
+          "kind": "hex",
+          "hex": "31ff1e",
+          "siHint": 3342364,
+          "siHintHex": "0x33001c"
+        }
+      ]
+    },
+    {
+      "si": 3342366,
+      "siHex": "0x33001e",
+      "showName": "归谬证明",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0b",
+          "siHint": 3342345,
+          "siHintHex": "0x330009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:proof-per-impossibile"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "归谬证明"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Proof per impossibile"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "假设结论的矛盾命题，导出不可能，从而证明原结论（dia to adunaton）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "dia to adunaton"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "归谬证明"
+        },
+        {
+          "q": 3342356,
+          "qHex": "0x330014",
+          "kind": "hex",
+          "hex": "31ff1e",
+          "siHint": 3342364,
+          "siHintHex": "0x33001c"
+        }
+      ]
+    },
+    {
+      "si": 3342367,
+      "siHex": "0x33001f",
+      "showName": "反例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0b",
+          "siHint": 3342345,
+          "siHintHex": "0x330009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:counterexample"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反例"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Counterexample"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以真前提假结论的实例证明某式无效；亚里士多德用两组词项三元组系统给出（I.4–6）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "反例"
+        },
+        {
+          "q": 3342354,
+          "qHex": "0x330012",
+          "kind": "utf8_z",
+          "text": "无效式：存在真前提假结论的实例"
+        }
+      ]
+    },
+    {
+      "si": 3342368,
+      "siHex": "0x330020",
+      "showName": "反例词项三元组",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0b",
+          "siHint": 3342345,
+          "siHintHex": "0x330009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:counterexample-terms"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反例词项三元组"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Counterexample terms"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "使前提为真而结论为假的具体词项代入（如 动物/人/马）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "反例词项三元组"
+        }
+      ]
+    },
+    {
+      "si": 3342369,
+      "siHex": "0x330021",
+      "showName": "推理步骤",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0c",
+          "siHint": 3342346,
+          "siHintHex": "0x33000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:proof-step"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "推理步骤"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Proof step"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证明链中的单步：前提引用、换位、或由图1 式得出的中间结论。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "推理步骤"
+        }
+      ]
+    },
+    {
+      "si": 3342370,
+      "siHex": "0x330022",
+      "showName": "证明链",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0d",
+          "siHint": 3342347,
+          "siHintHex": "0x33000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:proof-chain"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证明链"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Proof chain"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "多步推理的有序集合，每步标注理由；脚本以共享槽逐级传递命题编码。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "证明链"
+        },
+        {
+          "q": 3342349,
+          "qHex": "0x33000d",
+          "kind": "hex",
+          "hex": "31ff23",
+          "siHint": 3342369,
+          "siHintHex": "0x330021"
+        }
+      ]
+    },
+    {
+      "si": 3342371,
+      "siHex": "0x330023",
+      "showName": "多段论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0d",
+          "siHint": 3342347,
+          "siHintHex": "0x33000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:polysyllogism"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "多段论"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Polysyllogism"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "前一三段论的结论作为后一三段论的前提构成的链。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "多段论"
+        },
+        {
+          "q": 3342356,
+          "qHex": "0x330014",
+          "kind": "hex",
+          "hex": "31ff24",
+          "siHint": 3342370,
+          "siHintHex": "0x330022"
+        }
+      ]
+    },
+    {
+      "si": 3342372,
+      "siHex": "0x330024",
+      "showName": "连锁推理",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0d",
+          "siHint": 3342347,
+          "siHintHex": "0x33000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:sorites"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连锁推理"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Sorites"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "多段论的特例：一串前提逐个结合，最终得出结论。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "连锁推理"
+        },
+        {
+          "q": 3342356,
+          "qHex": "0x330014",
+          "kind": "hex",
+          "hex": "31ff25",
+          "siHint": 3342371,
+          "siHintHex": "0x330023"
+        }
+      ]
+    },
+    {
+      "si": 3342373,
+      "siHex": "0x330025",
+      "showName": "省略式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0d",
+          "siHint": 3342347,
+          "siHintHex": "0x33000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:enthymeme"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "省略式"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Enthymeme"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "省略某个前提或结论的修辞三段论（《修辞学》I.2）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "enthymema"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "省略式"
+        }
+      ]
+    },
+    {
+      "si": 3342374,
+      "siHex": "0x330026",
+      "showName": "归纳（对照）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0a",
+          "siHint": 3342344,
+          "siHintHex": "0x330008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:induction"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "归纳（对照）"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Induction"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "从个别到普遍的论证，与演绎并列为亚里士多德承认的两种论证（《论题篇》I.12）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "epagoge"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "归纳（对照）"
+        }
+      ]
+    },
+    {
+      "si": 3342375,
+      "siHex": "0x330027",
+      "showName": "证成链",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:justification-chain"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证成链"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Justification chain"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识论中为信念提供理由的链条；演绎结论可作为其中一环（跨库桥接）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "证成链"
+        },
+        {
+          "q": 3342355,
+          "qHex": "0x330013",
+          "kind": "hex",
+          "hex": "16ff08",
+          "siHint": 1572870,
+          "siHintHex": "0x180006"
+        }
+      ]
+    },
+    {
+      "si": 3342376,
+      "siHex": "0x330028",
+      "showName": "知识=有证成的真信念",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:jtb-knowledge"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识=有证成的真信念"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Knowledge as justified true belief"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识论的知识分析对象；演绎证明是证成的一种形式（跨库桥接）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "知识=有证成的真信念"
+        },
+        {
+          "q": 3342355,
+          "qHex": "0x330013",
+          "kind": "hex",
+          "hex": "0dff08",
+          "siHint": 983046,
+          "siHintHex": "0xf0006"
+        }
+      ]
+    },
+    {
+      "si": 3342377,
+      "siHex": "0x330029",
+      "showName": "第一原理与自明前提",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:first-principles"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "第一原理与自明前提"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "First principles"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证明的起点不可再证，由理智直观把握（《后分析篇》I.1–3；对应证成回溯的终止）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "archai"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "第一原理与自明前提"
+        },
+        {
+          "q": 3342355,
+          "qHex": "0x330013",
+          "kind": "hex",
+          "hex": "0dff0b",
+          "siHint": 983049,
+          "siHintHex": "0xf0009"
+        }
+      ]
+    },
+    {
+      "si": 3342378,
+      "siHex": "0x33002a",
+      "showName": "规则法判定流程",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:rule-check-procedure"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "规则法判定流程"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Rule-check procedure"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以 6 条规则判定 256 个候选式的算法流程；脚本任务键 LogicSyllogismCheck 的契约对象。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "规则法判定流程"
+        },
+        {
+          "q": 3342359,
+          "qHex": "0x330017",
+          "kind": "utf8_z",
+          "text": "期望值由 tools/logic_ref.py 穷举 256 候选得出：恰 24 个有效式。"
+        }
+      ]
+    },
+    {
+      "si": 3342379,
+      "siHex": "0x33002b",
+      "showName": "编码约定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:code-scheme"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "编码约定"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Code scheme"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题码=2×量+质；式码=c1×16+c2×4+c3；违规掩码 R1..R6=1/2/4/8/16/32。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "编码约定"
+        }
+      ]
+    },
+    {
+      "si": 3342380,
+      "siHex": "0x33002c",
+      "showName": "例：Camestres 的证明链",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0d",
+          "siHint": 3342347,
+          "siHintHex": "0x33000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:ex-camestres-proof"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例：Camestres 的证明链"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Example: proof of Camestres"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "MaN, MeX ⊢ NeX：MeX→XeM（换位）→ XeN（Celarent）→ NeX（换位），共 7 步（I.5, 27a9–12）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "例：Camestres 的证明链"
+        },
+        {
+          "q": 3342353,
+          "qHex": "0x330011",
+          "kind": "hex",
+          "hex": "31ff1f",
+          "siHint": 3342365,
+          "siHintHex": "0x33001d"
+        },
+        {
+          "q": 3342357,
+          "qHex": "0x330015",
+          "kind": "utf8_z",
+          "text": "MaN, MeX ⊢ NeX"
+        }
+      ]
+    },
+    {
+      "si": 3342381,
+      "siHex": "0x33002d",
+      "showName": "例：Baroco 的归谬证明",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0d",
+          "siHint": 3342347,
+          "siHintHex": "0x33000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:ex-baroco-proof"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例：Baroco 的归谬证明"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Example: proof of Baroco"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "MaN, MoX ⊢ NoX：假设 NaX，与 MaN 经 Barbara 得 MaX，与 MoX 冲突（27a36–b1）。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "例：Baroco 的归谬证明"
+        },
+        {
+          "q": 3342353,
+          "qHex": "0x330011",
+          "kind": "hex",
+          "hex": "31ff20",
+          "siHint": 3342366,
+          "siHintHex": "0x33001e"
+        },
+        {
+          "q": 3342357,
+          "qHex": "0x330015",
+          "kind": "utf8_z",
+          "text": "MaN, MoX ⊢ NoX"
+        }
+      ]
+    },
+    {
+      "si": 3342382,
+      "siHex": "0x33002e",
+      "showName": "来源：《前分析篇》I.1–7、I.45",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:source-prior-analytics"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "来源：《前分析篇》I.1–7、I.45"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "演绎定义、图与式、归约与完全性的文本依据。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "来源：《前分析篇》I.1–7、I.45"
+        }
+      ]
+    },
+    {
+      "si": 3342383,
+      "siHex": "0x33002f",
+      "showName": "来源：《后分析篇》I.1–3",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "31ff0e",
+          "siHint": 3342348,
+          "siHintHex": "0x33000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ld:c:source-posterior-analytics"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "来源：《后分析篇》I.1–3"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证明与第一原理、证成回溯终止的文本依据。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "来源：《后分析篇》I.1–3"
+        }
+      ]
+    },
+    {
+      "si": 3342384,
+      "siHex": "0x330030",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65807\":2,\"65961\":1}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 3342385,
+      "siHex": "0x330031",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.formal:logic_deduction:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Logic_Deduction_KRS\",\"kbName\":\"演绎推理知识库\",\"entry\":66169,\"offsetHex\":\"0x330000\",\"objectCount\":49,\"coreTypes\":[\"逻辑类型\",\"质性类型\",\"演绎类型\",\"证明类型\",\"推理步骤类型\",\"证明链类型\"],\"coreQualities\":[\"含步骤\",\"步骤理由为\",\"步骤由\",\"步骤得\",\"证明方法为\",\"反驳\"],\"summary\":\"演绎推理知识库管辖私域段 0x330000，承载 49 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"演绎推理知识库\",\"Logic_Deduction_KRS\",\"logic_deduction\",\"逻辑类型\",\"质性类型\",\"演绎类型\",\"证明类型\",\"演绎\",\"演绎有效性\",\"可靠性\",\"完全性\",\"证明\",\"直接证明\",\"归谬证明\",\"反例\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"演绎推理知识库：承载一般形式演绎有效性与保真性准则、推理规则抽象及三段论向通用演绎体系的衔接概念。\",\"outOfScope\":[\"经验归纳概率统计\",\"底层文件交换 I/O\"],\"delegatedTo\":{\"Epi_Justification_KRS\":\"认识论证成知识库：意向性概念/类型引用(1处)\",\"Epi_Arguments_KRS\":\"认识论论证知识库：意向性概念/类型引用(2处)\",\"Epi_Schema_KRS\":\"认识论模式知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】演绎推理知识库（Logic_Deduction_KRS，范畴域 dom.formal:logic_deduction:concept）：演绎推理知识库：承载一般形式演绎有效性与保真性准则、推理规则抽象及三段论向通用演绎体系的衔接概念。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 3 个。"
+        },
+        {
+          "q": 3342340,
+          "qHex": "0x330004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

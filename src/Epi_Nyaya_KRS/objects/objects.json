@@ -1,0 +1,1446 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Nyaya_KRS",
+  "isiOffset": "0x150000",
+  "objectCount": 27,
+  "mergedSha256": "567000a441955429dc08f1eb08fadb86ed963ea576825749e8cfa2ed75f63131",
+  "objects": [
+    {
+      "si": 1376256,
+      "siHex": "0x150000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 1376258,
+          "qHex": "0x150002",
+          "kind": "hex",
+          "hex": "010000000300000013ff03"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 1376257,
+      "siHex": "0x150001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 1376258,
+          "qHex": "0x150002",
+          "kind": "hex",
+          "hex": "010000000300000013ff030300000013ff020300000013ff07"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 1376258,
+      "siHex": "0x150002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 1376259,
+      "siHex": "0x150003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 1376258,
+          "qHex": "0x150002",
+          "kind": "hex",
+          "hex": "010000000300000013ff020300000013ff1c"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 1376260,
+      "siHex": "0x150004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 1376294,
+          "qHex": "0x150026",
+          "kind": "hex",
+          "hex": "13ff02",
+          "siHint": 1376256,
+          "siHintHex": "0x150000"
+        },
+        {
+          "q": 1376332,
+          "qHex": "0x15004c",
+          "kind": "hex",
+          "hex": "13ff07",
+          "siHint": 1376261,
+          "siHintHex": "0x150005"
+        }
+      ]
+    },
+    {
+      "si": 1376261,
+      "siHex": "0x150005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 1376258,
+          "qHex": "0x150002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 1376262,
+      "siHex": "0x150006",
+      "showName": "正理派",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0e",
+          "siHint": 786444,
+          "siHintHex": "0xc000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:trad:nyaya"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "正理派"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Nyāya"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "印度正理传统：以量论为组织核心的实在论认识论；不预设与现代逻辑等价。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "正理派"
+        }
+      ]
+    },
+    {
+      "si": 1376263,
+      "siHex": "0x150007",
+      "showName": "新正理",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0e",
+          "siHint": 786444,
+          "siHintHex": "0xc000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:trad:navya-nyaya"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "新正理"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Navya-Nyāya"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "甘格霞以后形式化发展的正理支脉。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "新正理"
+        }
+      ]
+    },
+    {
+      "si": 1376264,
+      "siHex": "0x150008",
+      "showName": "乔答摩",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:gautama"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "乔答摩"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Gautama Akṣapāda"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "《正理经》归名作者。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786498,
+          "qHex": "0xc0042",
+          "kind": "hex",
+          "hex": "0bff0b",
+          "siHint": 851977,
+          "siHintHex": "0xd0009"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "乔答摩"
+        }
+      ]
+    },
+    {
+      "si": 1376265,
+      "siHex": "0x150009",
+      "showName": "伐兹耶雅那",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:vatsyayana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "伐兹耶雅那"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Vātsyāyana"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "《正理经疏》作者。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "伐兹耶雅那"
+        }
+      ]
+    },
+    {
+      "si": 1376266,
+      "siHex": "0x15000a",
+      "showName": "甘格霞",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:gangesa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "甘格霞"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Gaṅgeśa"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "新正理奠基者，《真理宝鬘》作者。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "甘格霞"
+        }
+      ]
+    },
+    {
+      "si": 1376267,
+      "siHex": "0x15000b",
+      "showName": "正理经",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:nyayasutra"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "正理经"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Nyāya-sūtra"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff0b",
+          "siHint": 851977,
+          "siHintHex": "0xd0009"
+        },
+        {
+          "q": 786498,
+          "qHex": "0xc0042",
+          "kind": "hex",
+          "hex": "0bff11",
+          "siHint": 851983,
+          "siHintHex": "0xd000f"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "正理经"
+        }
+      ]
+    },
+    {
+      "si": 1376268,
+      "siHex": "0x15000c",
+      "showName": "量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:pramana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "pramāṇa"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "有效认识之工具/来源，正理量论总纲。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "pramāṇa"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff1d",
+          "siHint": 917531,
+          "siHintHex": "0xe001b"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "量"
+        }
+      ]
+    },
+    {
+      "si": 1376269,
+      "siHex": "0x15000d",
+      "showName": "现量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:pratyaksa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "现量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "pratyakṣa"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "知觉之量：根境相合而生的不错乱、不可言表的直接认识。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "pratyakṣa"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff1e",
+          "siHint": 917532,
+          "siHintHex": "0xe001c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "现量"
+        }
+      ]
+    },
+    {
+      "si": 1376270,
+      "siHex": "0x15000e",
+      "showName": "比量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:anumana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "比量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "anumāna"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "推理之量：由中项与谓词的遍充关系（vyāpti）推知。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "anumāna"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff1f",
+          "siHint": 917533,
+          "siHintHex": "0xe001d"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "比量"
+        }
+      ]
+    },
+    {
+      "si": 1376271,
+      "siHex": "0x15000f",
+      "showName": "喻量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:upamana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "喻量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "upamāna"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "类比之量：依相似性识得前所未知者。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "upamāna"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "喻量"
+        }
+      ]
+    },
+    {
+      "si": 1376272,
+      "siHex": "0x150010",
+      "showName": "声量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:sabda"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "声量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "śabda"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证言/语词之量：可信者语词所生之认识。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "śabda"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff20",
+          "siHint": 917534,
+          "siHintHex": "0xe001e"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "声量"
+        }
+      ]
+    },
+    {
+      "si": 1376273,
+      "siHex": "0x150011",
+      "showName": "所量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:prameya"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "所量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "prameya"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "量所成立之认识对象全体。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "prameya"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "所量"
+        }
+      ]
+    },
+    {
+      "si": 1376274,
+      "siHex": "0x150012",
+      "showName": "非彼误现",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:anyathakhyati"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "非彼误现"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "anyathākhyāti"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "正理错觉论：错误是把别处的真实性质误置于此。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "anyathākhyāti"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "非彼误现"
+        }
+      ]
+    },
+    {
+      "si": 1376275,
+      "siHex": "0x150013",
+      "showName": "四量说",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:four-pramanas"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "四量说"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "four pramāṇas"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "正理：现量、比量、喻量、声量为四种独立量。"
+        },
+        {
+          "q": 786472,
+          "qHex": "0xc0028",
+          "kind": "hex",
+          "hex": "0bff0b",
+          "siHint": 851977,
+          "siHintHex": "0xd0009"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "四量说"
+        }
+      ]
+    },
+    {
+      "si": 1376276,
+      "siHex": "0x150014",
+      "showName": "正理实在论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:realism"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "正理实在论"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Nyāya realism"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识对象为心外实有之范畴（所量）；错觉属误置而非对象虚无。"
+        },
+        {
+          "q": 786472,
+          "qHex": "0xc0028",
+          "kind": "hex",
+          "hex": "13ff0b",
+          "siHint": 1376265,
+          "siHintHex": "0x150009"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "正理实在论"
+        }
+      ]
+    },
+    {
+      "si": 1376277,
+      "siHex": "0x150015",
+      "showName": "新正理形式分析",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:navya-analysis"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "新正理形式分析"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Navya-Nyāya formal analysis"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以限定词（限素/所限定）精细分析认识结构，发展严格术语体系。"
+        },
+        {
+          "q": 786472,
+          "qHex": "0xc0028",
+          "kind": "hex",
+          "hex": "13ff0c",
+          "siHint": 1376266,
+          "siHintHex": "0x15000a"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "新正理形式分析"
+        }
+      ]
+    },
+    {
+      "si": 1376278,
+      "siHex": "0x150016",
+      "showName": "山有烟",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:smoke-p"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "山有烟"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "the hill has smoke"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "中项在宗之有法上出现。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "山有烟"
+        }
+      ]
+    },
+    {
+      "si": 1376279,
+      "siHex": "0x150017",
+      "showName": "山有火",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:fire-c"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "山有火"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "the hill has fire"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "由遍充关系推出。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "山有火"
+        }
+      ]
+    },
+    {
+      "si": 1376280,
+      "siHex": "0x150018",
+      "showName": "烟山火论证",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff12",
+          "siHint": 786448,
+          "siHintHex": "0xc0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:arg:smoke-fire"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "烟山火论证"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "smoke-fire inference"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "由烟（中项）遍充于火推出山有火；比量标准式。"
+        },
+        {
+          "q": 786481,
+          "qHex": "0xc0031",
+          "kind": "hex",
+          "hex": "13ff18",
+          "siHint": 1376278,
+          "siHintHex": "0x150016"
+        },
+        {
+          "q": 786482,
+          "qHex": "0xc0032",
+          "kind": "hex",
+          "hex": "13ff19",
+          "siHint": 1376279,
+          "siHintHex": "0x150017"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786498,
+          "qHex": "0xc0042",
+          "kind": "hex",
+          "hex": "0dff0f",
+          "siHint": 983053,
+          "siHintHex": "0xf000d"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "烟山火论证"
+        }
+      ]
+    },
+    {
+      "si": 1376281,
+      "siHex": "0x150019",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":46,\"65796\":4,\"65807\":1,\"65913\":4}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 1376282,
+      "siHex": "0x15001a",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:school_nyaya:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Nyaya_KRS\",\"kbName\":\"认识论正理知识库\",\"entry\":65943,\"offsetHex\":\"0x150000\",\"objectCount\":27,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论正理知识库管辖私域段 0x150000，承载 27 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论正理知识库\",\"Epi_Nyaya_KRS\",\"school_nyaya\",\"正理派\",\"新正理\",\"乔答摩\",\"伐兹耶雅那\",\"甘格霞\",\"正理经\",\"量\",\"现量\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论正理知识库）：负责印度正理派量论（现量、比量、譬喻量、圣言量四量与五支作法论式）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"底层 EES 检索器生命周期控制\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(46处)\",\"Epi_Sources_KRS\":\"认识论来源知识库：意向性概念/类型引用(4处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(4处)\",\"Epi_Arguments_KRS\":\"认识论论证知识库：意向性概念/类型引用(1处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论正理知识库（Epi_Nyaya_KRS，范畴域 dom.epistemology:school_nyaya:concept）：认识论与意向性理论专库（认识论正理知识库）：负责印度正理派量论（现量、比量、譬喻量、圣言量四量与五支作法论式）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 4 个。"
+        },
+        {
+          "q": 1376260,
+          "qHex": "0x150004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBUnloadFlow_MapOverview_KRS",
   "name": "卸载流程映射概述知识库",
   "anchoring": {
@@ -19,9 +19,18 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 17,
+  "mergedSha256": "fa07abaf93d7e2e3374167b5d5f4252d1729c9a515bcddcfc810e4e8ebeaf702",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBUnloadDrainRemainingDeps.md",
+    "docs/maps/KBLifecycle_Base/KBUnloadFirstDependent.md",
+    "docs/maps/KBLifecycle_Base/KBUnloadFlowEvalCandidate.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +38,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

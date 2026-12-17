@@ -1,5 +1,6 @@
 #pragma once
-#include"Service.h"
+#include"E_S_M/h.cpp/All_E_S_M.h"
+#include"OverviewPluginABI.h"
 #include<string>
 #include<vector>
 
@@ -10,7 +11,7 @@ namespace Q_A {
 		std::string LowerStem;
 		std::string LanRelPath;
 		std::string PiRelPath;
-		std::string InferredRole; // Source / Replace / BranchFilter / DbgReplace / Case
+		std::string InferredRole;
 		std::string RegistryChannels;
 		bool InBootstrapDict = false;
 		bool InMatchManager = false;
@@ -88,4 +89,10 @@ extern "C" {
 	__declspec(dllexport) extern Q_A::Map SolutionOverviewQuery;
 	__declspec(dllexport) extern Q_A::Map SolutionOverviewSync;
 	__declspec(dllexport) extern Q_A::Map SolutionOverviewAudit;
+
+	__declspec(dllexport) void QaSolutionOverviewAttachHost(const QaOverviewHostApi* Api);
+	__declspec(dllexport) void QaSolutionOverviewInvalidateCache(void);
+	__declspec(dllexport) void QaSolutionOverviewEnumCatalogC(const char* RoleFilter, QaCatalogSolutionCb Cb, void* UserCtx);
+	__declspec(dllexport) int  QaSolutionOverviewQueryC(const char* SolName, QaSolutionOverviewRecordCb Cb, void* UserCtx);
+	__declspec(dllexport) int  QaSolutionOverviewAuditC(const char* Scope, QaSolutionOverviewAuditCb Cb, void* UserCtx);
 }

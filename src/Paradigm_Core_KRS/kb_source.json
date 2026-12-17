@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Paradigm_Core_KRS",
   "name": "范式本体知识库",
   "anchoring": {
@@ -17,9 +17,16 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 75,
+  "mergedSha256": "d3597e19801699484a5996830fea400fefbb11564e6fe24a38c1a8608cfca684",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/design/管理范式知识库群-设计方案.md"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -31,8 +38,8 @@
     "spec/paradigm_p01_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.paradigm_doc",

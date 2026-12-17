@@ -1,0 +1,1351 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Knowledge_KRS",
+  "isiOffset": "0x170000",
+  "objectCount": 28,
+  "mergedSha256": "ef5df9465e74dbb6fedf5d3e67a5808536b6db8be80b7ecb1e8fccf2882d6608",
+  "objects": [
+    {
+      "si": 1507328,
+      "siHex": "0x170000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 1507330,
+          "qHex": "0x170002",
+          "kind": "hex",
+          "hex": "010000000300000015ff03"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 1507329,
+      "siHex": "0x170001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 1507330,
+          "qHex": "0x170002",
+          "kind": "hex",
+          "hex": "010000000300000015ff030300000015ff020300000015ff07"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 1507330,
+      "siHex": "0x170002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 1507331,
+      "siHex": "0x170003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 1507330,
+          "qHex": "0x170002",
+          "kind": "hex",
+          "hex": "010000000300000015ff020300000015ff1d"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 1507332,
+      "siHex": "0x170004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 1507366,
+          "qHex": "0x170026",
+          "kind": "hex",
+          "hex": "15ff02",
+          "siHint": 1507328,
+          "siHintHex": "0x170000"
+        },
+        {
+          "q": 1507404,
+          "qHex": "0x17004c",
+          "kind": "hex",
+          "hex": "15ff07",
+          "siHint": 1507333,
+          "siHintHex": "0x170005"
+        }
+      ]
+    },
+    {
+      "si": 1507333,
+      "siHex": "0x170005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 1507330,
+          "qHex": "0x170002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 1507334,
+      "siHex": "0x170006",
+      "showName": "JTB 分析",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:jtb"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "JTB 分析"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "justified true belief analysis"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "知识=有证成的真信念之三元分析。"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "JTB 分析"
+        }
+      ]
+    },
+    {
+      "si": 1507335,
+      "siHex": "0x170007",
+      "showName": "盖梯尔问题",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:gettier-problem"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "盖梯尔问题"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Gettier problem"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "JTB 反例：满足三条件却因认知运气而非知识。"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "盖梯尔问题"
+        }
+      ]
+    },
+    {
+      "si": 1507336,
+      "siHex": "0x170008",
+      "showName": "安全性条件",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:safety"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "安全性条件"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "safety condition"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "反运气条件：信念不易为假。"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "安全性条件"
+        }
+      ]
+    },
+    {
+      "si": 1507337,
+      "siHex": "0x170009",
+      "showName": "敏感性条件",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:sensitivity"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "敏感性条件"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "sensitivity condition"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "若 p 为假则不会相信 p。"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "敏感性条件"
+        }
+      ]
+    },
+    {
+      "si": 1507338,
+      "siHex": "0x17000a",
+      "showName": "知道如何",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:know-how"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知道如何"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "knowing how"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "能力性知识与命题知识的区分问题。"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "知道如何"
+        }
+      ]
+    },
+    {
+      "si": 1507339,
+      "siHex": "0x17000b",
+      "showName": "理解",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:understanding-d"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "理解"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "understanding"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "把握对象间依赖关系的状态；是否可还原为知识有争议。"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff12",
+          "siHint": 917520,
+          "siHintHex": "0xe0010"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "理解"
+        }
+      ]
+    },
+    {
+      "si": 1507340,
+      "siHex": "0x17000c",
+      "showName": "JTB 三元分析",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:jtb"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "JTB 三元分析"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "knowledge as JTB"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "S 知道 p 当且仅当 p 真、S 信 p 且此信有证成。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "JTB 三元分析"
+        }
+      ]
+    },
+    {
+      "si": 1507341,
+      "siHex": "0x17000d",
+      "showName": "JTB 不充分",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:gettier"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "JTB 不充分"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "JTB insufficient (Gettier)"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "三条件非充分：可构造满足全部条件的非知识情形。"
+        },
+        {
+          "q": 786474,
+          "qHex": "0xc002a",
+          "kind": "hex",
+          "hex": "15ff0e",
+          "siHint": 1507340,
+          "siHintHex": "0x17000c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "JTB 不充分"
+        }
+      ]
+    },
+    {
+      "si": 1507342,
+      "siHex": "0x17000e",
+      "showName": "无假引理条件",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:no-false-lemma"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "无假引理条件"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "no false lemma"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "第四条件路线：证成不得经过假命题。"
+        },
+        {
+          "q": 786476,
+          "qHex": "0xc002c",
+          "kind": "hex",
+          "hex": "15ff0f",
+          "siHint": 1507341,
+          "siHintHex": "0x17000d"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "无假引理条件"
+        }
+      ]
+    },
+    {
+      "si": 1507343,
+      "siHex": "0x17000f",
+      "showName": "安全性理论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:safety"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "安全性理论"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "safety theory"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "邻近可能世界中信念不易为假。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "安全性理论"
+        }
+      ]
+    },
+    {
+      "si": 1507344,
+      "siHex": "0x170010",
+      "showName": "敏感性理论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:sensitivity"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "敏感性理论"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "sensitivity theory"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "若 p 假则 S 不信 p。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "敏感性理论"
+        }
+      ]
+    },
+    {
+      "si": 1507345,
+      "siHex": "0x170011",
+      "showName": "知识优先",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:knowledge-first"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识优先"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "knowledge first"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "威廉姆森：知识不可分析且为证成/断定的规范起点。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "知识优先"
+        }
+      ]
+    },
+    {
+      "si": 1507346,
+      "siHex": "0x170012",
+      "showName": "理智主义",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff11",
+          "siHint": 786447,
+          "siHintHex": "0xc000f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:pos:intellectualism"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "理智主义"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "intellectualism about know-how"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "赖尔反对：知道如何不可还原为知道命题。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "理智主义"
+        }
+      ]
+    },
+    {
+      "si": 1507347,
+      "siHex": "0x170013",
+      "showName": "存在满足 JTB 三条件的情形",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:gettier-p"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "存在满足 JTB 三条件的情形"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "cases satisfy all JTB conditions"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以合取/析取构造。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "存在满足 JTB 三条件的情形"
+        }
+      ]
+    },
+    {
+      "si": 1507348,
+      "siHex": "0x170014",
+      "showName": "该情形直觉上不是知识",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:gettier-c"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "该情形直觉上不是知识"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "yet intuitively not knowledge"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认知运气排除知识归属。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "该情形直觉上不是知识"
+        }
+      ]
+    },
+    {
+      "si": 1507349,
+      "siHex": "0x170015",
+      "showName": "盖梯尔反例模式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff12",
+          "siHint": 786448,
+          "siHintHex": "0xc0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:arg:gettier"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "盖梯尔反例模式"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Gettier counterexample schema"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "构造有证成的真信念但凭运气为真的情形。"
+        },
+        {
+          "q": 786481,
+          "qHex": "0xc0031",
+          "kind": "hex",
+          "hex": "15ff15",
+          "siHint": 1507347,
+          "siHintHex": "0x170013"
+        },
+        {
+          "q": 786482,
+          "qHex": "0xc0032",
+          "kind": "hex",
+          "hex": "15ff16",
+          "siHint": 1507348,
+          "siHintHex": "0x170014"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786498,
+          "qHex": "0xc0042",
+          "kind": "hex",
+          "hex": "0dff0c",
+          "siHint": 983050,
+          "siHintHex": "0xf000a"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "盖梯尔反例模式"
+        }
+      ]
+    },
+    {
+      "si": 1507350,
+      "siHex": "0x170016",
+      "showName": "知识分析能力",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:cap:knowledge-analysis"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识分析能力"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "capability: knowledge analysis"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "声明本库可回应知识分析类问题。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "15ff19",
+          "siHint": 1507351,
+          "siHintHex": "0x170017"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "知识分析能力"
+        }
+      ]
+    },
+    {
+      "si": 1507351,
+      "siHex": "0x170017",
+      "showName": "epi:set:epi:cap:knowledge-analysis:786493",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff60",
+          "siHint": 786526,
+          "siHintHex": "0xc005e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cap:knowledge-analysis:786493"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "knowledge-analysis·多值集合"
+        },
+        {
+          "q": 786528,
+          "qHex": "0xc0060",
+          "kind": "hex",
+          "hex": "15ff1a",
+          "siHint": 1507352,
+          "siHintHex": "0x170018"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cap:knowledge-analysis:786493"
+        }
+      ]
+    },
+    {
+      "si": 1507352,
+      "siHex": "0x170018",
+      "showName": "epi:set:epi:cap:knowledge-analysis:786493#0",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cap:knowledge-analysis:786493#0"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "0eff09",
+          "siHint": 1048583,
+          "siHintHex": "0x100007"
+        },
+        {
+          "q": 786530,
+          "qHex": "0xc0062",
+          "kind": "hex",
+          "hex": "15ff1b",
+          "siHint": 1507353,
+          "siHintHex": "0x170019"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cap:knowledge-analysis:786493#0"
+        }
+      ]
+    },
+    {
+      "si": 1507353,
+      "siHex": "0x170019",
+      "showName": "epi:set:epi:cap:knowledge-analysis:786493#1",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cap:knowledge-analysis:786493#1"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "0eff0c",
+          "siHint": 1048586,
+          "siHintHex": "0x10000a"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cap:knowledge-analysis:786493#1"
+        }
+      ]
+    },
+    {
+      "si": 1507354,
+      "siHex": "0x17001a",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":37,\"65807\":1,\"65913\":6,\"65997\":2}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 1507355,
+      "siHex": "0x17001b",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:topic_knowledge:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Knowledge_KRS\",\"kbName\":\"认识论知识分析知识库\",\"entry\":65955,\"offsetHex\":\"0x170000\",\"objectCount\":28,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论知识分析知识库管辖私域段 0x170000，承载 28 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论知识分析知识库\",\"Epi_Knowledge_KRS\",\"topic_knowledge\",\"JTB 分析\",\"盖梯尔问题\",\"安全性条件\",\"敏感性条件\",\"知道如何\",\"理解\",\"JTB 三元分析\",\"安全性理论\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论知识分析知识库）：负责知识三要素分析（JTB 定义、盖梯尔反例、第四条件与知识归赋语境）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"算术表达式解析\",\"前端视图绘制\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(37处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(6处)\",\"Epi_Arguments_KRS\":\"认识论论证知识库：意向性概念/类型引用(1处)\",\"Epi_Questions_KRS\":\"认识论问题知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论知识分析知识库（Epi_Knowledge_KRS，范畴域 dom.epistemology:topic_knowledge:concept）：认识论与意向性理论专库（认识论知识分析知识库）：负责知识三要素分析（JTB 定义、盖梯尔反例、第四条件与知识归赋语境）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 4 个。"
+        },
+        {
+          "q": 1507332,
+          "qHex": "0x170004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

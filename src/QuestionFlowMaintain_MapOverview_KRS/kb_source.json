@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "QuestionFlowMaintain_MapOverview_KRS",
   "name": "流图维护映射概述知识库",
   "anchoring": {
@@ -19,9 +19,16 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 11,
+  "mergedSha256": "9f3d9836c75d11899a9f95dc537802df2dd175cf7fabcb36491b1071a94b7c20",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Service_Base/ServiceQuestionFlowMaintain.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +36,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

@@ -1,5 +1,4 @@
 #include"MapOverview_Base.h"
-#include"KBLifecycle_Base.h"
 #include"ESM_Manage/h.cpp/All_ESM_Manage.h"
 #include"ESM_Manage/h.cpp/ESM_Manage_Lib.h"
 #include"Intentionality/h.cpp/All_Intentionality.h"
@@ -7,10 +6,10 @@
 #include"KRS_Lib/h.cpp/All_KRS_Lib.h"
 #include"MapSearcher/h.cpp/All_MapSearcher.h"
 #include"Math/h.cpp/All_Math.h"
-#include"Bootstrap_Base/h.cpp/SolutionBootstrap.h"
 
 #include<Windows.h>
 #include<algorithm>
+#include<cstdint>
 #include<cstring>
 #include<fstream>
 #include<map>
@@ -19,7 +18,16 @@
 #include<sstream>
 #include<unordered_map>
 
-extern "C" bool MemProbeLiveQuery(const void* P);
+static bool MoIsReadablePtr(const void* P, size_t MinBytes = 1)
+{
+	if (P == nullptr || (uintptr_t)P < 0x10000u) return false;
+	MEMORY_BASIC_INFORMATION Mbi = {};
+	if (VirtualQuery(P, &Mbi, sizeof(Mbi)) == 0) return false;
+	if (Mbi.State != MEM_COMMIT) return false;
+	const DWORD BadProt = PAGE_NOACCESS | PAGE_GUARD;
+	if ((Mbi.Protect & BadProt) != 0 || (Mbi.Protect & 0xFF) == 0) return false;
+	return true;
+}
 
 namespace Q_A {
 
@@ -41,6 +49,14 @@ namespace Q_A {
 		constexpr unsigned int kQStableId = 786463u;
 		constexpr unsigned int kQDisplayZh = 786464u;
 		constexpr unsigned int kQDoc = 786466u;
+
+		struct MoCatalogLite {
+			std::string KBId;
+			std::string Name;
+			bool IsSeed = false;
+			bool IsLocalized = false;
+			bool IsMounted = false;
+		};
 
 		struct MoSchemaQualities {
 			bool Ready = false;
@@ -64,6 +80,7 @@ namespace Q_A {
 		};
 
 		std::recursive_mutex gMoMtx;
+		const QaOverviewHostApi* gMoHostApi = nullptr;
 		bool gMoIndexLoaded = false;
 		MoSchemaQualities gMoQuals;
 		std::unordered_map<std::string, MapOverviewRecordView> gMoByMapName;
@@ -80,7 +97,7 @@ namespace Q_A {
 				const Element& Child = GetEleOrder(Ele, I);
 				if (Child.Size == 0 && Child.KeySpace == nullptr) continue;
 				if (Child.KeySpace == nullptr) return false;
-				if (!MemProbeLiveQuery(Child.KeySpace)) return false;
+				if (!MoIsReadablePtr(Child.KeySpace)) return false;
 			}
 			return true;
 		}
@@ -149,6 +166,20 @@ namespace Q_A {
 			return Out;
 		}
 
+		static bool MoUtf8FileExists(const std::string& Utf8FullPath)
+		{
+			if (Utf8FullPath.empty()) return false;
+			int WLen = MultiByteToWideChar(CP_UTF8, 0, Utf8FullPath.c_str(), -1, nullptr, 0);
+			if (WLen > 0) {
+				std::wstring WPath((size_t)WLen, L'\0');
+				MultiByteToWideChar(CP_UTF8, 0, Utf8FullPath.c_str(), -1, &WPath[0], WLen);
+				DWORD Attr = GetFileAttributesW(WPath.c_str());
+				if (Attr != INVALID_FILE_ATTRIBUTES && (Attr & FILE_ATTRIBUTE_DIRECTORY) == 0) return true;
+			}
+			DWORD AttrA = GetFileAttributesA(Utf8FullPath.c_str());
+			return AttrA != INVALID_FILE_ATTRIBUTES && (AttrA & FILE_ATTRIBUTE_DIRECTORY) == 0;
+		}
+
 		static std::string MoResolveWorkspaceRoot()
 		{
 			char Buf[MAX_PATH] = { 0 };
@@ -162,6 +193,23 @@ namespace Q_A {
 					std::string Root(Full);
 					if (GetFileAttributesA((Root + "\\KRS\\KRS_Base").c_str()) != INVALID_FILE_ATTRIBUTES) {
 						return Root;
+					}
+				}
+			}
+			char ExeBuf[MAX_PATH] = { 0 };
+			if (GetModuleFileNameA(NULL, ExeBuf, MAX_PATH) > 0) {
+				std::string ExeDir(ExeBuf);
+				size_t Slash = ExeDir.find_last_of("\\/");
+				if (Slash != std::string::npos) ExeDir.resize(Slash);
+				const char* ExeRels[] = { "..\\..", "..\\..\\..", "..", "." };
+				for (size_t I = 0; I < 4; ++I) {
+					std::string TryP = ExeDir + "\\" + ExeRels[I];
+					char Full[MAX_PATH] = { 0 };
+					if (_fullpath(Full, TryP.c_str(), MAX_PATH) != nullptr) {
+						std::string Root(Full);
+						if (GetFileAttributesA((Root + "\\KRS\\KRS_Base").c_str()) != INVALID_FILE_ATTRIBUTES) {
+							return Root;
+						}
 					}
 				}
 			}
@@ -181,7 +229,6 @@ namespace Q_A {
 			std::string Cand2 = Ws + "\\webapp\\app\\docs";
 			if (GetFileAttributesA(Cand2.c_str()) != INVALID_FILE_ATTRIBUTES) return Cand2;
 
-			// Fallback via executable location (handles --sandbox temp CWD & dist layout)
 			char ExeBuf[MAX_PATH] = { 0 };
 			if (GetModuleFileNameA(NULL, ExeBuf, MAX_PATH) > 0) {
 				std::string ExeDir(ExeBuf);
@@ -206,17 +253,95 @@ namespace Q_A {
 			return Cand1;
 		}
 
-		static bool MoManualExists(const std::string& RelManualPath)
+		// Resolves map manual on disk across both core Doc/MD/ and KB-localized KRS/<KBId>/docs/maps/
+		static bool MoResolveManualOnDisk(
+			const std::string& ProviderKBId,
+			const std::string& OverviewKBId,
+			const std::string& MapName,
+			std::string& InOutManualPath)
 		{
-			if (RelManualPath.empty()) return false;
-			std::string Norm = RelManualPath;
-			for (size_t I = 0; I < Norm.size(); ++I) {
-				if (Norm[I] == '/') Norm[I] = '\\';
+			if (!InOutManualPath.empty()) {
+				std::string Norm = InOutManualPath;
+				for (size_t I = 0; I < Norm.size(); ++I) {
+					if (Norm[I] == '/') Norm[I] = '\\';
+				}
+				if (MoUtf8FileExists(MoResolveDocMdRoot() + "\\" + Norm)) return true;
+				if (MoUtf8FileExists(MoResolveWorkspaceRoot() + "\\" + Norm)) return true;
+				if (MoUtf8FileExists(MoResolveKrsDir() + "\\" + Norm)) return true;
 			}
-			std::string Full1 = MoResolveDocMdRoot() + "\\" + Norm;
-			if (GetFileAttributesA(Full1.c_str()) != INVALID_FILE_ATTRIBUTES) return true;
-			std::string Full2 = MoResolveWorkspaceRoot() + "\\" + Norm;
-			return GetFileAttributesA(Full2.c_str()) != INVALID_FILE_ATTRIBUTES;
+
+			std::string BaseFile = MapName + ".md";
+			std::string SubTail;
+			if (!InOutManualPath.empty()) {
+				std::string Posix = InOutManualPath;
+				for (size_t I = 0; I < Posix.size(); ++I) {
+					if (Posix[I] == '\\') Posix[I] = '/';
+				}
+				size_t LastSlash = Posix.find_last_of('/');
+				if (LastSlash != std::string::npos) BaseFile = Posix.substr(LastSlash + 1);
+				size_t ProjPos = Posix.find("-Project/");
+				if (ProjPos != std::string::npos) {
+					size_t AfterProj = Posix.find('/', ProjPos);
+					if (AfterProj != std::string::npos) SubTail = Posix.substr(AfterProj + 1);
+				}
+			}
+
+			std::string KrsRoot = MoResolveKrsDir();
+			const std::string CandidateKBs[2] = { ProviderKBId, OverviewKBId };
+			for (size_t K = 0; K < 2; ++K) {
+				const std::string& KB = CandidateKBs[K];
+				if (KB.empty()) continue;
+				if (!SubTail.empty()) {
+					std::string WinTail = SubTail;
+					for (size_t I = 0; I < WinTail.size(); ++I) if (WinTail[I] == '/') WinTail[I] = '\\';
+					std::string P1 = KrsRoot + "\\" + KB + "\\docs\\maps\\" + WinTail;
+					if (MoUtf8FileExists(P1)) {
+						InOutManualPath = "KRS/" + KB + "/docs/maps/" + SubTail;
+						return true;
+					}
+				}
+				std::string P2 = KrsRoot + "\\" + KB + "\\docs\\maps\\" + BaseFile;
+				if (MoUtf8FileExists(P2)) {
+					InOutManualPath = "KRS/" + KB + "/docs/maps/" + BaseFile;
+					return true;
+				}
+			}
+			return false;
+		}
+
+		static void MoListCatalogEntries(std::vector<MoCatalogLite>& Out)
+		{
+			Out.clear();
+			if (gMoHostApi != nullptr && gMoHostApi->EnumCatalog != nullptr) {
+				gMoHostApi->EnumCatalog([](const QaOverviewCatalogItemC* Item, void* Ctx) {
+					if (Item == nullptr || Ctx == nullptr) return;
+					MoCatalogLite E;
+					E.KBId = Item->KBId ? Item->KBId : "";
+					E.Name = Item->Name ? Item->Name : "";
+					E.IsSeed = (Item->IsSeed != 0);
+					E.IsLocalized = (Item->IsLocalized != 0);
+					E.IsMounted = (Item->IsMounted != 0);
+					((std::vector<MoCatalogLite>*)Ctx)->push_back(std::move(E));
+				}, &Out);
+				if (!Out.empty()) return;
+			}
+
+			// Standalone fallback: scan KRS/*_KRS directories on disk
+			std::string KrsRoot = MoResolveKrsDir();
+			WIN32_FIND_DATAA Fd;
+			HANDLE H = FindFirstFileA((KrsRoot + "\\*_KRS").c_str(), &Fd);
+			if (H != INVALID_HANDLE_VALUE) {
+				do {
+					if ((Fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) == 0) continue;
+					MoCatalogLite E;
+					E.KBId = Fd.cFileName;
+					E.Name = Fd.cFileName;
+					E.IsLocalized = true;
+					E.IsMounted = true;
+					Out.push_back(std::move(E));
+				} while (FindNextFileA(H, &Fd));
+				FindClose(H);
+			}
 		}
 
 		static unsigned int MoDecodeBijectiveSI(const unsigned char* B, size_t Len)
@@ -375,9 +500,6 @@ namespace Q_A {
 				(unsigned short)Slot)) {
 				return true;
 			}
-			// Runtime layout check for any future slots (> 1042):
-			// Set has { uint32 Size (+4B zero pad), char* KeySpace, SetTestFunction }
-			// Map has { Set* Domain, Set* Range, MapFunction }
 			const Map* AsMap = (const Map*)E.KeySpace;
 			if (AsMap->MapActive != nullptr && (uintptr_t)AsMap->Domain <= 0xFFFFu) {
 				return true;
@@ -436,19 +558,6 @@ namespace Q_A {
 			std::string R = (ItR != SetNames.end()) ? ItR->second : std::string();
 			if (!D.empty() && (DomOut.empty() || AllowOverwriteNonGeneric)) DomOut = D;
 			if (!R.empty() && (RngOut.empty() || AllowOverwriteNonGeneric)) RngOut = R;
-		}
-
-		static void MoEnsureBootstrapPMapPopulated()
-		{
-			using namespace KRSPollingDrivenZero_Struct;
-			if (!NullElementSetTest(BootstrapScriptPMapSet, NullElementSet)) return;
-			Element TmpEng;
-			NewKRSPollingDrivenZeroFunction(EmptyElement, TmpEng);
-			BootstrapInstallScriptMapSetFunction(EmptyElement, TmpEng);
-			if (GetEleOrderSize(TmpEng) > KRSPDZ_PMapSet) {
-				ZeroElementFunction(EmptyElement, GetEleOrder(TmpEng, KRSPDZ_PMapSet));
-			}
-			ReleaseKRSPollingDrivenZeroFunction(EmptyElement, TmpEng);
 		}
 
 		static void MoFormatSearcherChannels(KernelRegisteredMapInfo& Info)
@@ -527,20 +636,35 @@ namespace Q_A {
 
 			if (!MoLoadSchemaVocabularyLocked()) return;
 
-			std::vector<KBCatalogEntryView> Cat;
-			KBLifecycleListCatalogImpl(Cat);
-			std::map<std::string, KBCatalogEntryView> CatById;
+			std::vector<MoCatalogLite> Cat;
+			MoListCatalogEntries(Cat);
+			std::map<std::string, MoCatalogLite> CatById;
 			for (size_t I = 0; I < Cat.size(); ++I) {
 				CatById[Cat[I].KBId] = Cat[I];
 			}
 
 			std::string KrsRoot = MoResolveKrsDir();
+			std::set<std::string> SeenOv;
 			std::vector<std::string> TargetOverviewKBs;
-			TargetOverviewKBs.push_back("MapOverview_KRS");
+			auto PushOv = [&](const std::string& Id) {
+				if (!Id.empty() && SeenOv.insert(Id).second) TargetOverviewKBs.push_back(Id);
+			};
+			PushOv("MapOverview_KRS");
 			for (size_t I = 0; I < Cat.size(); ++I) {
-				if (Cat[I].KBId != "MapOverview_KRS" && MoIsMapOverviewKBId(Cat[I].KBId)) {
-					TargetOverviewKBs.push_back(Cat[I].KBId);
+				if (MoIsMapOverviewKBId(Cat[I].KBId)) {
+					PushOv(Cat[I].KBId);
 				}
+			}
+			// Also scan any localized *_MapOverview_KRS folders on disk even if catalog not synced yet
+			WIN32_FIND_DATAA Fd;
+			HANDLE H = FindFirstFileA((KrsRoot + "\\*_MapOverview_KRS").c_str(), &Fd);
+			if (H != INVALID_HANDLE_VALUE) {
+				do {
+					if ((Fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) != 0) {
+						PushOv(Fd.cFileName);
+					}
+				} while (FindNextFileA(H, &Fd));
+				FindClose(H);
 			}
 
 			for (size_t K = 0; K < TargetOverviewKBs.size(); ++K) {
@@ -566,7 +690,6 @@ namespace Q_A {
 					OvMounted = ItOv->second.IsMounted;
 				}
 
-				// Traverse Intentionality Triad: MapEntity -> [HasOverview] -> OverviewEntity -> [DocumentedByManual] -> ManualEntity
 				for (auto It = Objs.begin(); It != Objs.end(); ++It) {
 					const MoParsedObj& MapObj = It->second;
 					std::string Sym = MoSlotStr(MapObj, gMoQuals.MapSymbol);
@@ -617,7 +740,7 @@ namespace Q_A {
 							Rec.LanTemplate = MoSlotStr(*ManObjPtr, gMoQuals.LanTemplate);
 						}
 					}
-					Rec.ManualExistsOnDisk = MoManualExists(Rec.ManualPath);
+					Rec.ManualExistsOnDisk = MoResolveManualOnDisk(Rec.ProviderKBId, Rec.OverviewKBId, Rec.Name, Rec.ManualPath);
 					gMoByMapName[Sym] = std::move(Rec);
 				}
 			}
@@ -654,12 +777,34 @@ namespace Q_A {
 	void MapOverviewEnumKernelSearchers(const std::string& FilterSearcher, std::vector<KernelRegisteredMapInfo>& Out)
 	{
 		Out.clear();
+		// Prefer live host kernel searcher state injected via QaMapOverviewAttachHost
+		if (gMoHostApi != nullptr && gMoHostApi->EnumHostMaps != nullptr) {
+			gMoHostApi->EnumHostMaps(FilterSearcher.c_str(), [](const QaOverviewRegisteredMapC* Item, void* Ctx) {
+				if (Item == nullptr || Ctx == nullptr) return;
+				KernelRegisteredMapInfo Info;
+				Info.Name = Item->Name ? Item->Name : "";
+				Info.DomainSet = Item->DomainSet ? Item->DomainSet : "";
+				Info.RangeSet = Item->RangeSet ? Item->RangeSet : "";
+				Info.SearcherChannels = Item->SearcherChannels ? Item->SearcherChannels : "";
+				Info.InKRSPDZBuiltin = (Item->InKRSPDZBuiltin != 0);
+				Info.InPMapSet = (Item->InPMapSet != 0);
+				Info.InUMapSet = (Item->InUMapSet != 0);
+				Info.InESMLib = (Item->InESMLib != 0);
+				Info.ESMSlot = Item->ESMSlot;
+				Info.UMSTableSI = Item->UMSTableSI;
+				if (Info.SearcherChannels.empty()) {
+					MoFormatSearcherChannels(Info);
+				}
+				((std::vector<KernelRegisteredMapInfo>*)Ctx)->push_back(std::move(Info));
+			}, &Out);
+			if (!Out.empty()) return;
+		}
+
+		// Standalone fallback (when MapOverview_Base runs without ServiceDaemon host)
 		std::unordered_map<const Set*, std::string> SetNames;
 		MoBuildSetAddressDictionary(SetNames);
-
 		std::map<std::string, KernelRegisteredMapInfo> ByName;
 
-		// 1) Tier 0: KRSPollingDrivenZero_MapSearcher (5 built-in zero-polling orchestration maps)
 		if (KRSPollingDrivenZero_MapSearcher.KeySpace == nullptr) {
 			InitializeKRSPollingDrivenZero_MapSearcherFunction(EmptyElement, EmptyElement);
 		}
@@ -676,7 +821,6 @@ namespace Q_A {
 			}
 		}
 
-		// 2) Tier 3 (scan first for ground-truth Set* addresses, flags kept orthogonal): ESM_Lib_Manage
 		if (ESM_Lib_Manage.KeySpace != nullptr) {
 			unsigned int Lim = (unsigned int)GetEleOrderSize(ESM_Lib_Manage);
 			if (Lim > LibElementNumber) Lim = LibElementNumber;
@@ -701,82 +845,8 @@ namespace Q_A {
 			}
 		}
 
-		// 3) Tier 1: KRSPDZ_PMapSet (Service_Base SvcPMapTable + SvcUmsFwdTable & BootstrapScriptPMapSet)
-		{
-			std::vector<SvcRegisteredMapEntry> PrivMaps;
-			SvcEnumAllPrivateAndFwdMaps(PrivMaps);
-			for (size_t I = 0; I < PrivMaps.size(); ++I) {
-				const SvcRegisteredMapEntry& PM = PrivMaps[I];
-				if (PM.Name.empty()) continue;
-				KernelRegisteredMapInfo& Info = ByName[PM.Name];
-				Info.Name = PM.Name;
-				Info.InPMapSet = true;
-				MoResolveMapPtrSignature(PM.Ptr, SetNames, Info.DomainSet, Info.RangeSet, !PM.IsFwd);
-			}
-			MoEnsureBootstrapPMapPopulated();
-			if (BootstrapScriptPMapSet.KeySpace != nullptr) {
-				unsigned int BN = (unsigned int)GetEleOrderSize(BootstrapScriptPMapSet);
-				for (unsigned int I = 0; I + 1 < BN; I += 2) {
-					std::string Nm = MoReadStream(GetEleOrder(BootstrapScriptPMapSet, I));
-					const Element& ME = GetEleOrder(BootstrapScriptPMapSet, I + 1);
-					if (Nm.empty()) continue;
-					KernelRegisteredMapInfo& Info = ByName[Nm];
-					Info.Name = Nm;
-					Info.InPMapSet = true;
-					if (ME.KeySpace != nullptr && ME.Size == sizeof(Map)) {
-						MoResolveMapPtrSignature((const Map*)ME.KeySpace, SetNames, Info.DomainSet, Info.RangeSet, true);
-					}
-				}
-			}
-		}
-
-		// 4) Tier 2: KRSPDZ_UMapSet (UniversalMapSearcherElement)
-		{
-			using namespace UniversalMapSearcher_Struct;
-			using namespace UniversalMapSearcherOrder_Struct;
-			if (UniversalMapSearcherElement.KeySpace != nullptr &&
-				GetEleOrderSize(UniversalMapSearcherElement) >= 1 &&
-				GetEleOrder(UniversalMapSearcherElement, UMSO_Order).KeySpace != nullptr) {
-				Element& UOrder = GetEleOrder(UniversalMapSearcherElement, UMSO_Order);
-				unsigned int UN = (unsigned int)GetEleOrderSize(UOrder);
-				for (unsigned int U = 0; U < UN; ++U) {
-					Element& UMS = GetEleOrder(UOrder, U);
-					if (UMS.KeySpace == nullptr || GetEleOrderSize(UMS) < 3) continue;
-					unsigned int TableSI = 0;
-					const Element& TblE = GetEleOrder(UMS, UMS_SuperIndex);
-					if (TblE.KeySpace != nullptr && TblE.Size > 0 && TblE.Size <= 4) {
-						TableSI = MoDecodeBijectiveSI((const unsigned char*)TblE.KeySpace, TblE.Size);
-					}
-					Element& Pairs = GetEleOrder(UMS, UMS_Order);
-					unsigned int PairElems = (Pairs.KeySpace != nullptr) ? (unsigned int)GetEleOrderSize(Pairs) : 0u;
-					for (unsigned int P = 0; P + 1 < PairElems; P += 2) {
-						std::string Nm = MoReadStream(GetEleOrder(Pairs, P));
-						if (Nm.empty()) continue;
-						KernelRegisteredMapInfo& Info = ByName[Nm];
-						Info.Name = Nm;
-						Info.InUMapSet = true;
-						if (TableSI != 0) Info.UMSTableSI = TableSI;
-					}
-				}
-			}
-		}
-
-		std::string LowFilter = FilterSearcher;
-		for (size_t I = 0; I < LowFilter.size(); ++I) {
-			if (LowFilter[I] >= 'A' && LowFilter[I] <= 'Z') LowFilter[I] = (char)(LowFilter[I] - 'A' + 'a');
-		}
-		const bool FilterAll = LowFilter.empty() || LowFilter == "all" || LowFilter == "*";
-
 		for (auto It = ByName.begin(); It != ByName.end(); ++It) {
 			MoFormatSearcherChannels(It->second);
-			if (!FilterAll) {
-				bool Keep = false;
-				if ((LowFilter.find("krspdz") != std::string::npos || LowFilter.find("builtin") != std::string::npos) && It->second.InKRSPDZBuiltin) Keep = true;
-				if (LowFilter.find("pmap") != std::string::npos && It->second.InPMapSet) Keep = true;
-				if ((LowFilter.find("umap") != std::string::npos || LowFilter.find("ums") != std::string::npos) && It->second.InUMapSet) Keep = true;
-				if (LowFilter.find("esm") != std::string::npos && It->second.InESMLib) Keep = true;
-				if (!Keep) continue;
-			}
 			Out.push_back(std::move(It->second));
 		}
 	}
@@ -807,14 +877,15 @@ namespace Q_A {
 		}
 
 		if (!Out.OverviewKBId.empty()) {
-			std::vector<KBCatalogEntryView> LiveCat;
-			KBLifecycleListCatalogImpl(LiveCat);
+			std::vector<MoCatalogLite> LiveCat;
+			MoListCatalogEntries(LiveCat);
 			for (size_t I = 0; I < LiveCat.size(); ++I) {
 				if (LiveCat[I].KBId == Out.OverviewKBId) {
 					Out.OverviewKBMounted = LiveCat[I].IsMounted;
 					break;
 				}
 			}
+			Out.ManualExistsOnDisk = MoResolveManualOnDisk(Out.ProviderKBId, Out.OverviewKBId, Out.Name, Out.ManualPath);
 		}
 
 		if (LiveHit != nullptr) {
@@ -822,7 +893,6 @@ namespace Q_A {
 			if (!LiveHit->SearcherChannels.empty()) {
 				if (Out.SearcherChannels.empty()) Out.SearcherChannels = LiveHit->SearcherChannels;
 				else {
-					// Merge live UMS channel if plugin was mounted dynamically at runtime
 					if (LiveHit->InUMapSet && Out.SearcherChannels.find("KRSPDZ_UMapSet") == std::string::npos) {
 						Out.SearcherChannels += "|KRSPDZ_UMapSet";
 					}
@@ -918,8 +988,7 @@ namespace Q_A {
 
 		std::ostringstream Os;
 		Os << "{\"total\":" << Items.size() << ",\"items\":[";
-		size_t Limit = Items.size();
-		for (size_t I = 0; I < Limit; ++I) {
+		for (size_t I = 0; I < Items.size(); ++I) {
 			if (I > 0) Os << ",";
 			Os << "{\"name\":\"" << MoJsonEscape(Items[I].Name) << "\","
 				<< "\"domainSet\":\"" << MoJsonEscape(Items[I].DomainSet) << "\","
@@ -1093,4 +1162,104 @@ extern "C" {
 	__declspec(dllexport) Q_A::Map MapOverviewQuery(&Q_A::UniversalSet, &Q_A::ElementOrderSet, Q_A::MapOverviewQueryFunction);
 	__declspec(dllexport) Q_A::Map MapOverviewSync(&Q_A::ElementOrderSet, &Q_A::ElementOrderSet, Q_A::MapOverviewSyncFunction);
 	__declspec(dllexport) Q_A::Map MapOverviewAudit(&Q_A::UniversalSet, &Q_A::ElementOrderSet, Q_A::MapOverviewAuditFunction);
+
+	__declspec(dllexport) void QaMapOverviewAttachHost(const QaOverviewHostApi* Api)
+	{
+		std::lock_guard<std::recursive_mutex> L(Q_A::gMoMtx);
+		Q_A::gMoHostApi = Api;
+	}
+
+	__declspec(dllexport) void QaMapOverviewInvalidateCache(void)
+	{
+		Q_A::MapOverviewInvalidateCache();
+	}
+
+	__declspec(dllexport) void QaMapOverviewEnumSearchersC(const char* Filter, QaOverviewEnumHostMapsCb Cb, void* UserCtx)
+	{
+		if (Cb == nullptr) return;
+		std::vector<Q_A::KernelRegisteredMapInfo> Items;
+		Q_A::MapOverviewEnumKernelSearchers(Filter ? Filter : "", Items);
+		for (size_t I = 0; I < Items.size(); ++I) {
+			const Q_A::KernelRegisteredMapInfo& M = Items[I];
+			QaOverviewRegisteredMapC C = {};
+			C.Name = M.Name.c_str();
+			C.DomainSet = M.DomainSet.c_str();
+			C.RangeSet = M.RangeSet.c_str();
+			C.SearcherChannels = M.SearcherChannels.c_str();
+			C.InKRSPDZBuiltin = M.InKRSPDZBuiltin ? 1 : 0;
+			C.InPMapSet = M.InPMapSet ? 1 : 0;
+			C.InUMapSet = M.InUMapSet ? 1 : 0;
+			C.InESMLib = M.InESMLib ? 1 : 0;
+			C.ESMSlot = M.ESMSlot;
+			C.UMSTableSI = M.UMSTableSI;
+			Cb(&C, UserCtx);
+		}
+	}
+
+	__declspec(dllexport) int QaMapOverviewQueryC(const char* MapName, QaMapOverviewRecordCb Cb, void* UserCtx)
+	{
+		Q_A::MapOverviewRecordView R;
+		bool Hit = Q_A::MapOverviewQueryImpl(MapName ? MapName : "", R);
+		if (Cb != nullptr) {
+			QaMapOverviewRecordC C = {};
+			C.FoundInSearchers = R.FoundInSearchers ? 1 : 0;
+			C.FoundInIntentionality = R.FoundInIntentionality ? 1 : 0;
+			C.Name = R.Name.c_str();
+			C.Title = R.Title.c_str();
+			C.ProviderKBId = R.ProviderKBId.c_str();
+			C.ProviderKBName = R.ProviderKBName.c_str();
+			C.OverviewKBId = R.OverviewKBId.c_str();
+			C.OverviewKBName = R.OverviewKBName.c_str();
+			C.OverviewKBMounted = R.OverviewKBMounted ? 1 : 0;
+			C.MapEntitySI = R.MapEntitySI;
+			C.OverviewEntitySI = R.OverviewEntitySI;
+			C.ManualEntitySI = R.ManualEntitySI;
+			C.SearcherInstanceSI = R.SearcherInstanceSI;
+			C.ProviderAnchorSI = R.ProviderAnchorSI;
+			C.SearcherChannels = R.SearcherChannels.c_str();
+			C.DomainSet = R.DomainSet.c_str();
+			C.RangeSet = R.RangeSet.c_str();
+			C.DomainElements = R.DomainElements.c_str();
+			C.RangeElements = R.RangeElements.c_str();
+			C.TaskSummary = R.TaskSummary.c_str();
+			C.TaskMechanism = R.TaskMechanism.c_str();
+			C.LanTemplate = R.LanTemplate.c_str();
+			C.ManualPath = R.ManualPath.c_str();
+			C.ManualTitle = R.ManualTitle.c_str();
+			C.ManualExistsOnDisk = R.ManualExistsOnDisk ? 1 : 0;
+			Cb(&C, UserCtx);
+		}
+		return Hit ? 1 : 0;
+	}
+
+	__declspec(dllexport) int QaMapOverviewAuditC(const char* Scope, QaMapOverviewAuditCb Cb, void* UserCtx)
+	{
+		Q_A::MapOverviewAuditSummary S;
+		bool Ok = Q_A::MapOverviewAuditImpl(Scope ? Scope : "", S);
+		if (Cb != nullptr) {
+			std::vector<const char*> MissPtrs(S.MissingMaps.size());
+			for (size_t I = 0; I < S.MissingMaps.size(); ++I) MissPtrs[I] = S.MissingMaps[I].c_str();
+			std::vector<const char*> BrkPtrs(S.BrokenManualMaps.size());
+			for (size_t I = 0; I < S.BrokenManualMaps.size(); ++I) BrkPtrs[I] = S.BrokenManualMaps[I].c_str();
+
+			struct QaMapOverviewAuditC C = {};
+			C.Ok = S.Ok ? 1 : 0;
+			C.TotalRegisteredMaps = S.TotalRegisteredMaps;
+			C.CoveredInIntentionality = S.CoveredInIntentionality;
+			C.CoveredManualOnDisk = S.CoveredManualOnDisk;
+			C.MissingOverviewCount = S.MissingOverviewCount;
+			C.BrokenManualCount = S.BrokenManualCount;
+			C.CountKRSPDZBuiltin = S.CountKRSPDZBuiltin;
+			C.CountPMapSet = S.CountPMapSet;
+			C.CountUMapSet = S.CountUMapSet;
+			C.CountESMLib = S.CountESMLib;
+			C.OverviewKBCount = S.OverviewKBCount;
+			C.MissingSampleCount = (unsigned int)MissPtrs.size();
+			C.MissingSample = MissPtrs.empty() ? nullptr : MissPtrs.data();
+			C.BrokenManualSampleCount = (unsigned int)BrkPtrs.size();
+			C.BrokenManualSample = BrkPtrs.empty() ? nullptr : BrkPtrs.data();
+			Cb(&C, UserCtx);
+		}
+		return Ok ? 1 : 0;
+	}
 }

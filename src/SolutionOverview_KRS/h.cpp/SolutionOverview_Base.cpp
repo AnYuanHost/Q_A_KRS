@@ -1,5 +1,4 @@
 #include"SolutionOverview_Base.h"
-#include"KBLifecycle_Base.h"
 #include"ESM_Manage/h.cpp/All_ESM_Manage.h"
 #include"Intentionality/h.cpp/All_Intentionality.h"
 #include"KRS_Base/h.cpp/All_KRS_Base.h"
@@ -8,6 +7,7 @@
 #include<Windows.h>
 #include<algorithm>
 #include<cctype>
+#include<cstdint>
 #include<cstring>
 #include<fstream>
 #include<map>
@@ -16,7 +16,16 @@
 #include<sstream>
 #include<unordered_map>
 
-extern "C" bool MemProbeLiveQuery(const void* P);
+static bool SoIsReadablePtr(const void* P, size_t MinBytes = 1)
+{
+	if (P == nullptr || (uintptr_t)P < 0x10000u) return false;
+	MEMORY_BASIC_INFORMATION Mbi = {};
+	if (VirtualQuery(P, &Mbi, sizeof(Mbi)) == 0) return false;
+	if (Mbi.State != MEM_COMMIT) return false;
+	const DWORD BadProt = PAGE_NOACCESS | PAGE_GUARD;
+	if ((Mbi.Protect & BadProt) != 0 || (Mbi.Protect & 0xFF) == 0) return false;
+	return true;
+}
 
 namespace Q_A {
 
@@ -36,6 +45,14 @@ namespace Q_A {
 		constexpr unsigned int kSoQStableId = 786463u;
 		constexpr unsigned int kSoQDisplayZh = 786464u;
 		constexpr unsigned int kSoQDoc = 786466u;
+
+		struct SoCatalogLite {
+			std::string KBId;
+			std::string Name;
+			bool IsSeed = false;
+			bool IsLocalized = false;
+			bool IsMounted = false;
+		};
 
 		struct SoSchemaQualities {
 			bool Ready = false;
@@ -65,6 +82,7 @@ namespace Q_A {
 		};
 
 		std::recursive_mutex gSoMtx;
+		const QaOverviewHostApi* gSoHostApi = nullptr;
 		bool gSoIndexLoaded = false;
 		SoSchemaQualities gSoQuals;
 		std::unordered_map<std::string, SolutionOverviewRecordView> gSoByLowerStem;
@@ -110,7 +128,7 @@ namespace Q_A {
 				const Element& Child = GetEleOrder(Ele, I);
 				if (Child.Size == 0 && Child.KeySpace == nullptr) continue;
 				if (Child.KeySpace == nullptr) return false;
-				if (!MemProbeLiveQuery(Child.KeySpace)) return false;
+				if (!SoIsReadablePtr(Child.KeySpace)) return false;
 			}
 			return true;
 		}
@@ -260,9 +278,10 @@ namespace Q_A {
 				std::wstring WPath((size_t)WLen, L'\0');
 				MultiByteToWideChar(CP_UTF8, 0, Utf8FullPath.c_str(), -1, &WPath[0], WLen);
 				DWORD Attr = GetFileAttributesW(WPath.c_str());
-				if (Attr != INVALID_FILE_ATTRIBUTES) return true;
+				if (Attr != INVALID_FILE_ATTRIBUTES && (Attr & FILE_ATTRIBUTE_DIRECTORY) == 0) return true;
 			}
-			return GetFileAttributesA(Utf8FullPath.c_str()) != INVALID_FILE_ATTRIBUTES;
+			DWORD AttrA = GetFileAttributesA(Utf8FullPath.c_str());
+			return AttrA != INVALID_FILE_ATTRIBUTES && (AttrA & FILE_ATTRIBUTE_DIRECTORY) == 0;
 		}
 
 		static bool SoRelPathExists(const std::string& RelPath)
@@ -276,7 +295,6 @@ namespace Q_A {
 			if (SoUtf8FileExists(Ws + "\\" + Norm)) return true;
 			if (SoUtf8FileExists(SoResolveDocMdRoot() + "\\" + Norm)) return true;
 			if (SoUtf8FileExists(SoResolveKrsDir() + "\\" + Norm)) return true;
-			// Fallback to exe-anchored workspace when running inside --sandbox temp dir
 			char ExeBuf[MAX_PATH] = { 0 };
 			if (GetModuleFileNameA(NULL, ExeBuf, MAX_PATH) > 0) {
 				std::string ExeDir(ExeBuf);
@@ -288,6 +306,39 @@ namespace Q_A {
 				}
 			}
 			return false;
+		}
+
+		static void SoListCatalogEntries(std::vector<SoCatalogLite>& Out)
+		{
+			Out.clear();
+			if (gSoHostApi != nullptr && gSoHostApi->EnumCatalog != nullptr) {
+				gSoHostApi->EnumCatalog([](const QaOverviewCatalogItemC* Item, void* Ctx) {
+					if (Item == nullptr || Ctx == nullptr) return;
+					SoCatalogLite E;
+					E.KBId = Item->KBId ? Item->KBId : "";
+					E.Name = Item->Name ? Item->Name : "";
+					E.IsSeed = (Item->IsSeed != 0);
+					E.IsLocalized = (Item->IsLocalized != 0);
+					E.IsMounted = (Item->IsMounted != 0);
+					((std::vector<SoCatalogLite>*)Ctx)->push_back(std::move(E));
+				}, &Out);
+				if (!Out.empty()) return;
+			}
+			std::string KrsRoot = SoResolveKrsDir();
+			WIN32_FIND_DATAA Fd;
+			HANDLE H = FindFirstFileA((KrsRoot + "\\*_KRS").c_str(), &Fd);
+			if (H != INVALID_HANDLE_VALUE) {
+				do {
+					if ((Fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) == 0) continue;
+					SoCatalogLite E;
+					E.KBId = Fd.cFileName;
+					E.Name = Fd.cFileName;
+					E.IsLocalized = true;
+					E.IsMounted = true;
+					Out.push_back(std::move(E));
+				} while (FindNextFileA(H, &Fd));
+				FindClose(H);
+			}
 		}
 
 		static unsigned int SoDecodeBijectiveSI(const unsigned char* B, size_t Len)
@@ -597,19 +648,23 @@ namespace Q_A {
 
 			if (!SoLoadSchemaVocabularyLocked()) return;
 
-			std::vector<KBCatalogEntryView> Cat;
-			KBLifecycleListCatalogImpl(Cat);
-			std::map<std::string, KBCatalogEntryView> CatById;
+			std::vector<SoCatalogLite> Cat;
+			SoListCatalogEntries(Cat);
+			std::map<std::string, SoCatalogLite> CatById;
 			for (size_t I = 0; I < Cat.size(); ++I) {
 				CatById[Cat[I].KBId] = Cat[I];
 			}
 
 			std::string KrsRoot = SoResolveKrsDir();
+			std::set<std::string> SeenOv;
 			std::vector<std::string> TargetOverviewKBs;
-			TargetOverviewKBs.push_back("SolutionOverview_KRS");
+			auto PushOv = [&](const std::string& Id) {
+				if (!Id.empty() && SeenOv.insert(Id).second) TargetOverviewKBs.push_back(Id);
+			};
+			PushOv("SolutionOverview_KRS");
 			for (size_t I = 0; I < Cat.size(); ++I) {
-				if (Cat[I].KBId != "SolutionOverview_KRS" && SoIsSolutionOverviewKBId(Cat[I].KBId)) {
-					TargetOverviewKBs.push_back(Cat[I].KBId);
+				if (SoIsSolutionOverviewKBId(Cat[I].KBId)) {
+					PushOv(Cat[I].KBId);
 				}
 			}
 
@@ -690,7 +745,9 @@ namespace Q_A {
 						}
 					}
 					Rec.LanExistsOnDisk = SoRelPathExists(Rec.LanPath);
-					Rec.ManualExistsOnDisk = Rec.ManualPath.empty() ? true : SoRelPathExists(Rec.ManualPath);
+					Rec.ManualExistsOnDisk = Rec.ManualPath.empty()
+						? true
+						: (SoRelPathExists(Rec.ManualPath) || SoRelPathExists("KRS/" + OvKBId + "/\xE6\x84\x8F\xE5\x90\x91\xE6\x80\xA7\xE5\xAF\xB9\xE8\xB1\xA1\xE6\x89\x8B\xE5\x86\x8C.md"));
 					gSoByLowerStem[SoToLower(Stem)] = std::move(Rec);
 				}
 			}
@@ -710,17 +767,25 @@ namespace Q_A {
 		std::string KrsRoot = SoResolveKrsDir();
 		std::set<std::string> BranchFilterStems;
 		{
-			std::ifstream BfIn((KrsRoot + "\\Data\\KRS_Solution\\branch_filters.txt").c_str());
-			std::string Line;
-			while (std::getline(BfIn, Line)) {
-				size_t A = 0;
-				while (A < Line.size() && (Line[A] == ' ' || Line[A] == '\t' || Line[A] == '\r')) ++A;
-				if (A >= Line.size() || Line[A] == '#') continue;
-				std::istringstream Iss(Line.substr(A));
-				std::string ProbStem, FilterStem;
-				if (Iss >> ProbStem >> FilterStem) {
-					if (!FilterStem.empty()) BranchFilterStems.insert(SoToLower(FilterStem));
-				}
+			WIN32_FIND_DATAA BfFd;
+			HANDLE HBf = FindFirstFileA((KrsRoot + "\\*_KRS").c_str(), &BfFd);
+			if (HBf != INVALID_HANDLE_VALUE) {
+				do {
+					if ((BfFd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) == 0) continue;
+					std::ifstream BfIn((KrsRoot + "\\" + BfFd.cFileName + "\\branch_filters.txt").c_str());
+					std::string Line;
+					while (std::getline(BfIn, Line)) {
+						size_t A = 0;
+						while (A < Line.size() && (Line[A] == ' ' || Line[A] == '\t' || Line[A] == '\r')) ++A;
+						if (A >= Line.size() || Line[A] == '#') continue;
+						std::istringstream Iss(Line.substr(A));
+						std::string ProbStem, FilterStem;
+						if (Iss >> ProbStem >> FilterStem) {
+							if (!FilterStem.empty() && FilterStem != "-") BranchFilterStems.insert(SoToLower(FilterStem));
+						}
+					}
+				} while (FindNextFileA(HBf, &BfFd));
+				FindClose(HBf);
 			}
 		}
 
@@ -787,8 +852,8 @@ namespace Q_A {
 		}
 
 		if (!Out.OverviewKBId.empty()) {
-			std::vector<KBCatalogEntryView> LiveCat;
-			KBLifecycleListCatalogImpl(LiveCat);
+			std::vector<SoCatalogLite> LiveCat;
+			SoListCatalogEntries(LiveCat);
 			for (size_t I = 0; I < LiveCat.size(); ++I) {
 				if (LiveCat[I].KBId == Out.OverviewKBId) {
 					Out.OverviewKBMounted = LiveCat[I].IsMounted;
@@ -804,7 +869,7 @@ namespace Q_A {
 			}
 			if (Out.SolutionRole.empty()) Out.SolutionRole = LiveHit->InferredRole;
 			if (Out.RegistryChannels.empty()) Out.RegistryChannels = LiveHit->RegistryChannels;
-			if (Out.LanPath.empty()) {
+			if (Out.LanPath.empty() || !Out.LanExistsOnDisk) {
 				Out.LanPath = LiveHit->LanRelPath;
 				Out.LanExistsOnDisk = SoRelPathExists(Out.LanPath);
 			}
@@ -878,7 +943,8 @@ namespace Q_A {
 				continue;
 			}
 			++Out.CoveredInIntentionality;
-			if (It->second.LanExistsOnDisk) {
+			bool ScriptOk = It->second.LanExistsOnDisk || SoRelPathExists(C.LanRelPath);
+			if (ScriptOk) {
 				++Out.CoveredScriptOnDisk;
 			}
 			else {
@@ -900,10 +966,6 @@ namespace Q_A {
 			Out.BrokenManualCount == 0);
 		return Out.Ok;
 	}
-
-	// =========================================================================
-	// Q_A Map Primitives for SolutionOverview_KRS (0x7B0000)
-	// =========================================================================
 
 	bool SolutionCatalogEnumFunction(Element& Domain, Element& Range)
 	{
@@ -1092,4 +1154,107 @@ extern "C" {
 	__declspec(dllexport) Q_A::Map SolutionOverviewQuery(&Q_A::UniversalSet, &Q_A::ElementOrderSet, Q_A::SolutionOverviewQueryFunction);
 	__declspec(dllexport) Q_A::Map SolutionOverviewSync(&Q_A::ElementOrderSet, &Q_A::ElementOrderSet, Q_A::SolutionOverviewSyncFunction);
 	__declspec(dllexport) Q_A::Map SolutionOverviewAudit(&Q_A::UniversalSet, &Q_A::ElementOrderSet, Q_A::SolutionOverviewAuditFunction);
+
+	__declspec(dllexport) void QaSolutionOverviewAttachHost(const QaOverviewHostApi* Api)
+	{
+		std::lock_guard<std::recursive_mutex> L(Q_A::gSoMtx);
+		Q_A::gSoHostApi = Api;
+	}
+
+	__declspec(dllexport) void QaSolutionOverviewInvalidateCache(void)
+	{
+		Q_A::SolutionOverviewInvalidateCache();
+	}
+
+	__declspec(dllexport) void QaSolutionOverviewEnumCatalogC(const char* RoleFilter, QaCatalogSolutionCb Cb, void* UserCtx)
+	{
+		if (Cb == nullptr) return;
+		std::vector<Q_A::CatalogSolutionInfo> Items;
+		Q_A::SolutionOverviewEnumCatalog(RoleFilter ? RoleFilter : "", Items);
+		for (size_t I = 0; I < Items.size(); ++I) {
+			const Q_A::CatalogSolutionInfo& M = Items[I];
+			QaCatalogSolutionC C = {};
+			C.Stem = M.Stem.c_str();
+			C.InferredRole = M.InferredRole.c_str();
+			C.LanRelPath = M.LanRelPath.c_str();
+			C.PiRelPath = M.PiRelPath.c_str();
+			C.RegistryChannels = M.RegistryChannels.c_str();
+			Cb(&C, UserCtx);
+		}
+	}
+
+	__declspec(dllexport) int QaSolutionOverviewQueryC(const char* SolName, QaSolutionOverviewRecordCb Cb, void* UserCtx)
+	{
+		Q_A::SolutionOverviewRecordView R;
+		bool Hit = Q_A::SolutionOverviewQueryImpl(SolName ? SolName : "", R);
+		if (Cb != nullptr) {
+			QaSolutionOverviewRecordC C = {};
+			C.FoundInCatalog = R.FoundInCatalog ? 1 : 0;
+			C.FoundInIntentionality = R.FoundInIntentionality ? 1 : 0;
+			C.Name = R.Name.c_str();
+			C.Title = R.Title.c_str();
+			C.SolutionRole = R.SolutionRole.c_str();
+			C.OwnerKBId = R.OwnerKBId.c_str();
+			C.OwnerKBName = R.OwnerKBName.c_str();
+			C.OverviewKBId = R.OverviewKBId.c_str();
+			C.OverviewKBName = R.OverviewKBName.c_str();
+			C.OverviewKBMounted = R.OverviewKBMounted ? 1 : 0;
+			C.SolutionEntitySI = R.SolutionEntitySI;
+			C.OverviewEntitySI = R.OverviewEntitySI;
+			C.ScriptEntitySI = R.ScriptEntitySI;
+			C.RegistryInstanceSI = R.RegistryInstanceSI;
+			C.OwnerAnchorSI = R.OwnerAnchorSI;
+			C.ArchiveRootSI = R.ArchiveRootSI;
+			C.RegistryChannels = R.RegistryChannels.c_str();
+			C.PreSignature = R.PreSignature.c_str();
+			C.InputElements = R.InputElements.c_str();
+			C.OutputElements = R.OutputElements.c_str();
+			C.TaskSummary = R.TaskSummary.c_str();
+			C.DecompositionFlow = R.DecompositionFlow.c_str();
+			C.AtomicMaps = R.AtomicMaps.c_str();
+			C.SubSolutions = R.SubSolutions.c_str();
+			C.DbgReplaceStem = R.DbgReplaceStem.c_str();
+			C.LanPath = R.LanPath.c_str();
+			C.PiPath = R.PiPath.c_str();
+			C.ManualPath = R.ManualPath.c_str();
+			C.ManualTitle = R.ManualTitle.c_str();
+			C.LanExistsOnDisk = R.LanExistsOnDisk ? 1 : 0;
+			C.ManualExistsOnDisk = R.ManualExistsOnDisk ? 1 : 0;
+			Cb(&C, UserCtx);
+		}
+		return Hit ? 1 : 0;
+	}
+
+	__declspec(dllexport) int QaSolutionOverviewAuditC(const char* Scope, QaSolutionOverviewAuditCb Cb, void* UserCtx)
+	{
+		Q_A::SolutionOverviewAuditSummary S;
+		bool Ok = Q_A::SolutionOverviewAuditImpl(Scope ? Scope : "", S);
+		if (Cb != nullptr) {
+			std::vector<const char*> MissPtrs(S.MissingSolutions.size());
+			for (size_t I = 0; I < S.MissingSolutions.size(); ++I) MissPtrs[I] = S.MissingSolutions[I].c_str();
+			std::vector<const char*> BrkPtrs(S.BrokenSolutions.size());
+			for (size_t I = 0; I < S.BrokenSolutions.size(); ++I) BrkPtrs[I] = S.BrokenSolutions[I].c_str();
+
+			struct QaSolutionOverviewAuditC C = {};
+			C.Ok = S.Ok ? 1 : 0;
+			C.TotalCatalogSolutions = S.TotalCatalogSolutions;
+			C.CoveredInIntentionality = S.CoveredInIntentionality;
+			C.CoveredScriptOnDisk = S.CoveredScriptOnDisk;
+			C.CoveredManualOnDisk = S.CoveredManualOnDisk;
+			C.MissingOverviewCount = S.MissingOverviewCount;
+			C.BrokenScriptCount = S.BrokenScriptCount;
+			C.BrokenManualCount = S.BrokenManualCount;
+			C.OverviewKBCount = S.OverviewKBCount;
+			C.CountBootstrapDict = S.CountBootstrapDict;
+			C.CountMatchManager = S.CountMatchManager;
+			C.CountBranchFilter = S.CountBranchFilter;
+			C.CountDbgRoute = S.CountDbgRoute;
+			C.MissingSampleCount = (unsigned int)MissPtrs.size();
+			C.MissingSample = MissPtrs.empty() ? nullptr : MissPtrs.data();
+			C.BrokenSampleCount = (unsigned int)BrkPtrs.size();
+			C.BrokenSample = BrkPtrs.empty() ? nullptr : BrkPtrs.data();
+			Cb(&C, UserCtx);
+		}
+		return Ok ? 1 : 0;
+	}
 }

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "ZeroPolling_KRS",
   "name": "零轮询机概念知识库",
   "anchoring": {
@@ -17,14 +17,24 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 42,
+  "mergedSha256": "7c9e14e61c38b8153b33b96abc924a63f61aa78d02885515d713023b470053a4",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ZeroPolling_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_ZeroPolling_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/ZeroPolling.h",
     "h.cpp/ZeroPollingIntentionalitySuperIndex.h",
     "h.cpp/ZeroPollingKRSData.cpp",
-    "h.cpp/ZeroPollingTestMain.cpp"
+    "h.cpp/ZeroPollingTestMain.cpp",
+    "h.cpp/ZeroPolling_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/零轮询机知识库群-交付报告.md",
+    "docs/design/零轮询机知识库群-设计方案.md"
   ],
   "hasSolutions": false,
   "hasBranchFilters": false,
@@ -33,8 +43,8 @@
     "spec/domain_debug_kbs_gen.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.engine",

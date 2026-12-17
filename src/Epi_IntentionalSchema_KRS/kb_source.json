@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Epi_IntentionalSchema_KRS",
   "name": "意向性模式知识库",
   "anchoring": {
@@ -19,9 +19,16 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 115,
+  "mergedSha256": "bf2cefc35cc052480adae678d26fcbafcbf0d8bda86b0465d5393993b6b8c7f5",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/design/意向性认识论知识库群-扩展设计方案.md"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -30,8 +37,8 @@
     "spec/epi_i0_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.epistemology",

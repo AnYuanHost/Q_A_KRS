@@ -1,0 +1,2988 @@
+{
+  "formatVersion": 1,
+  "kbId": "Paradigm_Conclusion_KRS",
+  "isiOffset": "0x420000",
+  "objectCount": 99,
+  "mergedSha256": "a980411e1a949b02e09ec9bbc6391e8ce5f92fa53b0c4994f9d3b3469061da57",
+  "objects": [
+    {
+      "si": 4325376,
+      "siHex": "0x420000",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "010000000300000040ff03"
+        }
+      ]
+    },
+    {
+      "si": 4325377,
+      "siHex": "0x420001",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "010000000300000040ff030300000040ff020300000040ff07"
+        }
+      ]
+    },
+    {
+      "si": 4325379,
+      "siHex": "0x420003",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "010000000300000040ff020300000040ff65"
+        }
+      ]
+    },
+    {
+      "si": 4325380,
+      "siHex": "0x420004",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325414,
+          "qHex": "0x420026",
+          "kind": "hex",
+          "hex": "40ff02",
+          "siHint": 4325376,
+          "siHintHex": "0x420000"
+        },
+        {
+          "q": 4325452,
+          "qHex": "0x42004c",
+          "kind": "hex",
+          "hex": "40ff07",
+          "siHint": 4325381,
+          "siHintHex": "0x420005"
+        }
+      ]
+    },
+    {
+      "si": 4325381,
+      "siHex": "0x420005",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4325382,
+      "siHex": "0x420006",
+      "showName": "结论类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:conclusion-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论记录、前提项、推理依据（warrant）的元类型。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论类型"
+        }
+      ]
+    },
+    {
+      "si": 4325383,
+      "siHex": "0x420007",
+      "showName": "合法性判据类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:criterion-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "合法性判据类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论合法性判据 L1–L4，每位一个位权。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "合法性判据类型"
+        }
+      ]
+    },
+    {
+      "si": 4325384,
+      "siHex": "0x420008",
+      "showName": "结论状态类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:state-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论状态类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论的生命周期状态：断言/推出/证实/被驳。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论状态类型"
+        }
+      ]
+    },
+    {
+      "si": 4325385,
+      "siHex": "0x420009",
+      "showName": "追踪类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:trace-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "追踪类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论依据链的追踪对象与流程。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "追踪类型"
+        }
+      ]
+    },
+    {
+      "si": 4325386,
+      "siHex": "0x42000a",
+      "showName": "传递范式类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:schema-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "传递范式类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "合法性传递范式（前提合法 ∧ warrant 合法 ⇒ 结论合法）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "传递范式类型"
+        }
+      ]
+    },
+    {
+      "si": 4325387,
+      "siHex": "0x42000b",
+      "showName": "质性类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:quality-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以本库模式登记的质性对象所归属的类型。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        }
+      ]
+    },
+    {
+      "si": 4325388,
+      "siHex": "0x42000c",
+      "showName": "方法解法契约类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:type:contract-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "方法解法契约类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论层对外接口契约。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "方法解法契约类型"
+        }
+      ]
+    },
+    {
+      "si": 4325389,
+      "siHex": "0x42000d",
+      "showName": "结论内容",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:claim"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论内容"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "被断定的命题（编码或引用）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论内容"
+        }
+      ]
+    },
+    {
+      "si": 4325390,
+      "siHex": "0x42000e",
+      "showName": "前提为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:has-premise"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "前提为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "支撑该结论的前提项。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "前提为"
+        }
+      ]
+    },
+    {
+      "si": 4325391,
+      "siHex": "0x42000f",
+      "showName": "依据为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:has-warrant"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "依据为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "该结论所依据的推理规则/范式（跨库引用三段论有效式）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "依据为"
+        }
+      ]
+    },
+    {
+      "si": 4325392,
+      "siHex": "0x420010",
+      "showName": "合法性掩码",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:legality-mask"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "合法性掩码"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "按 L1–L4 位权累加的违规掩码，0=合法。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "合法性掩码"
+        }
+      ]
+    },
+    {
+      "si": 4325393,
+      "siHex": "0x420011",
+      "showName": "结论状态",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:legality-state"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论状态"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "0 断言 / 1 推出 / 2 证实 / 3 被驳。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论状态"
+        }
+      ]
+    },
+    {
+      "si": 4325394,
+      "siHex": "0x420012",
+      "showName": "由之推出",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:derived-from"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "由之推出"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论由哪条推理实例推出（实例键）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "由之推出"
+        }
+      ]
+    },
+    {
+      "si": 4325395,
+      "siHex": "0x420013",
+      "showName": "传递到",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:transmits-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "传递到"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "合法性能否以及如何传给下游结论。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "传递到"
+        }
+      ]
+    },
+    {
+      "si": 4325396,
+      "siHex": "0x420014",
+      "showName": "据以判定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:judged-by"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "据以判定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判定所依据的判据对象。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "据以判定"
+        }
+      ]
+    },
+    {
+      "si": 4325397,
+      "siHex": "0x420015",
+      "showName": "追踪属于",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:trace-of"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "追踪属于"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "依据链追踪记录所属结论。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "追踪属于"
+        }
+      ]
+    },
+    {
+      "si": 4325398,
+      "siHex": "0x420016",
+      "showName": "链序号",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:chain-index"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "链序号"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "依据链中该跳的序号。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "链序号"
+        }
+      ]
+    },
+    {
+      "si": 4325399,
+      "siHex": "0x420017",
+      "showName": "位权",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:bit-weight"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "位权"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判据位在掩码中的权值。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "位权"
+        }
+      ]
+    },
+    {
+      "si": 4325400,
+      "siHex": "0x420018",
+      "showName": "可迁移到",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:transition-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "可迁移到"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "状态允许迁移到的目标状态。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "可迁移到"
+        }
+      ]
+    },
+    {
+      "si": 4325401,
+      "siHex": "0x420019",
+      "showName": "接口约定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:contract-io"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "接口约定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "契约的输入输出编码。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "接口约定"
+        }
+      ]
+    },
+    {
+      "si": 4325402,
+      "siHex": "0x42001a",
+      "showName": "例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:example"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "典型实例。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "例"
+        }
+      ]
+    },
+    {
+      "si": 4325403,
+      "siHex": "0x42001b",
+      "showName": "注释",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0d",
+          "siHint": 4325387,
+          "siHintHex": "0x42000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:q:note"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "注释"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "补充说明。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "注释"
+        }
+      ]
+    },
+    {
+      "si": 4325404,
+      "siHex": "0x42001c",
+      "showName": "L1 前提有据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff09",
+          "siHint": 4325383,
+          "siHintHex": "0x420007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:legality-l1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "L1 前提有据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "每条前提都必须是\"已登记且状态≥推出\"的结论或显式假设。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "L1 前提有据"
+        },
+        {
+          "q": 4325399,
+          "qHex": "0x420017",
+          "kind": "hex",
+          "hex": "01000000",
+          "siHint": 33620221,
+          "siHintHex": "0x20100fd"
+        },
+        {
+          "q": 4325403,
+          "qHex": "0x42001b",
+          "kind": "utf8_z",
+          "text": "位权 1；与 ParadigmConclusionLegality 的输入位一一对应"
+        }
+      ]
+    },
+    {
+      "si": 4325405,
+      "siHex": "0x42001d",
+      "showName": "L2 warrant 合法",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff09",
+          "siHint": 4325383,
+          "siHintHex": "0x420007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:legality-l2"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "L2 warrant 合法"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "推理依据必须指向一条合法规则或有效范式（跨库引用）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "L2 warrant 合法"
+        },
+        {
+          "q": 4325399,
+          "qHex": "0x420017",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        },
+        {
+          "q": 4325403,
+          "qHex": "0x42001b",
+          "kind": "utf8_z",
+          "text": "位权 2；与 ParadigmConclusionLegality 的输入位一一对应"
+        }
+      ]
+    },
+    {
+      "si": 4325406,
+      "siHex": "0x42001e",
+      "showName": "L3 传递成立",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff09",
+          "siHint": 4325383,
+          "siHintHex": "0x420007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:legality-l3"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "L3 传递成立"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "依据所声明的传递范式必须覆盖本例的输入形状（前提数/结构）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "L3 传递成立"
+        },
+        {
+          "q": 4325399,
+          "qHex": "0x420017",
+          "kind": "hex",
+          "hex": "04000000",
+          "siHint": 83951869,
+          "siHintHex": "0x50100fd"
+        },
+        {
+          "q": 4325403,
+          "qHex": "0x42001b",
+          "kind": "utf8_z",
+          "text": "位权 4；与 ParadigmConclusionLegality 的输入位一一对应"
+        }
+      ]
+    },
+    {
+      "si": 4325407,
+      "siHex": "0x42001f",
+      "showName": "L4 无冲突",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff09",
+          "siHint": 4325383,
+          "siHintHex": "0x420007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:legality-l4"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "L4 无冲突"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "同一结论不得同时存在\"证实\"与\"被驳\"两条记录。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "L4 无冲突"
+        },
+        {
+          "q": 4325399,
+          "qHex": "0x420017",
+          "kind": "hex",
+          "hex": "08000000",
+          "siHint": 151060733,
+          "siHintHex": "0x90100fd"
+        },
+        {
+          "q": 4325403,
+          "qHex": "0x42001b",
+          "kind": "utf8_z",
+          "text": "位权 8；与 ParadigmConclusionLegality 的输入位一一对应"
+        }
+      ]
+    },
+    {
+      "si": 4325408,
+      "siHex": "0x420020",
+      "showName": "状态·断言",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0a",
+          "siHint": 4325384,
+          "siHintHex": "0x420008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:state-asserted"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "状态·断言"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "有人提出，尚未给出依据；不参与下游引用。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "状态·断言"
+        },
+        {
+          "q": 4325393,
+          "qHex": "0x420011",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4325409,
+      "siHex": "0x420021",
+      "showName": "状态·推出",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0a",
+          "siHint": 4325384,
+          "siHintHex": "0x420008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:state-derived"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "状态·推出"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "有依据链（前提+warrant+传递）但尚未独立复核。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "状态·推出"
+        },
+        {
+          "q": 4325393,
+          "qHex": "0x420011",
+          "kind": "hex",
+          "hex": "01000000",
+          "siHint": 33620221,
+          "siHintHex": "0x20100fd"
+        }
+      ]
+    },
+    {
+      "si": 4325410,
+      "siHex": "0x420022",
+      "showName": "状态·证实",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0a",
+          "siHint": 4325384,
+          "siHintHex": "0x420008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:state-verified"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "状态·证实"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "依据链完整且通过复核，可被下游当作知识使用。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "状态·证实"
+        },
+        {
+          "q": 4325393,
+          "qHex": "0x420011",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        }
+      ]
+    },
+    {
+      "si": 4325411,
+      "siHex": "0x420023",
+      "showName": "状态·被驳",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0a",
+          "siHint": 4325384,
+          "siHintHex": "0x420008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:state-refuted"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "状态·被驳"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "存在反例或被推翻；保留记录，不再传递。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "状态·被驳"
+        },
+        {
+          "q": 4325393,
+          "qHex": "0x420011",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 4325412,
+      "siHex": "0x420024",
+      "showName": "结论记录",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:conclusion-record"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论记录"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "一条结论的完整记录：{内容, 前提集, warrant, 传递范式, 掩码, 状态, 实例键}。记录只追加不覆盖，状态变更另立记录，便于回放。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论记录"
+        }
+      ]
+    },
+    {
+      "si": 4325413,
+      "siHex": "0x420025",
+      "showName": "前提项",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:premise-item"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "前提项"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论的一条前提：指向另一条结论（或显式假设），并标注该前提当前状态。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "前提项"
+        }
+      ]
+    },
+    {
+      "si": 4325414,
+      "siHex": "0x420026",
+      "showName": "推理依据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:warrant"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "推理依据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "结论所依据的推理规则或范式；必须跨库指向具体对象（如三段论有效式 AAA-1）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "推理依据"
+        }
+      ]
+    },
+    {
+      "si": 4325415,
+      "siHex": "0x420027",
+      "showName": "合法性传递范式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0c",
+          "siHint": 4325386,
+          "siHintHex": "0x42000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:transmission-schema"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "合法性传递范式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "若 前提全部合法 ∧ warrant 合法 ∧ 传递成立，则结论合法（状态可进\"推出\"）。这是\"前提合法性传递到结论\"的显式契约，不允许隐式假定。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "合法性传递范式"
+        }
+      ]
+    },
+    {
+      "si": 4325416,
+      "siHex": "0x420028",
+      "showName": "传递失败情形",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0c",
+          "siHint": 4325386,
+          "siHintHex": "0x42000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:transmission-failure"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "传递失败情形"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "无效式 / 中项不周延 / 前提含未证实项 / 形状不匹配 —— 结论**不得**继承合法性，只能停在\"断言\"或被驳。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "传递失败情形"
+        }
+      ]
+    },
+    {
+      "si": 4325417,
+      "siHex": "0x420029",
+      "showName": "依据链追踪记录",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0b",
+          "siHint": 4325385,
+          "siHintHex": "0x420009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:trace-link"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "依据链追踪记录"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "一跳到一跳地记录：结论 ← 前提/依据/warrant；序号单调，允许按实例键回放。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "依据链追踪记录"
+        }
+      ]
+    },
+    {
+      "si": 4325418,
+      "siHex": "0x42002a",
+      "showName": "追踪流程",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0b",
+          "siHint": 4325385,
+          "siHintHex": "0x420009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:trace-procedure"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "追踪流程"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "按实例键取全部 link → 按 chain-index 升序 → 逐跳核对状态与掩码 → 产出\"为何合法/为何不合法\"。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "追踪流程"
+        }
+      ]
+    },
+    {
+      "si": 4325419,
+      "siHex": "0x42002b",
+      "showName": "追踪查询",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0b",
+          "siHint": 4325385,
+          "siHintHex": "0x420009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:trace-query"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "追踪查询"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "给定结论键 → 返回依据链与每跳状态；缺链则明确报\"无依据\"。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "追踪查询"
+        }
+      ]
+    },
+    {
+      "si": 4325420,
+      "siHex": "0x42002c",
+      "showName": "状态迁移表",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0a",
+          "siHint": 4325384,
+          "siHintHex": "0x420008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:state-transition-table"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "状态迁移表"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "断言→推出→证实；断言|推出→被驳；被驳→（仅新实例重开）。禁止 证实→推出 回退。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "状态迁移表"
+        }
+      ]
+    },
+    {
+      "si": 4325421,
+      "siHex": "0x42002d",
+      "showName": "案例·Barbara 的结论合法性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:case-barbara"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例·Barbara 的结论合法性"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "前提1 全称肯定合法 + 前提2 全称肯定合法 + warrant AAA-1 有效 + 形状匹配 → 结论\"所有 S 是 P\"合法（Mask=0，状态=推出）。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "案例·Barbara 的结论合法性"
+        }
+      ]
+    },
+    {
+      "si": 4325422,
+      "siHex": "0x42002e",
+      "showName": "案例·AAA-2 的传递失败",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff08",
+          "siHint": 4325382,
+          "siHintHex": "0x420006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:case-aaa2-failure"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例·AAA-2 的传递失败"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "warrant AAA-2 无效（中项不周延）→ L2 违规（Mask=2）→ 结论不得继承合法性，停在断言。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "案例·AAA-2 的传递失败"
+        }
+      ]
+    },
+    {
+      "si": 4325423,
+      "siHex": "0x42002f",
+      "showName": "合法性判定契约",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0e",
+          "siHint": 4325388,
+          "siHintHex": "0x42000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:contract-conclusion-legality"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "合法性判定契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionLegality {L1,L2,L3,L4} → {Mask, Legal}；Mask=Σ位权，Legal=(Mask==0)。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "合法性判定契约"
+        },
+        {
+          "q": 4325401,
+          "qHex": "0x420019",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionLegality {L1..L4} -> {Mask,Legal}"
+        }
+      ]
+    },
+    {
+      "si": 4325424,
+      "siHex": "0x420030",
+      "showName": "结论推出契约",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0e",
+          "siHint": 4325388,
+          "siHintHex": "0x42000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:contract-conclusion-derive"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论推出契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionDerive {PremiseLegal, PremiseTotal, RuleValid} → {Derivable, Status}；Derivable 要求\"前提全部合法 ∧ warrant 合法\"；Status 1=推出 0=不成立。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论推出契约"
+        },
+        {
+          "q": 4325401,
+          "qHex": "0x420019",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionDerive {P,T,R} -> {Derivable,Status}"
+        }
+      ]
+    },
+    {
+      "si": 4325425,
+      "siHex": "0x420031",
+      "showName": "结论追踪契约",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "40ff0e",
+          "siHint": 4325388,
+          "siHintHex": "0x42000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p05:c:contract-conclusion-trace"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "结论追踪契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionTrace {ChainCount} → {ChainCount2}；按实例键追加一跳并返回链长。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "结论追踪契约"
+        },
+        {
+          "q": 4325401,
+          "qHex": "0x420019",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionTrace {N} -> {N+1}"
+        }
+      ]
+    },
+    {
+      "si": 4325427,
+      "siHex": "0x420033",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "010000001b000000506172616469676d436f6e636c7573696f6e4c6567616c69747900"
+        }
+      ]
+    },
+    {
+      "si": 4325428,
+      "siHex": "0x420034",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 4325429,
+      "siHex": "0x420035",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325430,
+      "siHex": "0x420036",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0400000000000000030000004c310000000000030000004c320000000000030000004c330000000000030000004c340000000000050000004d61736b00"
+        }
+      ]
+    },
+    {
+      "si": 4325431,
+      "siHex": "0x420037",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "080000000800000055496e744d756c000800000055496e744d756c000800000055496e744d756c000800000055496e74416464000800000055496e74416464000800000055496e74416464000900000055496e744c6573730014000000426f6f74737472617053656d52656c6561736500"
+        }
+      ]
+    },
+    {
+      "si": 4325432,
+      "siHex": "0x420038",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0200000007000000070000000700000007000000070000000700000007000000"
+        }
+      ]
+    },
+    {
+      "si": 4325433,
+      "siHex": "0x420039",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000002000000030000000000000002000000020000000000000002000000040000000000000002000000030000000000000002000000050000000000000002000000040000000000000002000000060000000000000002000000050000000000000002000000070000000000000002000000060000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325434,
+      "siHex": "0x42003a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0200000000000000030000004c3200000000000400000054776f0000000000030000004d32000200000000000000030000004c33000000000005000000466f75720000000000030000004d33000200000000000000030000004c3400000000000600000045696768740000000000030000004d34000200000000000000030000004c310000000000030000004d3200000000000300000041310002000000000000000300000041310000000000030000004d3300000000000300000041320002000000000000000300000041320000000000030000004d340000000000050000004d61736b000200000000000000050000004d61736b0000000000040000004f6e650000000000060000004c6567616c00020000000000000007000000456e67696e6500000000001f00000053656d4b506172616469676d436f6e636c7573696f6e4c6567616c69747900000000002100000053656d52656c506172616469676d436f6e636c7573696f6e4c6567616c69747900"
+        }
+      ]
+    },
+    {
+      "si": 4325435,
+      "siHex": "0x42003b",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 4325381,
+          "qHex": "0x420005",
+          "kind": "hex",
+          "hex": "40ff35",
+          "siHint": 4325427,
+          "siHintHex": "0x420033"
+        },
+        {
+          "q": 4325382,
+          "qHex": "0x420006",
+          "kind": "hex",
+          "hex": "40ff36",
+          "siHint": 4325428,
+          "siHintHex": "0x420034"
+        },
+        {
+          "q": 4325383,
+          "qHex": "0x420007",
+          "kind": "hex",
+          "hex": "40ff37",
+          "siHint": 4325429,
+          "siHintHex": "0x420035"
+        },
+        {
+          "q": 4325384,
+          "qHex": "0x420008",
+          "kind": "hex",
+          "hex": "40ff38",
+          "siHint": 4325430,
+          "siHintHex": "0x420036"
+        }
+      ]
+    },
+    {
+      "si": 4325436,
+      "siHex": "0x42003c",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 4325381,
+          "qHex": "0x420005",
+          "kind": "hex",
+          "hex": "40ff39",
+          "siHint": 4325431,
+          "siHintHex": "0x420037"
+        },
+        {
+          "q": 4325382,
+          "qHex": "0x420006",
+          "kind": "hex",
+          "hex": "40ff3a",
+          "siHint": 4325432,
+          "siHintHex": "0x420038"
+        },
+        {
+          "q": 4325383,
+          "qHex": "0x420007",
+          "kind": "hex",
+          "hex": "40ff3b",
+          "siHint": 4325433,
+          "siHintHex": "0x420039"
+        },
+        {
+          "q": 4325384,
+          "qHex": "0x420008",
+          "kind": "hex",
+          "hex": "40ff3c",
+          "siHint": 4325434,
+          "siHintHex": "0x42003a"
+        }
+      ]
+    },
+    {
+      "si": 4325437,
+      "siHex": "0x42003d",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 4325385,
+          "qHex": "0x420009",
+          "kind": "hex",
+          "hex": "40ff3d",
+          "siHint": 4325435,
+          "siHintHex": "0x42003b"
+        },
+        {
+          "q": 4325386,
+          "qHex": "0x42000a",
+          "kind": "hex",
+          "hex": "40ff3e",
+          "siHint": 4325436,
+          "siHintHex": "0x42003c"
+        },
+        {
+          "q": 4325387,
+          "qHex": "0x42000b",
+          "kind": "hex",
+          "hex": "40ff40",
+          "siHint": 4325438,
+          "siHintHex": "0x42003e"
+        },
+        {
+          "q": 4325389,
+          "qHex": "0x42000d",
+          "kind": "hex",
+          "hex": "40ff41",
+          "siHint": 4325439,
+          "siHintHex": "0x42003f"
+        },
+        {
+          "q": 4325391,
+          "qHex": "0x42000f",
+          "kind": "hex",
+          "hex": "40ff43",
+          "siHint": 4325441,
+          "siHintHex": "0x420041"
+        },
+        {
+          "q": 4325401,
+          "qHex": "0x420019",
+          "kind": "hex",
+          "hex": "40ff42",
+          "siHint": 4325440,
+          "siHintHex": "0x420040"
+        }
+      ]
+    },
+    {
+      "si": 4325438,
+      "siHex": "0x42003e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "130000000300000041310004000000070000000300000041310000000000030000004132000400000009000000030000004132000000000006000000456967687400040000000800000006000000456967687400020000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000207000000456e67696e65000200000005000000466f757200040000000400000005000000466f75720002000000030000004c31000400000000000000030000004c310002000000030000004c32000400000001000000030000004c320002000000030000004c33000400000000000000030000004c330002000000030000004c34000400000000000000030000004c340002000000060000004c6567616c000100000000060000004c6567616c0000000000030000004d32000400000003000000030000004d320000000000030000004d33000400000005000000030000004d330000000000030000004d34000400000006000000030000004d340000000000050000004d61736b00040000000a000000050000004d61736b0000000000040000004f6e65000400000001000000040000004f6e6500020000001f00000053656d4b506172616469676d436f6e636c7573696f6e4c6567616c697479001b000000506172616469676d436f6e636c7573696f6e4c6567616c697479001f00000053656d4b506172616469676d436f6e636c7573696f6e4c6567616c69747900020000002100000053656d52656c506172616469676d436f6e636c7573696f6e4c6567616c697479002100000053656d52656c506172616469676d436f6e636c7573696f6e4c6567616c697479002100000053656d52656c506172616469676d436f6e636c7573696f6e4c6567616c69747900000000000400000054776f0004000000020000000400000054776f0002000000"
+        }
+      ]
+    },
+    {
+      "si": 4325439,
+      "siHex": "0x42003f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "080000000300000041310003000000413200060000004c6567616c00030000004d3200030000004d3300030000004d3400050000004d61736b002100000053656d52656c506172616469676d436f6e636c7573696f6e4c6567616c69747900"
+        }
+      ]
+    },
+    {
+      "si": 4325440,
+      "siHex": "0x420040",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4325441,
+      "siHex": "0x420041",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "1200000003000000413100030000004132000600000045696768740007000000456e67696e650005000000466f757200030000004c3100030000004c3200030000004c3300030000004c3400060000004c6567616c00030000004d3200030000004d3300030000004d3400050000004d61736b00040000004f6e65001f00000053656d4b506172616469676d436f6e636c7573696f6e4c6567616c697479002100000053656d52656c506172616469676d436f6e636c7573696f6e4c6567616c697479000400000054776f00"
+        }
+      ]
+    },
+    {
+      "si": 4325443,
+      "siHex": "0x420043",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0100000019000000506172616469676d436f6e636c7573696f6e44657269766500"
+        }
+      ]
+    },
+    {
+      "si": 4325444,
+      "siHex": "0x420044",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 4325445,
+      "siHex": "0x420045",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325446,
+      "siHex": "0x420046",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "03000000000000000d0000005072656d6973654c6567616c00000000000d0000005072656d697365546f74616c00000000000a00000052756c6556616c696400000000000a000000446572697661626c6500"
+        }
+      ]
+    },
+    {
+      "si": 4325447,
+      "siHex": "0x420047",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "050000000700000055496e744745000700000055496e744c450008000000426f6f6c416e640008000000426f6f6c416e640014000000426f6f74737472617053656d52656c6561736500"
+        }
+      ]
+    },
+    {
+      "si": 4325448,
+      "siHex": "0x420048",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0200000007000000070000000700000007000000"
+        }
+      ]
+    },
+    {
+      "si": 4325449,
+      "siHex": "0x420049",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000002000000030000000000000002000000020000000000000002000000040000000000000002000000030000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325450,
+      "siHex": "0x42004a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "02000000000000000d0000005072656d6973654c6567616c00000000000d0000005072656d697365546f74616c000000000009000000416c6c4c6567616c0002000000000000000d0000005072656d6973654c6567616c00000000000d0000005072656d697365546f74616c0000000000080000004e6f744f76657200020000000000000009000000416c6c4c6567616c0000000000080000004e6f744f76657200000000000b0000005072656d697365734f6b0002000000000000000b0000005072656d697365734f6b00000000000a00000052756c6556616c696400000000000a000000446572697661626c6500020000000000000007000000456e67696e6500000000001d00000053656d4b506172616469676d436f6e636c7573696f6e44657269766500000000001f00000053656d52656c506172616469676d436f6e636c7573696f6e44657269766500"
+        }
+      ]
+    },
+    {
+      "si": 4325451,
+      "siHex": "0x42004b",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 4325381,
+          "qHex": "0x420005",
+          "kind": "hex",
+          "hex": "40ff45",
+          "siHint": 4325443,
+          "siHintHex": "0x420043"
+        },
+        {
+          "q": 4325382,
+          "qHex": "0x420006",
+          "kind": "hex",
+          "hex": "40ff46",
+          "siHint": 4325444,
+          "siHintHex": "0x420044"
+        },
+        {
+          "q": 4325383,
+          "qHex": "0x420007",
+          "kind": "hex",
+          "hex": "40ff47",
+          "siHint": 4325445,
+          "siHintHex": "0x420045"
+        },
+        {
+          "q": 4325384,
+          "qHex": "0x420008",
+          "kind": "hex",
+          "hex": "40ff48",
+          "siHint": 4325446,
+          "siHintHex": "0x420046"
+        }
+      ]
+    },
+    {
+      "si": 4325452,
+      "siHex": "0x42004c",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 4325381,
+          "qHex": "0x420005",
+          "kind": "hex",
+          "hex": "40ff49",
+          "siHint": 4325447,
+          "siHintHex": "0x420047"
+        },
+        {
+          "q": 4325382,
+          "qHex": "0x420006",
+          "kind": "hex",
+          "hex": "40ff4a",
+          "siHint": 4325448,
+          "siHintHex": "0x420048"
+        },
+        {
+          "q": 4325383,
+          "qHex": "0x420007",
+          "kind": "hex",
+          "hex": "40ff4b",
+          "siHint": 4325449,
+          "siHintHex": "0x420049"
+        },
+        {
+          "q": 4325384,
+          "qHex": "0x420008",
+          "kind": "hex",
+          "hex": "40ff4c",
+          "siHint": 4325450,
+          "siHintHex": "0x42004a"
+        }
+      ]
+    },
+    {
+      "si": 4325453,
+      "siHex": "0x42004d",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 4325385,
+          "qHex": "0x420009",
+          "kind": "hex",
+          "hex": "40ff4d",
+          "siHint": 4325451,
+          "siHintHex": "0x42004b"
+        },
+        {
+          "q": 4325386,
+          "qHex": "0x42000a",
+          "kind": "hex",
+          "hex": "40ff4e",
+          "siHint": 4325452,
+          "siHintHex": "0x42004c"
+        },
+        {
+          "q": 4325387,
+          "qHex": "0x42000b",
+          "kind": "hex",
+          "hex": "40ff50",
+          "siHint": 4325454,
+          "siHintHex": "0x42004e"
+        },
+        {
+          "q": 4325389,
+          "qHex": "0x42000d",
+          "kind": "hex",
+          "hex": "40ff51",
+          "siHint": 4325455,
+          "siHintHex": "0x42004f"
+        },
+        {
+          "q": 4325391,
+          "qHex": "0x42000f",
+          "kind": "hex",
+          "hex": "40ff53",
+          "siHint": 4325457,
+          "siHintHex": "0x420051"
+        },
+        {
+          "q": 4325401,
+          "qHex": "0x420019",
+          "kind": "hex",
+          "hex": "40ff52",
+          "siHint": 4325456,
+          "siHintHex": "0x420050"
+        }
+      ]
+    },
+    {
+      "si": 4325454,
+      "siHex": "0x42004e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0b00000009000000416c6c4c6567616c00010000000009000000416c6c4c6567616c00000000000a000000446572697661626c650001000000000a000000446572697661626c6500000000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000207000000456e67696e650002000000080000004e6f744f766572000100000001080000004e6f744f76657200000000000d0000005072656d6973654c6567616c0004000000020000000d0000005072656d6973654c6567616c00020000000d0000005072656d697365546f74616c0004000000020000000d0000005072656d697365546f74616c00020000000b0000005072656d697365734f6b0001000000000b0000005072656d697365734f6b00000000000a00000052756c6556616c69640001000000010a00000052756c6556616c696400020000001d00000053656d4b506172616469676d436f6e636c7573696f6e4465726976650019000000506172616469676d436f6e636c7573696f6e446572697665001d00000053656d4b506172616469676d436f6e636c7573696f6e44657269766500020000001f00000053656d52656c506172616469676d436f6e636c7573696f6e446572697665001f00000053656d52656c506172616469676d436f6e636c7573696f6e446572697665001f00000053656d52656c506172616469676d436f6e636c7573696f6e4465726976650000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325455,
+      "siHex": "0x42004f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0500000009000000416c6c4c6567616c000a000000446572697661626c6500080000004e6f744f766572000b0000005072656d697365734f6b001f00000053656d52656c506172616469676d436f6e636c7573696f6e44657269766500"
+        }
+      ]
+    },
+    {
+      "si": 4325456,
+      "siHex": "0x420050",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4325457,
+      "siHex": "0x420051",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0a00000009000000416c6c4c6567616c000a000000446572697661626c650007000000456e67696e6500080000004e6f744f766572000d0000005072656d6973654c6567616c000d0000005072656d697365546f74616c000b0000005072656d697365734f6b000a00000052756c6556616c6964001d00000053656d4b506172616469676d436f6e636c7573696f6e446572697665001f00000053656d52656c506172616469676d436f6e636c7573696f6e44657269766500"
+        }
+      ]
+    },
+    {
+      "si": 4325459,
+      "siHex": "0x420053",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0100000018000000506172616469676d436f6e636c7573696f6e547261636500"
+        }
+      ]
+    },
+    {
+      "si": 4325460,
+      "siHex": "0x420054",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 4325461,
+      "siHex": "0x420055",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325462,
+      "siHex": "0x420056",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "01000000000000000b000000436861696e436f756e7400000000000c000000436861696e436f756e743200"
+        }
+      ]
+    },
+    {
+      "si": 4325463,
+      "siHex": "0x420057",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "020000000800000055496e744164640014000000426f6f74737472617053656d52656c6561736500"
+        }
+      ]
+    },
+    {
+      "si": 4325464,
+      "siHex": "0x420058",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0200000007000000"
+        }
+      ]
+    },
+    {
+      "si": 4325465,
+      "siHex": "0x420059",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325466,
+      "siHex": "0x42005a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "02000000000000000b000000436861696e436f756e740000000000040000004f6e6500000000000c000000436861696e436f756e743200020000000000000007000000456e67696e6500000000001c00000053656d4b506172616469676d436f6e636c7573696f6e547261636500000000001e00000053656d52656c506172616469676d436f6e636c7573696f6e547261636500"
+        }
+      ]
+    },
+    {
+      "si": 4325467,
+      "siHex": "0x42005b",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 4325381,
+          "qHex": "0x420005",
+          "kind": "hex",
+          "hex": "40ff55",
+          "siHint": 4325459,
+          "siHintHex": "0x420053"
+        },
+        {
+          "q": 4325382,
+          "qHex": "0x420006",
+          "kind": "hex",
+          "hex": "40ff56",
+          "siHint": 4325460,
+          "siHintHex": "0x420054"
+        },
+        {
+          "q": 4325383,
+          "qHex": "0x420007",
+          "kind": "hex",
+          "hex": "40ff57",
+          "siHint": 4325461,
+          "siHintHex": "0x420055"
+        },
+        {
+          "q": 4325384,
+          "qHex": "0x420008",
+          "kind": "hex",
+          "hex": "40ff58",
+          "siHint": 4325462,
+          "siHintHex": "0x420056"
+        }
+      ]
+    },
+    {
+      "si": 4325468,
+      "siHex": "0x42005c",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 4325381,
+          "qHex": "0x420005",
+          "kind": "hex",
+          "hex": "40ff59",
+          "siHint": 4325463,
+          "siHintHex": "0x420057"
+        },
+        {
+          "q": 4325382,
+          "qHex": "0x420006",
+          "kind": "hex",
+          "hex": "40ff5a",
+          "siHint": 4325464,
+          "siHintHex": "0x420058"
+        },
+        {
+          "q": 4325383,
+          "qHex": "0x420007",
+          "kind": "hex",
+          "hex": "40ff5b",
+          "siHint": 4325465,
+          "siHintHex": "0x420059"
+        },
+        {
+          "q": 4325384,
+          "qHex": "0x420008",
+          "kind": "hex",
+          "hex": "40ff5c",
+          "siHint": 4325466,
+          "siHintHex": "0x42005a"
+        }
+      ]
+    },
+    {
+      "si": 4325469,
+      "siHex": "0x42005d",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 4325385,
+          "qHex": "0x420009",
+          "kind": "hex",
+          "hex": "40ff5d",
+          "siHint": 4325467,
+          "siHintHex": "0x42005b"
+        },
+        {
+          "q": 4325386,
+          "qHex": "0x42000a",
+          "kind": "hex",
+          "hex": "40ff5e",
+          "siHint": 4325468,
+          "siHintHex": "0x42005c"
+        },
+        {
+          "q": 4325387,
+          "qHex": "0x42000b",
+          "kind": "hex",
+          "hex": "40ff60",
+          "siHint": 4325470,
+          "siHintHex": "0x42005e"
+        },
+        {
+          "q": 4325389,
+          "qHex": "0x42000d",
+          "kind": "hex",
+          "hex": "40ff61",
+          "siHint": 4325471,
+          "siHintHex": "0x42005f"
+        },
+        {
+          "q": 4325391,
+          "qHex": "0x42000f",
+          "kind": "hex",
+          "hex": "40ff63",
+          "siHint": 4325473,
+          "siHintHex": "0x420061"
+        },
+        {
+          "q": 4325401,
+          "qHex": "0x420019",
+          "kind": "hex",
+          "hex": "40ff62",
+          "siHint": 4325472,
+          "siHintHex": "0x420060"
+        }
+      ]
+    },
+    {
+      "si": 4325470,
+      "siHex": "0x42005e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "070000000b000000436861696e436f756e740004000000000000000b000000436861696e436f756e7400020000000c000000436861696e436f756e74320004000000020000000c000000436861696e436f756e743200000000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000207000000456e67696e650002000000040000004f6e65000400000001000000040000004f6e6500020000001c00000053656d4b506172616469676d436f6e636c7573696f6e54726163650018000000506172616469676d436f6e636c7573696f6e5472616365001c00000053656d4b506172616469676d436f6e636c7573696f6e547261636500020000001e00000053656d52656c506172616469676d436f6e636c7573696f6e5472616365001e00000053656d52656c506172616469676d436f6e636c7573696f6e5472616365001e00000053656d52656c506172616469676d436f6e636c7573696f6e54726163650000000000"
+        }
+      ]
+    },
+    {
+      "si": 4325471,
+      "siHex": "0x42005f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "020000000c000000436861696e436f756e7432001e00000053656d52656c506172616469676d436f6e636c7573696f6e547261636500"
+        }
+      ]
+    },
+    {
+      "si": 4325472,
+      "siHex": "0x420060",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4325473,
+      "siHex": "0x420061",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4325378,
+          "qHex": "0x420002",
+          "kind": "hex",
+          "hex": "060000000b000000436861696e436f756e74000c000000436861696e436f756e74320007000000456e67696e6500040000004f6e65001c00000053656d4b506172616469676d436f6e636c7573696f6e5472616365001e00000053656d52656c506172616469676d436f6e636c7573696f6e547261636500"
+        }
+      ]
+    },
+    {
+      "si": 4325474,
+      "siHex": "0x420062",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 4325475,
+      "siHex": "0x420063",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc:paradigm_conclusion:solution"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Paradigm_Conclusion_KRS\",\"kbName\":\"范式结论知识库\",\"entry\":66201,\"offsetHex\":\"0x420000\",\"objectCount\":99,\"coreTypes\":[\"结论类型\",\"合法性判据类型\",\"结论状态类型\",\"追踪类型\",\"传递范式类型\",\"质性类型\"],\"coreQualities\":[\"结论内容\",\"前提为\",\"依据为\",\"合法性掩码\",\"结论状态\",\"由之推出\"],\"summary\":\"范式结论知识库管辖私域段 0x420000，承载 99 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"solution\",\"exportedMaps\":[],\"ownedSolutions\":[\"ParadigmConclusionDerive\",\"ParadigmConclusionLegality\",\"ParadigmConclusionTrace\"],\"acceptedTasks\":[\"ParadigmConclusionDerive\",\"ParadigmConclusionLegality\",\"ParadigmConclusionTrace\"],\"conceptTopics\":[\"范式结论知识库\",\"Paradigm_Conclusion_KRS\",\"paradigm_conclusion\",\"结论类型\",\"合法性判据类型\",\"结论状态类型\",\"追踪类型\",\"L1 前提有据\",\"L2 warrant 合法\",\"L3 传递成立\",\"L4 无冲突\",\"状态·断言\",\"状态·推出\",\"状态·证实\",\"状态·被驳\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"范式结论知识库：负责汇总范式推理阶段产出、生成有效结论陈述或违规诊断摘要（ParadigmConclusionDerive 等方案）。\",\"outOfScope\":[\"前端窗口布局渲染\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：挂载期声明协同依赖\",\"Paradigm_Core_KRS\":\"范式本体知识库：挂载期声明协同依赖\",\"Paradigm_Dispatch_KRS\":\"范式调度知识库：挂载期声明协同依赖\",\"Epi_Justification_KRS\":\"认识论证成知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】范式结论知识库（Paradigm_Conclusion_KRS，范畴域 dom.paradigm_doc:paradigm_conclusion:solution）：范式结论知识库：负责汇总范式推理阶段产出、生成有效结论陈述或违规诊断摘要（ParadigmConclusionDerive 等方案）。 供给模式=solution，导出原语 0 项，归档方案 3 套，协同委派目标 4 个。"
+        },
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    },
+    {
+      "si": 4325426,
+      "siHex": "0x420032",
+      "showName": "ParadigmConclusionLegality",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionLegality"
+        },
+        {
+          "q": 4325415,
+          "qHex": "0x420027",
+          "kind": "hex",
+          "hex": "40ff3f",
+          "siHint": 4325437,
+          "siHintHex": "0x42003d"
+        }
+      ]
+    },
+    {
+      "si": 4325442,
+      "siHex": "0x420042",
+      "showName": "ParadigmConclusionDerive",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionDerive"
+        },
+        {
+          "q": 4325415,
+          "qHex": "0x420027",
+          "kind": "hex",
+          "hex": "40ff4f",
+          "siHint": 4325453,
+          "siHintHex": "0x42004d"
+        }
+      ]
+    },
+    {
+      "si": 4325458,
+      "siHex": "0x420052",
+      "showName": "ParadigmConclusionTrace",
+      "slots": [
+        {
+          "q": 4325380,
+          "qHex": "0x420004",
+          "kind": "utf8_z",
+          "text": "ParadigmConclusionTrace"
+        },
+        {
+          "q": 4325415,
+          "qHex": "0x420027",
+          "kind": "hex",
+          "hex": "40ff5f",
+          "siHint": 4325469,
+          "siHintHex": "0x42005d"
+        }
+      ]
+    }
+  ]
+}

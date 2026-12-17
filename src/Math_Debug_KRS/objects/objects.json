@@ -1,0 +1,1648 @@
+{
+  "formatVersion": 1,
+  "kbId": "Math_Debug_KRS",
+  "isiOffset": "0x610000",
+  "objectCount": 48,
+  "mergedSha256": "bf521de88a1e1b167d62f4d9480e6f7e76b8027cb1b5ace34cec9555c9b18d0d",
+  "objects": [
+    {
+      "si": 6356992,
+      "siHex": "0x610000",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "01000000030000005fff03"
+        }
+      ]
+    },
+    {
+      "si": 6356993,
+      "siHex": "0x610001",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "01000000030000005fff03030000005fff02030000005fff07"
+        }
+      ]
+    },
+    {
+      "si": 6356995,
+      "siHex": "0x610003",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "01000000030000005fff02030000005fff41"
+        }
+      ]
+    },
+    {
+      "si": 6356996,
+      "siHex": "0x610004",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6357030,
+          "qHex": "0x610026",
+          "kind": "hex",
+          "hex": "5fff02",
+          "siHint": 6356992,
+          "siHintHex": "0x610000"
+        },
+        {
+          "q": 6357068,
+          "qHex": "0x61004c",
+          "kind": "hex",
+          "hex": "5fff07",
+          "siHint": 6356997,
+          "siHintHex": "0x610005"
+        }
+      ]
+    },
+    {
+      "si": 6356997,
+      "siHex": "0x610005",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6356998,
+      "siHex": "0x610006",
+      "showName": "专属调试类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:type:debug-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "专属调试类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "数学调试知识库 的顶层调试对象类型。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "专属调试类型"
+        }
+      ]
+    },
+    {
+      "si": 6356999,
+      "siHex": "0x610007",
+      "showName": "领域模拟原语类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:type:sim-prim-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "领域模拟原语类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "封装本库提供给沙盒调试库使用的确定性模拟原语（MathDebugSim）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "领域模拟原语类型"
+        }
+      ]
+    },
+    {
+      "si": 6357000,
+      "siHex": "0x610008",
+      "showName": "被测本体绑定类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:type:target-bind-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测本体绑定类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "显式指向被测本体知识库权威对象的跨库意向性锚点。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被测本体绑定类型"
+        }
+      ]
+    },
+    {
+      "si": 6357001,
+      "siHex": "0x610009",
+      "showName": "子图替换方案类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:type:replace-sol-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "子图替换方案类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "用于经 SolutionReplace 替换父方案 Untractable 启发性子任务的模拟方案。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "子图替换方案类型"
+        }
+      ]
+    },
+    {
+      "si": 6357002,
+      "siHex": "0x61000a",
+      "showName": "父子拆分检验案例类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:type:decomp-case-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "父子拆分检验案例类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父解决方案拆分为子任务后完整收敛的声明式回归案例。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "父子拆分检验案例类型"
+        }
+      ]
+    },
+    {
+      "si": 6357003,
+      "siHex": "0x61000b",
+      "showName": "模拟映射符号",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:sim-symbol"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "模拟映射符号"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "C++ 导出的模拟原语 Map 符号名。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "模拟映射符号"
+        }
+      ]
+    },
+    {
+      "si": 6357004,
+      "siHex": "0x61000c",
+      "showName": "沙盒调试原语登记引用",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:sandbox-sim-ref"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "沙盒调试原语登记引用"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指向 SandboxDebug_KRS 中对应模拟原语登记对象的超索引引用。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "沙盒调试原语登记引用"
+        }
+      ]
+    },
+    {
+      "si": 6357005,
+      "siHex": "0x61000d",
+      "showName": "被测库对象锚点引用",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:target-anchor-ref"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测库对象锚点引用"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指向被测本体知识库独占对象的超索引引用（构成精确意向性依赖）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被测库对象锚点引用"
+        }
+      ]
+    },
+    {
+      "si": 6357006,
+      "siHex": "0x61000e",
+      "showName": "被测库目录",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:target-kb-dir"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测库目录"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "被测本体知识库目录标识。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被测库目录"
+        }
+      ]
+    },
+    {
+      "si": 6357007,
+      "siHex": "0x61000f",
+      "showName": "被替换子任务名",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:replace-target-task"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被替换子任务名"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "父方案后置问答流图中待替换的启发性节点名。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被替换子任务名"
+        }
+      ]
+    },
+    {
+      "si": 6357008,
+      "siHex": "0x610010",
+      "showName": "替换方案脚本名",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:replace-stem"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "替换方案脚本名"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "本库 solutions/ 目录下的替换脚本 stem。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "替换方案脚本名"
+        }
+      ]
+    },
+    {
+      "si": 6357009,
+      "siHex": "0x610011",
+      "showName": "被测父方案",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:case-parent"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测父方案"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例投递并检验其子任务拆分过程的父方案名。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被测父方案"
+        }
+      ]
+    },
+    {
+      "si": 6357010,
+      "siHex": "0x610012",
+      "showName": "替换桩集合",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:case-stubs"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "替换桩集合"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例运行前注入 DbgRoutes 的子任务→替换方案映射。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "替换桩集合"
+        }
+      ]
+    },
+    {
+      "si": 6357011,
+      "siHex": "0x610013",
+      "showName": "收敛断言",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff08",
+          "siHint": 6356998,
+          "siHintHex": "0x610006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:q:case-expect"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "收敛断言"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "父方案收敛后的输出槽与模拟原语命中轨迹断言。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "收敛断言"
+        }
+      ]
+    },
+    {
+      "si": 6357012,
+      "siHex": "0x610014",
+      "showName": "数学调试模拟原语（MathDebugSim）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff09",
+          "siHint": 6356999,
+          "siHintHex": "0x610007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:sim-primitive"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "数学调试模拟原语（MathDebugSim）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "为 Math_KRS, MathInit_KRS 家族的后置流图 Untractable 启发性节点提供类型保持输出、共享槽副作用写回与调用轨迹记录。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "数学调试模拟原语（MathDebugSim）"
+        },
+        {
+          "q": 6357003,
+          "qHex": "0x61000b",
+          "kind": "utf8_z",
+          "text": "MathDebugSim"
+        },
+        {
+          "q": 6357004,
+          "qHex": "0x61000c",
+          "kind": "hex",
+          "hex": "53ff46",
+          "siHint": 5570628,
+          "siHintHex": "0x550044"
+        }
+      ]
+    },
+    {
+      "si": 6357013,
+      "siHex": "0x610015",
+      "showName": "被测本体锚点·Math_KRS",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0a",
+          "siHint": 6357000,
+          "siHintHex": "0x610008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:target-kb-0"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测本体锚点·Math_KRS"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "绑定被测本体知识库 Math_KRS 的权威意向性对象锚点，维护功能完备性与方案拆分正确性。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被测本体锚点·Math_KRS"
+        },
+        {
+          "q": 6357005,
+          "qHex": "0x61000d",
+          "kind": "hex",
+          "hex": "29029b",
+          "siHint": 2753433,
+          "siHintHex": "0x2a0399"
+        },
+        {
+          "q": 6357006,
+          "qHex": "0x61000e",
+          "kind": "utf8_z",
+          "text": "Math_KRS"
+        }
+      ]
+    },
+    {
+      "si": 6357014,
+      "siHex": "0x610016",
+      "showName": "被测本体锚点·MathInit_KRS",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0a",
+          "siHint": 6357000,
+          "siHintHex": "0x610008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:target-kb-1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测本体锚点·MathInit_KRS"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "绑定被测本体知识库 MathInit_KRS 的权威意向性对象锚点，维护功能完备性与方案拆分正确性。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "被测本体锚点·MathInit_KRS"
+        },
+        {
+          "q": 6357005,
+          "qHex": "0x61000d",
+          "kind": "hex",
+          "hex": "0c009d",
+          "siHint": 852379,
+          "siHintHex": "0xd019b"
+        },
+        {
+          "q": 6357006,
+          "qHex": "0x61000e",
+          "kind": "utf8_z",
+          "text": "MathInit_KRS"
+        }
+      ]
+    },
+    {
+      "si": 6357015,
+      "siHex": "0x610017",
+      "showName": "替换方案·MathUIntAdd_DbgReplace",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0b",
+          "siHint": 6357001,
+          "siHintHex": "0x610009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:rep-mathuintadd"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "替换方案·MathUIntAdd_DbgReplace"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "通过 SolutionReplace 替换父方案抛出的启发性子任务 MathUIntAdd，调用 MathDebugSim 完成确定性闭环。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "替换方案·MathUIntAdd_DbgReplace"
+        },
+        {
+          "q": 6357003,
+          "qHex": "0x61000b",
+          "kind": "utf8_z",
+          "text": "MathDebugSim"
+        },
+        {
+          "q": 6357007,
+          "qHex": "0x61000f",
+          "kind": "utf8_z",
+          "text": "MathUIntAdd"
+        },
+        {
+          "q": 6357008,
+          "qHex": "0x610010",
+          "kind": "utf8_z",
+          "text": "MathUIntAdd_DbgReplace"
+        }
+      ]
+    },
+    {
+      "si": 6357016,
+      "siHex": "0x610018",
+      "showName": "拆分检验·math-prim-add",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0c",
+          "siHint": 6357002,
+          "siHintHex": "0x61000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:case-math-prim-add"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-add"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 MathUIntAdd 的子任务分解与汇聚闭环（替换桩：直接原语检验）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-add"
+        },
+        {
+          "q": 6357009,
+          "qHex": "0x610011",
+          "kind": "utf8_z",
+          "text": "MathUIntAdd"
+        },
+        {
+          "q": 6357010,
+          "qHex": "0x610012",
+          "kind": "utf8_z",
+          "text": "直接原语检验"
+        },
+        {
+          "q": 6357011,
+          "qHex": "0x610013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"OperandResult\": 7}, \"expectStubs\": []}"
+        }
+      ]
+    },
+    {
+      "si": 6357017,
+      "siHex": "0x610019",
+      "showName": "拆分检验·math-prim-sub",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0c",
+          "siHint": 6357002,
+          "siHintHex": "0x61000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:case-math-prim-sub"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-sub"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 MathUIntSub 的子任务分解与汇聚闭环（替换桩：直接原语检验）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-sub"
+        },
+        {
+          "q": 6357009,
+          "qHex": "0x610011",
+          "kind": "utf8_z",
+          "text": "MathUIntSub"
+        },
+        {
+          "q": 6357010,
+          "qHex": "0x610012",
+          "kind": "utf8_z",
+          "text": "直接原语检验"
+        },
+        {
+          "q": 6357011,
+          "qHex": "0x610013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"OperandResult\": 7}, \"expectStubs\": []}"
+        }
+      ]
+    },
+    {
+      "si": 6357018,
+      "siHex": "0x61001a",
+      "showName": "拆分检验·math-prim-mul",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0c",
+          "siHint": 6357002,
+          "siHintHex": "0x61000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:case-math-prim-mul"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-mul"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 MathUIntMul 的子任务分解与汇聚闭环（替换桩：直接原语检验）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-mul"
+        },
+        {
+          "q": 6357009,
+          "qHex": "0x610011",
+          "kind": "utf8_z",
+          "text": "MathUIntMul"
+        },
+        {
+          "q": 6357010,
+          "qHex": "0x610012",
+          "kind": "utf8_z",
+          "text": "直接原语检验"
+        },
+        {
+          "q": 6357011,
+          "qHex": "0x610013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"OperandResult\": 48}, \"expectStubs\": []}"
+        }
+      ]
+    },
+    {
+      "si": 6357019,
+      "siHex": "0x61001b",
+      "showName": "拆分检验·math-prim-div",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0c",
+          "siHint": 6357002,
+          "siHintHex": "0x61000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:case-math-prim-div"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-div"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 MathUIntDiv 的子任务分解与汇聚闭环（替换桩：直接原语检验）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-div"
+        },
+        {
+          "q": 6357009,
+          "qHex": "0x610011",
+          "kind": "utf8_z",
+          "text": "MathUIntDiv"
+        },
+        {
+          "q": 6357010,
+          "qHex": "0x610012",
+          "kind": "utf8_z",
+          "text": "直接原语检验"
+        },
+        {
+          "q": 6357011,
+          "qHex": "0x610013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"OperandResult\": 4}, \"expectStubs\": []}"
+        }
+      ]
+    },
+    {
+      "si": 6357020,
+      "siHex": "0x61001c",
+      "showName": "拆分检验·math-prim-mod",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0c",
+          "siHint": 6357002,
+          "siHintHex": "0x61000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:case-math-prim-mod"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-mod"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 MathUIntMod 的子任务分解与汇聚闭环（替换桩：直接原语检验）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-prim-mod"
+        },
+        {
+          "q": 6357009,
+          "qHex": "0x610011",
+          "kind": "utf8_z",
+          "text": "MathUIntMod"
+        },
+        {
+          "q": 6357010,
+          "qHex": "0x610012",
+          "kind": "utf8_z",
+          "text": "直接原语检验"
+        },
+        {
+          "q": 6357011,
+          "qHex": "0x610013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"OperandResult\": 3}, \"expectStubs\": []}"
+        }
+      ]
+    },
+    {
+      "si": 6357021,
+      "siHex": "0x61001d",
+      "showName": "拆分检验·math-decomp-arithstep-stub",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5fff0c",
+          "siHint": 6357002,
+          "siHintHex": "0x61000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_math:c:case-math-decomp-arithstep-stub"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-decomp-arithstep-stub"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 ParadigmArithStep 的子任务分解与汇聚闭环（替换桩：MathUIntAdd->MathUIntAdd_DbgReplace）。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "拆分检验·math-decomp-arithstep-stub"
+        },
+        {
+          "q": 6357009,
+          "qHex": "0x610011",
+          "kind": "utf8_z",
+          "text": "ParadigmArithStep"
+        },
+        {
+          "q": 6357010,
+          "qHex": "0x610012",
+          "kind": "utf8_z",
+          "text": "MathUIntAdd->MathUIntAdd_DbgReplace"
+        },
+        {
+          "q": 6357011,
+          "qHex": "0x610013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"OperandResult\": 99}, \"expectStubs\": [\"MathUIntAdd\"]}"
+        }
+      ]
+    },
+    {
+      "si": 6357022,
+      "siHex": "0x61001e",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66171,
+          "qHex": "0x1027b",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"66055\":1,\"66136\":1,\"66206\":1}"
+        },
+        {
+          "q": 66224,
+          "qHex": "0x102b0",
+          "kind": "utf8_z",
+          "text": "{\"66055\":1}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 6357032,
+      "siHex": "0x610028",
+      "showName": "MathUIntAdd_DbgReplace",
+      "slots": [
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "MathUIntAdd_DbgReplace"
+        },
+        {
+          "q": 6357031,
+          "qHex": "0x610027",
+          "kind": "hex",
+          "hex": "5fff3c",
+          "siHint": 6357050,
+          "siHintHex": "0x61003a"
+        }
+      ]
+    },
+    {
+      "si": 6357040,
+      "siHex": "0x610030",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "010000000c0000004d61746855496e7441646400"
+        }
+      ]
+    },
+    {
+      "si": 6357041,
+      "siHex": "0x610031",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6357042,
+      "siHex": "0x610032",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6357043,
+      "siHex": "0x610033",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "0200000000000000090000004f706572616e64410000000000090000004f706572616e644200000000000e0000004f706572616e64526573756c7400"
+        }
+      ]
+    },
+    {
+      "si": 6357044,
+      "siHex": "0x610034",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "010000000d0000004d617468446562756753696d00"
+        }
+      ]
+    },
+    {
+      "si": 6357045,
+      "siHex": "0x610035",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        }
+      ]
+    },
+    {
+      "si": 6357046,
+      "siHex": "0x610036",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6357047,
+      "siHex": "0x610037",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "02000000000000000800000053696d4b65795300000000000e00000053696d44656661756c744f757400000000000e0000004f706572616e64526573756c7400"
+        }
+      ]
+    },
+    {
+      "si": 6357048,
+      "siHex": "0x610038",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6356997,
+          "qHex": "0x610005",
+          "kind": "hex",
+          "hex": "5fff32",
+          "siHint": 6357040,
+          "siHintHex": "0x610030"
+        },
+        {
+          "q": 6356998,
+          "qHex": "0x610006",
+          "kind": "hex",
+          "hex": "5fff33",
+          "siHint": 6357041,
+          "siHintHex": "0x610031"
+        },
+        {
+          "q": 6356999,
+          "qHex": "0x610007",
+          "kind": "hex",
+          "hex": "5fff34",
+          "siHint": 6357042,
+          "siHintHex": "0x610032"
+        },
+        {
+          "q": 6357000,
+          "qHex": "0x610008",
+          "kind": "hex",
+          "hex": "5fff35",
+          "siHint": 6357043,
+          "siHintHex": "0x610033"
+        }
+      ]
+    },
+    {
+      "si": 6357049,
+      "siHex": "0x610039",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6356997,
+          "qHex": "0x610005",
+          "kind": "hex",
+          "hex": "5fff36",
+          "siHint": 6357044,
+          "siHintHex": "0x610034"
+        },
+        {
+          "q": 6356998,
+          "qHex": "0x610006",
+          "kind": "hex",
+          "hex": "5fff37",
+          "siHint": 6357045,
+          "siHintHex": "0x610035"
+        },
+        {
+          "q": 6356999,
+          "qHex": "0x610007",
+          "kind": "hex",
+          "hex": "5fff38",
+          "siHint": 6357046,
+          "siHintHex": "0x610036"
+        },
+        {
+          "q": 6357000,
+          "qHex": "0x610008",
+          "kind": "hex",
+          "hex": "5fff39",
+          "siHint": 6357047,
+          "siHintHex": "0x610037"
+        }
+      ]
+    },
+    {
+      "si": 6357050,
+      "siHex": "0x61003a",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6357001,
+          "qHex": "0x610009",
+          "kind": "hex",
+          "hex": "5fff3a",
+          "siHint": 6357048,
+          "siHintHex": "0x610038"
+        },
+        {
+          "q": 6357002,
+          "qHex": "0x61000a",
+          "kind": "hex",
+          "hex": "5fff3b",
+          "siHint": 6357049,
+          "siHintHex": "0x610039"
+        },
+        {
+          "q": 6357003,
+          "qHex": "0x61000b",
+          "kind": "hex",
+          "hex": "5fff3d",
+          "siHint": 6357051,
+          "siHintHex": "0x61003b"
+        },
+        {
+          "q": 6357005,
+          "qHex": "0x61000d",
+          "kind": "hex",
+          "hex": "5fff3e",
+          "siHint": 6357052,
+          "siHintHex": "0x61003c"
+        },
+        {
+          "q": 6357007,
+          "qHex": "0x61000f",
+          "kind": "hex",
+          "hex": "5fff40",
+          "siHint": 6357054,
+          "siHintHex": "0x61003e"
+        },
+        {
+          "q": 6357017,
+          "qHex": "0x610019",
+          "kind": "hex",
+          "hex": "5fff3f",
+          "siHint": 6357053,
+          "siHintHex": "0x61003d"
+        }
+      ]
+    },
+    {
+      "si": 6357051,
+      "siHex": "0x61003b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "070000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000209000000456e67696e6523300002000000090000004f706572616e644100090000004f706572616e6441000b0000004f706572616e644123300000000000090000004f706572616e644200090000004f706572616e6442000b0000004f706572616e6442233000000000000e0000004f706572616e64526573756c74000e0000004f706572616e64526573756c7400100000004f706572616e64526573756c74233000000000000e00000053696d44656661756c744f7574001300000053696d4f75745f4d61746855496e74416464001000000053696d44656661756c744f7574233000020000000800000053696d4b657953000c0000004d61746855496e74416464000a00000053696d4b65795323300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6357052,
+      "siHex": "0x61003c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "03000000090000004f706572616e644100090000004f706572616e6442000e0000004f706572616e64526573756c7400"
+        }
+      ]
+    },
+    {
+      "si": 6357053,
+      "siHex": "0x61003d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6357054,
+      "siHex": "0x61003e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6356994,
+          "qHex": "0x610002",
+          "kind": "hex",
+          "hex": "060000002000000009000000cdcdcdcd70d20eb8b101000002000000cdcdcdcd70d80eb8b1010000200000000b000000cdcdcdcd30d20eb8b101000002000000cdcdcdcd70d70eb8b1010000200000000b000000cdcdcdcd30d50eb8b101000002000000cdcdcdcd30d70eb8b10100002000000010000000cdcdcdcd809e0ab8b101000002000000cdcdcdcd30d60eb8b10100002000000010000000cdcdcdcd20a40ab8b101000002000000cdcdcdcdf0d30eb8b1010000200000000a000000cdcdcdcdf0d10eb8b101000002000000cdcdcdcdf0d50eb8b1010000"
+        }
+      ]
+    },
+    {
+      "si": 6357055,
+      "siHex": "0x61003f",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.debug:domain_debug_math:debug_sim"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Math_Debug_KRS\",\"kbName\":\"数学调试知识库\",\"entry\":66208,\"offsetHex\":\"0x610000\",\"objectCount\":47,\"coreTypes\":[\"专属调试类型\",\"领域模拟原语类型\",\"被测本体绑定类型\",\"子图替换方案类型\",\"父子拆分检验案例类型\"],\"coreQualities\":[\"模拟映射符号\",\"沙盒调试原语登记引用\",\"被测库对象锚点引用\",\"被测库目录\",\"被替换子任务名\",\"替换方案脚本名\"],\"summary\":\"数学调试知识库管辖私域段 0x610000，承载 47 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"debug_sim\",\"exportedMaps\":[\"MathDebugSim\"],\"ownedSolutions\":[\"MathUIntAdd_DbgReplace\"],\"acceptedTasks\":[\"MathUIntAdd_DbgReplace\"],\"conceptTopics\":[\"数学调试知识库\",\"Math_Debug_KRS\",\"domain_debug_math\",\"专属调试类型\",\"领域模拟原语类型\",\"被测本体绑定类型\",\"子图替换方案类型\",\"数学调试模拟原语（MathDebugSim）\",\"被测本体锚点·Math_KRS\",\"被测本体锚点·MathInit_KRS\",\"替换方案·MathUIntAdd_DbgReplace\",\"拆分检验·math-prim-add\",\"拆分检验·math-prim-sub\",\"拆分检验·math-prim-mul\",\"拆分检验·math-prim-div\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"数学调试知识库（专属调试知识库）：提供模拟原语 MathDebugSim 与 *_DbgReplace 子图替换解决方案，配合沙盒调试知识库经 SolutionReplace 检验对应本体知识库父→子任务拆分与汇聚逻辑正确性。\",\"outOfScope\":[\"严禁介入非 --sandbox 正式生产业务问答流图\",\"不替代被测本体知识库对外提供正式业务推理或领域概念权威定义\"],\"delegatedTo\":{\"SandboxDebug_KRS\":\"沙盒调试知识库：意向性概念/类型引用(1处)\",\"Math_KRS\":\"数学知识库：意向性概念/类型引用(1处)、脚本子任务/映射协同(1处)\",\"MathInit_KRS\":\"MathInit_KRS：意向性概念/类型引用(1处)\"},\"rejectRule\":\"仅在 --sandbox 隔离调试引擎中响应子图替换请求；正式生产流图一律拒绝激活。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】数学调试知识库（Math_Debug_KRS，范畴域 dom.debug:domain_debug_math:debug_sim）：数学调试知识库（专属调试知识库）：提供模拟原语 MathDebugSim 与 *_DbgReplace 子图替换解决方案，配合沙盒调试知识库经 SolutionReplace 检验对应本体知识库父→子任务拆分与汇聚逻辑正确性。 供给模式=debug_sim，导出原语 1 项，归档方案 1 套，协同委派目标 3 个。"
+        },
+        {
+          "q": 6356996,
+          "qHex": "0x610004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    },
+    {
+      "si": 6356994,
+      "siHex": "0x610002",
+      "showName": "",
+      "slots": []
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "UiFrame_KRS",
   "name": "界面框架知识库",
   "anchoring": {
@@ -19,16 +19,34 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\UiFrame_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 2750,
+  "mergedSha256": "4cb3feac58a0c8197e7492771e0dc305feab63cd794264f2ec7ef57a61a131c7",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "UiFrame_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_UiFrame_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/UiFrame.cpp",
     "h.cpp/UiFrame.h",
     "h.cpp/UiFrameIntentionalitySuperIndex.h",
     "h.cpp/UiFrameKRSData.cpp",
     "h.cpp/UiFrameTest.cpp",
-    "h.cpp/UiFrameTestMain.cpp"
+    "h.cpp/UiFrameTestMain.cpp",
+    "h.cpp/UiFrame_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/界面知识库群-设计方案.md",
+    "docs/maps/UiFrame_Base-Project.md",
+    "docs/maps/UiFrame_Base/UiFrameFind.md",
+    "docs/maps/UiFrame_Base/UiFrameFlatten.md",
+    "docs/maps/UiFrame_Base/UiFrameFromSpec.md",
+    "docs/maps/UiFrame_Base/UiFrameFromTable.md",
+    "docs/maps/UiFrame_Base/UiFrameIde.md",
+    "docs/maps/UiFrame_Base/UiFrameInspire.md",
+    "docs/maps/UiFrame_Base/UiFrameValidate.md",
+    "docs/maps/UiFrame_Base/UiFrameVersion.md"
   ],
   "hasSolutions": true,
   "hasBranchFilters": false,
@@ -64,8 +82,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.ui",

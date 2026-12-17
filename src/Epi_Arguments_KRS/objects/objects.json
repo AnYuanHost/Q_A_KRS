@@ -1,0 +1,824 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Arguments_KRS",
+  "isiOffset": "0x0F0000",
+  "objectCount": 19,
+  "mergedSha256": "15d62063c6ed110ba5d9f464b6c8d05d9e8684df3435b177fa3b5c76d51cd26f",
+  "objects": [
+    {
+      "si": 983040,
+      "siHex": "0xf0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 983042,
+          "qHex": "0xf0002",
+          "kind": "hex",
+          "hex": "01000000030000000dff03"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 983041,
+      "siHex": "0xf0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 983042,
+          "qHex": "0xf0002",
+          "kind": "hex",
+          "hex": "01000000030000000dff03030000000dff02030000000dff07"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 983042,
+      "siHex": "0xf0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 983043,
+      "siHex": "0xf0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 983042,
+          "qHex": "0xf0002",
+          "kind": "hex",
+          "hex": "01000000030000000dff02030000000dff14"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 983044,
+      "siHex": "0xf0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 983078,
+          "qHex": "0xf0026",
+          "kind": "hex",
+          "hex": "0dff02",
+          "siHint": 983040,
+          "siHintHex": "0xf0000"
+        },
+        {
+          "q": 983116,
+          "qHex": "0xf004c",
+          "kind": "hex",
+          "hex": "0dff07",
+          "siHint": 983045,
+          "siHintHex": "0xf0005"
+        }
+      ]
+    },
+    {
+      "si": 983045,
+      "siHex": "0xf0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 983042,
+          "qHex": "0xf0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 983046,
+      "siHex": "0xf0006",
+      "showName": "知识=有证成的真信念",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:jtb"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识=有证成的真信念"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Knowledge is justified true belief"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "知识=有证成的真信念"
+        }
+      ]
+    },
+    {
+      "si": 983047,
+      "siHex": "0xf0007",
+      "showName": "经验是一切知识的来源",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:exp-source"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "经验是一切知识的来源"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Experience is the source of all knowledge"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "经验是一切知识的来源"
+        }
+      ]
+    },
+    {
+      "si": 983048,
+      "siHex": "0xf0008",
+      "showName": "知觉是一种量（认识来源）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:perception-pramana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知觉是一种量（认识来源）"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Perception is a pramāṇa (source of knowledge)"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "知觉是一种量（认识来源）"
+        }
+      ]
+    },
+    {
+      "si": 983049,
+      "siHex": "0xf0009",
+      "showName": "证成链条必须在某处终止",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff13",
+          "siHint": 786449,
+          "siHintHex": "0xc0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:prop:regress-stop"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证成链条必须在某处终止"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "The justificatory regress must terminate somewhere"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "证成链条必须在某处终止"
+        }
+      ]
+    },
+    {
+      "si": 983050,
+      "siHex": "0xf000a",
+      "showName": "盖梯尔反例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff12",
+          "siHint": 786448,
+          "siHintHex": "0xc0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:arg:gettier"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "盖梯尔反例"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Gettier counterexamples: JTB can be true by luck"
+        },
+        {
+          "q": 786474,
+          "qHex": "0xc002a",
+          "kind": "hex",
+          "hex": "0dff08",
+          "siHint": 983046,
+          "siHintHex": "0xf0006"
+        },
+        {
+          "q": 786478,
+          "qHex": "0xc002e",
+          "kind": "hex",
+          "hex": "0dff10",
+          "siHint": 983054,
+          "siHintHex": "0xf000e"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "盖梯尔反例"
+        }
+      ]
+    },
+    {
+      "si": 983051,
+      "siHex": "0xf000b",
+      "showName": "阿格里帕三难",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff12",
+          "siHint": 786448,
+          "siHintHex": "0xc0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:arg:agrippa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "阿格里帕三难"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Agrippa trilemma: regress, circularity, or dogma"
+        },
+        {
+          "q": 786478,
+          "qHex": "0xc002e",
+          "kind": "hex",
+          "hex": "0dff11",
+          "siHint": 983055,
+          "siHintHex": "0xf000f"
+        },
+        {
+          "q": 786482,
+          "qHex": "0xc0032",
+          "kind": "hex",
+          "hex": "0dff0b",
+          "siHint": 983049,
+          "siHintHex": "0xf0009"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "阿格里帕三难"
+        }
+      ]
+    },
+    {
+      "si": 983052,
+      "siHex": "0xf000c",
+      "showName": "梦境论证",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff12",
+          "siHint": 786448,
+          "siHintHex": "0xc0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:arg:dream"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "梦境论证"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Dream argument: perceptual experience is indistinguishable from dreaming"
+        },
+        {
+          "q": 786474,
+          "qHex": "0xc002a",
+          "kind": "hex",
+          "hex": "0dff09",
+          "siHint": 983047,
+          "siHintHex": "0xf0007"
+        },
+        {
+          "q": 786478,
+          "qHex": "0xc002e",
+          "kind": "hex",
+          "hex": "0dff12",
+          "siHint": 983056,
+          "siHintHex": "0xf0010"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "梦境论证"
+        }
+      ]
+    },
+    {
+      "si": 983053,
+      "siHex": "0xf000d",
+      "showName": "烟山火推理",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff12",
+          "siHint": 786448,
+          "siHintHex": "0xc0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:arg:smoke-fire"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "烟山火推理"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Smoke-fire inference: wherever smoke, there fire (Nyāya stock example)"
+        },
+        {
+          "q": 786473,
+          "qHex": "0xc0029",
+          "kind": "hex",
+          "hex": "0dff0a",
+          "siHint": 983048,
+          "siHintHex": "0xf0008"
+        },
+        {
+          "q": 786478,
+          "qHex": "0xc002e",
+          "kind": "hex",
+          "hex": "0bff15",
+          "siHint": 851987,
+          "siHintHex": "0xd0013"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "烟山火推理"
+        }
+      ]
+    },
+    {
+      "si": 983054,
+      "siHex": "0xf000e",
+      "showName": "Gettier 1963, Analysis 23(6):121-123",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff16",
+          "siHint": 786452,
+          "siHintHex": "0xc0014"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:loc:gettier-1963"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "Gettier 1963, Analysis 23(6):121-123"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "Edmund Gettier, \"Is Justified True Belief Knowledge?\", Analysis 23(6):121-123"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff49",
+          "siHint": 786503,
+          "siHintHex": "0xc0047"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "Gettier 1963, Analysis 23(6):121-123"
+        }
+      ]
+    },
+    {
+      "si": 983055,
+      "siHex": "0xf000f",
+      "showName": "塞克斯都《皮浪主义纲要》I.164-177（阿格里帕五式）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff16",
+          "siHint": 786452,
+          "siHintHex": "0xc0014"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:loc:ph-agrippa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "塞克斯都《皮浪主义纲要》I.164-177（阿格里帕五式）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "Sextus Empiricus, Outlines of Pyrrhonism (PH) I.164-177, the Five Modes of Agrippa"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff49",
+          "siHint": 786503,
+          "siHintHex": "0xc0047"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "塞克斯都《皮浪主义纲要》I.164-177（阿格里帕五式）"
+        }
+      ]
+    },
+    {
+      "si": 983056,
+      "siHex": "0xf0010",
+      "showName": "笛卡尔《第一哲学沉思集》第一沉思",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff16",
+          "siHint": 786452,
+          "siHintHex": "0xc0014"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:loc:meditations-1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "笛卡尔《第一哲学沉思集》第一沉思"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "Descartes, Meditations on First Philosophy, Meditation I (sensory doubt/dream)"
+        },
+        {
+          "q": 786471,
+          "qHex": "0xc0027",
+          "kind": "hex",
+          "hex": "0bff10",
+          "siHint": 851982,
+          "siHintHex": "0xd000e"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff49",
+          "siHint": 786503,
+          "siHintHex": "0xc0047"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "笛卡尔《第一哲学沉思集》第一沉思"
+        }
+      ]
+    },
+    {
+      "si": 983057,
+      "siHex": "0xf0011",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":22,\"65796\":2}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 983058,
+      "siHex": "0xf0012",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:arguments:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Arguments_KRS\",\"kbName\":\"认识论论证知识库\",\"entry\":65807,\"offsetHex\":\"0x0F0000\",\"objectCount\":19,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论论证知识库管辖私域段 0x0F0000，承载 19 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论论证知识库\",\"Epi_Arguments_KRS\",\"arguments\",\"知识=有证成的真信念\",\"经验是一切知识的来源\",\"知觉是一种量（认识来源）\",\"证成链条必须在某处终止\",\"Gettier 1963, Analysis 23(6):121-123\",\"塞克斯都《皮浪主义纲要》I.164-177（阿格里帕五式）\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论论证知识库）：负责经典认识论论证结构（前提-推论-反例-盖梯尔问题等论证链）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"数值计算\",\"文件交换协议\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(22处)\",\"Epi_Sources_KRS\":\"认识论来源知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论论证知识库（Epi_Arguments_KRS，范畴域 dom.epistemology:arguments:concept）：认识论与意向性理论专库（认识论论证知识库）：负责经典认识论论证结构（前提-推论-反例-盖梯尔问题等论证链）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
+        },
+        {
+          "q": 983044,
+          "qHex": "0xf0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

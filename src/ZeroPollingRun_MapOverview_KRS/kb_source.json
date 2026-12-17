@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "ZeroPollingRun_MapOverview_KRS",
   "name": "零轮询机运行映射概述知识库",
   "anchoring": {
@@ -19,9 +19,31 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 50,
+  "mergedSha256": "0c35d06ff7f1d537f9db9220d75afc667d88e65ef278fe7aeb2c8d75cf2f575e",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/ZeroPollingRun_Base-Project.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdCreate.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdDestroy.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdIsValid.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdList.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdListContexts.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdMetric.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdMountKRS.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdPrivateMap.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdShareContext.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStart.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStatus.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStep.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStop.md",
+    "docs/maps/ZeroPollingRun_Base/ZeroPollingAttachHost.md",
+    "docs/maps/ZeroPollingRun_Base/ZeroPollingVersion.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +51,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Filter_MapOverview_KRS",
   "name": "筛选映射概述知识库",
   "anchoring": {
@@ -19,9 +19,19 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 20,
+  "mergedSha256": "5186ef177723f7e69b8a328274a18b3a8dee6f4e49bd2f34249acca9aa3c1427",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Service_Base/FilterApplyAllowLoad.md",
+    "docs/maps/SolutionBootstrap/GetBEPDDictionariesMap.md",
+    "docs/maps/SolutionBootstrap/GetSMIMDDictionariesMap.md",
+    "docs/maps/SolutionBootstrap/SetBootstrapEmptyParentAllowLoad.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +39,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

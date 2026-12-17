@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Context_MapOverview_KRS",
   "name": "语境映射概述知识库",
   "anchoring": {
@@ -19,9 +19,23 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 32,
+  "mergedSha256": "03bb85fb1228368e41c28892b8137facdf4ea948993088cf473660ee9ae521f2",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Context_Base/ContextApply.md",
+    "docs/maps/Context_Base/ContextAssign.md",
+    "docs/maps/Context_Base/ContextAssignUnset.md",
+    "docs/maps/Context_Base/ContextEnsure.md",
+    "docs/maps/Context_Base/ContextInherit.md",
+    "docs/maps/Context_Base/ContextLogout.md",
+    "docs/maps/Context_Base/ContextNew.md",
+    "docs/maps/Context_Base/ContextSelect.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +43,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "ImGuiWidget_KRS",
   "name": "ImGui控件知识库",
   "anchoring": {
@@ -19,15 +19,27 @@
   },
   "loadProfile": "PluginDll",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\ImGuiWidget_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 8,
+  "mergedSha256": "97e0e2fd52d05a4b5d409de5ccea4646eb3c58c2c3ec3dd1704b505bf98353df",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ImGuiWidget_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_ImGuiWidget_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/ImGuiWidget.cpp",
     "h.cpp/ImGuiWidget.h",
     "h.cpp/ImGuiWidgetIntentionalitySuperIndex.h",
     "h.cpp/ImGuiWidgetKRSData.cpp",
-    "h.cpp/ImGuiWidgetTestMain.cpp"
+    "h.cpp/ImGuiWidgetTestMain.cpp",
+    "h.cpp/ImGuiWidget_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/maps/ImGuiWidget_Base-Project.md",
+    "docs/maps/ImGuiWidget_Base/ImGuiWidgetVersion.md",
+    "docs/maps/ImGuiWidget_Base/WidgetDecodeCmd.md",
+    "docs/maps/ImGuiWidget_Base/WidgetEncodeCmd.md"
   ],
   "hasSolutions": false,
   "hasBranchFilters": false,
@@ -38,8 +50,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.ui",

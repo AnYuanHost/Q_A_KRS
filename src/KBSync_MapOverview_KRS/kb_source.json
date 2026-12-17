@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBSync_MapOverview_KRS",
   "name": "本地化与同步映射概述知识库",
   "anchoring": {
@@ -19,9 +19,19 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 20,
+  "mergedSha256": "b20b67ff23975d051be929e433f7f604b305e5098eccd24f382bd2370bea11c6",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBSyncAtomicCommitKB.md",
+    "docs/maps/KBLifecycle_Base/KBSyncCommitRoster.md",
+    "docs/maps/KBLifecycle_Base/KBSyncEvalInvertedRoute.md",
+    "docs/maps/KBLifecycle_Base/KBSyncEvalPrimaryRoute.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +39,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

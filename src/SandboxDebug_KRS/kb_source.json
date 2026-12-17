@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "SandboxDebug_KRS",
   "name": "沙盒调试知识库",
   "anchoring": {
@@ -13,9 +13,14 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 96,
+  "mergedSha256": "d82027f62573327fdf9d7ce609613a2d66cfe60708e6796ce4dca2decc37718c",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -25,11 +30,13 @@
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
     "spec/map_overview_tool.py",
-    "spec/sandbox_debug_kb.spec.json"
+    "spec/sandbox_debug_kb.spec.json",
+    "spec/sandbox_debug_kb_gen.py",
+    "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

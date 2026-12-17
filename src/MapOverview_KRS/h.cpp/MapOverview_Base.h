@@ -1,18 +1,10 @@
 #pragma once
 #include"E_S_M/h.cpp/All_E_S_M.h"
+#include"OverviewPluginABI.h"
 #include<string>
 #include<vector>
 
 namespace Q_A {
-
-	struct SvcRegisteredMapEntry {
-		std::string Name;
-		const Map* Ptr = nullptr;
-		bool IsFwd = false;
-	};
-
-	// Implemented in ServiceEngine.cpp to expose SvcPMapTable and SvcUmsFwdTable
-	void SvcEnumAllPrivateAndFwdMaps(std::vector<SvcRegisteredMapEntry>& Out);
 
 	struct KernelRegisteredMapInfo {
 		std::string Name;
@@ -24,7 +16,7 @@ namespace Q_A {
 		bool InESMLib = false;
 		unsigned int ESMSlot = 0xFFFFFFFFu;
 		unsigned int UMSTableSI = 0u;
-		std::string SearcherChannels; // e.g. "KRSPDZ_PMapSet|ESM_Lib_Manage"
+		std::string SearcherChannels;
 	};
 
 	struct MapOverviewRecordView {
@@ -71,7 +63,6 @@ namespace Q_A {
 		std::vector<std::string> BrokenManualMaps;
 	};
 
-	// Host C++ APIs (used by ServiceDaemon.cpp and MapOverview* primitives)
 	void MapOverviewInvalidateCache();
 	void MapOverviewEnumKernelSearchers(const std::string& FilterSearcher, std::vector<KernelRegisteredMapInfo>& Out);
 	bool MapOverviewQueryImpl(const std::string& MapName, MapOverviewRecordView& Out);
@@ -91,4 +82,10 @@ extern "C" {
 	__declspec(dllexport) extern Q_A::Map MapOverviewQuery;
 	__declspec(dllexport) extern Q_A::Map MapOverviewSync;
 	__declspec(dllexport) extern Q_A::Map MapOverviewAudit;
+
+	__declspec(dllexport) void QaMapOverviewAttachHost(const QaOverviewHostApi* Api);
+	__declspec(dllexport) void QaMapOverviewInvalidateCache(void);
+	__declspec(dllexport) void QaMapOverviewEnumSearchersC(const char* Filter, QaOverviewEnumHostMapsCb Cb, void* UserCtx);
+	__declspec(dllexport) int  QaMapOverviewQueryC(const char* MapName, QaMapOverviewRecordCb Cb, void* UserCtx);
+	__declspec(dllexport) int  QaMapOverviewAuditC(const char* Scope, QaMapOverviewAuditCb Cb, void* UserCtx);
 }

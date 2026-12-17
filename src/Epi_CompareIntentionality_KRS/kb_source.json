@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Epi_CompareIntentionality_KRS",
   "name": "意向性模型比较知识库",
   "anchoring": {
@@ -21,9 +21,14 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 13,
+  "mergedSha256": "59efc4cf0a1623cc9f89d36029ef7bc0978858b8c94c11ae520e7d847239791a",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -32,8 +37,8 @@
     "spec/epi_x05_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.epistemology",

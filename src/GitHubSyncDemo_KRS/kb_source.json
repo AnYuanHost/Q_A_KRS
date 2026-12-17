@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "GitHubSyncDemo_KRS",
   "name": "GitHub远端同步演示知识库",
   "anchoring": {
@@ -19,18 +19,25 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 25,
+  "mergedSha256": "e42a3ac1d8534e8a22db10da9a111bc624a856a2bd00e8c35a1850e27de63602",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
     "GitHubDemoCompute"
   ],
-  "specFiles": [],
+  "specFiles": [
+    "spec/demo_build_spec.json"
+  ],
   "version": {
-    "rev": 10,
-    "semver": "1.1.0"
+    "rev": 11,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.github.sync.demo",

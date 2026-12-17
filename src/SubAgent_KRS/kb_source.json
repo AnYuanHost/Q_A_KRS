@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "SubAgent_KRS",
   "name": "子智能体知识库",
   "anchoring": {
@@ -21,15 +21,36 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\SubAgent_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 192,
+  "mergedSha256": "829a531d5eaf02ae012ad41c7ee942f299114592f3970bedeba243cb92b41bdb",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "SubAgent_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_SubAgent_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/SubAgent.cpp",
     "h.cpp/SubAgent.h",
     "h.cpp/SubAgentIntentionalitySuperIndex.h",
     "h.cpp/SubAgentKRSData.cpp",
-    "h.cpp/SubAgentTestMain.cpp"
+    "h.cpp/SubAgentTestMain.cpp",
+    "h.cpp/SubAgent_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/零轮询机知识库群-设计增补案一-子智能体独立性.md",
+    "docs/maps/SubAgent_Base-Project.md",
+    "docs/maps/SubAgent_Base/SubAgentAttachHost.md",
+    "docs/maps/SubAgent_Base/SubAgentBroadcast.md",
+    "docs/maps/SubAgent_Base/SubAgentHeartbeat.md",
+    "docs/maps/SubAgent_Base/SubAgentList.md",
+    "docs/maps/SubAgent_Base/SubAgentPost.md",
+    "docs/maps/SubAgent_Base/SubAgentRegister.md",
+    "docs/maps/SubAgent_Base/SubAgentStart.md",
+    "docs/maps/SubAgent_Base/SubAgentStop.md",
+    "docs/maps/SubAgent_Base/SubAgentTake.md",
+    "docs/maps/SubAgent_Base/SubAgentUnregister.md",
+    "docs/maps/SubAgent_Base/SubAgentVersion.md"
   ],
   "hasSolutions": true,
   "hasBranchFilters": false,
@@ -55,8 +76,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.agent_monitor",

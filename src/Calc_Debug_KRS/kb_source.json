@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Calc_Debug_KRS",
   "name": "计算调试知识库",
   "anchoring": {
@@ -21,9 +21,14 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 224,
+  "mergedSha256": "b2ef5ad1386a5150170aaf318af79f930452c51d791469832ebe7029dd2a0489",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -47,8 +52,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

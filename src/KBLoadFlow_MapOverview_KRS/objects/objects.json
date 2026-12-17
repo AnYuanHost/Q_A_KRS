@@ -1,0 +1,1199 @@
+{
+  "formatVersion": 1,
+  "kbId": "KBLoadFlow_MapOverview_KRS",
+  "isiOffset": "0x8B0000",
+  "objectCount": 20,
+  "mergedSha256": "5fdcca0c0ac4ada819318292185580bf8cc4a447bcb2c55977dd64936738e411",
+  "objects": [
+    {
+      "si": 9109504,
+      "siHex": "0x8b0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 9109506,
+          "qHex": "0x8b0002",
+          "kind": "hex",
+          "hex": "010000000300000089ff03"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 9109505,
+      "siHex": "0x8b0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 9109506,
+          "qHex": "0x8b0002",
+          "kind": "hex",
+          "hex": "010000000300000089ff030300000089ff020300000089ff15"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 9109506,
+      "siHex": "0x8b0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 9109507,
+      "siHex": "0x8b0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 9109506,
+          "qHex": "0x8b0002",
+          "kind": "hex",
+          "hex": "010000000300000089ff020300000089ff15"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 9109508,
+      "siHex": "0x8b0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        }
+      ]
+    },
+    {
+      "si": 9109509,
+      "siHex": "0x8b0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 9109506,
+          "qHex": "0x8b0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 9109510,
+      "siHex": "0x8b0006",
+      "showName": "映射·KBLifecycleQueuePoll",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBLifecycleQueuePoll"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePoll（知识库加卸载服务请求队列非阻塞取单映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBLifecycleQueuePoll：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "57042b",
+          "siHint": 5768489,
+          "siHintHex": "0x580529"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "89ff09",
+          "siHint": 9109511,
+          "siHintHex": "0x8b0007"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff0a",
+          "siHint": 9109512,
+          "siHintHex": "0x8b0008"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePoll"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "映射·KBLifecycleQueuePoll"
+        }
+      ]
+    },
+    {
+      "si": 9109511,
+      "siHex": "0x8b0007",
+      "showName": "概述·KBLifecycleQueuePoll",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBLifecycleQueuePoll"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识库加卸载服务请求队列非阻塞取单映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "从生命周期服务请求队列头部非阻塞弹出一条待处理的加载/卸载/同步请求，驱动服务模式下的问答流图闭环。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "89ff08",
+          "siHint": 9109510,
+          "siHintHex": "0x8b0006"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff0a",
+          "siHint": 9109512,
+          "siHintHex": "0x8b0008"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "空元素或任意轮询标记元素"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "4 槽 ElementOrder：[0] hasItem:UInt(0/1)；[1] ticketId:UInt；[2] action:Stream；[3] target:Stream"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "从生命周期服务请求队列头部非阻塞弹出一条待处理的加载/卸载/同步请求，驱动服务模式下的问答流图闭环。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "队列为空时返回 hasItem=0 且不阻塞工作线程。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePoll\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "概述·KBLifecycleQueuePoll"
+        }
+      ]
+    },
+    {
+      "si": 9109512,
+      "siHex": "0x8b0008",
+      "showName": "手册·KBLifecycleQueuePoll",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBLifecycleQueuePoll"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePoll 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBLifecycleQueuePoll.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "89ff08",
+          "siHint": 9109510,
+          "siHintHex": "0x8b0006"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePoll\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBLifecycleQueuePoll.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePoll —— 知识库加卸载服务请求队列非阻塞取单映射"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "手册·KBLifecycleQueuePoll"
+        }
+      ]
+    },
+    {
+      "si": 9109513,
+      "siHex": "0x8b0009",
+      "showName": "映射·KBLifecycleQueuePush",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBLifecycleQueuePush"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePush（知识库加卸载服务异步请求入队映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBLifecycleQueuePush：定义域 ElementOrderSet -> 值域 UIntSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "57042b",
+          "siHint": 5768489,
+          "siHintHex": "0x580529"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "89ff0c",
+          "siHint": 9109514,
+          "siHintHex": "0x8b000a"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff0d",
+          "siHint": 9109515,
+          "siHintHex": "0x8b000b"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePush"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "UIntSet"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "映射·KBLifecycleQueuePush"
+        }
+      ]
+    },
+    {
+      "si": 9109514,
+      "siHex": "0x8b000a",
+      "showName": "概述·KBLifecycleQueuePush",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBLifecycleQueuePush"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识库加卸载服务异步请求入队映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "将外部或上层智能体抛出的知识库加载、卸载、同步请求压入内核线程安全生命周期请求队列，供常驻服务捕获循环（KBLifecycleServiceLoop）消费。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "89ff0b",
+          "siHint": 9109513,
+          "siHintHex": "0x8b0009"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff0d",
+          "siHint": 9109515,
+          "siHintHex": "0x8b000b"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "3 槽 ElementOrder：[0] ActionStream（'load'|'unload'|'sync'|'version'）；[1] TargetStream（KBId 或查询词）；[2] OptionStream（策略参数）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "2 槽 ElementOrder：[0] ok:UInt(0/1)；[1] ticketId:UInt（单调递增请求票据号）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "将外部或上层智能体抛出的知识库加载、卸载、同步请求压入内核线程安全生命周期请求队列，供常驻服务捕获循环（KBLifecycleServiceLoop）消费。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "进程内互斥队列管理，分配唯一票据号避免并发请求丢失。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePush\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "概述·KBLifecycleQueuePush"
+        }
+      ]
+    },
+    {
+      "si": 9109515,
+      "siHex": "0x8b000b",
+      "showName": "手册·KBLifecycleQueuePush",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBLifecycleQueuePush"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePush 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBLifecycleQueuePush.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "89ff0b",
+          "siHint": 9109513,
+          "siHintHex": "0x8b0009"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePush\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBLifecycleQueuePush.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBLifecycleQueuePush —— 知识库加卸载服务异步请求入队映射"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "手册·KBLifecycleQueuePush"
+        }
+      ]
+    },
+    {
+      "si": 9109516,
+      "siHex": "0x8b000c",
+      "showName": "映射·KBLoadFlowEvalCandidate",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBLoadFlowEvalCandidate"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBLoadFlowEvalCandidate（单知识库加载前置状态四分支评估映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBLoadFlowEvalCandidate：定义域 UniversalSet -> 值域 UniversalSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "57042b",
+          "siHint": 5768489,
+          "siHintHex": "0x580529"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "89ff0f",
+          "siHint": 9109517,
+          "siHintHex": "0x8b000d"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff10",
+          "siHint": 9109518,
+          "siHintHex": "0x8b000e"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBLoadFlowEvalCandidate"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "映射·KBLoadFlowEvalCandidate"
+        }
+      ]
+    },
+    {
+      "si": 9109517,
+      "siHex": "0x8b000d",
+      "showName": "概述·KBLoadFlowEvalCandidate",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBLoadFlowEvalCandidate"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "单知识库加载前置状态四分支评估映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "供加载流程专属分支筛选方案（KBLoadSingleFilter）调用：检测目标知识库是否已挂载、是否尚未本地化需远端拉取，或应走哪一条具体形态装载流水线。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "89ff0e",
+          "siHint": 9109516,
+          "siHintHex": "0x8b000c"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff10",
+          "siHint": 9109518,
+          "siHintHex": "0x8b000e"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] KBId（UTF-8 字符串流：待加载的目标知识库 ID）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "UTF-8 字符串流分支标签（'AlreadyMounted' | 'NeedRemoteSync' | 'LocalPureData' | 'LocalPluginDll' | 'LocalSolutionLib' | 'LocalFullFeatured' | 'NotFound'）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "供加载流程专属分支筛选方案（KBLoadSingleFilter）调用：检测目标知识库是否已挂载、是否尚未本地化需远端拉取，或应走哪一条具体形态装载流水线。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "实时同步磁盘 merged.txt 存在性与运行期语境探测，输出与 branch_filters.txt 候选判据严格对齐的分支标签流。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBLoadFlowEvalCandidate\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "概述·KBLoadFlowEvalCandidate"
+        }
+      ]
+    },
+    {
+      "si": 9109518,
+      "siHex": "0x8b000e",
+      "showName": "手册·KBLoadFlowEvalCandidate",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBLoadFlowEvalCandidate"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBLoadFlowEvalCandidate 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBLoadFlowEvalCandidate.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "89ff0e",
+          "siHint": 9109516,
+          "siHintHex": "0x8b000c"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBLoadFlowEvalCandidate\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBLoadFlowEvalCandidate.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBLoadFlowEvalCandidate —— 单知识库加载前置状态四分支评估映射"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "手册·KBLoadFlowEvalCandidate"
+        }
+      ]
+    },
+    {
+      "si": 9109519,
+      "siHex": "0x8b000f",
+      "showName": "映射·KBTargetSpecifyResolve",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBTargetSpecifyResolve"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBTargetSpecifyResolve（自然语言特征检索与知识库目标指明解析映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBTargetSpecifyResolve：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "57042b",
+          "siHint": 5768489,
+          "siHintHex": "0x580529"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "89ff12",
+          "siHint": 9109520,
+          "siHintHex": "0x8b0010"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff13",
+          "siHint": 9109521,
+          "siHintHex": "0x8b0011"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBTargetSpecifyResolve"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "映射·KBTargetSpecifyResolve"
+        }
+      ]
+    },
+    {
+      "si": 9109520,
+      "siHex": "0x8b0010",
+      "showName": "概述·KBTargetSpecifyResolve",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBTargetSpecifyResolve"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "自然语言特征检索与知识库目标指明解析映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "将用户或大模型输入的自然语言问题/功能特征与扩展名录中各库的中文名、范畴域、摘要及关键词做二元字组加权匹配，指明唯一待加载的目标知识库 ID。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "89ff11",
+          "siHint": 9109519,
+          "siHintHex": "0x8b000f"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "89ff13",
+          "siHint": 9109521,
+          "siHintHex": "0x8b0011"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "2 槽 ElementOrder：[0] QueryStream（精确 KBId、中文库名或自然语言需求描述）；[1] ModeStream（'DirectId' | 'StrictId' | 'AILlmSelect'）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "3 槽 ElementOrder：[0] ok:UInt(0/1)；[1] resolvedKBId:Stream（命中的唯一知识库 ID）；[2] bestScore:UInt（相关性评分）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "将用户或大模型输入的自然语言问题/功能特征与扩展名录中各库的中文名、范畴域、摘要及关键词做二元字组加权匹配，指明唯一待加载的目标知识库 ID。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "内置伴生库意图门控：查询不含『调试/Debug』时不误选 *_Debug_KRS，不含『映射/概述/MapOverview』时不误选 *_MapOverview_KRS。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBTargetSpecifyResolve\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "概述·KBTargetSpecifyResolve"
+        }
+      ]
+    },
+    {
+      "si": 9109521,
+      "siHex": "0x8b0011",
+      "showName": "手册·KBTargetSpecifyResolve",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBTargetSpecifyResolve"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBTargetSpecifyResolve 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBTargetSpecifyResolve.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "89ff11",
+          "siHint": 9109519,
+          "siHintHex": "0x8b000f"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBTargetSpecifyResolve\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBTargetSpecifyResolve.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBTargetSpecifyResolve —— 自然语言特征检索与知识库目标指明解析映射"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "手册·KBTargetSpecifyResolve"
+        }
+      ]
+    },
+    {
+      "si": 9109522,
+      "siHex": "0x8b0012",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"66238\": 4, \"68100\": 4}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 9109523,
+      "siHex": "0x8b0013",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"KBLoadFlow_MapOverview_KRS\",\"kbName\":\"加载流程映射概述知识库\",\"entry\":68113,\"offsetHex\":\"0x8B0000\",\"objectCount\":20,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"加载流程映射概述知识库管辖私域段 0x8B0000，承载 20 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"加载流程映射概述知识库\",\"KBLoadFlow_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 加载流程知识库（KBLoadFlow_KRS）对外提供的 4 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBLoadFlow_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBLoadFlow_KRS\":\"加载流程知识库：提供被描述的 4 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】加载流程映射概述知识库（KBLoadFlow_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 加载流程知识库（KBLoadFlow_KRS）对外提供的 4 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
+        },
+        {
+          "q": 9109508,
+          "qHex": "0x8b0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

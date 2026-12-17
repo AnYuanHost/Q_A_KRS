@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Constant_MapOverview_KRS",
   "name": "常量映射概述知识库",
   "anchoring": {
@@ -19,9 +19,21 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 26,
+  "mergedSha256": "25144407f3707788470eb2cfe569a202d771ae8d0e042eb041dbfe85c8619229",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Constant_Base/ConstantLogin8Bit.md",
+    "docs/maps/Constant_Base/ConstantLoginBool.md",
+    "docs/maps/Constant_Base/ConstantLoginEmpty.md",
+    "docs/maps/Constant_Base/ConstantLoginString.md",
+    "docs/maps/Constant_Base/ConstantLoginSuperIndex.md",
+    "docs/maps/Constant_Base/ConstantLoginUInt.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +41,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

@@ -1,0 +1,737 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Explorer_KRS",
+  "isiOffset": "0x1D0000",
+  "objectCount": 16,
+  "mergedSha256": "4a67e22eec7919bccc0583a9bd155e5b59074c609eb69ce6f3b4ce157a6378bf",
+  "objects": [
+    {
+      "si": 1900544,
+      "siHex": "0x1d0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 1900546,
+          "qHex": "0x1d0002",
+          "kind": "hex",
+          "hex": "01000000030000001bff03"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 1900545,
+      "siHex": "0x1d0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 1900546,
+          "qHex": "0x1d0002",
+          "kind": "hex",
+          "hex": "01000000030000001bff03030000001bff02030000001bff07"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 1900546,
+      "siHex": "0x1d0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 1900547,
+      "siHex": "0x1d0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 1900546,
+          "qHex": "0x1d0002",
+          "kind": "hex",
+          "hex": "01000000030000001bff02030000001bff11"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 1900548,
+      "siHex": "0x1d0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 1900582,
+          "qHex": "0x1d0026",
+          "kind": "hex",
+          "hex": "1bff02",
+          "siHint": 1900544,
+          "siHintHex": "0x1d0000"
+        },
+        {
+          "q": 1900620,
+          "qHex": "0x1d004c",
+          "kind": "hex",
+          "hex": "1bff07",
+          "siHint": 1900549,
+          "siHintHex": "0x1d0005"
+        }
+      ]
+    },
+    {
+      "si": 1900549,
+      "siHex": "0x1d0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 1900546,
+          "qHex": "0x1d0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 1900550,
+      "siHex": "0x1d0006",
+      "showName": "概念解析路由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:route:resolve-concept"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "概念解析路由"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "resolve concept"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "将术语解析请求路由到 B2 及义项提供者。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff08",
+          "siHint": 1048582,
+          "siHintHex": "0x100006"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "概念解析路由"
+        }
+      ]
+    },
+    {
+      "si": 1900551,
+      "siHex": "0x1d0007",
+      "showName": "立场查找路由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:route:find-position"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "立场查找路由"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "find position"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "向已装 T/D 库请求某议题的立场记录。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff09",
+          "siHint": 1048583,
+          "siHintHex": "0x100007"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "立场查找路由"
+        }
+      ]
+    },
+    {
+      "si": 1900552,
+      "siHex": "0x1d0008",
+      "showName": "论证追踪路由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:route:trace-argument"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "论证追踪路由"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "trace argument"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "沿 premise/conclusion 链展开论证结构。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff0a",
+          "siHint": 1048584,
+          "siHintHex": "0x100008"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "论证追踪路由"
+        }
+      ]
+    },
+    {
+      "si": 1900553,
+      "siHex": "0x1d0009",
+      "showName": "立场比较路由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:route:compare-positions"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "立场比较路由"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "compare positions"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "委托 X 桥接库做多方立场对照。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff0b",
+          "siHint": 1048585,
+          "siHintHex": "0x100009"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "立场比较路由"
+        }
+      ]
+    },
+    {
+      "si": 1900554,
+      "siHex": "0x1d000a",
+      "showName": "证据评估路由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:route:assess-evidence"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据评估路由"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "assess evidence"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "向 D 库请求证成/来源评估。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff0c",
+          "siHint": 1048586,
+          "siHintHex": "0x10000a"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "证据评估路由"
+        }
+      ]
+    },
+    {
+      "si": 1900555,
+      "siHex": "0x1d000b",
+      "showName": "反例查找路由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:route:find-counter"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反例查找路由"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "find counterargument"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "查找与给定立场相反对的论证。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff0d",
+          "siHint": 1048587,
+          "siHintHex": "0x10000b"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "反例查找路由"
+        }
+      ]
+    },
+    {
+      "si": 1900556,
+      "siHex": "0x1d000c",
+      "showName": "探索器主能力",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff15",
+          "siHint": 786451,
+          "siHintHex": "0xc0013"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:cap:explorer"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "探索器主能力"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "capability: query decomposition and routing"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "把用户问题分解为 Q0 公开键并向可用提供者分发；缺提供者时走未解决收尾。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786493,
+          "qHex": "0xc003d",
+          "kind": "hex",
+          "hex": "0eff08",
+          "siHint": 1048582,
+          "siHintHex": "0x100006"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "探索器主能力"
+        }
+      ]
+    },
+    {
+      "si": 1900557,
+      "siHex": "0x1d000d",
+      "showName": "未解决汇报模板",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff19",
+          "siHint": 786455,
+          "siHintHex": "0xc0017"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:fallback:unresolved"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "未解决汇报模板"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "unresolved-report template"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "无解法提供库时把问题未解决信息反馈内核知识库；按技能规则此解法须为最低匹配优先级。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786494,
+          "qHex": "0xc003e",
+          "kind": "hex",
+          "hex": "0eff0e",
+          "siHint": 1048588,
+          "siHintHex": "0x10000c"
+        },
+        {
+          "q": 786495,
+          "qHex": "0xc003f",
+          "kind": "utf8_z",
+          "text": "no provider library mounted for the emitted heuristic task"
+        },
+        {
+          "q": 786500,
+          "qHex": "0xc0044",
+          "kind": "hex",
+          "hex": "0eff11",
+          "siHint": 1048591,
+          "siHintHex": "0x10000f"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "未解决汇报模板"
+        }
+      ]
+    },
+    {
+      "si": 1900558,
+      "siHex": "0x1d000e",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":16,\"65997\":9}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 1900559,
+      "siHex": "0x1d000f",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:explorer:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Explorer_KRS\",\"kbName\":\"认识论探索知识库\",\"entry\":65991,\"offsetHex\":\"0x1D0000\",\"objectCount\":16,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论探索知识库管辖私域段 0x1D0000，承载 16 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论探索知识库\",\"Epi_Explorer_KRS\",\"explorer\",\"概念解析路由\",\"立场查找路由\",\"论证追踪路由\",\"立场比较路由\",\"证据评估路由\",\"反例查找路由\",\"探索器主能力\",\"未解决汇报模板\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论探索知识库）：负责认识论知识图谱跨库导览、专题检索入口与比较路径组织的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"修改下层专库原始概念断言\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(16处)\",\"Epi_Questions_KRS\":\"认识论问题知识库：意向性概念/类型引用(9处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论探索知识库（Epi_Explorer_KRS，范畴域 dom.epistemology:explorer:concept）：认识论与意向性理论专库（认识论探索知识库）：负责认识论知识图谱跨库导览、专题检索入口与比较路径组织的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
+        },
+        {
+          "q": 1900548,
+          "qHex": "0x1d0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

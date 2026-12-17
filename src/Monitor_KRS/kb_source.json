@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Monitor_KRS",
   "name": "监控知识库",
   "anchoring": {
@@ -21,16 +21,37 @@
   },
   "loadProfile": "FullFeatured",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\Monitor_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 1016,
+  "mergedSha256": "0f3599e5836e1a3dfccffbeec35af827dd35cb46e95867692178af0a5b1382d7",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "Monitor_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_Monitor_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/Monitor.cpp",
     "h.cpp/Monitor.h",
     "h.cpp/MonitorIntentionalitySuperIndex.h",
     "h.cpp/MonitorKRSData.cpp",
     "h.cpp/MonitorTest.cpp",
-    "h.cpp/MonitorTestMain.cpp"
+    "h.cpp/MonitorTestMain.cpp",
+    "h.cpp/Monitor_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/Daemon监控智能体-设计方案.md",
+    "docs/maps/Monitor_Base-Project.md",
+    "docs/maps/Monitor_Base/MonitorAttachProvider.md",
+    "docs/maps/Monitor_Base/MonitorEvaluate.md",
+    "docs/maps/Monitor_Base/MonitorGetPlan.md",
+    "docs/maps/Monitor_Base/MonitorGetSelect.md",
+    "docs/maps/Monitor_Base/MonitorReport.md",
+    "docs/maps/Monitor_Base/MonitorReset.md",
+    "docs/maps/Monitor_Base/MonitorSample.md",
+    "docs/maps/Monitor_Base/MonitorSetPlan.md",
+    "docs/maps/Monitor_Base/MonitorSetSelect.md",
+    "docs/maps/Monitor_Base/MonitorStatus.md",
+    "docs/maps/Monitor_Base/MonitorVersion.md"
   ],
   "hasSolutions": true,
   "hasBranchFilters": false,
@@ -92,8 +113,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.agent_monitor",

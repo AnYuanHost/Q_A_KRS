@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBLoadFlow_MapOverview_KRS",
   "name": "加载流程映射概述知识库",
   "anchoring": {
@@ -19,9 +19,19 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 20,
+  "mergedSha256": "5fdcca0c0ac4ada819318292185580bf8cc4a447bcb2c55977dd64936738e411",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBLifecycleQueuePoll.md",
+    "docs/maps/KBLifecycle_Base/KBLifecycleQueuePush.md",
+    "docs/maps/KBLifecycle_Base/KBLoadFlowEvalCandidate.md",
+    "docs/maps/KBLifecycle_Base/KBTargetSpecifyResolve.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +39,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

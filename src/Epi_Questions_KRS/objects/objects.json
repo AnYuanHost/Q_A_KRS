@@ -1,0 +1,828 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Questions_KRS",
+  "isiOffset": "0x100000",
+  "objectCount": 23,
+  "mergedSha256": "f66013eb47adaddebd342e571f9271396c0bcd116aefa9efc04fc523944e08cc",
+  "objects": [
+    {
+      "si": 1048576,
+      "siHex": "0x100000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 1048578,
+          "qHex": "0x100002",
+          "kind": "hex",
+          "hex": "01000000030000000eff03"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 1048577,
+      "siHex": "0x100001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 1048578,
+          "qHex": "0x100002",
+          "kind": "hex",
+          "hex": "01000000030000000eff03030000000eff02030000000eff07"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 1048578,
+      "siHex": "0x100002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 1048579,
+      "siHex": "0x100003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 1048578,
+          "qHex": "0x100002",
+          "kind": "hex",
+          "hex": "01000000030000000eff02030000000eff18"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 1048580,
+      "siHex": "0x100004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 1048614,
+          "qHex": "0x100026",
+          "kind": "hex",
+          "hex": "0eff02",
+          "siHint": 1048576,
+          "siHintHex": "0x100000"
+        },
+        {
+          "q": 1048652,
+          "qHex": "0x10004c",
+          "kind": "hex",
+          "hex": "0eff07",
+          "siHint": 1048581,
+          "siHintHex": "0x100005"
+        }
+      ]
+    },
+    {
+      "si": 1048581,
+      "siHex": "0x100005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 1048578,
+          "qHex": "0x100002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 1048582,
+      "siHex": "0x100006",
+      "showName": "概念解析",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:resolve-concept"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "概念解析"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.ResolveConcept {term, lang?, tradition?} -> senses+disambiguation"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "概念解析"
+        }
+      ]
+    },
+    {
+      "si": 1048583,
+      "siHex": "0x100007",
+      "showName": "立场检索",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:find-position"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "立场检索"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.FindPosition {question, holder?, context?} -> attributed positions"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "立场检索"
+        }
+      ]
+    },
+    {
+      "si": 1048584,
+      "siHex": "0x100008",
+      "showName": "论证追踪",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:trace-argument"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "论证追踪"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.TraceArgument {claim, depth?} -> premises/conclusion/objections"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "论证追踪"
+        }
+      ]
+    },
+    {
+      "si": 1048585,
+      "siHex": "0x100009",
+      "showName": "立场比较",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:compare-positions"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "立场比较"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.ComparePositions {positions, dims} -> agreements/differences"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "立场比较"
+        }
+      ]
+    },
+    {
+      "si": 1048586,
+      "siHex": "0x10000a",
+      "showName": "证据评价",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:assess-evidence"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据评价"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.AssessEvidence {claim, evidence, perspective} -> evaluation"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "证据评价"
+        }
+      ]
+    },
+    {
+      "si": 1048587,
+      "siHex": "0x10000b",
+      "showName": "反论证检索",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:find-counterargument"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反论证检索"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.FindCounterargument {argument, scope?} -> counterexamples"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "反论证检索"
+        }
+      ]
+    },
+    {
+      "si": 1048588,
+      "siHex": "0x10000c",
+      "showName": "未解上报",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff14",
+          "siHint": 786450,
+          "siHintHex": "0xc0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:q:report-unresolved"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "未解上报"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Epi.ReportUnresolved {task, cause, context} -> kernel unresolved record"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "未解上报"
+        }
+      ]
+    },
+    {
+      "si": 1048589,
+      "siHex": "0x10000d",
+      "showName": "已解决",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "RESOLVED"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "已解决"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "已解决"
+        }
+      ]
+    },
+    {
+      "si": 1048590,
+      "siHex": "0x10000e",
+      "showName": "部分解决",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "PARTIAL"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "部分解决"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "部分解决"
+        }
+      ]
+    },
+    {
+      "si": 1048591,
+      "siHex": "0x10000f",
+      "showName": "无解法提供库",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "NO_PROVIDER"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "无解法提供库"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "无解法提供库"
+        }
+      ]
+    },
+    {
+      "si": 1048592,
+      "siHex": "0x100010",
+      "showName": "无匹配解法",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "NO_MATCH"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "无匹配解法"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "无匹配解法"
+        }
+      ]
+    },
+    {
+      "si": 1048593,
+      "siHex": "0x100011",
+      "showName": "来源缺失",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "SOURCE_MISSING"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "来源缺失"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "来源缺失"
+        }
+      ]
+    },
+    {
+      "si": 1048594,
+      "siHex": "0x100012",
+      "showName": "歧义未消",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "AMBIGUOUS"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "歧义未消"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "歧义未消"
+        }
+      ]
+    },
+    {
+      "si": 1048595,
+      "siHex": "0x100013",
+      "showName": "预算耗尽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "LIMIT"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "预算耗尽"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "预算耗尽"
+        }
+      ]
+    },
+    {
+      "si": 1048596,
+      "siHex": "0x100014",
+      "showName": "执行错误",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ERROR"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "执行错误"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "执行错误"
+        }
+      ]
+    },
+    {
+      "si": 1048597,
+      "siHex": "0x100015",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":22}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 1048598,
+      "siHex": "0x100016",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:questions:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Questions_KRS\",\"kbName\":\"认识论问题知识库\",\"entry\":65997,\"offsetHex\":\"0x100000\",\"objectCount\":23,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\",\"概念解析\",\"立场检索\",\"论证追踪\",\"立场比较\",\"证据评价\"],\"summary\":\"认识论问题知识库管辖私域段 0x100000，承载 23 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论问题知识库\",\"Epi_Questions_KRS\",\"questions\",\"已解决\",\"部分解决\",\"无解法提供库\",\"无匹配解法\",\"来源缺失\",\"歧义未消\",\"预算耗尽\",\"执行错误\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论问题知识库）：负责认识论核心问题域（知识可能性、界限、来源与辩护结构问题谱系）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"底层内存分配\",\"窗口渲染\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(22处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论问题知识库（Epi_Questions_KRS，范畴域 dom.epistemology:questions:concept）：认识论与意向性理论专库（认识论问题知识库）：负责认识论核心问题域（知识可能性、界限、来源与辩护结构问题谱系）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 1 个。"
+        },
+        {
+          "q": 1048580,
+          "qHex": "0x100004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

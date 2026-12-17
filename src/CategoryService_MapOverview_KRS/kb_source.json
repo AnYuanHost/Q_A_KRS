@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "CategoryService_MapOverview_KRS",
   "name": "范畴服务映射概述知识库",
   "anchoring": {
@@ -19,9 +19,19 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 20,
+  "mergedSha256": "e878e5d629d92d4f9f11b7ba7c14ce0d9db97a9c1c4a94ecb63a491561de6424",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Service_Base/CategoryAudit.md",
+    "docs/maps/Service_Base/CategoryBoundaryCheck.md",
+    "docs/maps/Service_Base/CategoryProbe.md",
+    "docs/maps/Service_Base/CategorySync.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +39,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

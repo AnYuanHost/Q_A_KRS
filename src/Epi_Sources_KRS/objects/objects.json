@@ -1,0 +1,1118 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Sources_KRS",
+  "isiOffset": "0x0D0000",
+  "objectCount": 25,
+  "mergedSha256": "348d981aecf29c0d802beef3cd58633227aeb8af952a3135ca0a4687c75e0bf6",
+  "objects": [
+    {
+      "si": 851968,
+      "siHex": "0xd0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 851970,
+          "qHex": "0xd0002",
+          "kind": "hex",
+          "hex": "01000000030000000bff03"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 851969,
+      "siHex": "0xd0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 851970,
+          "qHex": "0xd0002",
+          "kind": "hex",
+          "hex": "01000000030000000bff03030000000bff02030000000bff07"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 851970,
+      "siHex": "0xd0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 851971,
+      "siHex": "0xd0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 851970,
+          "qHex": "0xd0002",
+          "kind": "hex",
+          "hex": "01000000030000000bff02030000000bff1a"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 851972,
+      "siHex": "0xd0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 852006,
+          "qHex": "0xd0026",
+          "kind": "hex",
+          "hex": "0bff02",
+          "siHint": 851968,
+          "siHintHex": "0xd0000"
+        },
+        {
+          "q": 852044,
+          "qHex": "0xd004c",
+          "kind": "hex",
+          "hex": "0bff07",
+          "siHint": 851973,
+          "siHintHex": "0xd0005"
+        }
+      ]
+    },
+    {
+      "si": 851973,
+      "siHex": "0xd0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 851970,
+          "qHex": "0xd0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 851974,
+      "siHex": "0xd0006",
+      "showName": "大卫·休谟",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:hume"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "大卫·休谟"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1711-1776 | British empiricist"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "David Hume"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "大卫·休谟"
+        }
+      ]
+    },
+    {
+      "si": 851975,
+      "siHex": "0xd0007",
+      "showName": "伊曼努尔·康德",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:kant"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "伊曼努尔·康德"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1724-1804 | German philosopher"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Immanuel Kant"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "伊曼努尔·康德"
+        }
+      ]
+    },
+    {
+      "si": 851976,
+      "siHex": "0xd0008",
+      "showName": "勒内·笛卡尔",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:descartes"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "勒内·笛卡尔"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1596-1650 | French rationalist"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "René Descartes"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "勒内·笛卡尔"
+        }
+      ]
+    },
+    {
+      "si": 851977,
+      "siHex": "0xd0009",
+      "showName": "乔答摩（足目）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:gautama"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "乔答摩（足目）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "c. 2nd c. CE | Nyāya-sūtra author (traditional attribution)"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Akṣapāda Gautama"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "乔答摩（足目）"
+        }
+      ]
+    },
+    {
+      "si": 851978,
+      "siHex": "0xd000a",
+      "showName": "柏拉图",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0f",
+          "siHint": 786445,
+          "siHintHex": "0xc000d"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:person:plato"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "柏拉图"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "c. 428-348 BCE | Ancient Greek philosopher"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Plato"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "柏拉图"
+        }
+      ]
+    },
+    {
+      "si": 851979,
+      "siHex": "0xd000b",
+      "showName": "人性论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:treatise"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "人性论"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1739-40"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "A Treatise of Human Nature"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4d",
+          "siHint": 786507,
+          "siHintHex": "0xc004b"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff08",
+          "siHint": 851974,
+          "siHintHex": "0xd0006"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "人性论"
+        }
+      ]
+    },
+    {
+      "si": 851980,
+      "siHex": "0xd000c",
+      "showName": "人类理解研究",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:enquiry"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "人类理解研究"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1748"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "An Enquiry concerning Human Understanding"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4d",
+          "siHint": 786507,
+          "siHintHex": "0xc004b"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff08",
+          "siHint": 851974,
+          "siHintHex": "0xd0006"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "人类理解研究"
+        }
+      ]
+    },
+    {
+      "si": 851981,
+      "siHex": "0xd000d",
+      "showName": "纯粹理性批判",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:cpr"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "纯粹理性批判"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1781/1787"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Kritik der reinen Vernunft"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff57",
+          "siHint": 786517,
+          "siHintHex": "0xc0055"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff09",
+          "siHint": 851975,
+          "siHintHex": "0xd0007"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "纯粹理性批判"
+        }
+      ]
+    },
+    {
+      "si": 851982,
+      "siHex": "0xd000e",
+      "showName": "第一哲学沉思集",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:meditations"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "第一哲学沉思集"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "1641"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Meditationes de Prima Philosophia"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff52",
+          "siHint": 786512,
+          "siHintHex": "0xc0050"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff0a",
+          "siHint": 851976,
+          "siHintHex": "0xd0008"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "第一哲学沉思集"
+        }
+      ]
+    },
+    {
+      "si": 851983,
+      "siHex": "0xd000f",
+      "showName": "正理经",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:nyayasutra"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "正理经"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "c. 2nd c. CE"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Nyāyasūtra"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4e",
+          "siHint": 786508,
+          "siHintHex": "0xc004c"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff0b",
+          "siHint": 851977,
+          "siHintHex": "0xd0009"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "正理经"
+        }
+      ]
+    },
+    {
+      "si": 851984,
+      "siHex": "0xd0010",
+      "showName": "泰阿泰德篇",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff10",
+          "siHint": 786446,
+          "siHintHex": "0xc000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:work:theaetetus"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "泰阿泰德篇"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "c. 369 BCE"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Theaetetus"
+        },
+        {
+          "q": 786468,
+          "qHex": "0xc0024",
+          "kind": "hex",
+          "hex": "0aff4d",
+          "siHint": 786507,
+          "siHintHex": "0xc004b"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786496,
+          "qHex": "0xc0040",
+          "kind": "hex",
+          "hex": "0bff0c",
+          "siHint": 851978,
+          "siHintHex": "0xd000a"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "泰阿泰德篇"
+        }
+      ]
+    },
+    {
+      "si": 851985,
+      "siHex": "0xd0011",
+      "showName": "Selby-Bigge/Nidditch edition, Oxford",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff16",
+          "siHint": 786452,
+          "siHintHex": "0xc0014"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:loc:treatise-selbybigge"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "Selby-Bigge/Nidditch edition, Oxford"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "standard scholarly edition"
+        },
+        {
+          "q": 786471,
+          "qHex": "0xc0027",
+          "kind": "hex",
+          "hex": "0bff0d",
+          "siHint": 851979,
+          "siHintHex": "0xd000b"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "Selby-Bigge/Nidditch edition, Oxford"
+        }
+      ]
+    },
+    {
+      "si": 851986,
+      "siHex": "0xd0012",
+      "showName": "Kemp Smith translation, Macmillan 1929",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff16",
+          "siHint": 786452,
+          "siHintHex": "0xc0014"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:loc:cpr-kemp-smith"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "Kemp Smith translation, Macmillan 1929"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "standard English translation"
+        },
+        {
+          "q": 786471,
+          "qHex": "0xc0027",
+          "kind": "hex",
+          "hex": "0bff0f",
+          "siHint": 851981,
+          "siHintHex": "0xd000d"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "Kemp Smith translation, Macmillan 1929"
+        }
+      ]
+    },
+    {
+      "si": 851987,
+      "siHex": "0xd0013",
+      "showName": "with Vātsyāyana bhāṣya",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff16",
+          "siHint": 786452,
+          "siHintHex": "0xc0014"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:loc:nyayasutra-vatsyayana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "with Vātsyāyana bhāṣya"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "standard commentary edition"
+        },
+        {
+          "q": 786471,
+          "qHex": "0xc0027",
+          "kind": "hex",
+          "hex": "0bff11",
+          "siHint": 851983,
+          "siHintHex": "0xd000f"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "with Vātsyāyana bhāṣya"
+        }
+      ]
+    },
+    {
+      "si": 851988,
+      "siHex": "0xd0014",
+      "showName": "_v_65796_0_9796",
+      "slots": [
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "_v_65796_0_9796"
+        }
+      ]
+    },
+    {
+      "si": 851989,
+      "siHex": "0xd0015",
+      "showName": "_v_65796_1_9958",
+      "slots": [
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "_v_65796_1_9958"
+        }
+      ]
+    },
+    {
+      "si": 851990,
+      "siHex": "0xd0016",
+      "showName": "_v_65796_2_121",
+      "slots": [
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "_v_65796_2_121"
+        }
+      ]
+    },
+    {
+      "si": 851991,
+      "siHex": "0xd0017",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":34}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 851992,
+      "siHex": "0xd0018",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:sources:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Sources_KRS\",\"kbName\":\"认识论来源知识库\",\"entry\":65796,\"offsetHex\":\"0x0D0000\",\"objectCount\":25,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论来源知识库管辖私域段 0x0D0000，承载 25 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论来源知识库\",\"Epi_Sources_KRS\",\"sources\",\"大卫·休谟\",\"伊曼努尔·康德\",\"勒内·笛卡尔\",\"乔答摩（足目）\",\"柏拉图\",\"人性论\",\"人类理解研究\",\"纯粹理性批判\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论来源知识库）：负责中西方认识论经典原典、作者、年代与文献引证索引的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"形式算术求值\",\"运行时流图调度\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(34处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论来源知识库（Epi_Sources_KRS，范畴域 dom.epistemology:sources:concept）：认识论与意向性理论专库（认识论来源知识库）：负责中西方认识论经典原典、作者、年代与文献引证索引的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 1 个。"
+        },
+        {
+          "q": 851972,
+          "qHex": "0xd0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

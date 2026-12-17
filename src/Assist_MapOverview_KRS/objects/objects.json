@@ -1,0 +1,464 @@
+{
+  "formatVersion": 1,
+  "kbId": "Assist_MapOverview_KRS",
+  "isiOffset": "0x860000",
+  "objectCount": 11,
+  "mergedSha256": "d834092cb40fb69aaa1df9ceafae13d1b361c83a70a69129eaade61b7fe08ec6",
+  "objects": [
+    {
+      "si": 8781824,
+      "siHex": "0x860000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 8781826,
+          "qHex": "0x860002",
+          "kind": "hex",
+          "hex": "010000000300000084ff03"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 8781825,
+      "siHex": "0x860001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 8781826,
+          "qHex": "0x860002",
+          "kind": "hex",
+          "hex": "010000000300000084ff030300000084ff020300000084ff0c"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 8781826,
+      "siHex": "0x860002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 8781827,
+      "siHex": "0x860003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 8781826,
+          "qHex": "0x860002",
+          "kind": "hex",
+          "hex": "010000000300000084ff020300000084ff0c"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 8781828,
+      "siHex": "0x860004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        }
+      ]
+    },
+    {
+      "si": 8781829,
+      "siHex": "0x860005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 8781826,
+          "qHex": "0x860002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 8781830,
+      "siHex": "0x860006",
+      "showName": "映射·AssistKBOpCall",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:AssistKBOpCall"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "AssistKBOpCall（`AssistKBOpCall` 目标数据元素·执行映射变换映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 AssistKBOpCall：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1f",
+          "siHint": 6225949,
+          "siHintHex": "0x5f001d"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "09ffdd",
+          "siHint": 721115,
+          "siHintHex": "0xb00db"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "84ff09",
+          "siHint": 8781831,
+          "siHintHex": "0x860007"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "84ff0a",
+          "siHint": 8781832,
+          "siHintHex": "0x860008"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "AssistKBOpCall"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "映射·AssistKBOpCall"
+        }
+      ]
+    },
+    {
+      "si": 8781831,
+      "siHex": "0x860007",
+      "showName": "概述·AssistKBOpCall",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:AssistKBOpCall"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "`AssistKBOpCall` 目标数据元素·执行映射变换映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "辅助知识库服务请求统一分发算子（处理 `assist.kb.*` 与 `kb.obj.*` 知识库运维指令）。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "84ff08",
+          "siHint": 8781830,
+          "siHintHex": "0x860006"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "84ff0a",
+          "siHint": 8781832,
+          "siHintHex": "0x860008"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] SvcPackage（已解码的服务请求 TLV 类型包）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet（可直接交由 `ServiceRespond` 写回的 3 槽响应类型包序）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "辅助知识库服务请求统一分发算子（处理 `assist.kb.*` 与 `kb.obj.*` 知识库运维指令）。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "现已同步补入 `SvcUmsFwdTable` 同模块转发，使 `AssistKBOp.lan` 脚本模式与 daemon 直派模式行为严格一致。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "AssistKBOpCall\n( SvcPackage )\nRespOrder\nTractable"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "概述·AssistKBOpCall"
+        }
+      ]
+    },
+    {
+      "si": 8781832,
+      "siHex": "0x860008",
+      "showName": "手册·AssistKBOpCall",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:AssistKBOpCall"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "AssistKBOpCall 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/Service_Base/AssistKBOpCall.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "84ff08",
+          "siHint": 8781830,
+          "siHintHex": "0x860006"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "AssistKBOpCall\n( SvcPackage )\nRespOrder\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/Service_Base/AssistKBOpCall.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "AssistKBOpCall —— `AssistKBOpCall` 目标数据元素·执行映射变换映射"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "手册·AssistKBOpCall"
+        }
+      ]
+    },
+    {
+      "si": 8781833,
+      "siHex": "0x860009",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65638\": 1, \"68100\": 1}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 8781834,
+      "siHex": "0x86000a",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Assist_MapOverview_KRS\",\"kbName\":\"辅助映射概述知识库\",\"entry\":68108,\"offsetHex\":\"0x860000\",\"objectCount\":11,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"辅助映射概述知识库管辖私域段 0x860000，承载 11 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"辅助映射概述知识库\",\"Assist_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 辅助知识库（Assist_KRS）对外提供的 1 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 Assist_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"Assist_KRS\":\"辅助知识库：提供被描述的 1 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】辅助映射概述知识库（Assist_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 辅助知识库（Assist_KRS）对外提供的 1 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
+        },
+        {
+          "q": 8781828,
+          "qHex": "0x860004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

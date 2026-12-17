@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "UiFrame_MapOverview_KRS",
   "name": "界面框架映射概述知识库",
   "anchoring": {
@@ -19,9 +19,24 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 32,
+  "mergedSha256": "3be14aaf63f67cf54c60a5f9bb9a89b7601bea902a41508010bab5508dce0778",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/UiFrame_Base-Project.md",
+    "docs/maps/UiFrame_Base/UiFrameFind.md",
+    "docs/maps/UiFrame_Base/UiFrameFlatten.md",
+    "docs/maps/UiFrame_Base/UiFrameFromSpec.md",
+    "docs/maps/UiFrame_Base/UiFrameFromTable.md",
+    "docs/maps/UiFrame_Base/UiFrameIde.md",
+    "docs/maps/UiFrame_Base/UiFrameInspire.md",
+    "docs/maps/UiFrame_Base/UiFrameValidate.md",
+    "docs/maps/UiFrame_Base/UiFrameVersion.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +44,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBComm_MapOverview_KRS",
   "name": "通信映射概述知识库",
   "anchoring": {
@@ -19,9 +19,22 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 29,
+  "mergedSha256": "afa9090632ee03d7aa108f326dbef259098f28dacde36e42524ccdab9cfedd74",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBCommPackVerify.md",
+    "docs/maps/KBLifecycle_Base/KBGitPing.md",
+    "docs/maps/KBLifecycle_Base/KBGitTransferRoster.md",
+    "docs/maps/KBLifecycle_Base/KBGitTransferSingleKB.md",
+    "docs/maps/KBLifecycle_Base/KBServerPing.md",
+    "docs/maps/KBLifecycle_Base/KBServerTransferRoster.md",
+    "docs/maps/KBLifecycle_Base/KBServerTransferSingleKB.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +42,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

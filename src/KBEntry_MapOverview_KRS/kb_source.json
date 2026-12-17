@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBEntry_MapOverview_KRS",
   "name": "条目维护映射概述知识库",
   "anchoring": {
@@ -19,9 +19,27 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 44,
+  "mergedSha256": "4167703fa3d535dd35b436625631086a059d83dca183d6e6e5e4ca20d933c180",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBEntryAllocContext.md",
+    "docs/maps/KBLifecycle_Base/KBEntryLoadIntentionality.md",
+    "docs/maps/KBLifecycle_Base/KBEntryLoadPluginDll.md",
+    "docs/maps/KBLifecycle_Base/KBEntryQueryRecord.md",
+    "docs/maps/KBLifecycle_Base/KBEntryRegisterSolutions.md",
+    "docs/maps/KBLifecycle_Base/KBEntryReleaseContext.md",
+    "docs/maps/KBLifecycle_Base/KBEntryReloadCatalog.md",
+    "docs/maps/KBLifecycle_Base/KBEntryTryLock.md",
+    "docs/maps/KBLifecycle_Base/KBEntryUnloadPluginDll.md",
+    "docs/maps/KBLifecycle_Base/KBEntryUnlock.md",
+    "docs/maps/KBLifecycle_Base/KBEntryUnregisterSolutions.md",
+    "docs/maps/KBLifecycle_Base/KBEntryUpsertState.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +47,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

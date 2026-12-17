@@ -1,0 +1,2828 @@
+{
+  "formatVersion": 1,
+  "kbId": "Logic_Categorical_KRS",
+  "isiOffset": "0x310000",
+  "objectCount": 66,
+  "mergedSha256": "3808422d3f772fa18e52fe974b7dcf4e40852b4cb6f8aa92af483b1b96ee9591",
+  "objects": [
+    {
+      "si": 3211264,
+      "siHex": "0x310000",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3211266,
+          "qHex": "0x310002",
+          "kind": "hex",
+          "hex": "01000000030000002fff03"
+        }
+      ]
+    },
+    {
+      "si": 3211265,
+      "siHex": "0x310001",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3211266,
+          "qHex": "0x310002",
+          "kind": "hex",
+          "hex": "01000000030000002fff03030000002fff02030000002fff07"
+        }
+      ]
+    },
+    {
+      "si": 3211266,
+      "siHex": "0x310002",
+      "showName": "",
+      "slots": []
+    },
+    {
+      "si": 3211267,
+      "siHex": "0x310003",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3211266,
+          "qHex": "0x310002",
+          "kind": "hex",
+          "hex": "01000000030000002fff02030000002fff43"
+        }
+      ]
+    },
+    {
+      "si": 3211268,
+      "siHex": "0x310004",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3211302,
+          "qHex": "0x310026",
+          "kind": "hex",
+          "hex": "2fff02",
+          "siHint": 3211264,
+          "siHintHex": "0x310000"
+        },
+        {
+          "q": 3211340,
+          "qHex": "0x31004c",
+          "kind": "hex",
+          "hex": "2fff07",
+          "siHint": 3211269,
+          "siHintHex": "0x310005"
+        }
+      ]
+    },
+    {
+      "si": 3211269,
+      "siHex": "0x310005",
+      "showName": "",
+      "slots": [
+        {
+          "q": 3211266,
+          "qHex": "0x310002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 3211270,
+      "siHex": "0x310006",
+      "showName": "逻辑类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:logic-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "逻辑类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "本库类型元类型：一切本库类型对象的归属类型。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "逻辑类型"
+        }
+      ]
+    },
+    {
+      "si": 3211271,
+      "siHex": "0x310007",
+      "showName": "质性类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:quality-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以本库模式登记的质性对象所归属的类型。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        }
+      ]
+    },
+    {
+      "si": 3211272,
+      "siHex": "0x310008",
+      "showName": "命题类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:proposition-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "命题类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "直言命题及其构成部分的类型。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "命题类型"
+        }
+      ]
+    },
+    {
+      "si": 3211273,
+      "siHex": "0x310009",
+      "showName": "量类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:quantity-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "量类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "全称/特称/不定三种述说方式的类型。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "量类型"
+        }
+      ]
+    },
+    {
+      "si": 3211274,
+      "siHex": "0x31000a",
+      "showName": "质类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:quality-type-own"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "肯定/否定两种质的类型（本库自有，区别于 Epi 的质性框架类型）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "质类型"
+        }
+      ]
+    },
+    {
+      "si": 3211275,
+      "siHex": "0x31000b",
+      "showName": "对当关系类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:opposition-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "对当关系类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "矛盾/反对/下反对/差等四种对当关系的类型。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "对当关系类型"
+        }
+      ]
+    },
+    {
+      "si": 3211276,
+      "siHex": "0x31000c",
+      "showName": "直接推理类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff08",
+          "siHint": 3211270,
+          "siHintHex": "0x310006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:type:immediate-inference-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "直接推理类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "换位、换质、换质位等单前提推理的类型。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "直接推理类型"
+        }
+      ]
+    },
+    {
+      "si": 3211277,
+      "siHex": "0x31000d",
+      "showName": "量为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:has-quantity"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "量为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题的量化方式。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "量为"
+        }
+      ]
+    },
+    {
+      "si": 3211278,
+      "siHex": "0x31000e",
+      "showName": "质为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:has-quality"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题的肯定/否定。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "质为"
+        }
+      ]
+    },
+    {
+      "si": 3211279,
+      "siHex": "0x31000f",
+      "showName": "编码为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:has-code"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "编码为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题的 UInt 编码（2×量+质：A=3 E=2 I=1 O=0）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "编码为"
+        }
+      ]
+    },
+    {
+      "si": 3211280,
+      "siHex": "0x310010",
+      "showName": "主词为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:subject-of"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "主词为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题的主词项。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "主词为"
+        }
+      ]
+    },
+    {
+      "si": 3211281,
+      "siHex": "0x310011",
+      "showName": "谓词为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:predicate-of"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谓词为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题的谓词项。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "谓词为"
+        }
+      ]
+    },
+    {
+      "si": 3211282,
+      "siHex": "0x310012",
+      "showName": "对当于",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:opposed-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "对当于"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对当方阵上的对应命题。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "对当于"
+        }
+      ]
+    },
+    {
+      "si": 3211283,
+      "siHex": "0x310013",
+      "showName": "对当类型为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:opposition-kind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "对当类型为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对当关系的种类。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "对当类型为"
+        }
+      ]
+    },
+    {
+      "si": 3211284,
+      "siHex": "0x310014",
+      "showName": "换位为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:converts-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换位为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "换位推理的结果命题。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换位为"
+        }
+      ]
+    },
+    {
+      "si": 3211285,
+      "siHex": "0x310015",
+      "showName": "换质为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:obverts-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换质为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "换质推理的结果命题。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换质为"
+        }
+      ]
+    },
+    {
+      "si": 3211286,
+      "siHex": "0x310016",
+      "showName": "换质位为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:contraposes-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换质位为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "换质位推理的结果命题。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换质位为"
+        }
+      ]
+    },
+    {
+      "si": 3211287,
+      "siHex": "0x310017",
+      "showName": "需要假定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:requires-assumption"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "需要假定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "该推理成立所依赖的预设（如存在预设）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "需要假定"
+        }
+      ]
+    },
+    {
+      "si": 3211288,
+      "siHex": "0x310018",
+      "showName": "依赖于",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:depends-on"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "依赖于"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内容硬依赖的库对象。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "依赖于"
+        }
+      ]
+    },
+    {
+      "si": 3211289,
+      "siHex": "0x310019",
+      "showName": "例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:example"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "典型实例。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "例"
+        }
+      ]
+    },
+    {
+      "si": 3211290,
+      "siHex": "0x31001a",
+      "showName": "希腊术语",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:greek-term"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "希腊术语"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "亚里士多德原文术语。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "希腊术语"
+        }
+      ]
+    },
+    {
+      "si": 3211291,
+      "siHex": "0x31001b",
+      "showName": "注释",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:note"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "注释"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "补充说明。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "注释"
+        }
+      ]
+    },
+    {
+      "si": 3211292,
+      "siHex": "0x31001c",
+      "showName": "直言命题",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:categorical-proposition"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "直言命题"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Categorical proposition"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "断言某词项属于/不属于某词项的命题；由量与质两个维度确定形式（《解释篇》6–7）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "protasis"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "直言命题"
+        }
+      ]
+    },
+    {
+      "si": 3211293,
+      "siHex": "0x31001d",
+      "showName": "联词",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:copula"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "联词"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Copula"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接主词与谓词的\"是/不是\"；决定命题的质。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "联词"
+        }
+      ]
+    },
+    {
+      "si": 3211294,
+      "siHex": "0x31001e",
+      "showName": "主词项",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:subject-term"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "主词项"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Subject term"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题中被述说的词项（S）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "主词项"
+        }
+      ]
+    },
+    {
+      "si": 3211295,
+      "siHex": "0x31001f",
+      "showName": "谓词项",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:predicate-term"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谓词项"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Predicate term"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "命题中述说主词的词项（P）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "谓词项"
+        }
+      ]
+    },
+    {
+      "si": 3211296,
+      "siHex": "0x310020",
+      "showName": "A 命题（全称肯定）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:prop-A"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "A 命题（全称肯定）"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Universal affirmative (A)"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "Every S is P。全称且肯定；主词周延、谓词不周延。编码 3。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "A 命题（全称肯定）"
+        },
+        {
+          "q": 3211277,
+          "qHex": "0x31000d",
+          "kind": "hex",
+          "hex": "2fff26",
+          "siHint": 3211300,
+          "siHintHex": "0x310024"
+        },
+        {
+          "q": 3211278,
+          "qHex": "0x31000e",
+          "kind": "hex",
+          "hex": "2fff29",
+          "siHint": 3211303,
+          "siHintHex": "0x310027"
+        },
+        {
+          "q": 3211279,
+          "qHex": "0x31000f",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 3211297,
+      "siHex": "0x310021",
+      "showName": "E 命题（全称否定）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:prop-E"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "E 命题（全称否定）"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Universal negative (E)"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "No S is P。全称且否定；主词与谓词皆周延。编码 2。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "E 命题（全称否定）"
+        },
+        {
+          "q": 3211277,
+          "qHex": "0x31000d",
+          "kind": "hex",
+          "hex": "2fff26",
+          "siHint": 3211300,
+          "siHintHex": "0x310024"
+        },
+        {
+          "q": 3211278,
+          "qHex": "0x31000e",
+          "kind": "hex",
+          "hex": "2fff2a",
+          "siHint": 3211304,
+          "siHintHex": "0x310028"
+        },
+        {
+          "q": 3211279,
+          "qHex": "0x31000f",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        }
+      ]
+    },
+    {
+      "si": 3211298,
+      "siHex": "0x310022",
+      "showName": "I 命题（特称肯定）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:prop-I"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "I 命题（特称肯定）"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Particular affirmative (I)"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "Some S is P。特称且肯定；两项皆不周延。编码 1。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "I 命题（特称肯定）"
+        },
+        {
+          "q": 3211277,
+          "qHex": "0x31000d",
+          "kind": "hex",
+          "hex": "2fff27",
+          "siHint": 3211301,
+          "siHintHex": "0x310025"
+        },
+        {
+          "q": 3211278,
+          "qHex": "0x31000e",
+          "kind": "hex",
+          "hex": "2fff29",
+          "siHint": 3211303,
+          "siHintHex": "0x310027"
+        },
+        {
+          "q": 3211279,
+          "qHex": "0x31000f",
+          "kind": "hex",
+          "hex": "01000000",
+          "siHint": 33620221,
+          "siHintHex": "0x20100fd"
+        }
+      ]
+    },
+    {
+      "si": 3211299,
+      "siHex": "0x310023",
+      "showName": "O 命题（特称否定）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:prop-O"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "O 命题（特称否定）"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Particular negative (O)"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "Some S is not P。特称且否定；主词不周延、谓词周延。编码 0。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "O 命题（特称否定）"
+        },
+        {
+          "q": 3211277,
+          "qHex": "0x31000d",
+          "kind": "hex",
+          "hex": "2fff27",
+          "siHint": 3211301,
+          "siHintHex": "0x310025"
+        },
+        {
+          "q": 3211278,
+          "qHex": "0x31000e",
+          "kind": "hex",
+          "hex": "2fff2a",
+          "siHint": 3211304,
+          "siHintHex": "0x310028"
+        },
+        {
+          "q": 3211279,
+          "qHex": "0x31000f",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 3211300,
+      "siHex": "0x310024",
+      "showName": "全称",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0b",
+          "siHint": 3211273,
+          "siHintHex": "0x310009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:quantity-universal"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "全称"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Universal"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "谓词被断言属于主词的全部外延（kata pantos）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "katholou"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "全称"
+        }
+      ]
+    },
+    {
+      "si": 3211301,
+      "siHex": "0x310025",
+      "showName": "特称",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0b",
+          "siHint": 3211273,
+          "siHintHex": "0x310009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:quantity-particular"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "特称"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Particular"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "谓词被断言属于主词的部分外延（kata meros）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "kata meros"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "特称"
+        }
+      ]
+    },
+    {
+      "si": 3211302,
+      "siHex": "0x310026",
+      "showName": "不定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0b",
+          "siHint": 3211273,
+          "siHintHex": "0x310009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:quantity-indefinite"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "不定"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Indefinite"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "未标明全称或特称的述说（adihoristos）；本组不单独编码，仅标注。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "adihoristos"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "不定"
+        }
+      ]
+    },
+    {
+      "si": 3211303,
+      "siHex": "0x310027",
+      "showName": "肯定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0c",
+          "siHint": 3211274,
+          "siHintHex": "0x31000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:quality-affirmative"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "肯定"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Affirmative"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "把谓词归属于主词。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "kataphasis"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "肯定"
+        }
+      ]
+    },
+    {
+      "si": 3211304,
+      "siHex": "0x310028",
+      "showName": "否定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0c",
+          "siHint": 3211274,
+          "siHintHex": "0x31000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:quality-negative"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "否定"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Negative"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "把谓词从主词排除。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "apophasis"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "否定"
+        }
+      ]
+    },
+    {
+      "si": 3211305,
+      "siHex": "0x310029",
+      "showName": "对当方阵",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0d",
+          "siHint": 3211275,
+          "siHintHex": "0x31000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:square-of-opposition"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "对当方阵"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Square of opposition"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "A/E/I/O 四形式之间的对当关系图式（《解释篇》6–7；后世整理为方阵）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "对当方阵"
+        },
+        {
+          "q": 3211291,
+          "qHex": "0x31001b",
+          "kind": "utf8_z",
+          "text": "A–O 与 E–I 矛盾；A–E 反对；I–O 下反对；A→I、E→O 差等。"
+        }
+      ]
+    },
+    {
+      "si": 3211306,
+      "siHex": "0x31002a",
+      "showName": "矛盾关系",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0d",
+          "siHint": 3211275,
+          "siHintHex": "0x31000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:contradictory"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "矛盾关系"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Contradictory"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "A–O、E–I：不能同真亦不能同假，恰有一真。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "antiphasis"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "矛盾关系"
+        }
+      ]
+    },
+    {
+      "si": 3211307,
+      "siHex": "0x31002b",
+      "showName": "反对关系",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0d",
+          "siHint": 3211275,
+          "siHintHex": "0x31000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:contrary"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反对关系"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Contrary"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "A–E：不能同真，可以同假。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "enantia"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "反对关系"
+        }
+      ]
+    },
+    {
+      "si": 3211308,
+      "siHex": "0x31002c",
+      "showName": "下反对关系",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0d",
+          "siHint": 3211275,
+          "siHintHex": "0x31000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:subcontrary"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "下反对关系"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Subcontrary"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "I–O：不能同假，可以同真（依赖存在预设）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "下反对关系"
+        },
+        {
+          "q": 3211287,
+          "qHex": "0x310017",
+          "kind": "hex",
+          "hex": "2fff35",
+          "siHint": 3211315,
+          "siHintHex": "0x310033"
+        }
+      ]
+    },
+    {
+      "si": 3211309,
+      "siHex": "0x31002d",
+      "showName": "差等关系",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0d",
+          "siHint": 3211275,
+          "siHintHex": "0x31000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:subalternation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "差等关系"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Subalternation"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "A→I、E→O：全称真则特称真（依赖存在预设）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "差等关系"
+        },
+        {
+          "q": 3211287,
+          "qHex": "0x310017",
+          "kind": "hex",
+          "hex": "2fff35",
+          "siHint": 3211315,
+          "siHintHex": "0x310033"
+        }
+      ]
+    },
+    {
+      "si": 3211310,
+      "siHex": "0x31002e",
+      "showName": "换位",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0e",
+          "siHint": 3211276,
+          "siHintHex": "0x31000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:conversion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换位"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Conversion"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "交换主词与谓词位置的直接推理（《前分析篇》I.2）。"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "antistrophe"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换位"
+        },
+        {
+          "q": 3211288,
+          "qHex": "0x310018",
+          "kind": "hex",
+          "hex": "2fff23",
+          "siHint": 3211297,
+          "siHintHex": "0x310021"
+        },
+        {
+          "q": 3211291,
+          "qHex": "0x31001b",
+          "kind": "utf8_z",
+          "text": "E、I 可简单换位；A 限量换位为 I；O 不可换位。"
+        }
+      ]
+    },
+    {
+      "si": 3211311,
+      "siHex": "0x31002f",
+      "showName": "简单换位",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0e",
+          "siHint": 3211276,
+          "siHintHex": "0x31000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:simple-conversion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "简单换位"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Simple conversion"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "E→E、I→I：形式不变地交换主谓，两方向皆有效。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "简单换位"
+        },
+        {
+          "q": 3211288,
+          "qHex": "0x310018",
+          "kind": "hex",
+          "hex": "2fff30",
+          "siHint": 3211310,
+          "siHintHex": "0x31002e"
+        }
+      ]
+    },
+    {
+      "si": 3211312,
+      "siHex": "0x310030",
+      "showName": "限量换位",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0e",
+          "siHint": 3211276,
+          "siHintHex": "0x31000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:conversion-per-accidens"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "限量换位"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Conversion per accidens"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "A→I：全称肯定换位后降为特称肯定（依赖非空词项假定）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "限量换位"
+        },
+        {
+          "q": 3211288,
+          "qHex": "0x310018",
+          "kind": "hex",
+          "hex": "2fff36",
+          "siHint": 3211316,
+          "siHintHex": "0x310034"
+        }
+      ]
+    },
+    {
+      "si": 3211313,
+      "siHex": "0x310031",
+      "showName": "换质",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0e",
+          "siHint": 3211276,
+          "siHintHex": "0x31000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:obversion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换质"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Obversion"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "改变命题的质并把谓词换成其矛盾概念，形式 A↔E、I↔O。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换质"
+        },
+        {
+          "q": 3211288,
+          "qHex": "0x310018",
+          "kind": "hex",
+          "hex": "2fff23",
+          "siHint": 3211297,
+          "siHintHex": "0x310021"
+        }
+      ]
+    },
+    {
+      "si": 3211314,
+      "siHex": "0x310032",
+      "showName": "换质位",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0e",
+          "siHint": 3211276,
+          "siHintHex": "0x31000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:contraposition"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换质位"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Contraposition"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "先换质再换位（或反之）的复合直接推理；A 命题换质位得 A。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换质位"
+        },
+        {
+          "q": 3211324,
+          "qHex": "0x31003c",
+          "kind": "hex",
+          "hex": "2fff41",
+          "siHint": 3211327,
+          "siHintHex": "0x31003f"
+        }
+      ]
+    },
+    {
+      "si": 3211315,
+      "siHex": "0x310033",
+      "showName": "存在预设",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:existential-import"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "存在预设"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Existential import"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "全称命题是否蕴含相应特称命题的主词存在；亚里士多德默认词项非空，故 A→I、E→O 的弱化成立。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "存在预设"
+        }
+      ]
+    },
+    {
+      "si": 3211316,
+      "siHex": "0x310034",
+      "showName": "非空词项假定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:nonempty-term-assumption"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "非空词项假定"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Non-empty term assumption"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "三段论系统中所有词项外延非空的假定——弱式（Barbari 等）与限量换位的前提。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "非空词项假定"
+        }
+      ]
+    },
+    {
+      "si": 3211317,
+      "siHex": "0x310035",
+      "showName": "命题编码约定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:proposition-code"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "命题编码约定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "code = 2×量 + 质（全称=1 特称=0，肯定=1 否定=0）→ A=3 E=2 I=1 O=0；脚本解法 LogicPropAnalyze/LogicSyllogismCheck 使用该编码。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "命题编码约定"
+        }
+      ]
+    },
+    {
+      "si": 3211318,
+      "siHex": "0x310036",
+      "showName": "例：Every S is P",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:ex-every-s-p"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例：Every S is P"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "A 命题的自然语言实例。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "例：Every S is P"
+        }
+      ]
+    },
+    {
+      "si": 3211319,
+      "siHex": "0x310037",
+      "showName": "例：No S is P",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:ex-no-s-p"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例：No S is P"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "E 命题的自然语言实例。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "例：No S is P"
+        }
+      ]
+    },
+    {
+      "si": 3211320,
+      "siHex": "0x310038",
+      "showName": "例：Some S is P",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:ex-some-s-p"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例：Some S is P"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "I 命题的自然语言实例。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "例：Some S is P"
+        }
+      ]
+    },
+    {
+      "si": 3211321,
+      "siHex": "0x310039",
+      "showName": "例：Some S is not P",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:ex-some-s-not-p"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例：Some S is not P"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "O 命题的自然语言实例。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "例：Some S is not P"
+        }
+      ]
+    },
+    {
+      "si": 3211322,
+      "siHex": "0x31003a",
+      "showName": "来源：《解释篇》6–7、17a–18a",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:source-de-interpretation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "来源：《解释篇》6–7、17a–18a"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "四形式与矛盾关系的文本依据。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "来源：《解释篇》6–7、17a–18a"
+        }
+      ]
+    },
+    {
+      "si": 3211323,
+      "siHex": "0x31003b",
+      "showName": "来源：《前分析篇》I.2",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:source-prior-analytics-i2"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "来源：《前分析篇》I.2"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "换位三式的文本依据（Eab→Eba、Iab→Iba、Aab→Iba）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "来源：《前分析篇》I.2"
+        }
+      ]
+    },
+    {
+      "si": 3211324,
+      "siHex": "0x31003c",
+      "showName": "依赖集合为",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:depends-on-set"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "依赖集合为"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "多值依赖关系所指向的集合对象。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "依赖集合为"
+        }
+      ]
+    },
+    {
+      "si": 3211325,
+      "siHex": "0x31003d",
+      "showName": "成员 0",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:member-0"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "成员 0"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "集合对象的有序成员槽 0（多值关系用有序编号槽区分）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "成员 0"
+        }
+      ]
+    },
+    {
+      "si": 3211326,
+      "siHex": "0x31003e",
+      "showName": "成员 1",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff09",
+          "siHint": 3211271,
+          "siHintHex": "0x310007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:q:member-1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "成员 1"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "集合对象的有序成员槽 1。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "成员 1"
+        }
+      ]
+    },
+    {
+      "si": 3211327,
+      "siHex": "0x31003f",
+      "showName": "换质位所依赖的推理集合",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "2fff0a",
+          "siHint": 3211272,
+          "siHintHex": "0x310008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "lc:c:set-contraposition-deps"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "换质位所依赖的推理集合"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "换质位（contraposition）的依赖集合：换质与换位两步（多值关系用集合对象）。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "换质位所依赖的推理集合"
+        },
+        {
+          "q": 3211325,
+          "qHex": "0x31003d",
+          "kind": "hex",
+          "hex": "2fff33",
+          "siHint": 3211313,
+          "siHintHex": "0x310031"
+        },
+        {
+          "q": 3211326,
+          "qHex": "0x31003e",
+          "kind": "hex",
+          "hex": "2fff30",
+          "siHint": 3211310,
+          "siHintHex": "0x31002e"
+        }
+      ]
+    },
+    {
+      "si": 3211328,
+      "siHex": "0x310040",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 3211329,
+      "siHex": "0x310041",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.formal:logic_categorical:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Logic_Categorical_KRS\",\"kbName\":\"直言命题逻辑知识库\",\"entry\":66167,\"offsetHex\":\"0x310000\",\"objectCount\":65,\"coreTypes\":[\"逻辑类型\",\"质性类型\",\"命题类型\",\"量类型\",\"质类型\",\"对当关系类型\"],\"coreQualities\":[\"量为\",\"质为\",\"编码为\",\"主词为\",\"谓词为\",\"对当于\"],\"summary\":\"直言命题逻辑知识库管辖私域段 0x310000，承载 65 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"直言命题逻辑知识库\",\"Logic_Categorical_KRS\",\"logic_categorical\",\"逻辑类型\",\"质性类型\",\"命题类型\",\"量类型\",\"直言命题\",\"联词\",\"主词项\",\"谓词项\",\"A 命题（全称肯定）\",\"E 命题（全称否定）\",\"I 命题（特称肯定）\",\"O 命题（特称否定）\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"直言命题逻辑知识库：定义全称肯定(A)、全称否定(E)、特称肯定(I)、特称否定(O)四类直言命题编码、质与量及对当方阵关系。\",\"outOfScope\":[\"多前提三段论规则汇总推理（归属 Logic_Syllogism_KRS）\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：挂载期声明协同依赖\",\"Epi_Concepts_KRS\":\"认识论概念知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】直言命题逻辑知识库（Logic_Categorical_KRS，范畴域 dom.formal:logic_categorical:concept）：直言命题逻辑知识库：定义全称肯定(A)、全称否定(E)、特称肯定(I)、特称否定(O)四类直言命题编码、质与量及对当方阵关系。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
+        },
+        {
+          "q": 3211268,
+          "qHex": "0x310004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

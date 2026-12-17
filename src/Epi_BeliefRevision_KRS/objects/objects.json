@@ -1,0 +1,692 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_BeliefRevision_KRS",
+  "isiOffset": "0x210000",
+  "objectCount": 15,
+  "mergedSha256": "4f96b1ba4031bfe2a0112a00b418a0269b1008ec725107ef88ef2f586196aa70",
+  "objects": [
+    {
+      "si": 2162688,
+      "siHex": "0x210000",
+      "showName": "意向性信念修正知识库管理者",
+      "slots": [
+        {
+          "q": 2162690,
+          "qHex": "0x210002",
+          "kind": "hex",
+          "hex": "01000000030000001fff03"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "意向性信念修正知识库管理者"
+        }
+      ]
+    },
+    {
+      "si": 2162689,
+      "siHex": "0x210001",
+      "showName": "意向性信念修正知识库第一存储页",
+      "slots": [
+        {
+          "q": 2162690,
+          "qHex": "0x210002",
+          "kind": "hex",
+          "hex": "01000000030000001fff03030000001fff02030000001fff07"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "意向性信念修正知识库第一存储页"
+        }
+      ]
+    },
+    {
+      "si": 2162690,
+      "siHex": "0x210002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 2162691,
+      "siHex": "0x210003",
+      "showName": "意向性信念修正知识库意向性管理者字典",
+      "slots": [
+        {
+          "q": 2162690,
+          "qHex": "0x210002",
+          "kind": "hex",
+          "hex": "01000000030000001fff02030000001fff10"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "意向性信念修正知识库意向性管理者字典"
+        }
+      ]
+    },
+    {
+      "si": 2162692,
+      "siHex": "0x210004",
+      "showName": "意向性信念修正知识库基础信息",
+      "slots": [
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "意向性信念修正知识库基础信息"
+        },
+        {
+          "q": 2162726,
+          "qHex": "0x210026",
+          "kind": "hex",
+          "hex": "1fff02",
+          "siHint": 2162688,
+          "siHintHex": "0x210000"
+        },
+        {
+          "q": 2162764,
+          "qHex": "0x21004c",
+          "kind": "hex",
+          "hex": "1fff07",
+          "siHint": 2162693,
+          "siHintHex": "0x210005"
+        }
+      ]
+    },
+    {
+      "si": 2162693,
+      "siHex": "0x210005",
+      "showName": "意向性信念修正知识库依赖信息实例",
+      "slots": [
+        {
+          "q": 2162690,
+          "qHex": "0x210002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "意向性信念修正知识库依赖信息实例"
+        }
+      ]
+    },
+    {
+      "si": 2162694,
+      "siHex": "0x210006",
+      "showName": "冲突·J1与E2",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff46",
+          "siHint": 1966148,
+          "siHintHex": "0x1e0044"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:rev:clock:con1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "冲突·J1与E2"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "冲突实例：J1 接受「现在十点」，E2 表明钟已停——若钟停则钟面读数不指向当前时间。冲突双方均保留，不覆盖旧立场。"
+        },
+        {
+          "q": 786483,
+          "qHex": "0xc0033",
+          "kind": "hex",
+          "hex": "1eff0c",
+          "siHint": 2097162,
+          "siHintHex": "0x20000a"
+        },
+        {
+          "q": 786484,
+          "qHex": "0xc0034",
+          "kind": "hex",
+          "hex": "0aff2c",
+          "siHint": 786474,
+          "siHintHex": "0xc002a"
+        },
+        {
+          "q": 786485,
+          "qHex": "0xc0035",
+          "kind": "hex",
+          "hex": "1eff09",
+          "siHint": 2097159,
+          "siHintHex": "0x200007"
+        },
+        {
+          "q": 786486,
+          "qHex": "0xc0036",
+          "kind": "utf8_z",
+          "text": "E2 不直接否定「十点」，而是否定「钟面读数=当前时间」的桥接假设"
+        },
+        {
+          "q": 1966107,
+          "qHex": "0x1e001b",
+          "kind": "utf8_z",
+          "text": "T1（合成时刻，检出冲突）"
+        },
+        {
+          "q": 1966121,
+          "qHex": "0x1e0029",
+          "kind": "hex",
+          "hex": "1eff0a",
+          "siHint": 2097160,
+          "siHintHex": "0x200008"
+        },
+        {
+          "q": 1966122,
+          "qHex": "0x1e002a",
+          "kind": "hex",
+          "hex": "1dff0a",
+          "siHint": 2031624,
+          "siHintHex": "0x1f0008"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "冲突·J1与E2"
+        }
+      ]
+    },
+    {
+      "si": 2162695,
+      "siHex": "0x210007",
+      "showName": "修正记录·J1撤回为悬置",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff10",
+          "siHint": 1966094,
+          "siHintHex": "0x1e000e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:rev:clock:r1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正记录·J1撤回为悬置"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "信念修正规范记录：新证据触发，撤回对命题的接受，转为悬置。不采用单一概率或信念修正理论；保留旧立场与理由。"
+        },
+        {
+          "q": 786498,
+          "qHex": "0xc0042",
+          "kind": "hex",
+          "hex": "1eff1a",
+          "siHint": 2097176,
+          "siHintHex": "0x200018"
+        },
+        {
+          "q": 1966107,
+          "qHex": "0x1e001b",
+          "kind": "utf8_z",
+          "text": "T2（合成时刻）"
+        },
+        {
+          "q": 1966128,
+          "qHex": "0x1e0030",
+          "kind": "hex",
+          "hex": "1eff0c",
+          "siHint": 2097162,
+          "siHintHex": "0x20000a"
+        },
+        {
+          "q": 1966129,
+          "qHex": "0x1e0031",
+          "kind": "hex",
+          "hex": "1eff16",
+          "siHint": 2097172,
+          "siHintHex": "0x200014"
+        },
+        {
+          "q": 1966130,
+          "qHex": "0x1e0032",
+          "kind": "hex",
+          "hex": "1eff09",
+          "siHint": 2097159,
+          "siHintHex": "0x200007"
+        },
+        {
+          "q": 1966131,
+          "qHex": "0x1e0033",
+          "kind": "utf8_z",
+          "text": "E2 削弱 E1 作为当前时间依据的可靠性，撤回接受转悬置"
+        },
+        {
+          "q": 1966152,
+          "qHex": "0x1e0048",
+          "kind": "hex",
+          "hex": "1cff52",
+          "siHint": 1966160,
+          "siHintHex": "0x1e0050"
+        },
+        {
+          "q": 1966153,
+          "qHex": "0x1e0049",
+          "kind": "hex",
+          "hex": "1dff09",
+          "siHint": 2031623,
+          "siHintHex": "0x1f0007"
+        },
+        {
+          "q": 1966154,
+          "qHex": "0x1e004a",
+          "kind": "hex",
+          "hex": "1cff53",
+          "siHint": 1966161,
+          "siHintHex": "0x1e0051"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "修正记录·J1撤回为悬置"
+        }
+      ]
+    },
+    {
+      "si": 2162696,
+      "siHex": "0x210008",
+      "showName": "钟表信念谱系",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff49",
+          "siHint": 1966151,
+          "siHintHex": "0x1e0047"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:rev:clock:lineage"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "钟表信念谱系"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "版本谱系：命题「现在是十点」的判断版本链 J1→J2 及修正记录。命题身份不变，判断版本沿修正事件推进。"
+        },
+        {
+          "q": 1966155,
+          "qHex": "0x1e004b",
+          "kind": "hex",
+          "hex": "1fff0b",
+          "siHint": 2162697,
+          "siHintHex": "0x210009"
+        },
+        {
+          "q": 1966156,
+          "qHex": "0x1e004c",
+          "kind": "hex",
+          "hex": "1eff16",
+          "siHint": 2097172,
+          "siHintHex": "0x200014"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "钟表信念谱系"
+        }
+      ]
+    },
+    {
+      "si": 2162697,
+      "siHex": "0x210009",
+      "showName": "谱系成员",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff60",
+          "siHint": 786526,
+          "siHintHex": "0xc005e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:rev:clock:lineage:1966155"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谱系成员"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "多值集合：epi:rev:clock:lineage 的质性 1966155"
+        },
+        {
+          "q": 786528,
+          "qHex": "0xc0060",
+          "kind": "hex",
+          "hex": "1fff0c",
+          "siHint": 2162698,
+          "siHintHex": "0x21000a"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "谱系成员"
+        }
+      ]
+    },
+    {
+      "si": 2162698,
+      "siHex": "0x21000a",
+      "showName": "谱系成员·成员0",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:rev:clock:lineage:1966155#0"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谱系成员·成员0"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "集合 epi:set:epi:rev:clock:lineage:1966155 的成员项"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "1eff0c",
+          "siHint": 2097162,
+          "siHintHex": "0x20000a"
+        },
+        {
+          "q": 786530,
+          "qHex": "0xc0062",
+          "kind": "hex",
+          "hex": "1fff0d",
+          "siHint": 2162699,
+          "siHintHex": "0x21000b"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "谱系成员·成员0"
+        }
+      ]
+    },
+    {
+      "si": 2162699,
+      "siHex": "0x21000b",
+      "showName": "谱系成员·成员1",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:rev:clock:lineage:1966155#1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谱系成员·成员1"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "集合 epi:set:epi:rev:clock:lineage:1966155 的成员项"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "1eff16",
+          "siHint": 2097172,
+          "siHintHex": "0x200014"
+        },
+        {
+          "q": 786530,
+          "qHex": "0xc0062",
+          "kind": "hex",
+          "hex": "1fff0e",
+          "siHint": 2162700,
+          "siHintHex": "0x21000c"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "谱系成员·成员1"
+        }
+      ]
+    },
+    {
+      "si": 2162700,
+      "siHex": "0x21000c",
+      "showName": "谱系成员·成员2",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:rev:clock:lineage:1966155#2"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谱系成员·成员2"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "集合 epi:set:epi:rev:clock:lineage:1966155 的成员项"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "1fff09",
+          "siHint": 2162695,
+          "siHintHex": "0x210007"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "谱系成员·成员2"
+        }
+      ]
+    },
+    {
+      "si": 2162701,
+      "siHex": "0x21000d",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":5,\"66003\":5,\"66009\":2,\"66015\":10}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 2162702,
+      "siHex": "0x21000e",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:belief_revision:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_BeliefRevision_KRS\",\"kbName\":\"意向性信念修正知识库\",\"entry\":66021,\"offsetHex\":\"0x210000\",\"objectCount\":15,\"coreTypes\":[],\"coreQualities\":[],\"summary\":\"意向性信念修正知识库管辖私域段 0x210000，承载 15 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"意向性信念修正知识库\",\"Epi_BeliefRevision_KRS\",\"belief_revision\",\"意向性信念修正知识库意向性管理者字典\",\"意向性信念修正知识库基础信息\",\"意向性信念修正知识库依赖信息实例\",\"修正记录·J1撤回为悬置\",\"钟表信念谱系\",\"谱系成员\",\"谱系成员·成员0\",\"谱系成员·成员1\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（意向性信念修正知识库）：负责信念修正理论（AGM 扩展/收缩/修正公设、认知承诺与反例更新机制）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"直接改写内核 65558 挂载字典\"],\"delegatedTo\":{\"Epi_IntentionalSchema_KRS\":\"意向性模式知识库：意向性概念/类型引用(5处)\",\"Epi_EvidenceJudgment_KRS\":\"意向性证据判断知识库：意向性概念/类型引用(10处)\",\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(5处)\",\"Epi_CognitiveActs_KRS\":\"意向性认识活动知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】意向性信念修正知识库（Epi_BeliefRevision_KRS，范畴域 dom.epistemology:belief_revision:concept）：认识论与意向性理论专库（意向性信念修正知识库）：负责信念修正理论（AGM 扩展/收缩/修正公设、认知承诺与反例更新机制）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 4 个。"
+        },
+        {
+          "q": 2162692,
+          "qHex": "0x210004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

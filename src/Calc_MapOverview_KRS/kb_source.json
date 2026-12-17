@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Calc_MapOverview_KRS",
   "name": "计算器核心映射概述知识库",
   "anchoring": {
@@ -19,9 +19,25 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 38,
+  "mergedSha256": "a5deca796ccf735506d7da5f1030d3b2bfcd43f830e1983b7a9c8e31809933eb",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Service_Base/CalcIntStr.md",
+    "docs/maps/Service_Base/CalcParseExpr.md",
+    "docs/maps/Service_Base/CalcPostKeyedIf.md",
+    "docs/maps/Service_Base/CalcPostKeyedTask.md",
+    "docs/maps/Service_Base/CalcUIntStr.md",
+    "docs/maps/Service_Base/CalcWaitItem.md",
+    "docs/maps/Service_Base/DoubleFromStream.md",
+    "docs/maps/Service_Base/IntFromStream.md",
+    "docs/maps/Service_Base/IntIsZero.md",
+    "docs/maps/Service_Base/UIntFromStream.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +45,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

@@ -1,0 +1,709 @@
+{
+  "formatVersion": 1,
+  "kbId": "Calc_Service_MapOverview_KRS",
+  "isiOffset": "0x940000",
+  "objectCount": 14,
+  "mergedSha256": "66e84a922942311c21c37297ddace59eb07285f6d6a43337bfaf148188f875b0",
+  "objects": [
+    {
+      "si": 9699328,
+      "siHex": "0x940000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 9699330,
+          "qHex": "0x940002",
+          "kind": "hex",
+          "hex": "010000000300000092ff03"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 9699329,
+      "siHex": "0x940001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 9699330,
+          "qHex": "0x940002",
+          "kind": "hex",
+          "hex": "010000000300000092ff030300000092ff020300000092ff0f"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 9699330,
+      "siHex": "0x940002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 9699331,
+      "siHex": "0x940003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 9699330,
+          "qHex": "0x940002",
+          "kind": "hex",
+          "hex": "010000000300000092ff020300000092ff0f"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 9699332,
+      "siHex": "0x940004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        }
+      ]
+    },
+    {
+      "si": 9699333,
+      "siHex": "0x940005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 9699330,
+          "qHex": "0x940002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 9699334,
+      "siHex": "0x940006",
+      "showName": "映射·ServiceFormReceipt",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:ServiceFormReceipt"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt（服务宿主 `FormReceipt` 数据包/状态·执行映射变换映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 ServiceFormReceipt：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "32ff4f",
+          "siHint": 3407949,
+          "siHintHex": "0x34004d"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "92ff09",
+          "siHint": 9699335,
+          "siHintHex": "0x940007"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "92ff0a",
+          "siHint": 9699336,
+          "siHintHex": "0x940008"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "映射·ServiceFormReceipt"
+        }
+      ]
+    },
+    {
+      "si": 9699335,
+      "siHex": "0x940007",
+      "showName": "概述·ServiceFormReceipt",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:ServiceFormReceipt"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "服务宿主 `FormReceipt` 数据包/状态·执行映射变换映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "向前端写入只读结果回执卡片（无需用户二次输入，立即完成）。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "92ff08",
+          "siHint": 9699334,
+          "siHintHex": "0x940006"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "92ff0a",
+          "siHint": 9699336,
+          "siHintHex": "0x940008"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] FormId/Title（Stream）；[1] Label（Stream）；[2] ValueText（Stream）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "UInt/Bool（回执落盘完成标志）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "向前端写入只读结果回执卡片（无需用户二次输入，立即完成）。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "用于方案尾端非阻塞呈递计算结论或校验报告。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt\n( ReceiptTitleS LabelS AnswerS )\nReceiptDone\nTractable"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "概述·ServiceFormReceipt"
+        }
+      ]
+    },
+    {
+      "si": 9699336,
+      "siHex": "0x940008",
+      "showName": "手册·ServiceFormReceipt",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:ServiceFormReceipt"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/Service_Base/ServiceFormReceipt.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "92ff08",
+          "siHint": 9699334,
+          "siHintHex": "0x940006"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt\n( ReceiptTitleS LabelS AnswerS )\nReceiptDone\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/Service_Base/ServiceFormReceipt.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt —— 服务宿主 `FormReceipt` 数据包/状态·执行映射变换映射"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "手册·ServiceFormReceipt"
+        }
+      ]
+    },
+    {
+      "si": 9699337,
+      "siHex": "0x940009",
+      "showName": "映射·ServiceFormSubmit",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:ServiceFormSubmit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit（服务宿主 `FormSubmit` 数据包/状态·执行映射变换映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 ServiceFormSubmit：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "32ff4f",
+          "siHint": 3407949,
+          "siHintHex": "0x34004d"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "92ff0c",
+          "siHint": 9699338,
+          "siHintHex": "0x94000a"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "92ff0d",
+          "siHint": 9699339,
+          "siHintHex": "0x94000b"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "映射·ServiceFormSubmit"
+        }
+      ]
+    },
+    {
+      "si": 9699338,
+      "siHex": "0x94000a",
+      "showName": "概述·ServiceFormSubmit",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:ServiceFormSubmit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "服务宿主 `FormSubmit` 数据包/状态·执行映射变换映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "向服务交换目录投递交互式表单定义并等待前端用户提交填写结果（支持多字段字典回执）。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "92ff0b",
+          "siHint": 9699337,
+          "siHintHex": "0x940009"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "92ff0d",
+          "siHint": 9699339,
+          "siHintHex": "0x94000b"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] Title/FormId（Stream）；[1..N] 字段规格描述流"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "Stream 或结构化回执流（用户提交的字段文本值）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "向服务交换目录投递交互式表单定义并等待前端用户提交填写结果（支持多字段字典回执）。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "打通 `.lan` 解决方案（如计算器/三段论视图）与 Web 前端 `form-modal.js` 的人机交互通道。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit\n( FormTitleS FieldSpecS )\nUserInputS\nTractable"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "概述·ServiceFormSubmit"
+        }
+      ]
+    },
+    {
+      "si": 9699339,
+      "siHex": "0x94000b",
+      "showName": "手册·ServiceFormSubmit",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:ServiceFormSubmit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/Service_Base/ServiceFormSubmit.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "92ff0b",
+          "siHint": 9699337,
+          "siHintHex": "0x940009"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit\n( FormTitleS FieldSpecS )\nUserInputS\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/Service_Base/ServiceFormSubmit.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit —— 服务宿主 `FormSubmit` 数据包/状态·执行映射变换映射"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "手册·ServiceFormSubmit"
+        }
+      ]
+    },
+    {
+      "si": 9699340,
+      "siHex": "0x94000c",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"66175\": 2, \"68100\": 2}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 9699341,
+      "siHex": "0x94000d",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Calc_Service_MapOverview_KRS\",\"kbName\":\"计算器前后端服务映射概述知识库\",\"entry\":68122,\"offsetHex\":\"0x940000\",\"objectCount\":14,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"计算器前后端服务映射概述知识库管辖私域段 0x940000，承载 14 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"计算器前后端服务映射概述知识库\",\"Calc_Service_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 计算器前后端服务知识库（Calc_Service_KRS）对外提供的 2 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 Calc_Service_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"Calc_Service_KRS\":\"计算器前后端服务知识库：提供被描述的 2 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】计算器前后端服务映射概述知识库（Calc_Service_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 计算器前后端服务知识库（Calc_Service_KRS）对外提供的 2 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
+        },
+        {
+          "q": 9699332,
+          "qHex": "0x940004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

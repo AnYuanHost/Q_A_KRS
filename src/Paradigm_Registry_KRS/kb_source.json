@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Paradigm_Registry_KRS",
   "name": "范式登记知识库",
   "anchoring": {
@@ -19,9 +19,14 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 99,
+  "mergedSha256": "c5ebf5acbf1f556b45477a26cc69e5499ab0f9124e0931baa1948a1845ad875f",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -35,8 +40,8 @@
     "spec/paradigm_p02_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.paradigm_doc",

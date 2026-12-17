@@ -1,0 +1,954 @@
+{
+  "formatVersion": 1,
+  "kbId": "KBPublish_MapOverview_KRS",
+  "isiOffset": "0x900000",
+  "objectCount": 17,
+  "mergedSha256": "e32b133f46b0fc252556389c7366f103a6dca2a7c847af953be77ab8cba89a32",
+  "objects": [
+    {
+      "si": 9437184,
+      "siHex": "0x900000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 9437186,
+          "qHex": "0x900002",
+          "kind": "hex",
+          "hex": "01000000030000008eff03"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 9437185,
+      "siHex": "0x900001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 9437186,
+          "qHex": "0x900002",
+          "kind": "hex",
+          "hex": "01000000030000008eff03030000008eff02030000008eff12"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 9437186,
+      "siHex": "0x900002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 9437187,
+      "siHex": "0x900003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 9437186,
+          "qHex": "0x900002",
+          "kind": "hex",
+          "hex": "01000000030000008eff02030000008eff12"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 9437188,
+      "siHex": "0x900004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        }
+      ]
+    },
+    {
+      "si": 9437189,
+      "siHex": "0x900005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 9437186,
+          "qHex": "0x900002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 9437190,
+      "siHex": "0x900006",
+      "showName": "映射·KBPublishAllocOrBumpAnchor",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBPublishAllocOrBumpAnchor"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBPublishAllocOrBumpAnchor（知识库发布唯一锚点分配与线性版本戳递增映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBPublishAllocOrBumpAnchor：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5c01ab",
+          "siHint": 6095529,
+          "siHintHex": "0x5d02a9"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "8eff09",
+          "siHint": 9437191,
+          "siHintHex": "0x900007"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8eff0a",
+          "siHint": 9437192,
+          "siHintHex": "0x900008"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBPublishAllocOrBumpAnchor"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "映射·KBPublishAllocOrBumpAnchor"
+        }
+      ]
+    },
+    {
+      "si": 9437191,
+      "siHex": "0x900007",
+      "showName": "概述·KBPublishAllocOrBumpAnchor",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBPublishAllocOrBumpAnchor"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识库发布唯一锚点分配与线性版本戳递增映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "若为首次发布的新知识库，从 merged.txt 自动探测私域段偏移与 0x27 归档方案、读取 kb_meta.json 并分配全局唯一 AnchorUid（rev=1）；若为既有库内容变更则将线性版本戳 rev 递增 +1。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "8eff08",
+          "siHint": 9437190,
+          "siHintHex": "0x900006"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8eff0a",
+          "siHint": 9437192,
+          "siHintHex": "0x900008"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "2 槽 ElementOrder：[0] TargetKBId:Stream；[1] SemverHint:Stream（语义版本号如 '1.0.0' 或 '1.1.0'）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "4 槽 ElementOrder：[0] ok:UInt(0/1)；[1] anchorUid:UInt；[2] isiOffset:UInt；[3] newRev:UInt"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "若为首次发布的新知识库，从 merged.txt 自动探测私域段偏移与 0x27 归档方案、读取 kb_meta.json 并分配全局唯一 AnchorUid（rev=1）；若为既有库内容变更则将线性版本戳 rev 递增 +1。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "支持 Bijective-256 TLV 二进制扫描自动识别私域基址与方案归档质性，无需手工填写底层偏移。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBPublishAllocOrBumpAnchor\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "概述·KBPublishAllocOrBumpAnchor"
+        }
+      ]
+    },
+    {
+      "si": 9437192,
+      "siHex": "0x900008",
+      "showName": "手册·KBPublishAllocOrBumpAnchor",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBPublishAllocOrBumpAnchor"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBPublishAllocOrBumpAnchor 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBPublishAllocOrBumpAnchor.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "8eff08",
+          "siHint": 9437190,
+          "siHintHex": "0x900006"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBPublishAllocOrBumpAnchor\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBPublishAllocOrBumpAnchor.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBPublishAllocOrBumpAnchor —— 知识库发布唯一锚点分配与线性版本戳递增映射"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "手册·KBPublishAllocOrBumpAnchor"
+        }
+      ]
+    },
+    {
+      "si": 9437193,
+      "siHex": "0x900009",
+      "showName": "映射·KBPublishExportToRegistry",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBPublishExportToRegistry"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBPublishExportToRegistry（知识库源码直发 GitHub 与 Release .krs.zip 打包上传映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBPublishExportToRegistry：定义域 UniversalSet -> 值域 UIntSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5c01ab",
+          "siHint": 6095529,
+          "siHintHex": "0x5d02a9"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "8eff0c",
+          "siHint": 9437194,
+          "siHintHex": "0x90000a"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8eff0d",
+          "siHint": 9437195,
+          "siHintHex": "0x90000b"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBPublishExportToRegistry"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "UIntSet"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "映射·KBPublishExportToRegistry"
+        }
+      ]
+    },
+    {
+      "si": 9437194,
+      "siHex": "0x90000a",
+      "showName": "概述·KBPublishExportToRegistry",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBPublishExportToRegistry"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识库源码直发 GitHub 与 Release .krs.zip 打包上传映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "将目标知识库导出至远端同步源：在 GitHub 路由下自动调用 kb_github_publisher.py 稀疏推送 src/<KBId>/ 源码与远端名录至 main 分支，同时构建 <KBId>-v<semver>-r<rev>.krs.zip 上传为 GitHub Release 资产。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "8eff0b",
+          "siHint": 9437193,
+          "siHintHex": "0x900009"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8eff0d",
+          "siHint": 9437195,
+          "siHintHex": "0x90000b"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] TargetKBId（UTF-8 字符串流：已完成锚点/版本戳登记的知识库 ID）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "4B UInt 元素（1=远端源码推送与 Release 资产包发布成功，0=导出失败）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "将目标知识库导出至远端同步源：在 GitHub 路由下自动调用 kb_github_publisher.py 稀疏推送 src/<KBId>/ 源码与远端名录至 main 分支，同时构建 <KBId>-v<semver>-r<rev>.krs.zip 上传为 GitHub Release 资产。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "无头子进程直调 + 稀疏 Git 检出 + 发布后自动重载本地 kb_catalog.json 回填下载链接与双重 SHA-256。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBPublishExportToRegistry\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "概述·KBPublishExportToRegistry"
+        }
+      ]
+    },
+    {
+      "si": 9437195,
+      "siHex": "0x90000b",
+      "showName": "手册·KBPublishExportToRegistry",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBPublishExportToRegistry"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBPublishExportToRegistry 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBPublishExportToRegistry.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "8eff0b",
+          "siHint": 9437193,
+          "siHintHex": "0x900009"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBPublishExportToRegistry\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBPublishExportToRegistry.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBPublishExportToRegistry —— 知识库源码直发 GitHub 与 Release .krs.zip 打包上传映射"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "手册·KBPublishExportToRegistry"
+        }
+      ]
+    },
+    {
+      "si": 9437196,
+      "siHex": "0x90000c",
+      "showName": "映射·KBPublishValidateLocal",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBPublishValidateLocal"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBPublishValidateLocal（待发布知识库本地产物与手册完备性预检映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBPublishValidateLocal：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5c01ab",
+          "siHint": 6095529,
+          "siHintHex": "0x5d02a9"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "8eff0f",
+          "siHint": 9437197,
+          "siHintHex": "0x90000d"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8eff10",
+          "siHint": 9437198,
+          "siHintHex": "0x90000e"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBPublishValidateLocal"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "映射·KBPublishValidateLocal"
+        }
+      ]
+    },
+    {
+      "si": 9437197,
+      "siHex": "0x90000d",
+      "showName": "概述·KBPublishValidateLocal",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBPublishValidateLocal"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "待发布知识库本地产物与手册完备性预检映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "核验 KRS/<KBId>/ 目录下 merged.txt（或散落字典）、《意向性对象手册.md》及声明的插件 DLL 是否齐备，拦截对静态种子库的误发布并计算规范清单 SHA-256。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "8eff0e",
+          "siHint": 9437196,
+          "siHintHex": "0x90000c"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8eff10",
+          "siHint": 9437198,
+          "siHintHex": "0x90000e"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] TargetKBId（UTF-8 字符串流：待发布的新研或修订知识库 ID）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "3 槽 ElementOrder：[0] validOk:UInt(1=合规可发布,0=缺失核心产物或属静态种子库)；[1] manifestSha256:Stream；[2] detectedLoadProfile:Stream"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "核验 KRS/<KBId>/ 目录下 merged.txt（或散落字典）、《意向性对象手册.md》及声明的插件 DLL 是否齐备，拦截对静态种子库的误发布并计算规范清单 SHA-256。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "自动识别 PureData / SolutionLib / PluginDll / FullFeatured 四类加载形态。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBPublishValidateLocal\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "概述·KBPublishValidateLocal"
+        }
+      ]
+    },
+    {
+      "si": 9437198,
+      "siHex": "0x90000e",
+      "showName": "手册·KBPublishValidateLocal",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBPublishValidateLocal"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBPublishValidateLocal 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBPublishValidateLocal.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "8eff0e",
+          "siHint": 9437196,
+          "siHintHex": "0x90000c"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBPublishValidateLocal\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBPublishValidateLocal.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBPublishValidateLocal —— 待发布知识库本地产物与手册完备性预检映射"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "手册·KBPublishValidateLocal"
+        }
+      ]
+    },
+    {
+      "si": 9437199,
+      "siHex": "0x90000f",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"66241\": 3, \"68100\": 3}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 9437200,
+      "siHex": "0x900010",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"KBPublish_MapOverview_KRS\",\"kbName\":\"发布映射概述知识库\",\"entry\":68118,\"offsetHex\":\"0x900000\",\"objectCount\":17,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"发布映射概述知识库管辖私域段 0x900000，承载 17 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"发布映射概述知识库\",\"KBPublish_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 发布知识库（KBPublish_KRS）对外提供的 3 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBPublish_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBPublish_KRS\":\"发布知识库：提供被描述的 3 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】发布映射概述知识库（KBPublish_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 发布知识库（KBPublish_KRS）对外提供的 3 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
+        },
+        {
+          "q": 9437188,
+          "qHex": "0x900004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

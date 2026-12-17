@@ -1,0 +1,954 @@
+{
+  "formatVersion": 1,
+  "kbId": "KBVersion_MapOverview_KRS",
+  "isiOffset": "0x8F0000",
+  "objectCount": 17,
+  "mergedSha256": "1f92801272108bc44dffea7026c0c9a784ef94fad5115ff297f3dbd8e4be7d8f",
+  "objects": [
+    {
+      "si": 9371648,
+      "siHex": "0x8f0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 9371650,
+          "qHex": "0x8f0002",
+          "kind": "hex",
+          "hex": "01000000030000008dff03"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 9371649,
+      "siHex": "0x8f0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 9371650,
+          "qHex": "0x8f0002",
+          "kind": "hex",
+          "hex": "01000000030000008dff03030000008dff02030000008dff12"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 9371650,
+      "siHex": "0x8f0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 9371651,
+      "siHex": "0x8f0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 9371650,
+          "qHex": "0x8f0002",
+          "kind": "hex",
+          "hex": "01000000030000008dff02030000008dff12"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 9371652,
+      "siHex": "0x8f0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        }
+      ]
+    },
+    {
+      "si": 9371653,
+      "siHex": "0x8f0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 9371650,
+          "qHex": "0x8f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 9371654,
+      "siHex": "0x8f0006",
+      "showName": "映射·KBVersionCompareTarget",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBVersionCompareTarget"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBVersionCompareTarget（单知识库本地与远端线性版本戳及哈希比对映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBVersionCompareTarget：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5b02eb",
+          "siHint": 6030313,
+          "siHintHex": "0x5c03e9"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "8dff09",
+          "siHint": 9371655,
+          "siHintHex": "0x8f0007"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8dff0a",
+          "siHint": 9371656,
+          "siHintHex": "0x8f0008"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBVersionCompareTarget"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "映射·KBVersionCompareTarget"
+        }
+      ]
+    },
+    {
+      "si": 9371655,
+      "siHex": "0x8f0007",
+      "showName": "概述·KBVersionCompareTarget",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBVersionCompareTarget"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "单知识库本地与远端线性版本戳及哈希比对映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对比目标知识库在本地名录中的线性版本戳（rev）及目录清单 SHA-256 与远端最新名单，裁决无需更新、未挂载冷更新（OutdatedCold）或已挂载在线热更新（OutdatedHot）。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "8dff08",
+          "siHint": 9371654,
+          "siHintHex": "0x8f0006"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8dff0a",
+          "siHint": 9371656,
+          "siHintHex": "0x8f0008"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] TargetKBId（UTF-8 字符串流：待检测版本的知识库 ID）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "5 槽 ElementOrder：[0] verdict:UInt（0=已是最新,1=需拉取更新,2=本地未安装,3=本地超前）；[1] localRev:UInt；[2] remoteRev:UInt；[3] isMounted:UInt；[4] actionTag:Stream（'UpToDate'|'OutdatedCold'|'OutdatedHot'）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "对比目标知识库在本地名录中的线性版本戳（rev）及目录清单 SHA-256 与远端最新名单，裁决无需更新、未挂载冷更新（OutdatedCold）或已挂载在线热更新（OutdatedHot）。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "即使 rev 相同而 manifestSha256 内容发生变化亦能精准识别为需更新态。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBVersionCompareTarget\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "概述·KBVersionCompareTarget"
+        }
+      ]
+    },
+    {
+      "si": 9371656,
+      "siHex": "0x8f0008",
+      "showName": "手册·KBVersionCompareTarget",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBVersionCompareTarget"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBVersionCompareTarget 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBVersionCompareTarget.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "8dff08",
+          "siHint": 9371654,
+          "siHintHex": "0x8f0006"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBVersionCompareTarget\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBVersionCompareTarget.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBVersionCompareTarget —— 单知识库本地与远端线性版本戳及哈希比对映射"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "手册·KBVersionCompareTarget"
+        }
+      ]
+    },
+    {
+      "si": 9371657,
+      "siHex": "0x8f0009",
+      "showName": "映射·KBVersionNextInstalled",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBVersionNextInstalled"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBVersionNextInstalled（本地已安装动态知识库批量巡检游标映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBVersionNextInstalled：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5b02eb",
+          "siHint": 6030313,
+          "siHintHex": "0x5c03e9"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "8dff0c",
+          "siHint": 9371658,
+          "siHintHex": "0x8f000a"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8dff0d",
+          "siHint": 9371659,
+          "siHintHex": "0x8f000b"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBVersionNextInstalled"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "映射·KBVersionNextInstalled"
+        }
+      ]
+    },
+    {
+      "si": 9371658,
+      "siHex": "0x8f000a",
+      "showName": "概述·KBVersionNextInstalled",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBVersionNextInstalled"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "本地已安装动态知识库批量巡检游标映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "按序遍历本地全部已本地化的非种子动态知识库，供批量版本巡检方案逐库发起版本检测与自动更新。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "8dff0b",
+          "siHint": 9371657,
+          "siHintHex": "0x8f0009"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8dff0d",
+          "siHint": 9371659,
+          "siHintHex": "0x8f000b"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] CursorIndex（4B UInt：当前扫描起始下标，从 0 开始）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "3 槽 ElementOrder：[0] hasMore:UInt(0/1)；[1] nextCursor:UInt；[2] kbId:Stream"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "按序遍历本地全部已本地化的非种子动态知识库，供批量版本巡检方案逐库发起版本检测与自动更新。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "自动跳过 18 个静态内核种子库。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBVersionNextInstalled\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "概述·KBVersionNextInstalled"
+        }
+      ]
+    },
+    {
+      "si": 9371659,
+      "siHex": "0x8f000b",
+      "showName": "手册·KBVersionNextInstalled",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBVersionNextInstalled"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBVersionNextInstalled 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBVersionNextInstalled.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "8dff0b",
+          "siHint": 9371657,
+          "siHintHex": "0x8f0009"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBVersionNextInstalled\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBVersionNextInstalled.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBVersionNextInstalled —— 本地已安装动态知识库批量巡检游标映射"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "手册·KBVersionNextInstalled"
+        }
+      ]
+    },
+    {
+      "si": 9371660,
+      "siHex": "0x8f000c",
+      "showName": "映射·KBVersionSyncLocalStamp",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:KBVersionSyncLocalStamp"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBVersionSyncLocalStamp（知识库更新落位后本地版本戳与语义版本号同步映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 KBVersionSyncLocalStamp：定义域 UniversalSet -> 值域 UIntSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5b02eb",
+          "siHint": 6030313,
+          "siHintHex": "0x5c03e9"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "8dff0f",
+          "siHint": 9371661,
+          "siHintHex": "0x8f000d"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8dff10",
+          "siHint": 9371662,
+          "siHintHex": "0x8f000e"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "KBVersionSyncLocalStamp"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "UIntSet"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "映射·KBVersionSyncLocalStamp"
+        }
+      ]
+    },
+    {
+      "si": 9371661,
+      "siHex": "0x8f000d",
+      "showName": "概述·KBVersionSyncLocalStamp",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:KBVersionSyncLocalStamp"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识库更新落位后本地版本戳与语义版本号同步映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "在远端新版知识库包原子替换落盘后，将该库在本地 kb_catalog.json 中的 rev、semver、releaseTag 与重算后的真实 manifestSha256 同步刷新至最新值。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "8dff0e",
+          "siHint": 9371660,
+          "siHintHex": "0x8f000c"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "8dff10",
+          "siHint": 9371662,
+          "siHintHex": "0x8f000e"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] TargetKBId（UTF-8 字符串流：刚完成远端包替换的知识库 ID）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "4B UInt 元素（同步后的最新线性版本戳 rev）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "在远端新版知识库包原子替换落盘后，将该库在本地 kb_catalog.json 中的 rev、semver、releaseTag 与重算后的真实 manifestSha256 同步刷新至最新值。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "原子写盘持久化，随后在线热更新流水线即可调用 KBLoadRequest 重新挂载新版知识库。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBVersionSyncLocalStamp\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "概述·KBVersionSyncLocalStamp"
+        }
+      ]
+    },
+    {
+      "si": 9371662,
+      "siHex": "0x8f000e",
+      "showName": "手册·KBVersionSyncLocalStamp",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:KBVersionSyncLocalStamp"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "KBVersionSyncLocalStamp 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBVersionSyncLocalStamp.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "8dff0e",
+          "siHint": 9371660,
+          "siHintHex": "0x8f000c"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "KBVersionSyncLocalStamp\n( Arg0 Arg1 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBVersionSyncLocalStamp.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "KBVersionSyncLocalStamp —— 知识库更新落位后本地版本戳与语义版本号同步映射"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "手册·KBVersionSyncLocalStamp"
+        }
+      ]
+    },
+    {
+      "si": 9371663,
+      "siHex": "0x8f000f",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"66240\": 3, \"68100\": 3}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 9371664,
+      "siHex": "0x8f0010",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"KBVersion_MapOverview_KRS\",\"kbName\":\"版本控制映射概述知识库\",\"entry\":68117,\"offsetHex\":\"0x8F0000\",\"objectCount\":17,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"版本控制映射概述知识库管辖私域段 0x8F0000，承载 17 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"版本控制映射概述知识库\",\"KBVersion_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 版本控制知识库（KBVersion_KRS）对外提供的 3 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBVersion_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBVersion_KRS\":\"版本控制知识库：提供被描述的 3 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】版本控制映射概述知识库（KBVersion_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 版本控制知识库（KBVersion_KRS）对外提供的 3 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
+        },
+        {
+          "q": 9371652,
+          "qHex": "0x8f0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

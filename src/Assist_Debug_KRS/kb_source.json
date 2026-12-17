@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Assist_Debug_KRS",
   "name": "辅助调试知识库",
   "anchoring": {
@@ -19,9 +19,14 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 89,
+  "mergedSha256": "32340c1bc99ffd50c47f3a9a839993b2b30509f516808957b12b05fdb13439e1",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -38,8 +43,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

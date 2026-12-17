@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBVersion_MapOverview_KRS",
   "name": "版本控制映射概述知识库",
   "anchoring": {
@@ -19,9 +19,18 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 17,
+  "mergedSha256": "1f92801272108bc44dffea7026c0c9a784ef94fad5115ff297f3dbd8e4be7d8f",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBVersionCompareTarget.md",
+    "docs/maps/KBLifecycle_Base/KBVersionNextInstalled.md",
+    "docs/maps/KBLifecycle_Base/KBVersionSyncLocalStamp.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +38,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

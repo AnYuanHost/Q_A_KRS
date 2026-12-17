@@ -1,0 +1,4095 @@
+{
+  "formatVersion": 1,
+  "kbId": "MapOverview_KRS",
+  "isiOffset": "0x5F0000",
+  "objectCount": 144,
+  "mergedSha256": "21a9c0d4714bcb2cc29ad11bd99eb695d70eb611e81d730124e1b4690cd48850",
+  "objects": [
+    {
+      "si": 6225920,
+      "siHex": "0x5f0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000030000005dff03"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 6225921,
+      "siHex": "0x5f0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000030000005dff03030000005dff02030000005dff9b"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 6225922,
+      "siHex": "0x5f0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 6225923,
+      "siHex": "0x5f0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000030000005dff02030000005dff9b"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 6225924,
+      "siHex": "0x5f0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        }
+      ]
+    },
+    {
+      "si": 6225925,
+      "siHex": "0x5f0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 6225926,
+      "siHex": "0x5f0006",
+      "showName": "映射检索器类型",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:type:map-searcher"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "映射检索器类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "描述内核中负责按符号解析可执行 Q_A::Map 的检索器组件类型。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射检索器类型"
+        }
+      ]
+    },
+    {
+      "si": 6225927,
+      "siHex": "0x5f0007",
+      "showName": "内核映射实体类型",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:type:map-entity"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "内核映射实体类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "表示登记在内核映射检索器中的一个具体可执行 Q_A::Map 原语实体。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "内核映射实体类型"
+        }
+      ]
+    },
+    {
+      "si": 6225928,
+      "siHex": "0x5f0008",
+      "showName": "映射任务概述类型",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:type:map-overview"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "映射任务概述类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "描述映射在哪些定义域元素上执行什么具体任务并产出哪些值域元素的语义概述实体。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射任务概述类型"
+        }
+      ]
+    },
+    {
+      "si": 6225929,
+      "siHex": "0x5f0009",
+      "showName": "映射文档手册类型",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:type:map-manual"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "映射文档手册类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关联阐释该映射逐槽契约、所有权语义与脚本案例的权威 Markdown 手册实体。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射文档手册类型"
+        }
+      ]
+    },
+    {
+      "si": 6225930,
+      "siHex": "0x5f000a",
+      "showName": "登记于映射检索器",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:registered-in-searcher"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "登记于映射检索器"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系质性：映射实体 -> 所属内核映射检索器实例超索引。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "登记于映射检索器"
+        }
+      ]
+    },
+    {
+      "si": 6225931,
+      "siHex": "0x5f000b",
+      "showName": "所属供给知识库锚点",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:provided-by-kb"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "所属供给知识库锚点"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系质性：映射实体 -> 提供该映射的本体知识库权威锚点对象超索引。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "所属供给知识库锚点"
+        }
+      ]
+    },
+    {
+      "si": 6225932,
+      "siHex": "0x5f000c",
+      "showName": "关联映射概述",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:has-overview"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "关联映射概述"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系质性：映射实体 -> 对应的映射任务概述实体超索引。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "关联映射概述"
+        }
+      ]
+    },
+    {
+      "si": 6225933,
+      "siHex": "0x5f000d",
+      "showName": "概述所属映射",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:overview-of-map"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "概述所属映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系质性：映射任务概述实体 -> 所描述的映射实体超索引。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "概述所属映射"
+        }
+      ]
+    },
+    {
+      "si": 6225934,
+      "siHex": "0x5f000e",
+      "showName": "关联文档手册",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:documented-by-manual"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "关联文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系质性：映射任务概述实体/映射实体 -> 对应的文档手册实体超索引。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "关联文档手册"
+        }
+      ]
+    },
+    {
+      "si": 6225935,
+      "siHex": "0x5f000f",
+      "showName": "手册阐释映射",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:manual-covers-map"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "手册阐释映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系质性：文档手册实体 -> 被阐释的映射实体超索引。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "手册阐释映射"
+        }
+      ]
+    },
+    {
+      "si": 6225936,
+      "siHex": "0x5f0010",
+      "showName": "映射符号名",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:map-symbol"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "映射符号名"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：映射在检索器与 .lan 脚本节点中的精确符号名流。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射符号名"
+        }
+      ]
+    },
+    {
+      "si": 6225937,
+      "siHex": "0x5f0011",
+      "showName": "检索器通道集",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:searcher-channels"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "检索器通道集"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：映射同时登记的检索器通道列表（以 | 分隔）。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "检索器通道集"
+        }
+      ]
+    },
+    {
+      "si": 6225938,
+      "siHex": "0x5f0012",
+      "showName": "定义域集合",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:domain-set"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "定义域集合"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：C++ Map.Domain 指向的元素集合符号名。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "定义域集合"
+        }
+      ]
+    },
+    {
+      "si": 6225939,
+      "siHex": "0x5f0013",
+      "showName": "值域集合",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:range-set"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "值域集合"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：C++ Map.Range 指向的元素集合符号名。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "值域集合"
+        }
+      ]
+    },
+    {
+      "si": 6225940,
+      "siHex": "0x5f0014",
+      "showName": "作用输入元素契约",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:domain-elements"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "作用输入元素契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：映射作用的定义域输入元素结构与逐槽角色说明。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "作用输入元素契约"
+        }
+      ]
+    },
+    {
+      "si": 6225941,
+      "siHex": "0x5f0015",
+      "showName": "产出输出元素契约",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:range-elements"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "产出输出元素契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：映射向值域产出的输出元素结构、返回值与写回说明。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "产出输出元素契约"
+        }
+      ]
+    },
+    {
+      "si": 6225942,
+      "siHex": "0x5f0016",
+      "showName": "执行任务概述",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:task-summary"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "执行任务概述"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：直白说明该映射在输入元素上执行什么具体任务。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "执行任务概述"
+        }
+      ]
+    },
+    {
+      "si": 6225943,
+      "siHex": "0x5f0017",
+      "showName": "执行机制与所有权语义",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:task-mechanism"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "执行机制与所有权语义"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：内存深拷贝/借用视图/所有权移交及线程与边界约束。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "执行机制与所有权语义"
+        }
+      ]
+    },
+    {
+      "si": 6225944,
+      "siHex": "0x5f0018",
+      "showName": "脚本节点调用模板",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:lan-template"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "脚本节点调用模板"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：该映射在 .lan 问答流图中的标准四段节点模板。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "脚本节点调用模板"
+        }
+      ]
+    },
+    {
+      "si": 6225945,
+      "siHex": "0x5f0019",
+      "showName": "文档手册相对路径",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:manual-path"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "文档手册相对路径"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：相对于 Doc/MD/ 的权威 Markdown 手册路径。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "文档手册相对路径"
+        }
+      ]
+    },
+    {
+      "si": 6225946,
+      "siHex": "0x5f001a",
+      "showName": "文档手册标题",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:q:manual-title"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "文档手册标题"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "属性质性：关联文档手册标题。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "文档手册标题"
+        }
+      ]
+    },
+    {
+      "si": 6225947,
+      "siHex": "0x5f001b",
+      "showName": "零轮询机内建编排映射检索器（KRSPDZ_MapSearcher）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff08",
+          "siHint": 6225926,
+          "siHintHex": "0x5f0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:searcher:krspdz-builtin"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "零轮询机内建编排映射检索器（KRSPDZ_MapSearcher）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "驻留 KRS_Base，管理零轮询机递归主循环五阶段内建编排映射（Replace/RecyclePD/AllotPD/PushBack/Recycle）。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "零轮询机内建编排映射检索器（KRSPDZ_MapSearcher）"
+        }
+      ]
+    },
+    {
+      "si": 6225948,
+      "siHex": "0x5f001c",
+      "showName": "引擎私有与宿主同模块映射检索器（KRSPDZ_PMapSet）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff08",
+          "siHint": 6225926,
+          "siHintHex": "0x5f0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:searcher:pmapset"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "引擎私有与宿主同模块映射检索器（KRSPDZ_PMapSet）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "最高优先级脚本映射检索器：承载 Service_Base SvcPMapTable/SvcUmsFwdTable 与 BootstrapScriptMapTable。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "引擎私有与宿主同模块映射检索器（KRSPDZ_PMapSet）"
+        }
+      ]
+    },
+    {
+      "si": 6225949,
+      "siHex": "0x5f001d",
+      "showName": "插件通用映射检索器（KRSPDZ_UMapSet / UniversalMapSearcher）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff08",
+          "siHint": 6225926,
+          "siHintHex": "0x5f0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:searcher:umapset"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "插件通用映射检索器（KRSPDZ_UMapSet / UniversalMapSearcher）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "第二优先级检索器：汇总全部已挂载插件知识库由 CoreKRSMapTable 与 DLL 导出符号桥接构建的 UMS 映射表。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "插件通用映射检索器（KRSPDZ_UMapSet / UniversalMapSearcher）"
+        }
+      ]
+    },
+    {
+      "si": 6225950,
+      "siHex": "0x5f001e",
+      "showName": "内核静态 ESM 符号映射检索器（ESM_Lib_Manage）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff08",
+          "siHint": 6225926,
+          "siHintHex": "0x5f0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:searcher:esmlib"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "内核静态 ESM 符号映射检索器（ESM_Lib_Manage）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核基础检索器：按符号名检索静态编译进内核的 714 个基础元素/集合/意向性/流图/解决方案/算术映射。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "内核静态 ESM 符号映射检索器（ESM_Lib_Manage）"
+        }
+      ]
+    },
+    {
+      "si": 6225951,
+      "siHex": "0x5f001f",
+      "showName": "宿主服务与范畴协同锚点",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:anchor:service-category"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "宿主服务与范畴协同锚点"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "显式锚定 Service_KRS 与 CategoryService_KRS 上游能力对象。"
+        },
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "550022",
+          "siHint": 5636384,
+          "siHintHex": "0x560120"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "宿主服务与范畴协同锚点"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "06ff97",
+          "siHint": 524437,
+          "siHintHex": "0x80095"
+        }
+      ]
+    },
+    {
+      "si": 6225960,
+      "siHex": "0x5f0028",
+      "showName": "MapOverviewLookupSource",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "MapOverviewLookupSource"
+        },
+        {
+          "q": 6225959,
+          "qHex": "0x5f0027",
+          "kind": "hex",
+          "hex": "5dff3c",
+          "siHint": 6225978,
+          "siHintHex": "0x5f003a"
+        }
+      ]
+    },
+    {
+      "si": 6225961,
+      "siHex": "0x5f0029",
+      "showName": "MapOverviewLookup",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "MapOverviewLookup"
+        },
+        {
+          "q": 6225959,
+          "qHex": "0x5f0027",
+          "kind": "hex",
+          "hex": "5dff4b",
+          "siHint": 6225993,
+          "siHintHex": "0x5f0049"
+        }
+      ]
+    },
+    {
+      "si": 6225962,
+      "siHex": "0x5f002a",
+      "showName": "MapOverviewResolveStep",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "MapOverviewResolveStep"
+        },
+        {
+          "q": 6225959,
+          "qHex": "0x5f0027",
+          "kind": "hex",
+          "hex": "5dff5a",
+          "siHint": 6226008,
+          "siHintHex": "0x5f0058"
+        }
+      ]
+    },
+    {
+      "si": 6225963,
+      "siHex": "0x5f002b",
+      "showName": "MapOverviewMaintainSource",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "MapOverviewMaintainSource"
+        },
+        {
+          "q": 6225959,
+          "qHex": "0x5f0027",
+          "kind": "hex",
+          "hex": "5dff69",
+          "siHint": 6226023,
+          "siHintHex": "0x5f0067"
+        }
+      ]
+    },
+    {
+      "si": 6225964,
+      "siHex": "0x5f002c",
+      "showName": "MapOverviewMaintain",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "MapOverviewMaintain"
+        },
+        {
+          "q": 6225959,
+          "qHex": "0x5f0027",
+          "kind": "hex",
+          "hex": "5dff78",
+          "siHint": 6226038,
+          "siHintHex": "0x5f0076"
+        }
+      ]
+    },
+    {
+      "si": 6225965,
+      "siHex": "0x5f002d",
+      "showName": "MapOverviewAuditStep",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "MapOverviewAuditStep"
+        },
+        {
+          "q": 6225959,
+          "qHex": "0x5f0027",
+          "kind": "hex",
+          "hex": "5dff87",
+          "siHint": 6226053,
+          "siHintHex": "0x5f0085"
+        }
+      ]
+    },
+    {
+      "si": 6225968,
+      "siHex": "0x5f0030",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000180000004d61704f766572766965774c6f6f6b7570536f7572636500"
+        }
+      ]
+    },
+    {
+      "si": 6225969,
+      "siHex": "0x5f0031",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6225970,
+      "siHex": "0x5f0032",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6225971,
+      "siHex": "0x5f0033",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000800000044756d6d79496e00000000000d0000004c6f6f6b75705372634f757400"
+        }
+      ]
+    },
+    {
+      "si": 6225972,
+      "siHex": "0x5f0034",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000c000000436f7079456c656d656e7400120000004d61704f766572766965774c6f6f6b757000"
+        }
+      ]
+    },
+    {
+      "si": 6225973,
+      "siHex": "0x5f0035",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0200000004000000"
+        }
+      ]
+    },
+    {
+      "si": 6225974,
+      "siHex": "0x5f0036",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6225975,
+      "siHex": "0x5f0037",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "000000000e0000005461726765744d61704e616d6500000000000c000000436f70794d61704e616d650001000000000000000c000000436f70794d61704e616d6500000000000d0000004c6f6f6b75705372634f757400"
+        }
+      ]
+    },
+    {
+      "si": 6225976,
+      "siHex": "0x5f0038",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff32",
+          "siHint": 6225968,
+          "siHintHex": "0x5f0030"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff33",
+          "siHint": 6225969,
+          "siHintHex": "0x5f0031"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff34",
+          "siHint": 6225970,
+          "siHintHex": "0x5f0032"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff35",
+          "siHint": 6225971,
+          "siHintHex": "0x5f0033"
+        }
+      ]
+    },
+    {
+      "si": 6225977,
+      "siHex": "0x5f0039",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff36",
+          "siHint": 6225972,
+          "siHintHex": "0x5f0034"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff37",
+          "siHint": 6225973,
+          "siHintHex": "0x5f0035"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff38",
+          "siHint": 6225974,
+          "siHintHex": "0x5f0036"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff39",
+          "siHint": 6225975,
+          "siHintHex": "0x5f0037"
+        }
+      ]
+    },
+    {
+      "si": 6225978,
+      "siHex": "0x5f003a",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6225929,
+          "qHex": "0x5f0009",
+          "kind": "hex",
+          "hex": "5dff3a",
+          "siHint": 6225976,
+          "siHintHex": "0x5f0038"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff3b",
+          "siHint": 6225977,
+          "siHintHex": "0x5f0039"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff3d",
+          "siHint": 6225979,
+          "siHintHex": "0x5f003b"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff3e",
+          "siHint": 6225980,
+          "siHintHex": "0x5f003c"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff40",
+          "siHint": 6225982,
+          "siHintHex": "0x5f003e"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "hex",
+          "hex": "5dff3f",
+          "siHint": 6225981,
+          "siHintHex": "0x5f003d"
+        }
+      ]
+    },
+    {
+      "si": 6225979,
+      "siHex": "0x5f003b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "050000000c000000436f70794d61704e616d650029000000536c6f745f436f70794d61704e616d655f4d61704f766572766965774c6f6f6b7570536f75726365000e000000436f70794d61704e616d65233000000000000800000044756d6d79496e002100000044756d6d7956616c5f4d61704f766572766965774c6f6f6b7570536f75726365000a00000044756d6d79496e233000020000000d000000456d707479456c656d656e74000000000000000000020000000d0000004c6f6f6b75705372634f7574002a000000536c6f745f4c6f6f6b75705372634f75745f4d61704f766572766965774c6f6f6b7570536f75726365000f0000004c6f6f6b75705372634f7574233000000000000e0000005461726765744d61704e616d65000800000055496e7441646400100000005461726765744d61704e616d6523300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6225980,
+      "siHex": "0x5f003c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000c000000436f70794d61704e616d65000d0000004c6f6f6b75705372634f757400"
+        }
+      ]
+    },
+    {
+      "si": 6225981,
+      "siHex": "0x5f003d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6225982,
+      "siHex": "0x5f003e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "04000000200000000e000000cdcdcdcd806eadaf8b02000002000000cdcdcdcd70540aaf8b020000200000000a000000cdcdcdcdb0560aaf8b02000002000000cdcdcdcd30560aaf8b020000200000000f000000cdcdcdcd406dadaf8b02000002000000cdcdcdcd70530aaf8b0200002000000010000000cdcdcdcde072adaf8b02000002000000cdcdcdcdb0540aaf8b020000"
+        }
+      ]
+    },
+    {
+      "si": 6225983,
+      "siHex": "0x5f003f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000120000004d61704f766572766965774c6f6f6b757000"
+        }
+      ]
+    },
+    {
+      "si": 6225984,
+      "siHex": "0x5f0040",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6225985,
+      "siHex": "0x5f0041",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6225986,
+      "siHex": "0x5f0042",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000e0000005461726765744d61704e616d6500000000000d0000004c6f6f6b75704f6b436f646500"
+        }
+      ]
+    },
+    {
+      "si": 6225987,
+      "siHex": "0x5f0043",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "05000000100000004d61705365617263686572456e756d000f00000055496e7446726f6d53747265616d0015000000536572766963654f726465724974656d4b65657000170000004d61704f766572766965775265736f6c766553746570000800000055496e7441646400"
+        }
+      ]
+    },
+    {
+      "si": 6225988,
+      "siHex": "0x5f0044",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0200000007000000070000000400000007000000"
+        }
+      ]
+    },
+    {
+      "si": 6225989,
+      "siHex": "0x5f0045",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000002000000030000000000000002000000020000000000000002000000040000000000000002000000030000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6225990,
+      "siHex": "0x5f0046",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "010000000000000009000000416c6c5461674d6f00000000000a000000456e756d4f72644d6f0001000000000000000a0000005a65726f5478744d6f000000000007000000496478304d6f0002000000000000000a000000456e756d4f72644d6f000000000007000000496478304d6f000000000009000000456e756d4f6b4d6f0001000000000000000e0000005461726765744d61704e616d6500000000000e0000005265736f6c7665436f64654d6f00020000000000000009000000456e756d4f6b4d6f00000000000e0000005265736f6c7665436f64654d6f00000000000d0000004c6f6f6b75704f6b436f646500"
+        }
+      ]
+    },
+    {
+      "si": 6225991,
+      "siHex": "0x5f0047",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff41",
+          "siHint": 6225983,
+          "siHintHex": "0x5f003f"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff42",
+          "siHint": 6225984,
+          "siHintHex": "0x5f0040"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff43",
+          "siHint": 6225985,
+          "siHintHex": "0x5f0041"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff44",
+          "siHint": 6225986,
+          "siHintHex": "0x5f0042"
+        }
+      ]
+    },
+    {
+      "si": 6225992,
+      "siHex": "0x5f0048",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff45",
+          "siHint": 6225987,
+          "siHintHex": "0x5f0043"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff46",
+          "siHint": 6225988,
+          "siHintHex": "0x5f0044"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff47",
+          "siHint": 6225989,
+          "siHintHex": "0x5f0045"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff48",
+          "siHint": 6225990,
+          "siHintHex": "0x5f0046"
+        }
+      ]
+    },
+    {
+      "si": 6225993,
+      "siHex": "0x5f0049",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6225929,
+          "qHex": "0x5f0009",
+          "kind": "hex",
+          "hex": "5dff49",
+          "siHint": 6225991,
+          "siHintHex": "0x5f0047"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff4a",
+          "siHint": 6225992,
+          "siHintHex": "0x5f0048"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff4c",
+          "siHint": 6225994,
+          "siHintHex": "0x5f004a"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff4d",
+          "siHint": 6225995,
+          "siHintHex": "0x5f004b"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff4f",
+          "siHint": 6225997,
+          "siHintHex": "0x5f004d"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "hex",
+          "hex": "5dff4e",
+          "siHint": 6225996,
+          "siHintHex": "0x5f004c"
+        }
+      ]
+    },
+    {
+      "si": 6225994,
+      "siHex": "0x5f004a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0900000009000000416c6c5461674d6f0004000000616c6c000b000000416c6c5461674d6f233000020000000d000000456d707479456c656d656e740000000000000000000200000009000000456e756d4f6b4d6f0017000000536c6f745f456e756d4f6b4d6f5f4d6f4c6f6f6b7570000b000000456e756d4f6b4d6f233000000000000a000000456e756d4f72644d6f0018000000536c6f745f456e756d4f72644d6f5f4d6f4c6f6f6b7570000c000000456e756d4f72644d6f2330000000000007000000496478304d6f0015000000536c6f745f496478304d6f5f4d6f4c6f6f6b75700009000000496478304d6f233000000000000d0000004c6f6f6b75704f6b436f6465001b000000536c6f745f4c6f6f6b75704f6b436f64655f4d6f4c6f6f6b7570000f0000004c6f6f6b75704f6b436f6465233000000000000e0000005265736f6c7665436f64654d6f001c000000536c6f745f5265736f6c7665436f64654d6f5f4d6f4c6f6f6b757000100000005265736f6c7665436f64654d6f233000000000000e0000005461726765744d61704e616d65001c000000536c6f745f5461726765744d61704e616d655f4d6f4c6f6f6b757000100000005461726765744d61704e616d65233000000000000a0000005a65726f5478744d6f000200000030000c0000005a65726f5478744d6f23300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6225995,
+      "siHex": "0x5f004b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0600000009000000456e756d4f6b4d6f000a000000456e756d4f72644d6f0007000000496478304d6f000d0000004c6f6f6b75704f6b436f6465000e0000005265736f6c7665436f64654d6f000e0000005461726765744d61704e616d6500"
+        }
+      ]
+    },
+    {
+      "si": 6225996,
+      "siHex": "0x5f004c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6225997,
+      "siHex": "0x5f004d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "08000000200000000b000000cdcdcdcd70600aaf8b02000002000000cdcdcdcdf0600aaf8b020000200000000b000000cdcdcdcdb05d0aaf8b02000002000000cdcdcdcdf0670aaf8b020000200000000c000000cdcdcdcdf0640aaf8b02000002000000cdcdcdcdf0650aaf8b0200002000000009000000cdcdcdcd30690aaf8b02000002000000cdcdcdcd70660aaf8b020000200000000f000000cdcdcdcd0053adaf8b02000002000000cdcdcdcd70680aaf8b0200002000000010000000cdcdcdcdd050adaf8b02000002000000cdcdcdcd70650aaf8b0200002000000010000000cdcdcdcd1052adaf8b02000002000000cdcdcdcd30660aaf8b020000200000000c000000cdcdcdcdb0680aaf8b02000002000000cdcdcdcd30670aaf8b020000"
+        }
+      ]
+    },
+    {
+      "si": 6225998,
+      "siHex": "0x5f004e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000170000004d61704f766572766965775265736f6c76655374657000"
+        }
+      ]
+    },
+    {
+      "si": 6225999,
+      "siHex": "0x5f004f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6226000,
+      "siHex": "0x5f0050",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226001,
+      "siHex": "0x5f0051",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000e0000005461726765744d61704e616d6500000000000e0000005265736f6c7665436f64654d6f00"
+        }
+      ]
+    },
+    {
+      "si": 6226002,
+      "siHex": "0x5f0052",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000110000004d61704f766572766965775175657279000f00000055496e7446726f6d53747265616d0015000000536572766963654f726465724974656d4b65657000"
+        }
+      ]
+    },
+    {
+      "si": 6226003,
+      "siHex": "0x5f0053",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000700000007000000"
+        }
+      ]
+    },
+    {
+      "si": 6226004,
+      "siHex": "0x5f0054",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226005,
+      "siHex": "0x5f0055",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000e0000005461726765744d61704e616d6500000000000b00000051756572794f72644d6f0001000000000000000b0000005a65726f5478744d6f52000000000008000000496478304d6f520002000000000000000b00000051756572794f72644d6f000000000008000000496478304d6f5200000000000e0000005265736f6c7665436f64654d6f00"
+        }
+      ]
+    },
+    {
+      "si": 6226006,
+      "siHex": "0x5f0056",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff50",
+          "siHint": 6225998,
+          "siHintHex": "0x5f004e"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff51",
+          "siHint": 6225999,
+          "siHintHex": "0x5f004f"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff52",
+          "siHint": 6226000,
+          "siHintHex": "0x5f0050"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff53",
+          "siHint": 6226001,
+          "siHintHex": "0x5f0051"
+        }
+      ]
+    },
+    {
+      "si": 6226007,
+      "siHex": "0x5f0057",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff54",
+          "siHint": 6226002,
+          "siHintHex": "0x5f0052"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff55",
+          "siHint": 6226003,
+          "siHintHex": "0x5f0053"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff56",
+          "siHint": 6226004,
+          "siHintHex": "0x5f0054"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff57",
+          "siHint": 6226005,
+          "siHintHex": "0x5f0055"
+        }
+      ]
+    },
+    {
+      "si": 6226008,
+      "siHex": "0x5f0058",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6225929,
+          "qHex": "0x5f0009",
+          "kind": "hex",
+          "hex": "5dff58",
+          "siHint": 6226006,
+          "siHintHex": "0x5f0056"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff59",
+          "siHint": 6226007,
+          "siHintHex": "0x5f0057"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff5b",
+          "siHint": 6226009,
+          "siHintHex": "0x5f0059"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff5c",
+          "siHint": 6226010,
+          "siHintHex": "0x5f005a"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff5e",
+          "siHint": 6226012,
+          "siHintHex": "0x5f005c"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "hex",
+          "hex": "5dff5d",
+          "siHint": 6226011,
+          "siHintHex": "0x5f005b"
+        }
+      ]
+    },
+    {
+      "si": 6226009,
+      "siHex": "0x5f0059",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "060000000d000000456d707479456c656d656e740000000000000000000200000008000000496478304d6f520017000000536c6f745f496478304d6f525f4d6f5265736f6c7665000a000000496478304d6f52233000000000000b00000051756572794f72644d6f001a000000536c6f745f51756572794f72644d6f5f4d6f5265736f6c7665000d00000051756572794f72644d6f233000000000000e0000005265736f6c7665436f64654d6f001d000000536c6f745f5265736f6c7665436f64654d6f5f4d6f5265736f6c766500100000005265736f6c7665436f64654d6f233000000000000e0000005461726765744d61704e616d65001d000000536c6f745f5461726765744d61704e616d655f4d6f5265736f6c766500100000005461726765744d61704e616d65233000000000000b0000005a65726f5478744d6f52000200000030000d0000005a65726f5478744d6f5223300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6226010,
+      "siHex": "0x5f005a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0400000008000000496478304d6f52000b00000051756572794f72644d6f000e0000005265736f6c7665436f64654d6f000e0000005461726765744d61704e616d6500"
+        }
+      ]
+    },
+    {
+      "si": 6226011,
+      "siHex": "0x5f005b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6226012,
+      "siHex": "0x5f005c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "05000000200000000a000000cdcdcdcd7066f1af8b02000002000000cdcdcdcd7064f1af8b020000200000000d000000cdcdcdcd4045adaf8b02000002000000cdcdcdcd706cf1af8b0200002000000010000000cdcdcdcd104dadaf8b02000002000000cdcdcdcdb06bf1af8b0200002000000010000000cdcdcdcdf049adaf8b02000002000000cdcdcdcdf069f1af8b020000200000000d000000cdcdcdcd7047adaf8b02000002000000cdcdcdcd3071f1af8b020000"
+        }
+      ]
+    },
+    {
+      "si": 6226013,
+      "siHex": "0x5f005d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "010000001a0000004d61704f766572766965774d61696e7461696e536f7572636500"
+        }
+      ]
+    },
+    {
+      "si": 6226014,
+      "siHex": "0x5f005e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6226015,
+      "siHex": "0x5f005f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226016,
+      "siHex": "0x5f0060",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000800000044756d6d79496e00000000000f0000004d61696e7461696e5372634f757400"
+        }
+      ]
+    },
+    {
+      "si": 6226017,
+      "siHex": "0x5f0061",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000c000000436f7079456c656d656e7400140000004d61704f766572766965774d61696e7461696e00"
+        }
+      ]
+    },
+    {
+      "si": 6226018,
+      "siHex": "0x5f0062",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0200000004000000"
+        }
+      ]
+    },
+    {
+      "si": 6226019,
+      "siHex": "0x5f0063",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226020,
+      "siHex": "0x5f0064",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "000000000b00000053636f70655461674d6f00000000000c000000436f707953636f70654d6f0001000000000000000c000000436f707953636f70654d6f00000000000f0000004d61696e7461696e5372634f757400"
+        }
+      ]
+    },
+    {
+      "si": 6226021,
+      "siHex": "0x5f0065",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff5f",
+          "siHint": 6226013,
+          "siHintHex": "0x5f005d"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff60",
+          "siHint": 6226014,
+          "siHintHex": "0x5f005e"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff61",
+          "siHint": 6226015,
+          "siHintHex": "0x5f005f"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff62",
+          "siHint": 6226016,
+          "siHintHex": "0x5f0060"
+        }
+      ]
+    },
+    {
+      "si": 6226022,
+      "siHex": "0x5f0066",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff63",
+          "siHint": 6226017,
+          "siHintHex": "0x5f0061"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff64",
+          "siHint": 6226018,
+          "siHintHex": "0x5f0062"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff65",
+          "siHint": 6226019,
+          "siHintHex": "0x5f0063"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff66",
+          "siHint": 6226020,
+          "siHintHex": "0x5f0064"
+        }
+      ]
+    },
+    {
+      "si": 6226023,
+      "siHex": "0x5f0067",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6225929,
+          "qHex": "0x5f0009",
+          "kind": "hex",
+          "hex": "5dff67",
+          "siHint": 6226021,
+          "siHintHex": "0x5f0065"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff68",
+          "siHint": 6226022,
+          "siHintHex": "0x5f0066"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff6a",
+          "siHint": 6226024,
+          "siHintHex": "0x5f0068"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff6b",
+          "siHint": 6226025,
+          "siHintHex": "0x5f0069"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff6d",
+          "siHint": 6226027,
+          "siHintHex": "0x5f006b"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "hex",
+          "hex": "5dff6c",
+          "siHint": 6226026,
+          "siHintHex": "0x5f006a"
+        }
+      ]
+    },
+    {
+      "si": 6226024,
+      "siHex": "0x5f0068",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "050000000c000000436f707953636f70654d6f002b000000536c6f745f436f707953636f70654d6f5f4d61704f766572766965774d61696e7461696e536f75726365000e000000436f707953636f70654d6f233000000000000800000044756d6d79496e002300000044756d6d7956616c5f4d61704f766572766965774d61696e7461696e536f75726365000a00000044756d6d79496e233000020000000d000000456d707479456c656d656e74000000000000000000020000000f0000004d61696e7461696e5372634f7574002e000000536c6f745f4d61696e7461696e5372634f75745f4d61704f766572766965774d61696e7461696e536f7572636500110000004d61696e7461696e5372634f7574233000000000000b00000053636f70655461674d6f0004000000616c6c000d00000053636f70655461674d6f23300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6226025,
+      "siHex": "0x5f0069",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000c000000436f707953636f70654d6f000f0000004d61696e7461696e5372634f757400"
+        }
+      ]
+    },
+    {
+      "si": 6226026,
+      "siHex": "0x5f006a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6226027,
+      "siHex": "0x5f006b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "04000000200000000e000000cdcdcdcd7097adaf8b02000002000000cdcdcdcdb0d7faaf8b020000200000000a000000cdcdcdcdf0d6faaf8b02000002000000cdcdcdcdf0d9faaf8b0200002000000011000000cdcdcdcdf099adaf8b02000002000000cdcdcdcd30dcfaaf8b020000200000000d000000cdcdcdcdc09cadaf8b02000002000000cdcdcdcdb0defaaf8b020000"
+        }
+      ]
+    },
+    {
+      "si": 6226028,
+      "siHex": "0x5f006c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000140000004d61704f766572766965774d61696e7461696e00"
+        }
+      ]
+    },
+    {
+      "si": 6226029,
+      "siHex": "0x5f006d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6226030,
+      "siHex": "0x5f006e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226031,
+      "siHex": "0x5f006f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000b00000053636f70655461674d6f00000000000f0000004d61696e7461696e4f6b436f646500"
+        }
+      ]
+    },
+    {
+      "si": 6226032,
+      "siHex": "0x5f0070",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "030000000c000000436f7079456c656d656e7400150000004d61704f76657276696577417564697453746570000c000000436f7079456c656d656e7400"
+        }
+      ]
+    },
+    {
+      "si": 6226033,
+      "siHex": "0x5f0071",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000400000007000000"
+        }
+      ]
+    },
+    {
+      "si": 6226034,
+      "siHex": "0x5f0072",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226035,
+      "siHex": "0x5f0073",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "000000000b00000053636f70655461674d6f00000000000c00000053636f7065436f70794d6f0001000000000000000c00000053636f7065436f70794d6f00000000000c0000004175646974436f64654d6f00000000000c0000004175646974436f64654d6f00000000000f0000004d61696e7461696e4f6b436f646500"
+        }
+      ]
+    },
+    {
+      "si": 6226036,
+      "siHex": "0x5f0074",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff6e",
+          "siHint": 6226028,
+          "siHintHex": "0x5f006c"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff6f",
+          "siHint": 6226029,
+          "siHintHex": "0x5f006d"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff70",
+          "siHint": 6226030,
+          "siHintHex": "0x5f006e"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff71",
+          "siHint": 6226031,
+          "siHintHex": "0x5f006f"
+        }
+      ]
+    },
+    {
+      "si": 6226037,
+      "siHex": "0x5f0075",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff72",
+          "siHint": 6226032,
+          "siHintHex": "0x5f0070"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff73",
+          "siHint": 6226033,
+          "siHintHex": "0x5f0071"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff74",
+          "siHint": 6226034,
+          "siHintHex": "0x5f0072"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff75",
+          "siHint": 6226035,
+          "siHintHex": "0x5f0073"
+        }
+      ]
+    },
+    {
+      "si": 6226038,
+      "siHex": "0x5f0076",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6225929,
+          "qHex": "0x5f0009",
+          "kind": "hex",
+          "hex": "5dff76",
+          "siHint": 6226036,
+          "siHintHex": "0x5f0074"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff77",
+          "siHint": 6226037,
+          "siHintHex": "0x5f0075"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff79",
+          "siHint": 6226039,
+          "siHintHex": "0x5f0077"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff7a",
+          "siHint": 6226040,
+          "siHintHex": "0x5f0078"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff7c",
+          "siHint": 6226042,
+          "siHintHex": "0x5f007a"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "hex",
+          "hex": "5dff7b",
+          "siHint": 6226041,
+          "siHintHex": "0x5f0079"
+        }
+      ]
+    },
+    {
+      "si": 6226039,
+      "siHex": "0x5f0077",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "050000000c0000004175646974436f64654d6f001c000000536c6f745f4175646974436f64654d6f5f4d6f4d61696e7461696e000e0000004175646974436f64654d6f233000000000000d000000456d707479456c656d656e74000000000000000000020000000f0000004d61696e7461696e4f6b436f6465001f000000536c6f745f4d61696e7461696e4f6b436f64655f4d6f4d61696e7461696e00110000004d61696e7461696e4f6b436f6465233000000000000c00000053636f7065436f70794d6f001c000000536c6f745f53636f7065436f70794d6f5f4d6f4d61696e7461696e000e00000053636f7065436f70794d6f233000000000000b00000053636f70655461674d6f001b000000536c6f745f53636f70655461674d6f5f4d6f4d61696e7461696e000d00000053636f70655461674d6f23300000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226040,
+      "siHex": "0x5f0078",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "040000000c0000004175646974436f64654d6f000f0000004d61696e7461696e4f6b436f6465000c00000053636f7065436f70794d6f000b00000053636f70655461674d6f00"
+        }
+      ]
+    },
+    {
+      "si": 6226041,
+      "siHex": "0x5f0079",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6226042,
+      "siHex": "0x5f007a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "04000000200000000e000000cdcdcdcdc029adaf8b02000002000000cdcdcdcdb01c06b18b0200002000000011000000cdcdcdcdb039adaf8b02000002000000cdcdcdcd301d06b18b020000200000000e000000cdcdcdcd3037adaf8b02000002000000cdcdcdcd701c06b18b020000200000000d000000cdcdcdcd2038adaf8b02000002000000cdcdcdcdb01a06b18b020000"
+        }
+      ]
+    },
+    {
+      "si": 6226043,
+      "siHex": "0x5f007b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000150000004d61704f7665727669657741756469745374657000"
+        }
+      ]
+    },
+    {
+      "si": 6226044,
+      "siHex": "0x5f007c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6226045,
+      "siHex": "0x5f007d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226046,
+      "siHex": "0x5f007e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000c00000053636f7065436f70794d6f00000000000b00000041756469744f6b4f757400"
+        }
+      ]
+    },
+    {
+      "si": 6226047,
+      "siHex": "0x5f007f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "03000000110000004d61704f766572766965774175646974000f00000055496e7446726f6d53747265616d0015000000536572766963654f726465724974656d4b65657000"
+        }
+      ]
+    },
+    {
+      "si": 6226048,
+      "siHex": "0x5f0080",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "020000000700000007000000"
+        }
+      ]
+    },
+    {
+      "si": 6226049,
+      "siHex": "0x5f0081",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6226050,
+      "siHex": "0x5f0082",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "01000000000000000c00000053636f7065436f70794d6f00000000000c00000052617741756469744f72640001000000000000000b0000005a65726f5478744d6f41000000000008000000496478304d6f410002000000000000000c00000052617741756469744f7264000000000008000000496478304d6f4100000000000b00000041756469744f6b4f757400"
+        }
+      ]
+    },
+    {
+      "si": 6226051,
+      "siHex": "0x5f0083",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff7d",
+          "siHint": 6226043,
+          "siHintHex": "0x5f007b"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff7e",
+          "siHint": 6226044,
+          "siHintHex": "0x5f007c"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff7f",
+          "siHint": 6226045,
+          "siHintHex": "0x5f007d"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff80",
+          "siHint": 6226046,
+          "siHintHex": "0x5f007e"
+        }
+      ]
+    },
+    {
+      "si": 6226052,
+      "siHex": "0x5f0084",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6225925,
+          "qHex": "0x5f0005",
+          "kind": "hex",
+          "hex": "5dff81",
+          "siHint": 6226047,
+          "siHintHex": "0x5f007f"
+        },
+        {
+          "q": 6225926,
+          "qHex": "0x5f0006",
+          "kind": "hex",
+          "hex": "5dff82",
+          "siHint": 6226048,
+          "siHintHex": "0x5f0080"
+        },
+        {
+          "q": 6225927,
+          "qHex": "0x5f0007",
+          "kind": "hex",
+          "hex": "5dff83",
+          "siHint": 6226049,
+          "siHintHex": "0x5f0081"
+        },
+        {
+          "q": 6225928,
+          "qHex": "0x5f0008",
+          "kind": "hex",
+          "hex": "5dff84",
+          "siHint": 6226050,
+          "siHintHex": "0x5f0082"
+        }
+      ]
+    },
+    {
+      "si": 6226053,
+      "siHex": "0x5f0085",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6225929,
+          "qHex": "0x5f0009",
+          "kind": "hex",
+          "hex": "5dff85",
+          "siHint": 6226051,
+          "siHintHex": "0x5f0083"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff86",
+          "siHint": 6226052,
+          "siHintHex": "0x5f0084"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff88",
+          "siHint": 6226054,
+          "siHintHex": "0x5f0086"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff89",
+          "siHint": 6226055,
+          "siHintHex": "0x5f0087"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff8b",
+          "siHint": 6226057,
+          "siHintHex": "0x5f0089"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "hex",
+          "hex": "5dff8a",
+          "siHint": 6226056,
+          "siHintHex": "0x5f0088"
+        }
+      ]
+    },
+    {
+      "si": 6226054,
+      "siHex": "0x5f0086",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "060000000b00000041756469744f6b4f7574001c000000536c6f745f41756469744f6b4f75745f4d6f417564697453746570000d00000041756469744f6b4f7574233000000000000d000000456d707479456c656d656e740000000000000000000200000008000000496478304d6f410019000000536c6f745f496478304d6f415f4d6f417564697453746570000a000000496478304d6f41233000000000000c00000052617741756469744f7264001d000000536c6f745f52617741756469744f72645f4d6f417564697453746570000e00000052617741756469744f7264233000000000000c00000053636f7065436f70794d6f001d000000536c6f745f53636f7065436f70794d6f5f4d6f417564697453746570000e00000053636f7065436f70794d6f233000000000000b0000005a65726f5478744d6f41000200000030000d0000005a65726f5478744d6f4123300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6226055,
+      "siHex": "0x5f0087",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "040000000b00000041756469744f6b4f75740008000000496478304d6f41000c00000052617741756469744f7264000c00000053636f7065436f70794d6f00"
+        }
+      ]
+    },
+    {
+      "si": 6226056,
+      "siHex": "0x5f0088",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6226057,
+      "siHex": "0x5f0089",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "05000000200000000d000000cdcdcdcd107afdaf8b02000002000000cdcdcdcd300316b18b020000200000000a000000cdcdcdcdf00416b18b02000002000000cdcdcdcdf00816b18b020000200000000e000000cdcdcdcd407cfdaf8b02000002000000cdcdcdcdb00616b18b020000200000000e000000cdcdcdcd7079fdaf8b02000002000000cdcdcdcd700216b18b020000200000000d000000cdcdcdcd3078fdaf8b02000002000000cdcdcdcdf00516b18b020000"
+        }
+      ]
+    },
+    {
+      "si": 6226058,
+      "siHex": "0x5f008a",
+      "showName": "映射·MapOverviewAudit",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:MapOverviewAudit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapOverviewAudit（四大映射检索器概述与手册全覆盖对账映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 MapOverviewAudit：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射·MapOverviewAudit"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff21",
+          "siHint": 6225951,
+          "siHintHex": "0x5f001f"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "5dff8d",
+          "siHint": 6226059,
+          "siHintHex": "0x5f008b"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff8e",
+          "siHint": 6226060,
+          "siHintHex": "0x5f008c"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "MapOverviewAudit"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        }
+      ]
+    },
+    {
+      "si": 6226059,
+      "siHex": "0x5f008b",
+      "showName": "概述·MapOverviewAudit",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:MapOverviewAudit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "四大映射检索器概述与手册全覆盖对账映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对运行期四大内核映射检索器中的全部在册映射逐一核验其专属概述库意向性三元组与 Doc/MD 物理手册文件是否存在，确保零遗漏、零手册断链。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "概述·MapOverviewAudit"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff8c",
+          "siHint": 6226058,
+          "siHintHex": "0x5f008a"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff8e",
+          "siHint": 6226060,
+          "siHintHex": "0x5f008c"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] ScopeStream（UTF-8 字符串流：审计范围 'all' 或特定检索器名）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "4 槽 ElementOrder：[0] ok:UInt(1=100%全覆盖且零断链, 0=存在缺失)；[1] totalRegistered:UInt；[2] coveredCount:UInt；[3] reportJson:Stream（分检索器统计与缺失清单 JSON）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "对运行期四大内核映射检索器中的全部在册映射逐一核验其专属概述库意向性三元组与 Doc/MD 物理手册文件是否存在，确保零遗漏、零手册断链。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "强制重扫磁盘与内存最新状态，同时校验 TaskSummary 非空与物理 Markdown 文件可访问性。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapOverviewAudit\nInElem\nOutElem\nTractable"
+        }
+      ]
+    },
+    {
+      "si": 6226060,
+      "siHex": "0x5f008c",
+      "showName": "手册·MapOverviewAudit",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:MapOverviewAudit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapOverviewAudit 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/MapOverview_Base/MapOverviewAudit.md"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "手册·MapOverviewAudit"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff8c",
+          "siHint": 6226058,
+          "siHintHex": "0x5f008a"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapOverviewAudit\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/MapOverview_Base/MapOverviewAudit.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "MapOverviewAudit —— 四大映射检索器概述与手册全覆盖对账映射"
+        }
+      ]
+    },
+    {
+      "si": 6226061,
+      "siHex": "0x5f008d",
+      "showName": "映射·MapOverviewQuery",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:MapOverviewQuery"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapOverviewQuery（映射-概述-文档手册意向性三元链检索映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 MapOverviewQuery：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射·MapOverviewQuery"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff21",
+          "siHint": 6225951,
+          "siHintHex": "0x5f001f"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "5dff90",
+          "siHint": 6226062,
+          "siHintHex": "0x5f008e"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff91",
+          "siHint": 6226063,
+          "siHintHex": "0x5f008f"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "MapOverviewQuery"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        }
+      ]
+    },
+    {
+      "si": 6226062,
+      "siHex": "0x5f008e",
+      "showName": "概述·MapOverviewQuery",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:MapOverviewQuery"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "映射-概述-文档手册意向性三元链检索映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "在专属映射概述知识库群中沿『映射实体 → 关联概述 → 关联文档手册』意向性网络边检索指定映射，合并实时检索器签名输出其在哪些元素上执行什么任务及手册路径。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "概述·MapOverviewQuery"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff8f",
+          "siHint": 6226061,
+          "siHintHex": "0x5f008d"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff91",
+          "siHint": 6226063,
+          "siHintHex": "0x5f008f"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] MapNameStream（UTF-8 字符串流：待查询的映射符号名，如 'SelectIntentionalityObject' 或 'UIntAdd'）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "5 槽 ElementOrder：[0] ok:UInt(0/1)；[1] mapEntitySI:UInt（映射实体超索引）；[2] overviewSI:UInt（概述实体超索引）；[3] manualSI:UInt（手册实体超索引）；[4] cardJson:Stream（完整概述卡片 JSON 流）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "在专属映射概述知识库群中沿『映射实体 → 关联概述 → 关联文档手册』意向性网络边检索指定映射，合并实时检索器签名输出其在哪些元素上执行什么任务及手册路径。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "带互斥锁缓存与动态失效机制，同时支持已挂载语境与单文件 merged.txt 意向性图谱解析，单次检索延迟 < 0.5ms。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapOverviewQuery\n( Arg0 Arg1 Arg2 Arg3 Arg4 Arg5 Arg6 Arg7 )\nOutElem\nTractable"
+        }
+      ]
+    },
+    {
+      "si": 6226063,
+      "siHex": "0x5f008f",
+      "showName": "手册·MapOverviewQuery",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:MapOverviewQuery"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapOverviewQuery 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/MapOverview_Base/MapOverviewQuery.md"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "手册·MapOverviewQuery"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff8f",
+          "siHint": 6226061,
+          "siHintHex": "0x5f008d"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapOverviewQuery\n( Arg0 Arg1 Arg2 Arg3 Arg4 Arg5 Arg6 Arg7 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/MapOverview_Base/MapOverviewQuery.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "MapOverviewQuery —— 映射-概述-文档手册意向性三元链检索映射"
+        }
+      ]
+    },
+    {
+      "si": 6226064,
+      "siHex": "0x5f0090",
+      "showName": "映射·MapOverviewSync",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:MapOverviewSync"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapOverviewSync（专属映射概述三元意向性对象同步写入映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 MapOverviewSync：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射·MapOverviewSync"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff21",
+          "siHint": 6225951,
+          "siHintHex": "0x5f001f"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "5dff93",
+          "siHint": 6226065,
+          "siHintHex": "0x5f0091"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff94",
+          "siHint": 6226066,
+          "siHintHex": "0x5f0092"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "MapOverviewSync"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        }
+      ]
+    },
+    {
+      "si": 6226065,
+      "siHex": "0x5f0091",
+      "showName": "概述·MapOverviewSync",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:MapOverviewSync"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "专属映射概述三元意向性对象同步写入映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "在目标 <Provider>_MapOverview_KRS 知识库中幂等更新指定映射的『映射实体—任务概述—文档手册』三元意向性对象质料槽，并原子持久化至 merged.txt。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "概述·MapOverviewSync"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff92",
+          "siHint": 6226064,
+          "siHintHex": "0x5f0090"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff94",
+          "siHint": 6226066,
+          "siHintHex": "0x5f0092"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "8 槽 ElementOrder：[0] OverviewKBId:Stream；[1] MapName:Stream；[2] SearcherChannels:Stream；[3] DomainSet:Stream；[4] RangeSet:Stream；[5] DomainElems:Stream；[6] RangeElems:Stream；[7] TaskSummary:Stream"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "4 槽 ElementOrder：[0] ok:UInt(0/1)；[1] mapSI:UInt；[2] overviewSI:UInt；[3] manualSI:UInt"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "在目标 <Provider>_MapOverview_KRS 知识库中幂等更新指定映射的『映射实体—任务概述—文档手册』三元意向性对象质料槽，并原子持久化至 merged.txt。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "采用临时文件写入 + MoveFileExA(MOVEFILE_WRITE_THROUGH) 原子落位，写后自动刷新内核映射概述索引缓存。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapOverviewSync\n( Arg0 Arg1 Arg2 Arg3 Arg4 Arg5 Arg6 Arg7 )\nOutElem\nTractable"
+        }
+      ]
+    },
+    {
+      "si": 6226066,
+      "siHex": "0x5f0092",
+      "showName": "手册·MapOverviewSync",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:MapOverviewSync"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapOverviewSync 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/MapOverview_Base/MapOverviewSync.md"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "手册·MapOverviewSync"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff92",
+          "siHint": 6226064,
+          "siHintHex": "0x5f0090"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapOverviewSync\n( Arg0 Arg1 Arg2 Arg3 Arg4 Arg5 Arg6 Arg7 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/MapOverview_Base/MapOverviewSync.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "MapOverviewSync —— 专属映射概述三元意向性对象同步写入映射"
+        }
+      ]
+    },
+    {
+      "si": 6226067,
+      "siHex": "0x5f0093",
+      "showName": "映射·MapSearcherEnum",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:MapSearcherEnum"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapSearcherEnum（内核四大映射检索器全量实时内省映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 MapSearcherEnum：定义域 UniversalSet -> 值域 ElementOrderSet。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "映射·MapSearcherEnum"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "5dff21",
+          "siHint": 6225951,
+          "siHintHex": "0x5f001f"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "5dff96",
+          "siHint": 6226068,
+          "siHintHex": "0x5f0094"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff97",
+          "siHint": 6226069,
+          "siHintHex": "0x5f0095"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "MapSearcherEnum"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "ElementOrderSet"
+        }
+      ]
+    },
+    {
+      "si": 6226068,
+      "siHex": "0x5f0094",
+      "showName": "概述·MapSearcherEnum",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:MapSearcherEnum"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "内核四大映射检索器全量实时内省映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "实时扫描内核内存中的 KRSPDZ_MapSearcher、KRSPDZ_PMapSet、KRSPDZ_UMapSet 与 ESM_Lib_Manage 四大映射检索器，并通过 Map* 的 Set* 指针反查还原每个映射的定义域与值域元素集合。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "概述·MapSearcherEnum"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "5dff95",
+          "siHint": 6226067,
+          "siHintHex": "0x5f0093"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "5dff97",
+          "siHint": 6226069,
+          "siHintHex": "0x5f0095"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "[0] FilterStream（UTF-8 字符串流：检索器过滤名 'all' / 'krspdz' / 'pmap' / 'umap' / 'esm'，空元素默认 'all'）"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "3 槽 ElementOrder：[0] ok:UInt(0/1)；[1] totalMaps:UInt（命中映射总数）；[2] itemsJson:Stream（含各映射符号名、真实 C++ DomainSet/RangeSet 与所属检索器通道的 JSON 流）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "实时扫描内核内存中的 KRSPDZ_MapSearcher、KRSPDZ_PMapSet、KRSPDZ_UMapSet 与 ESM_Lib_Manage 四大映射检索器，并通过 Map* 的 Set* 指针反查还原每个映射的定义域与值域元素集合。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "只读遍历四大检索器内存结构与静态集合地址字典，不夺取任何 Map* 或 UMS 视图所有权，线程安全。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapSearcherEnum\n( Arg0 Arg1 Arg2 Arg3 Arg4 Arg5 Arg6 Arg7 )\nOutElem\nTractable"
+        }
+      ]
+    },
+    {
+      "si": 6226069,
+      "siHex": "0x5f0095",
+      "showName": "手册·MapSearcherEnum",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:MapSearcherEnum"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "MapSearcherEnum 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/MapOverview_Base/MapSearcherEnum.md"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "手册·MapSearcherEnum"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "5dff95",
+          "siHint": 6226067,
+          "siHintHex": "0x5f0093"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "MapSearcherEnum\n( Arg0 Arg1 Arg2 Arg3 Arg4 Arg5 Arg6 Arg7 )\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/MapOverview_Base/MapSearcherEnum.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "MapSearcherEnum —— 内核四大映射检索器全量实时内省映射"
+        }
+      ]
+    },
+    {
+      "si": 6226070,
+      "siHex": "0x5f0096",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66171,
+          "qHex": "0x1027b",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65623\": 1, \"66231\": 1}"
+        },
+        {
+          "q": 66224,
+          "qHex": "0x102b0",
+          "kind": "utf8_z",
+          "text": "{\"2\": 2, \"65595\": 1, \"65623\": 2}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 6226071,
+      "siHex": "0x5f0097",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.service|映射检索器内省与概述元网络|primitive+solution"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"MapOverview_KRS\",\"kbName\":\"映射概述知识库\",\"entry\":68100,\"offsetHex\":\"0x5F0000\",\"objectCount\":142,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"映射概述知识库管辖私域段 0x5F0000，承载 142 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"PrimitiveAndSolution\",\"exportedMaps\":[\"MapSearcherEnum\",\"MapOverviewQuery\",\"MapOverviewSync\",\"MapOverviewAudit\"],\"ownedSolutions\":[\"MapOverviewLookupSource\",\"MapOverviewLookup\",\"MapOverviewResolveStep\",\"MapOverviewMaintainSource\",\"MapOverviewMaintain\",\"MapOverviewAuditStep\"],\"acceptedTasks\":[\"MapOverviewLookupSource\",\"MapOverviewLookup\",\"MapOverviewResolveStep\",\"MapOverviewMaintainSource\",\"MapOverviewMaintain\",\"MapOverviewAuditStep\"],\"conceptTopics\":[\"映射概述知识库\",\"MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\",\"MapSearcherEnum\",\"MapOverviewQuery\",\"MapOverviewSync\",\"MapOverviewAudit\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"定义四大内核映射检索器实例及『映射—概述—文档手册』三元关系词表，提供检索器实时内省、三元链检索、同步与全覆盖审计原语及解决方案。\",\"outOfScope\":\"不替代各业务知识库自身的算子执行实现；各供给库映射的具体概述条目分载于对应 <Provider>_MapOverview_KRS。\",\"delegatedTo\":{\"Service_KRS\":\"服务知识库：TLV 服务交换与序列取值协同\",\"CategoryService_KRS\":\"范畴服务知识库：知识库范畴边界核定协同\",\"KRS_Base\":\"系统内核知识库：基础元素拷贝与算术原语协同\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】映射概述知识库（MapOverview_KRS，范畴域 dom.service|映射检索器内省与概述元网络|primitive+solution）：定义四大内核映射检索器实例及『映射—概述—文档手册』三元关系词表，提供检索器实时内省、三元链检索、同步与全覆盖审计原语及解决方案。 供给模式=PrimitiveAndSolution，导出原语 4 项，归档方案 6 套。"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    },
+    {
+      "si": 6226072,
+      "siHex": "0x5f0098",
+      "showName": "映射概述知识库基础信息",
+      "slots": [
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "映射概述知识库基础信息"
+        },
+        {
+          "q": 6225958,
+          "qHex": "0x5f0026",
+          "kind": "hex",
+          "hex": "5dff4f",
+          "siHint": 6225997,
+          "siHintHex": "0x5f004d"
+        },
+        {
+          "q": 6225996,
+          "qHex": "0x5f004c",
+          "kind": "hex",
+          "hex": "5dff9b",
+          "siHint": 6226073,
+          "siHintHex": "0x5f0099"
+        }
+      ]
+    },
+    {
+      "si": 6226073,
+      "siHex": "0x5f0099",
+      "showName": "映射概述知识库通用映射检索符号表",
+      "slots": [
+        {
+          "q": 6225922,
+          "qHex": "0x5f0002",
+          "kind": "hex",
+          "hex": "04000000100000004d61705365617263686572456e756d0002000000110000004d61704f7665727669657751756572790002000000100000004d61704f7665727669657753796e630002000000110000004d61704f7665727669657741756469740002000000"
+        },
+        {
+          "q": 6225924,
+          "qHex": "0x5f0004",
+          "kind": "gbk_z",
+          "text": "映射概述知识库通用映射检索符号表"
+        }
+      ]
+    }
+  ]
+}

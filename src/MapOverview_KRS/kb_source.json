@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "MapOverview_KRS",
   "name": "映射概述知识库",
   "anchoring": {
@@ -25,13 +25,32 @@
       "CategoryService_KRS"
     ]
   },
-  "loadProfile": "SolutionLib",
-  "hasDll": false,
+  "loadProfile": "FullFeatured",
+  "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\MapOverview_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 144,
+  "mergedSha256": "21a9c0d4714bcb2cc29ad11bd99eb695d70eb611e81d730124e1b4690cd48850",
   "cppSourceDir": "h.cpp",
-  "cppOrigin": "Service_Base/h.cpp",
+  "cppOrigin": "MapOverview_Base/h.cpp",
   "cppFiles": [
+    "h.cpp/CMakeLists.txt",
+    "h.cpp/MapOverviewTestMain.cpp",
     "h.cpp/MapOverview_Base.cpp",
-    "h.cpp/MapOverview_Base.h"
+    "h.cpp/MapOverview_Base.h",
+    "h.cpp/MapOverview_Base.vcxproj",
+    "h.cpp/OverviewPluginABI.h"
+  ],
+  "docFiles": [
+    "docs/design/映射概述知识库群-设计方案.md",
+    "docs/maps/MapOverviewAudit.md",
+    "docs/maps/MapOverviewQuery.md",
+    "docs/maps/MapOverviewSync.md",
+    "docs/maps/MapOverview_Base/MapOverviewAudit.md",
+    "docs/maps/MapOverview_Base/MapOverviewQuery.md",
+    "docs/maps/MapOverview_Base/MapOverviewSync.md",
+    "docs/maps/MapOverview_Base/MapSearcherEnum.md",
+    "docs/maps/MapSearcherEnum.md"
   ],
   "hasSolutions": true,
   "hasBranchFilters": false,
@@ -50,8 +69,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.service",

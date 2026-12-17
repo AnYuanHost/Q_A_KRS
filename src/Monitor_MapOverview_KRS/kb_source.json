@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Monitor_MapOverview_KRS",
   "name": "监控映射概述知识库",
   "anchoring": {
@@ -19,9 +19,27 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 41,
+  "mergedSha256": "b0ac90f3e5381a41958fc7bbb7895a2bc39b77e73a0ebcee99c8ab00897c9dd9",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Monitor_Base-Project.md",
+    "docs/maps/Monitor_Base/MonitorAttachProvider.md",
+    "docs/maps/Monitor_Base/MonitorEvaluate.md",
+    "docs/maps/Monitor_Base/MonitorGetPlan.md",
+    "docs/maps/Monitor_Base/MonitorGetSelect.md",
+    "docs/maps/Monitor_Base/MonitorReport.md",
+    "docs/maps/Monitor_Base/MonitorReset.md",
+    "docs/maps/Monitor_Base/MonitorSample.md",
+    "docs/maps/Monitor_Base/MonitorSetPlan.md",
+    "docs/maps/Monitor_Base/MonitorSetSelect.md",
+    "docs/maps/Monitor_Base/MonitorStatus.md",
+    "docs/maps/Monitor_Base/MonitorVersion.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +47,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

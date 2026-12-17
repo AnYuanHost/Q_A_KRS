@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "SandboxDebug_MapOverview_KRS",
   "name": "沙盒调试映射概述知识库",
   "anchoring": {
@@ -19,9 +19,42 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 89,
+  "mergedSha256": "6a53f40be6d96d2456af221c1d64e2a376ad86b6b613346b2a2d6a41616a8e35",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/ServiceEngine/KBCommDebugSim.md",
+    "docs/maps/ServiceEngine/KBDependDebugSim.md",
+    "docs/maps/ServiceEngine/KBEntryDebugSim.md",
+    "docs/maps/ServiceEngine/KBLoadFlowDebugSim.md",
+    "docs/maps/ServiceEngine/KBPublishDebugSim.md",
+    "docs/maps/ServiceEngine/KBSyncDebugSim.md",
+    "docs/maps/ServiceEngine/KBUnloadFlowDebugSim.md",
+    "docs/maps/ServiceEngine/KBVersionDebugSim.md",
+    "docs/maps/ServiceEngine/MapOverviewDebugSim.md",
+    "docs/maps/ServiceEngine/SolutionOverviewDebugSim.md",
+    "docs/maps/Service_Base/AssistDebugSim.md",
+    "docs/maps/Service_Base/CalcDebugSim.md",
+    "docs/maps/Service_Base/CategoryDebugSim.md",
+    "docs/maps/Service_Base/ConstantDebugSim.md",
+    "docs/maps/Service_Base/ContextDebugSim.md",
+    "docs/maps/Service_Base/FilterDebugSim.md",
+    "docs/maps/Service_Base/ImGuiDebugSim.md",
+    "docs/maps/Service_Base/LogicDebugSim.md",
+    "docs/maps/Service_Base/MathDebugSim.md",
+    "docs/maps/Service_Base/MonitorDebugSim.md",
+    "docs/maps/Service_Base/ParadigmDebugSim.md",
+    "docs/maps/Service_Base/QfmDebugSim.md",
+    "docs/maps/Service_Base/ServiceDebugSim.md",
+    "docs/maps/Service_Base/SubAgentDebugSim.md",
+    "docs/maps/Service_Base/UiFrameDebugSim.md",
+    "docs/maps/Service_Base/WorkshopDebugSim.md",
+    "docs/maps/Service_Base/ZeroPollingDebugSim.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +62,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

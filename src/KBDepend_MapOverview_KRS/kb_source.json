@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "KBDepend_MapOverview_KRS",
   "name": "知识库依赖分析映射概述知识库",
   "anchoring": {
@@ -19,9 +19,20 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 23,
+  "mergedSha256": "e2e22be07c96487d5a5e91bb58fbc3b9d0d11c6d61dba4387d24e97963d69dbe",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/KBLifecycle_Base/KBDependBuildTopoPlan.md",
+    "docs/maps/KBLifecycle_Base/KBDependCheckReverseRefs.md",
+    "docs/maps/KBLifecycle_Base/KBDependDrainMidPrereqs.md",
+    "docs/maps/KBLifecycle_Base/KBDependPlanNext.md",
+    "docs/maps/KBLifecycle_Base/KBDependReleasePlan.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +40,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

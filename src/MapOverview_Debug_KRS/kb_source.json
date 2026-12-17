@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "MapOverview_Debug_KRS",
   "name": "映射概述调试知识库",
   "anchoring": {
@@ -19,9 +19,14 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 41,
+  "mergedSha256": "7c7c0cbe0c925523ad205b0166e44a45dfe3a7932cd4b05bd58e82a843b26a01",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [
@@ -34,8 +39,8 @@
     "spec/map_overview_verify.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

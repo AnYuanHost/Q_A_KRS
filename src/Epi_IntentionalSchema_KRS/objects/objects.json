@@ -1,0 +1,4516 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_IntentionalSchema_KRS",
+  "isiOffset": "0x1E0000",
+  "objectCount": 115,
+  "mergedSha256": "bf2cefc35cc052480adae678d26fcbafcbf0d8bda86b0465d5393993b6b8c7f5",
+  "objects": [
+    {
+      "si": 1966080,
+      "siHex": "0x1e0000",
+      "showName": "意向性模式知识库管理者",
+      "slots": [
+        {
+          "q": 1966082,
+          "qHex": "0x1e0002",
+          "kind": "hex",
+          "hex": "01000000030000001cff03"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "意向性模式知识库管理者"
+        }
+      ]
+    },
+    {
+      "si": 1966081,
+      "siHex": "0x1e0001",
+      "showName": "意向性模式知识库第一存储页",
+      "slots": [
+        {
+          "q": 1966082,
+          "qHex": "0x1e0002",
+          "kind": "hex",
+          "hex": "01000000030000001cff03030000001cff02030000001cff07"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "意向性模式知识库第一存储页"
+        }
+      ]
+    },
+    {
+      "si": 1966082,
+      "siHex": "0x1e0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 1966083,
+      "siHex": "0x1e0003",
+      "showName": "意向性模式知识库意向性管理者字典",
+      "slots": [
+        {
+          "q": 1966082,
+          "qHex": "0x1e0002",
+          "kind": "hex",
+          "hex": "01000000030000001cff02030000001cff74"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "意向性模式知识库意向性管理者字典"
+        }
+      ]
+    },
+    {
+      "si": 1966084,
+      "siHex": "0x1e0004",
+      "showName": "意向性模式知识库基础信息",
+      "slots": [
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "意向性模式知识库基础信息"
+        },
+        {
+          "q": 1966118,
+          "qHex": "0x1e0026",
+          "kind": "hex",
+          "hex": "1cff02",
+          "siHint": 1966080,
+          "siHintHex": "0x1e0000"
+        },
+        {
+          "q": 1966156,
+          "qHex": "0x1e004c",
+          "kind": "hex",
+          "hex": "1cff07",
+          "siHint": 1966085,
+          "siHintHex": "0x1e0005"
+        }
+      ]
+    },
+    {
+      "si": 1966085,
+      "siHex": "0x1e0005",
+      "showName": "意向性模式知识库依赖信息实例",
+      "slots": [
+        {
+          "q": 1966082,
+          "qHex": "0x1e0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "意向性模式知识库依赖信息实例"
+        }
+      ]
+    },
+    {
+      "si": 1966086,
+      "siHex": "0x1e0006",
+      "showName": "认识主体",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:subject"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "认识主体"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认知活动的发起者：历史人物、案例角色或机构"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "认识主体"
+        }
+      ]
+    },
+    {
+      "si": 1966087,
+      "siHex": "0x1e0007",
+      "showName": "认识活动",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:activity"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "认识活动"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "感知/记忆/推理等具意向内容的认识活动实例"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "认识活动"
+        }
+      ]
+    },
+    {
+      "si": 1966088,
+      "siHex": "0x1e0008",
+      "showName": "呈现实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:presentation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "呈现实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对象在活动中向主体呈现的方式与内容"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "呈现实例"
+        }
+      ]
+    },
+    {
+      "si": 1966089,
+      "siHex": "0x1e0009",
+      "showName": "情境",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:situation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "情境"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "持久语义背景：时间/条件/有效范围，非运行 context"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "情境"
+        }
+      ]
+    },
+    {
+      "si": 1966090,
+      "siHex": "0x1e000a",
+      "showName": "判断实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:judgment"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "主体对命题的接受/拒绝/悬置及依据"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断实例"
+        }
+      ]
+    },
+    {
+      "si": 1966091,
+      "siHex": "0x1e000b",
+      "showName": "证据项",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:evidence-item"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据项"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "带来源链与核验状态的证据记录"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "证据项"
+        }
+      ]
+    },
+    {
+      "si": 1966092,
+      "siHex": "0x1e000c",
+      "showName": "证据关系实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:evidence-rel"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据关系实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证据间支持/削弱/反驳等关系实例"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "证据关系实例"
+        }
+      ]
+    },
+    {
+      "si": 1966093,
+      "siHex": "0x1e000d",
+      "showName": "评估实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:assessment"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "评估实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "按标准对判断/证据/论证的评估"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "评估实例"
+        }
+      ]
+    },
+    {
+      "si": 1966094,
+      "siHex": "0x1e000e",
+      "showName": "修正事件",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:revision"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正事件"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断的维持/修正/撤回/悬置事件"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正事件"
+        }
+      ]
+    },
+    {
+      "si": 1966095,
+      "siHex": "0x1e000f",
+      "showName": "评价标准",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:criterion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "评价标准"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "评估所依据的标准对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "评价标准"
+        }
+      ]
+    },
+    {
+      "si": 1966096,
+      "siHex": "0x1e0010",
+      "showName": "质性使用规则",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:q-rule"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质性使用规则"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "声明某对象可作质性用于某宿主类型的规则"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "质性使用规则"
+        }
+      ]
+    },
+    {
+      "si": 1966097,
+      "siHex": "0x1e0011",
+      "showName": "判断态度",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:attitude"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断态度"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "接受/拒绝/悬置枚举类型"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断态度"
+        }
+      ]
+    },
+    {
+      "si": 1966098,
+      "siHex": "0x1e0012",
+      "showName": "指称状态",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:refstatus"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "指称状态"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "已识别/待定/假设/虚构枚举类型"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "指称状态"
+        }
+      ]
+    },
+    {
+      "si": 1966099,
+      "siHex": "0x1e0013",
+      "showName": "案例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:case"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "完整案例包根对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "案例"
+        }
+      ]
+    },
+    {
+      "si": 1966100,
+      "siHex": "0x1e0014",
+      "showName": "所指对象",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:referent-object"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "所指对象"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "呈现所指的对象物"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "所指对象"
+        }
+      ]
+    },
+    {
+      "si": 1966101,
+      "siHex": "0x1e0015",
+      "showName": "案例成员",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:case-member"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例成员"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例 -> 组成对象集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "案例成员"
+        }
+      ]
+    },
+    {
+      "si": 1966102,
+      "siHex": "0x1e0016",
+      "showName": "活动主体",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:act-subject"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "活动主体"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识活动 -> 主体"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "活动主体"
+        }
+      ]
+    },
+    {
+      "si": 1966103,
+      "siHex": "0x1e0017",
+      "showName": "活动方式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:act-mode"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "活动方式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识活动 -> 方式（概念对象，如感知/推理）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "活动方式"
+        }
+      ]
+    },
+    {
+      "si": 1966104,
+      "siHex": "0x1e0018",
+      "showName": "意向内容",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:act-content"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "意向内容"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识活动 -> 命题内容"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "意向内容"
+        }
+      ]
+    },
+    {
+      "si": 1966105,
+      "siHex": "0x1e0019",
+      "showName": "呈现实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:act-presentation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "呈现实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "认识活动 -> 呈现实例"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "呈现实例"
+        }
+      ]
+    },
+    {
+      "si": 1966106,
+      "siHex": "0x1e001a",
+      "showName": "所处情境",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:act-situation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "所处情境"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对象 -> 情境"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "所处情境"
+        }
+      ]
+    },
+    {
+      "si": 1966107,
+      "siHex": "0x1e001b",
+      "showName": "发生时间",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:at-time"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "发生时间"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "活动/判断 -> 时间标注（bytes）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "发生时间"
+        }
+      ]
+    },
+    {
+      "si": 1966108,
+      "siHex": "0x1e001c",
+      "showName": "呈现内容",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:pres-content"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "呈现内容"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "呈现实例 -> 内容描述"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "呈现内容"
+        }
+      ]
+    },
+    {
+      "si": 1966109,
+      "siHex": "0x1e001d",
+      "showName": "呈现方式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:pres-mode"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "呈现方式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "呈现实例 -> 感知通道/方式"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "呈现方式"
+        }
+      ]
+    },
+    {
+      "si": 1966110,
+      "siHex": "0x1e001e",
+      "showName": "指称状态",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:referent-status"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "指称状态"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "呈现/命题 -> 指称状态枚举"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "指称状态"
+        }
+      ]
+    },
+    {
+      "si": 1966111,
+      "siHex": "0x1e001f",
+      "showName": "所指",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:referent"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "所指"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "呈现 -> 所指对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "所指"
+        }
+      ]
+    },
+    {
+      "si": 1966112,
+      "siHex": "0x1e0020",
+      "showName": "判断主体",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:jdg-subject"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断主体"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断 -> 主体"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断主体"
+        }
+      ]
+    },
+    {
+      "si": 1966113,
+      "siHex": "0x1e0021",
+      "showName": "判断命题",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:jdg-proposition"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断命题"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断 -> 命题"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断命题"
+        }
+      ]
+    },
+    {
+      "si": 1966114,
+      "siHex": "0x1e0022",
+      "showName": "判断态度",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:jdg-attitude"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断态度"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断 -> 接受/拒绝/悬置"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断态度"
+        }
+      ]
+    },
+    {
+      "si": 1966115,
+      "siHex": "0x1e0023",
+      "showName": "判断依据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:jdg-basis"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断依据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断 -> 证据集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断依据"
+        }
+      ]
+    },
+    {
+      "si": 1966116,
+      "siHex": "0x1e0024",
+      "showName": "判断标准",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:jdg-criterion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判断标准"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断 -> 评价标准"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "判断标准"
+        }
+      ]
+    },
+    {
+      "si": 1966117,
+      "siHex": "0x1e0025",
+      "showName": "证据内容",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:ev-content"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据内容"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证据项 -> 内容/测量值"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "证据内容"
+        }
+      ]
+    },
+    {
+      "si": 1966118,
+      "siHex": "0x1e0026",
+      "showName": "证据来源",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:ev-source"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据来源"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证据项 -> 来源对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "证据来源"
+        }
+      ]
+    },
+    {
+      "si": 1966119,
+      "siHex": "0x1e0027",
+      "showName": "适用范围",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:ev-scope"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "适用范围"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证据项 -> 适用范围说明"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "适用范围"
+        }
+      ]
+    },
+    {
+      "si": 1966120,
+      "siHex": "0x1e0028",
+      "showName": "核验状态",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:ev-status"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "核验状态"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证据项 -> 核验状态枚举"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "核验状态"
+        }
+      ]
+    },
+    {
+      "si": 1966121,
+      "siHex": "0x1e0029",
+      "showName": "关系标准",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rel-criterion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "关系标准"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系实例 -> 评价标准"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "关系标准"
+        }
+      ]
+    },
+    {
+      "si": 1966122,
+      "siHex": "0x1e002a",
+      "showName": "关系情境",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rel-situation"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "关系情境"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "关系实例 -> 适用情境"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "关系情境"
+        }
+      ]
+    },
+    {
+      "si": 1966123,
+      "siHex": "0x1e002b",
+      "showName": "被评估对象",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:asm-target"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被评估对象"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "评估 -> 目标对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "被评估对象"
+        }
+      ]
+    },
+    {
+      "si": 1966124,
+      "siHex": "0x1e002c",
+      "showName": "评估标准",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:asm-criterion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "评估标准"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "评估 -> 评价标准"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "评估标准"
+        }
+      ]
+    },
+    {
+      "si": 1966125,
+      "siHex": "0x1e002d",
+      "showName": "评估证据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:asm-evidence"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "评估证据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "评估 -> 证据集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "评估证据"
+        }
+      ]
+    },
+    {
+      "si": 1966126,
+      "siHex": "0x1e002e",
+      "showName": "评估结论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:asm-conclusion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "评估结论"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "评估 -> 结论文本"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "评估结论"
+        }
+      ]
+    },
+    {
+      "si": 1966127,
+      "siHex": "0x1e002f",
+      "showName": "评估限制",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:asm-limit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "评估限制"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "评估 -> 适用限制/未决项"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "评估限制"
+        }
+      ]
+    },
+    {
+      "si": 1966128,
+      "siHex": "0x1e0030",
+      "showName": "修正前",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rev-before"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正前"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件 -> 修正前判断"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正前"
+        }
+      ]
+    },
+    {
+      "si": 1966129,
+      "siHex": "0x1e0031",
+      "showName": "修正后",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rev-after"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正后"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件 -> 修正后判断/悬置"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正后"
+        }
+      ]
+    },
+    {
+      "si": 1966130,
+      "siHex": "0x1e0032",
+      "showName": "触发证据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rev-trigger"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "触发证据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件 -> 触发证据"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "触发证据"
+        }
+      ]
+    },
+    {
+      "si": 1966131,
+      "siHex": "0x1e0033",
+      "showName": "修正理由",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rev-reason"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正理由"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件 -> 理由说明"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正理由"
+        }
+      ]
+    },
+    {
+      "si": 1966132,
+      "siHex": "0x1e0034",
+      "showName": "适用宿主类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rule-host-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "适用宿主类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "规则 -> 宿主类型对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "适用宿主类型"
+        }
+      ]
+    },
+    {
+      "si": 1966133,
+      "siHex": "0x1e0035",
+      "showName": "质性对象",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rule-quality"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质性对象"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "规则 -> 可作质性的对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "质性对象"
+        }
+      ]
+    },
+    {
+      "si": 1966134,
+      "siHex": "0x1e0036",
+      "showName": "质料类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rule-material-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质料类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "规则 -> 质料类型对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "质料类型"
+        }
+      ]
+    },
+    {
+      "si": 1966135,
+      "siHex": "0x1e0037",
+      "showName": "基数",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rule-cardinality"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "基数"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "规则 -> 基数标注（bytes）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "基数"
+        }
+      ]
+    },
+    {
+      "si": 1966136,
+      "siHex": "0x1e0038",
+      "showName": "读取含义",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rule-reading"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "读取含义"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "规则 -> 该质性读取含义说明"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "读取含义"
+        }
+      ]
+    },
+    {
+      "si": 1966137,
+      "siHex": "0x1e0039",
+      "showName": "接受",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff13",
+          "siHint": 1966097,
+          "siHintHex": "0x1e0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:att:accept"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "接受"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断态度枚举：接受"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "接受"
+        }
+      ]
+    },
+    {
+      "si": 1966138,
+      "siHex": "0x1e003a",
+      "showName": "拒绝",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff13",
+          "siHint": 1966097,
+          "siHintHex": "0x1e0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:att:reject"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拒绝"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断态度枚举：拒绝"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "拒绝"
+        }
+      ]
+    },
+    {
+      "si": 1966139,
+      "siHex": "0x1e003b",
+      "showName": "悬置",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff13",
+          "siHint": 1966097,
+          "siHintHex": "0x1e0011"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:att:suspend"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "悬置"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断态度枚举：悬置"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "悬置"
+        }
+      ]
+    },
+    {
+      "si": 1966140,
+      "siHex": "0x1e003c",
+      "showName": "已识别",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff14",
+          "siHint": 1966098,
+          "siHintHex": "0x1e0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:ref:identified"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "已识别"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指称状态枚举：已识别"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "已识别"
+        }
+      ]
+    },
+    {
+      "si": 1966141,
+      "siHex": "0x1e003d",
+      "showName": "待定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff14",
+          "siHint": 1966098,
+          "siHintHex": "0x1e0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:ref:pending"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "待定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指称状态枚举：待定"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "待定"
+        }
+      ]
+    },
+    {
+      "si": 1966142,
+      "siHex": "0x1e003e",
+      "showName": "假设",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff14",
+          "siHint": 1966098,
+          "siHintHex": "0x1e0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:ref:hypothetical"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "假设"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指称状态枚举：假设"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "假设"
+        }
+      ]
+    },
+    {
+      "si": 1966143,
+      "siHex": "0x1e003f",
+      "showName": "虚构",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff14",
+          "siHint": 1966098,
+          "siHintHex": "0x1e0012"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:ref:fictional"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "虚构"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指称状态枚举：虚构"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "虚构"
+        }
+      ]
+    },
+    {
+      "si": 1966144,
+      "siHex": "0x1e0040",
+      "showName": "削弱",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:pred:weakens"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "削弱"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "证据关系谓词：来源可靠性被新证据削弱"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "削弱"
+        }
+      ]
+    },
+    {
+      "si": 1966145,
+      "siHex": "0x1e0041",
+      "showName": "规则·知识概念作质性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff12",
+          "siHint": 1966096,
+          "siHintHex": "0x1e0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rule:concept-knowledge"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "规则·知识概念作质性"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "概念限定用法：B2「知识」作判断实例的质性"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "规则·知识概念作质性"
+        },
+        {
+          "q": 1966132,
+          "qHex": "0x1e0034",
+          "kind": "hex",
+          "hex": "1cff0c",
+          "siHint": 1966090,
+          "siHintHex": "0x1e000a"
+        },
+        {
+          "q": 1966133,
+          "qHex": "0x1e0035",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 1966134,
+          "qHex": "0x1e0036",
+          "kind": "hex",
+          "hex": "1cff0f",
+          "siHint": 1966093,
+          "siHintHex": "0x1e000d"
+        },
+        {
+          "q": 1966135,
+          "qHex": "0x1e0037",
+          "kind": "utf8_z",
+          "text": "0..1"
+        },
+        {
+          "q": 1966136,
+          "qHex": "0x1e0038",
+          "kind": "utf8_z",
+          "text": "当前判断在知识标准下的评估，而非声称该判断等于知识"
+        }
+      ]
+    },
+    {
+      "si": 1966146,
+      "siHex": "0x1e0042",
+      "showName": "规则·证成概念作质性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff12",
+          "siHint": 1966096,
+          "siHintHex": "0x1e0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rule:concept-justification"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "规则·证成概念作质性"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "概念限定用法：B2「证成」作判断实例的质性"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "规则·证成概念作质性"
+        },
+        {
+          "q": 1966132,
+          "qHex": "0x1e0034",
+          "kind": "hex",
+          "hex": "1cff0c",
+          "siHint": 1966090,
+          "siHintHex": "0x1e000a"
+        },
+        {
+          "q": 1966133,
+          "qHex": "0x1e0035",
+          "kind": "hex",
+          "hex": "0cff0d",
+          "siHint": 917515,
+          "siHintHex": "0xe000b"
+        },
+        {
+          "q": 1966134,
+          "qHex": "0x1e0036",
+          "kind": "hex",
+          "hex": "1cff0f",
+          "siHint": 1966093,
+          "siHintHex": "0x1e000d"
+        },
+        {
+          "q": 1966135,
+          "qHex": "0x1e0037",
+          "kind": "utf8_z",
+          "text": "0..1"
+        },
+        {
+          "q": 1966136,
+          "qHex": "0x1e0038",
+          "kind": "utf8_z",
+          "text": "当前判断在证成标准下的评估"
+        }
+      ]
+    },
+    {
+      "si": 1966147,
+      "siHex": "0x1e0043",
+      "showName": "规则·主体作质性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff12",
+          "siHint": 1966096,
+          "siHintHex": "0x1e0010"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rule:subject-viewpoint"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "规则·主体作质性"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "主体限定用法：主体对象在对照宿主中作质性，质料为该视角判断集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "规则·主体作质性"
+        },
+        {
+          "q": 1966132,
+          "qHex": "0x1e0034",
+          "kind": "hex",
+          "hex": "0aff18",
+          "siHint": 786454,
+          "siHintHex": "0xc0016"
+        },
+        {
+          "q": 1966133,
+          "qHex": "0x1e0035",
+          "kind": "hex",
+          "hex": "1cff08",
+          "siHint": 1966086,
+          "siHintHex": "0x1e0006"
+        },
+        {
+          "q": 1966134,
+          "qHex": "0x1e0036",
+          "kind": "hex",
+          "hex": "0aff60",
+          "siHint": 786526,
+          "siHintHex": "0xc005e"
+        },
+        {
+          "q": 1966135,
+          "qHex": "0x1e0037",
+          "kind": "utf8_z",
+          "text": "0..n"
+        },
+        {
+          "q": 1966136,
+          "qHex": "0x1e0038",
+          "kind": "utf8_z",
+          "text": "该主体视角下的判断集合；一主体多判断时挂集合，不重复写同一质性"
+        }
+      ]
+    },
+    {
+      "si": 1966148,
+      "siHex": "0x1e0044",
+      "showName": "冲突实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:conflict"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "冲突实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判断与证据/命题间显式记录的冲突，不覆盖任一方"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "冲突实例"
+        }
+      ]
+    },
+    {
+      "si": 1966149,
+      "siHex": "0x1e0045",
+      "showName": "修正方式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:revision-kind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正方式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "维持/修正/撤回/悬置枚举类型"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正方式"
+        }
+      ]
+    },
+    {
+      "si": 1966150,
+      "siHex": "0x1e0046",
+      "showName": "触发角色",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:trigger-role"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "触发角色"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "触发修正的证据角色：新证据/反例/冲突证据"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "触发角色"
+        }
+      ]
+    },
+    {
+      "si": 1966151,
+      "siHex": "0x1e0047",
+      "showName": "版本谱系",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:lineage"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "版本谱系"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "同一信念的判断版本+修正事件谱系根对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "版本谱系"
+        }
+      ]
+    },
+    {
+      "si": 1966152,
+      "siHex": "0x1e0048",
+      "showName": "修正方式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rev-kind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正方式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件 -> 维持/修正/撤回/悬置"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正方式"
+        }
+      ]
+    },
+    {
+      "si": 1966153,
+      "siHex": "0x1e0049",
+      "showName": "修正执行者",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:rev-executor"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正执行者"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件 -> 执行修正的主体"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正执行者"
+        }
+      ]
+    },
+    {
+      "si": 1966154,
+      "siHex": "0x1e004a",
+      "showName": "触发角色",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:trigger-role"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "触发角色"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正事件/证据 -> 新证据/反例/冲突证据角色"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "触发角色"
+        }
+      ]
+    },
+    {
+      "si": 1966155,
+      "siHex": "0x1e004b",
+      "showName": "谱系成员",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:version-member"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "谱系成员"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "版本谱系 -> 判断版本/修正事件集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "谱系成员"
+        }
+      ]
+    },
+    {
+      "si": 1966156,
+      "siHex": "0x1e004c",
+      "showName": "当前版本",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:version-current"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "当前版本"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "版本谱系 -> 当前有效判断"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "当前版本"
+        }
+      ]
+    },
+    {
+      "si": 1966157,
+      "siHex": "0x1e004d",
+      "showName": "维持",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff47",
+          "siHint": 1966149,
+          "siHintHex": "0x1e0045"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rvk:maintain"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "维持"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正方式枚举：维持"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "维持"
+        }
+      ]
+    },
+    {
+      "si": 1966158,
+      "siHex": "0x1e004e",
+      "showName": "修正",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff47",
+          "siHint": 1966149,
+          "siHintHex": "0x1e0045"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rvk:revise"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "修正"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正方式枚举：修正"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "修正"
+        }
+      ]
+    },
+    {
+      "si": 1966159,
+      "siHex": "0x1e004f",
+      "showName": "撤回",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff47",
+          "siHint": 1966149,
+          "siHintHex": "0x1e0045"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rvk:withdraw"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "撤回"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正方式枚举：撤回"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "撤回"
+        }
+      ]
+    },
+    {
+      "si": 1966160,
+      "siHex": "0x1e0050",
+      "showName": "悬置",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff47",
+          "siHint": 1966149,
+          "siHintHex": "0x1e0045"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:rvk:suspend"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "悬置"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "修正方式枚举：悬置"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "悬置"
+        }
+      ]
+    },
+    {
+      "si": 1966161,
+      "siHex": "0x1e0051",
+      "showName": "新证据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff48",
+          "siHint": 1966150,
+          "siHintHex": "0x1e0046"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:trg:new-evidence"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "新证据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "触发角色枚举：新证据"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "新证据"
+        }
+      ]
+    },
+    {
+      "si": 1966162,
+      "siHex": "0x1e0052",
+      "showName": "反例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff48",
+          "siHint": 1966150,
+          "siHintHex": "0x1e0046"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:trg:counterexample"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "反例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "触发角色枚举：反例"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "反例"
+        }
+      ]
+    },
+    {
+      "si": 1966163,
+      "siHex": "0x1e0053",
+      "showName": "冲突证据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff48",
+          "siHint": 1966150,
+          "siHintHex": "0x1e0046"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:trg:conflict-detected"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "冲突证据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "触发角色枚举：冲突证据"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "冲突证据"
+        }
+      ]
+    },
+    {
+      "si": 1966164,
+      "siHex": "0x1e0054",
+      "showName": "问题契约",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:contract"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "问题契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "发布的输入/输出/兜底契约；契约名非可调用映射"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "问题契约"
+        }
+      ]
+    },
+    {
+      "si": 1966165,
+      "siHex": "0x1e0055",
+      "showName": "方法实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:method-instance"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "方法实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "探究方法：条件/契约/实现位置/可执行状态"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "方法实例"
+        }
+      ]
+    },
+    {
+      "si": 1966166,
+      "siHex": "0x1e0056",
+      "showName": "探究计划",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:inquiry-plan"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "探究计划"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "计划目标+步骤集合+适用条件"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "探究计划"
+        }
+      ]
+    },
+    {
+      "si": 1966167,
+      "siHex": "0x1e0057",
+      "showName": "契约输入",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:contract-input"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "契约输入"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "问题契约 -> 输入参数集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "契约输入"
+        }
+      ]
+    },
+    {
+      "si": 1966168,
+      "siHex": "0x1e0058",
+      "showName": "契约输出",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:contract-output"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "契约输出"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "问题契约 -> 输出结构集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "契约输出"
+        }
+      ]
+    },
+    {
+      "si": 1966169,
+      "siHex": "0x1e0059",
+      "showName": "执行状态",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:exe-status"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "执行状态"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "方法/契约 -> 仅描述/有实现/已归档"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "执行状态"
+        }
+      ]
+    },
+    {
+      "si": 1966170,
+      "siHex": "0x1e005a",
+      "showName": "关联契约",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:m-contract"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "关联契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "方法/计划 -> 实现的问题契约"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "关联契约"
+        }
+      ]
+    },
+    {
+      "si": 1966171,
+      "siHex": "0x1e005b",
+      "showName": "适用条件",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:m-condition"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "适用条件"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "方法/计划 -> 适用条件说明"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "适用条件"
+        }
+      ]
+    },
+    {
+      "si": 1966172,
+      "siHex": "0x1e005c",
+      "showName": "实现位置",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:m-impl"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "实现位置"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "方法 -> 实现载体（REST/归档引用等）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "实现位置"
+        }
+      ]
+    },
+    {
+      "si": 1966173,
+      "siHex": "0x1e005d",
+      "showName": "计划目标",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:plan-goal"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "计划目标"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "探究计划 -> 目标说明"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "计划目标"
+        }
+      ]
+    },
+    {
+      "si": 1966174,
+      "siHex": "0x1e005e",
+      "showName": "计划步骤",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:plan-step"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "计划步骤"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "探究计划 -> 步骤集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "计划步骤"
+        }
+      ]
+    },
+    {
+      "si": 1966175,
+      "siHex": "0x1e005f",
+      "showName": "仅描述",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:exe:described"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "仅描述"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "执行状态枚举：仅描述（未归档不得标可执行）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "仅描述"
+        }
+      ]
+    },
+    {
+      "si": 1966176,
+      "siHex": "0x1e0060",
+      "showName": "有实现未归档",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:exe:implemented"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "有实现未归档"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "执行状态枚举：有实现未归档（未归档不得标可执行）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "有实现未归档"
+        }
+      ]
+    },
+    {
+      "si": 1966177,
+      "siHex": "0x1e0061",
+      "showName": "已归档可执行",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0b",
+          "siHint": 786441,
+          "siHintHex": "0xc0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:exe:archived"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "已归档可执行"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "执行状态枚举：已归档可执行（未归档不得标可执行）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "已归档可执行"
+        }
+      ]
+    },
+    {
+      "si": 1966178,
+      "siHex": "0x1e0062",
+      "showName": "案例包",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:case-package"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例包"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "I5 完整案例包：成员/问题入口/语境/验收/审核"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "案例包"
+        }
+      ]
+    },
+    {
+      "si": 1966179,
+      "siHex": "0x1e0063",
+      "showName": "审核记录",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:review"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "审核记录"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "人工或自动审核结论记录，非无限运行日志"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "审核记录"
+        }
+      ]
+    },
+    {
+      "si": 1966180,
+      "siHex": "0x1e0064",
+      "showName": "验收样例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:acceptance"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "验收样例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "查询验收样例：预期与实测路径"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "验收样例"
+        }
+      ]
+    },
+    {
+      "si": 1966181,
+      "siHex": "0x1e0065",
+      "showName": "案例性质",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff09",
+          "siHint": 786439,
+          "siHintHex": "0xc0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:type:case-kind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例性质"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "合成/实证枚举类型"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "案例性质"
+        }
+      ]
+    },
+    {
+      "si": 1966182,
+      "siHex": "0x1e0066",
+      "showName": "问题入口",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:case-question"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "问题入口"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例包 -> 可回答的问题对象集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "问题入口"
+        }
+      ]
+    },
+    {
+      "si": 1966183,
+      "siHex": "0x1e0067",
+      "showName": "预期结果",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:accept-expect"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "预期结果"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "验收样例 -> 预期路径/结论"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "预期结果"
+        }
+      ]
+    },
+    {
+      "si": 1966184,
+      "siHex": "0x1e0068",
+      "showName": "验收证据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:accept-evidence"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "验收证据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "验收样例 -> 实测观察路径记录"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "验收证据"
+        }
+      ]
+    },
+    {
+      "si": 1966185,
+      "siHex": "0x1e0069",
+      "showName": "审核范围",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:review-scope"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "审核范围"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "审核记录 -> 被审核对象"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "审核范围"
+        }
+      ]
+    },
+    {
+      "si": 1966186,
+      "siHex": "0x1e006a",
+      "showName": "审核结论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:review-conclusion"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "审核结论"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "审核记录 -> 结论枚举/说明"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "审核结论"
+        }
+      ]
+    },
+    {
+      "si": 1966187,
+      "siHex": "0x1e006b",
+      "showName": "审核者",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:reviewer"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "审核者"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "审核记录 -> 审核主体（人或流程）"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "审核者"
+        }
+      ]
+    },
+    {
+      "si": 1966188,
+      "siHex": "0x1e006c",
+      "showName": "应用语境",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:use-context"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "应用语境"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例包 -> 适用语境集合"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "应用语境"
+        }
+      ]
+    },
+    {
+      "si": 1966189,
+      "siHex": "0x1e006d",
+      "showName": "案例性质",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:case-kind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "案例性质"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例包 -> 合成/实证标记"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "案例性质"
+        }
+      ]
+    },
+    {
+      "si": 1966190,
+      "siHex": "0x1e006e",
+      "showName": "合成案例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff67",
+          "siHint": 1966181,
+          "siHintHex": "0x1e0065"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:ck:synthetic"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "合成案例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例性质枚举：合成案例"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "合成案例"
+        }
+      ]
+    },
+    {
+      "si": 1966191,
+      "siHex": "0x1e006f",
+      "showName": "实证案例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "1cff67",
+          "siHint": 1966181,
+          "siHintHex": "0x1e0065"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:ck:real"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "实证案例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例性质枚举：实证案例"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "实证案例"
+        }
+      ]
+    },
+    {
+      "si": 1966192,
+      "siHex": "0x1e0070",
+      "showName": "待解析引用",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0a",
+          "siHint": 786440,
+          "siHintHex": "0xc0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:intent:q:pending-ref"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "待解析引用"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对象 -> 未安装库的 stable-id 文本，非已解析SI"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "待解析引用"
+        }
+      ]
+    },
+    {
+      "si": 1966193,
+      "siHex": "0x1e0071",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":90,\"65913\":2}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 1966194,
+      "siHex": "0x1e0072",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:intentional_schema:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_IntentionalSchema_KRS\",\"kbName\":\"意向性模式知识库\",\"entry\":66003,\"offsetHex\":\"0x1E0000\",\"objectCount\":115,\"coreTypes\":[\"认识主体\",\"认识活动\",\"呈现实例\",\"情境\",\"判断实例\",\"证据项\"],\"coreQualities\":[\"案例成员\",\"活动主体\",\"活动方式\",\"意向内容\",\"呈现实例\",\"所处情境\"],\"summary\":\"意向性模式知识库管辖私域段 0x1E0000，承载 115 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"意向性模式知识库\",\"Epi_IntentionalSchema_KRS\",\"intentional_schema\",\"认识主体\",\"认识活动\",\"呈现实例\",\"情境\",\"意向性模式知识库意向性管理者字典\",\"意向性模式知识库基础信息\",\"意向性模式知识库依赖信息实例\",\"接受\",\"拒绝\",\"悬置\",\"已识别\",\"待定\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（意向性模式知识库）：负责意向性认知理论元模式（意向行为、意向内容、指向对象、满足条件与适应方向质性）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"具体算术或界面渲染执行\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(90处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】意向性模式知识库（Epi_IntentionalSchema_KRS，范畴域 dom.epistemology:intentional_schema:concept）：认识论与意向性理论专库（意向性模式知识库）：负责意向性认知理论元模式（意向行为、意向内容、指向对象、满足条件与适应方向质性）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
+        },
+        {
+          "q": 1966084,
+          "qHex": "0x1e0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

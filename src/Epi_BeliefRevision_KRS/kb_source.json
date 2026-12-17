@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Epi_BeliefRevision_KRS",
   "name": "意向性信念修正知识库",
   "anchoring": {
@@ -23,9 +23,14 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 15,
+  "mergedSha256": "4f96b1ba4031bfe2a0112a00b418a0269b1008ec725107ef88ef2f586196aa70",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -34,8 +39,8 @@
     "spec/epi_i3_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.epistemology",

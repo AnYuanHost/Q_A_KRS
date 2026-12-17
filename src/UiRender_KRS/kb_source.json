@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "UiRender_KRS",
   "name": "界面渲染知识库",
   "anchoring": {
@@ -19,16 +19,32 @@
   },
   "loadProfile": "PluginDll",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\UiRender_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 15,
+  "mergedSha256": "9265f9866ddd2671f77b5486d9905740d9909a09415a49cb5e49079e6814d7e8",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "UiRender_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_UiRender_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/UiRender.cpp",
     "h.cpp/UiRender.h",
     "h.cpp/UiRenderIntentionalitySuperIndex.h",
     "h.cpp/UiRenderKRSData.cpp",
     "h.cpp/UiRenderTest.cpp",
-    "h.cpp/UiRenderTestMain.cpp"
+    "h.cpp/UiRenderTestMain.cpp",
+    "h.cpp/UiRender_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/界面知识库群-设计方案.md",
+    "docs/maps/UiRender_Base-Project.md",
+    "docs/maps/UiRender_Base/UiRenderClearCmds.md",
+    "docs/maps/UiRender_Base/UiRenderCommands.md",
+    "docs/maps/UiRender_Base/UiRenderItemRect.md",
+    "docs/maps/UiRender_Base/UiRenderStatus.md",
+    "docs/maps/UiRender_Base/UiRenderTree.md",
+    "docs/maps/UiRender_Base/UiRenderVersion.md"
   ],
   "hasSolutions": false,
   "hasBranchFilters": false,
@@ -39,8 +55,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.ui",

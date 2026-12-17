@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "ZeroPollingRun_KRS",
   "name": "零轮询机运行知识库",
   "anchoring": {
@@ -19,15 +19,41 @@
   },
   "loadProfile": "PluginDll",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\ZeroPollingRun_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 11,
+  "mergedSha256": "f3938a88069818cccb477308aafcf5953ee143b65e59d1dc83b58ba0e56e1c42",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ZeroPollingRun_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_ZeroPollingRun_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/ZeroPollingRun.cpp",
     "h.cpp/ZeroPollingRun.h",
     "h.cpp/ZeroPollingRunIntentionalitySuperIndex.h",
     "h.cpp/ZeroPollingRunKRSData.cpp",
-    "h.cpp/ZeroPollingRunTestMain.cpp"
+    "h.cpp/ZeroPollingRunTestMain.cpp",
+    "h.cpp/ZeroPollingRun_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/design/零轮询机知识库群-交付报告.md",
+    "docs/design/零轮询机知识库群-设计方案.md",
+    "docs/maps/ZeroPollingRun_Base-Project.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdCreate.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdDestroy.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdIsValid.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdList.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdListContexts.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdMetric.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdMountKRS.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdPrivateMap.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdShareContext.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStart.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStatus.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStep.md",
+    "docs/maps/ZeroPollingRun_Base/SubZpdStop.md",
+    "docs/maps/ZeroPollingRun_Base/ZeroPollingAttachHost.md",
+    "docs/maps/ZeroPollingRun_Base/ZeroPollingVersion.md"
   ],
   "hasSolutions": false,
   "hasBranchFilters": false,
@@ -41,8 +67,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.engine",

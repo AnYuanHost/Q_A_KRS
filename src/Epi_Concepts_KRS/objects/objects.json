@@ -1,0 +1,1671 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_Concepts_KRS",
+  "isiOffset": "0x0E0000",
+  "objectCount": 42,
+  "mergedSha256": "36f00994e75ac4852ea41eba23ecfacca51885f0888e6b2f73c752b0801e19a5",
+  "objects": [
+    {
+      "si": 917504,
+      "siHex": "0xe0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 917506,
+          "qHex": "0xe0002",
+          "kind": "hex",
+          "hex": "01000000030000000cff03"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 917505,
+      "siHex": "0xe0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 917506,
+          "qHex": "0xe0002",
+          "kind": "hex",
+          "hex": "01000000030000000cff03030000000cff02030000000cff07"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 917506,
+      "siHex": "0xe0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 917507,
+      "siHex": "0xe0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 917506,
+          "qHex": "0xe0002",
+          "kind": "hex",
+          "hex": "01000000030000000cff02030000000d00e8"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 917508,
+      "siHex": "0xe0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 917542,
+          "qHex": "0xe0026",
+          "kind": "hex",
+          "hex": "0cff02",
+          "siHint": 917504,
+          "siHintHex": "0xe0000"
+        },
+        {
+          "q": 917580,
+          "qHex": "0xe004c",
+          "kind": "hex",
+          "hex": "0cff07",
+          "siHint": 917509,
+          "siHintHex": "0xe0005"
+        }
+      ]
+    },
+    {
+      "si": 917509,
+      "siHex": "0xe0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 917506,
+          "qHex": "0xe0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 917511,
+      "siHex": "0xe0007",
+      "showName": "知识",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "知识"
+        }
+      ]
+    },
+    {
+      "si": 917512,
+      "siHex": "0xe0008",
+      "showName": "知识",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:knowledge"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "knowledge"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "知识"
+        }
+      ]
+    },
+    {
+      "si": 917513,
+      "siHex": "0xe0009",
+      "showName": "信念",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "信念"
+        }
+      ]
+    },
+    {
+      "si": 917514,
+      "siHex": "0xe000a",
+      "showName": "信念",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:belief"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "信念"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "belief"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "信念"
+        }
+      ]
+    },
+    {
+      "si": 917515,
+      "siHex": "0xe000b",
+      "showName": "证成",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:justification"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证成"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "justification"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "证成"
+        }
+      ]
+    },
+    {
+      "si": 917516,
+      "siHex": "0xe000c",
+      "showName": "真理",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:truth"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "真理"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "truth"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "真理"
+        }
+      ]
+    },
+    {
+      "si": 917517,
+      "siHex": "0xe000d",
+      "showName": "知觉",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:perception"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知觉"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "perception"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "知觉"
+        }
+      ]
+    },
+    {
+      "si": 917518,
+      "siHex": "0xe000e",
+      "showName": "推理",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:inference"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "推理"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "inference"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "推理"
+        }
+      ]
+    },
+    {
+      "si": 917519,
+      "siHex": "0xe000f",
+      "showName": "证言",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:testimony"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证言"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "testimony"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "证言"
+        }
+      ]
+    },
+    {
+      "si": 917520,
+      "siHex": "0xe0010",
+      "showName": "理解",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:understanding"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "理解"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "understanding"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "理解"
+        }
+      ]
+    },
+    {
+      "si": 917521,
+      "siHex": "0xe0011",
+      "showName": "怀疑",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:skepticism"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "怀疑"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "skepticism"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "怀疑"
+        }
+      ]
+    },
+    {
+      "si": 917522,
+      "siHex": "0xe0012",
+      "showName": "内省",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:introspection"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "内省"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "introspection"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "内省"
+        }
+      ]
+    },
+    {
+      "si": 917523,
+      "siHex": "0xe0013",
+      "showName": "记忆",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:memory"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "记忆"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "memory"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "记忆"
+        }
+      ]
+    },
+    {
+      "si": 917524,
+      "siHex": "0xe0014",
+      "showName": "理性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:reason"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "理性"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "reason"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "理性"
+        }
+      ]
+    },
+    {
+      "si": 917525,
+      "siHex": "0xe0015",
+      "showName": "证据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:evidence"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "证据"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "evidence"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "证据"
+        }
+      ]
+    },
+    {
+      "si": 917526,
+      "siHex": "0xe0016",
+      "showName": "确定性",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:certainty"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "确定性"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "certainty"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "确定性"
+        }
+      ]
+    },
+    {
+      "si": 917527,
+      "siHex": "0xe0017",
+      "showName": "智慧",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:wisdom"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "智慧"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "wisdom"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "智慧"
+        }
+      ]
+    },
+    {
+      "si": 917528,
+      "siHex": "0xe0018",
+      "showName": "知",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:zhi"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "zhī"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "知"
+        }
+      ]
+    },
+    {
+      "si": 917529,
+      "siHex": "0xe0019",
+      "showName": "格物致知",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:gewu-zhizhi"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "格物致知"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "géwù zhìzhī"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "格物致知"
+        }
+      ]
+    },
+    {
+      "si": 917530,
+      "siHex": "0xe001a",
+      "showName": "良知",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:liangzhi"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "良知"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "liángzhī"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "良知"
+        }
+      ]
+    },
+    {
+      "si": 917531,
+      "siHex": "0xe001b",
+      "showName": "量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:pramana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "量"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "pramāṇa"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "量"
+        }
+      ]
+    },
+    {
+      "si": 917532,
+      "siHex": "0xe001c",
+      "showName": "现量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:pratyaksa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "现量"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "pratyakṣa"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "现量"
+        }
+      ]
+    },
+    {
+      "si": 917533,
+      "siHex": "0xe001d",
+      "showName": "比量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:anumana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "比量"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "anumāna"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "比量"
+        }
+      ]
+    },
+    {
+      "si": 917534,
+      "siHex": "0xe001e",
+      "showName": "声量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:sabda"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "声量"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "śabda"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "声量"
+        }
+      ]
+    },
+    {
+      "si": 917535,
+      "siHex": "0xe001f",
+      "showName": "名实",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:ming-shi"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "名实"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "míng shí"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "名实"
+        }
+      ]
+    },
+    {
+      "si": 917536,
+      "siHex": "0xe0020",
+      "showName": "知识（希腊）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:episteme"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识（希腊）"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "epistēmē"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "知识（希腊）"
+        }
+      ]
+    },
+    {
+      "si": 917537,
+      "siHex": "0xe0021",
+      "showName": "意见（希腊）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0c",
+          "siHint": 786442,
+          "siHintHex": "0xc000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:concept:doxa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "意见（希腊）"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "doxa"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "意见（希腊）"
+        }
+      ]
+    },
+    {
+      "si": 917538,
+      "siHex": "0xe0022",
+      "showName": "知识作为有证成的真信念（JTB 分析）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:knowledge-jtb"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "知识作为有证成的真信念（JTB 分析）"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Knowledge as justified true belief (JTB analysis)"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786470,
+          "qHex": "0xc0026",
+          "kind": "utf8_z",
+          "text": "知识作为有证成的真信念（JTB 分析）"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "知识作为有证成的真信念（JTB 分析）"
+        }
+      ]
+    },
+    {
+      "si": 917539,
+      "siHex": "0xe0023",
+      "showName": "由正量所生的知识（印度量论语境）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:knowledge-pramana"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "由正量所生的知识（印度量论语境）"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Knowledge produced by a pramāṇa (Indian pramāṇa context)"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0a",
+          "siHint": 917512,
+          "siHintHex": "0xe0008"
+        },
+        {
+          "q": 786470,
+          "qHex": "0xc0026",
+          "kind": "utf8_z",
+          "text": "由正量所生的知识（印度量论语境）"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "由正量所生的知识（印度量论语境）"
+        }
+      ]
+    },
+    {
+      "si": 917540,
+      "siHex": "0xe0024",
+      "showName": "作为命题态度的信念（希腊 doxa 语境）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff0d",
+          "siHint": 786443,
+          "siHintHex": "0xc000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:sense:belief-doxa"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "作为命题态度的信念（希腊 doxa 语境）"
+        },
+        {
+          "q": 786467,
+          "qHex": "0xc0023",
+          "kind": "utf8_z",
+          "text": "Belief as propositional attitude (Greek doxa context)"
+        },
+        {
+          "q": 786469,
+          "qHex": "0xc0025",
+          "kind": "hex",
+          "hex": "0cff0c",
+          "siHint": 917514,
+          "siHintHex": "0xe000a"
+        },
+        {
+          "q": 786470,
+          "qHex": "0xc0026",
+          "kind": "utf8_z",
+          "text": "作为命题态度的信念（希腊 doxa 语境）"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "作为命题态度的信念（希腊 doxa 语境）"
+        }
+      ]
+    },
+    {
+      "si": 917541,
+      "siHex": "0xe0025",
+      "showName": "probe:Epi_Concepts:0",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "probe:Epi_Concepts:0"
+        }
+      ]
+    },
+    {
+      "si": 917542,
+      "siHex": "0xe0026",
+      "showName": "probe:Epi_Concepts:1",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "probe:Epi_Concepts:1"
+        }
+      ]
+    },
+    {
+      "si": 917987,
+      "siHex": "0xe01e3",
+      "showName": "probe:Calc:0",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "probe:Calc:0"
+        }
+      ]
+    },
+    {
+      "si": 917988,
+      "siHex": "0xe01e4",
+      "showName": "_kbo_p_75088",
+      "slots": [
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "_kbo_p_75088"
+        }
+      ]
+    },
+    {
+      "si": 917989,
+      "siHex": "0xe01e5",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":56}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 917990,
+      "siHex": "0xe01e6",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:concepts:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Concepts_KRS\",\"kbName\":\"认识论概念知识库\",\"entry\":65913,\"offsetHex\":\"0x0E0000\",\"objectCount\":42,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论概念知识库管辖私域段 0x0E0000，承载 42 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论概念知识库\",\"Epi_Concepts_KRS\",\"concepts\",\"知识\",\"信念\",\"证成\",\"真理\",\"知觉\",\"推理\",\"证言\",\"理解\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论概念知识库）：负责知识、信念、真理、辩护、怀疑论等核心认识论基础概念定义的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"插件 DLL 原语执行\",\"GUI 绘制\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(56处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论概念知识库（Epi_Concepts_KRS，范畴域 dom.epistemology:concepts:concept）：认识论与意向性理论专库（认识论概念知识库）：负责知识、信念、真理、辩护、怀疑论等核心认识论基础概念定义的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 1 个。"
+        },
+        {
+          "q": 917508,
+          "qHex": "0xe0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

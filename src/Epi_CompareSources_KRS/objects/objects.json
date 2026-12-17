@@ -1,0 +1,666 @@
+{
+  "formatVersion": 1,
+  "kbId": "Epi_CompareSources_KRS",
+  "isiOffset": "0x1C0000",
+  "objectCount": 15,
+  "mergedSha256": "21d29eacf13385e23f0bbd03f7a90e35b47bcc9c905af33acb04c080108e9efb",
+  "objects": [
+    {
+      "si": 1835008,
+      "siHex": "0x1c0000",
+      "showName": "启动信息记录",
+      "slots": [
+        {
+          "q": 1835010,
+          "qHex": "0x1c0002",
+          "kind": "hex",
+          "hex": "01000000030000001aff03"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "启动信息记录"
+        }
+      ]
+    },
+    {
+      "si": 1835009,
+      "siHex": "0x1c0001",
+      "showName": "占用区间记录",
+      "slots": [
+        {
+          "q": 1835010,
+          "qHex": "0x1c0002",
+          "kind": "hex",
+          "hex": "01000000030000001aff03030000001aff02030000001aff07"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "占用区间记录"
+        }
+      ]
+    },
+    {
+      "si": 1835010,
+      "siHex": "0x1c0002",
+      "showName": "CannedData（数据质料质性）",
+      "slots": [
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "CannedData（数据质料质性）"
+        }
+      ]
+    },
+    {
+      "si": 1835011,
+      "siHex": "0x1c0003",
+      "showName": "信息链记录",
+      "slots": [
+        {
+          "q": 1835010,
+          "qHex": "0x1c0002",
+          "kind": "hex",
+          "hex": "01000000030000001aff02030000001aff10"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "信息链记录"
+        }
+      ]
+    },
+    {
+      "si": 1835012,
+      "siHex": "0x1c0004",
+      "showName": "ShowStream（显示名质性）",
+      "slots": [
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 1835046,
+          "qHex": "0x1c0026",
+          "kind": "hex",
+          "hex": "1aff02",
+          "siHint": 1835008,
+          "siHintHex": "0x1c0000"
+        },
+        {
+          "q": 1835084,
+          "qHex": "0x1c004c",
+          "kind": "hex",
+          "hex": "1aff07",
+          "siHint": 1835013,
+          "siHintHex": "0x1c0005"
+        }
+      ]
+    },
+    {
+      "si": 1835013,
+      "siHex": "0x1c0005",
+      "showName": "结构对象",
+      "slots": [
+        {
+          "q": 1835010,
+          "qHex": "0x1c0002",
+          "kind": "hex",
+          "hex": "00000000"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "结构对象"
+        }
+      ]
+    },
+    {
+      "si": 1835014,
+      "siHex": "0x1c0006",
+      "showName": "量与西方认识来源",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff18",
+          "siHint": 786454,
+          "siHintHex": "0xc0016"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:cmp:pramana-vs-sources"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "量与西方认识来源"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "pramāṇa vs western sources"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "正理四量与当代知觉/推理/证言来源论的对应与错位。"
+        },
+        {
+          "q": 786483,
+          "qHex": "0xc0033",
+          "kind": "hex",
+          "hex": "13ff15",
+          "siHint": 1376275,
+          "siHintHex": "0x150013"
+        },
+        {
+          "q": 786485,
+          "qHex": "0xc0035",
+          "kind": "hex",
+          "hex": "1aff0c",
+          "siHint": 1835018,
+          "siHintHex": "0x1c000a"
+        },
+        {
+          "q": 786486,
+          "qHex": "0xc0036",
+          "kind": "utf8_z",
+          "text": "upamāna 在西方来源清单中无直接对应；翻译限度须保留。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786499,
+          "qHex": "0xc0043",
+          "kind": "utf8_z",
+          "text": "认识来源的分类"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "量与西方认识来源"
+        }
+      ]
+    },
+    {
+      "si": 1835015,
+      "siHex": "0x1c0007",
+      "showName": "佛教二量 vs 正理四量",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff18",
+          "siHint": 786454,
+          "siHintHex": "0xc0016"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:cmp:buddhist-vs-nyaya"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "佛教二量 vs 正理四量"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Buddhist vs Nyāya pramāṇa lists"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "量的数量与喻量/声量地位之争。"
+        },
+        {
+          "q": 786483,
+          "qHex": "0xc0033",
+          "kind": "hex",
+          "hex": "14ff15",
+          "siHint": 1441811,
+          "siHintHex": "0x160013"
+        },
+        {
+          "q": 786485,
+          "qHex": "0xc0035",
+          "kind": "hex",
+          "hex": "13ff15",
+          "siHint": 1376275,
+          "siHintHex": "0x150013"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786499,
+          "qHex": "0xc0043",
+          "kind": "utf8_z",
+          "text": "量的数目与独立性"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "佛教二量 vs 正理四量"
+        }
+      ]
+    },
+    {
+      "si": 1835016,
+      "siHex": "0x1c0008",
+      "showName": "墨家三表与认识来源",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff18",
+          "siHint": 786454,
+          "siHintHex": "0xc0016"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:cmp:sanbiao-vs-sources"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "墨家三表与认识来源"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "Mohist three tests vs sources"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "历史/经验/效用三重标准与来源论、证言论的对读。"
+        },
+        {
+          "q": 786483,
+          "qHex": "0xc0033",
+          "kind": "hex",
+          "hex": "12ff18",
+          "siHint": 1310742,
+          "siHintHex": "0x140016"
+        },
+        {
+          "q": 786485,
+          "qHex": "0xc0035",
+          "kind": "hex",
+          "hex": "17ff11",
+          "siHint": 1638415,
+          "siHintHex": "0x19000f"
+        },
+        {
+          "q": 786486,
+          "qHex": "0xc0036",
+          "kind": "utf8_z",
+          "text": "三表兼含效用判准，非纯来源分类；注意结构差异。"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786499,
+          "qHex": "0xc0043",
+          "kind": "utf8_z",
+          "text": "检验标准构成"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "墨家三表与认识来源"
+        }
+      ]
+    },
+    {
+      "si": 1835017,
+      "siHex": "0x1c0009",
+      "showName": "自然化 vs 经典来源论",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff18",
+          "siHint": 786454,
+          "siHintHex": "0xc0016"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:cmp:naturalized-vs-classical"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "自然化 vs 经典来源论"
+        },
+        {
+          "q": 786465,
+          "qHex": "0xc0021",
+          "kind": "utf8_z",
+          "text": "naturalized vs classical sources"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "奎因纲领与规范来源论（直接实在论等）的关系。"
+        },
+        {
+          "q": 786483,
+          "qHex": "0xc0033",
+          "kind": "hex",
+          "hex": "18ff0e",
+          "siHint": 1703948,
+          "siHintHex": "0x1a000c"
+        },
+        {
+          "q": 786485,
+          "qHex": "0xc0035",
+          "kind": "hex",
+          "hex": "17ff0d",
+          "siHint": 1638411,
+          "siHintHex": "0x19000b"
+        },
+        {
+          "q": 786487,
+          "qHex": "0xc0037",
+          "kind": "hex",
+          "hex": "0aff47",
+          "siHint": 786501,
+          "siHintHex": "0xc0045"
+        },
+        {
+          "q": 786499,
+          "qHex": "0xc0043",
+          "kind": "utf8_z",
+          "text": "规范问题的存留"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "自然化 vs 经典来源论"
+        }
+      ]
+    },
+    {
+      "si": 1835018,
+      "siHex": "0x1c000a",
+      "showName": "epi:set:epi:cmp:pramana-vs-sources:786485",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff60",
+          "siHint": 786526,
+          "siHintHex": "0xc005e"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cmp:pramana-vs-sources:786485"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "pramana-vs-sources·多值集合"
+        },
+        {
+          "q": 786528,
+          "qHex": "0xc0060",
+          "kind": "hex",
+          "hex": "1aff0d",
+          "siHint": 1835019,
+          "siHintHex": "0x1c000b"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cmp:pramana-vs-sources:786485"
+        }
+      ]
+    },
+    {
+      "si": 1835019,
+      "siHex": "0x1c000b",
+      "showName": "epi:set:epi:cmp:pramana-vs-sources:786485#0",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cmp:pramana-vs-sources:786485#0"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "17ff0d",
+          "siHint": 1638411,
+          "siHintHex": "0x19000b"
+        },
+        {
+          "q": 786530,
+          "qHex": "0xc0062",
+          "kind": "hex",
+          "hex": "1aff0e",
+          "siHint": 1835020,
+          "siHintHex": "0x1c000c"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cmp:pramana-vs-sources:786485#0"
+        }
+      ]
+    },
+    {
+      "si": 1835020,
+      "siHex": "0x1c000c",
+      "showName": "epi:set:epi:cmp:pramana-vs-sources:786485#1",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "0aff61",
+          "siHint": 786527,
+          "siHintHex": "0xc005f"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cmp:pramana-vs-sources:786485#1"
+        },
+        {
+          "q": 786529,
+          "qHex": "0xc0061",
+          "kind": "hex",
+          "hex": "17ff11",
+          "siHint": 1638415,
+          "siHintHex": "0x19000f"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "epi:set:epi:cmp:pramana-vs-sources:786485#1"
+        }
+      ]
+    },
+    {
+      "si": 1835021,
+      "siHex": "0x1c000d",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"65791\":11,\"65937\":1,\"65943\":2,\"65949\":1,\"65967\":4,\"65973\":1}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 1835022,
+      "siHex": "0x1c000e",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.epistemology:compare_sources:concept"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_CompareSources_KRS\",\"kbName\":\"认识论来源比较知识库\",\"entry\":65985,\"offsetHex\":\"0x1C0000\",\"objectCount\":15,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论来源比较知识库管辖私域段 0x1C0000，承载 15 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论来源比较知识库\",\"Epi_CompareSources_KRS\",\"compare_sources\",\"量与西方认识来源\",\"佛教二量 vs 正理四量\",\"墨家三表与认识来源\",\"自然化 vs 经典来源论\",\"pramana-vs-sources·多值集合\",\"epi:set:epi:cmp:pramana-vs-sources:786485#0\",\"epi:set:epi:cmp:pramana-vs-sources:786485#1\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论来源比较知识库）：负责跨传统知识来源比较（西方知觉/理性与印度现比量、中国闻见知行跨体系映射）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"数值计算与界面交互\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(11处)\",\"Epi_Nyaya_KRS\":\"认识论正理知识库：意向性概念/类型引用(2处)\",\"Epi_Buddhist_KRS\":\"认识论佛教知识库：意向性概念/类型引用(1处)\",\"Epi_ChineseClassical_KRS\":\"认识论先秦知识库：意向性概念/类型引用(1处)\",\"Epi_SourcesOfKnowing_KRS\":\"认识论认识来源知识库：意向性概念/类型引用(4处)\",\"Epi_Naturalized_KRS\":\"认识论自然化知识库：意向性概念/类型引用(1处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】认识论来源比较知识库（Epi_CompareSources_KRS，范畴域 dom.epistemology:compare_sources:concept）：认识论与意向性理论专库（认识论来源比较知识库）：负责跨传统知识来源比较（西方知觉/理性与印度现比量、中国闻见知行跨体系映射）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 6 个。"
+        },
+        {
+          "q": 1835012,
+          "qHex": "0x1c0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

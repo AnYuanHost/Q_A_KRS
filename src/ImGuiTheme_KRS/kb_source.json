@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "ImGuiTheme_KRS",
   "name": "ImGui主题知识库",
   "anchoring": {
@@ -21,15 +21,27 @@
   },
   "loadProfile": "PluginDll",
   "hasDll": true,
+  "dllPath": "..\\..\\x64\\Debug\\ImGuiTheme_Base.dll",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 8,
+  "mergedSha256": "d164486f617aef21329f916b9159b4996054ef08278d3768adf9fa36d7b0b34d",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ImGuiTheme_Base/h.cpp",
   "cppFiles": [
     "h.cpp/All_ImGuiTheme_Base.h",
+    "h.cpp/CMakeLists.txt",
     "h.cpp/ImGuiTheme.cpp",
     "h.cpp/ImGuiTheme.h",
     "h.cpp/ImGuiThemeIntentionalitySuperIndex.h",
     "h.cpp/ImGuiThemeKRSData.cpp",
-    "h.cpp/ImGuiThemeTestMain.cpp"
+    "h.cpp/ImGuiThemeTestMain.cpp",
+    "h.cpp/ImGuiTheme_Base.vcxproj"
+  ],
+  "docFiles": [
+    "docs/maps/ImGuiTheme_Base-Project.md",
+    "docs/maps/ImGuiTheme_Base/ImGuiThemeVersion.md",
+    "docs/maps/ImGuiTheme_Base/ThemeBuildPreset.md",
+    "docs/maps/ImGuiTheme_Base/ThemeLookupColor.md"
   ],
   "hasSolutions": false,
   "hasBranchFilters": false,
@@ -40,8 +52,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.ui",

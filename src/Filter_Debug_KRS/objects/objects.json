@@ -1,0 +1,2275 @@
+{
+  "formatVersion": 1,
+  "kbId": "Filter_Debug_KRS",
+  "isiOffset": "0x690000",
+  "objectCount": 89,
+  "mergedSha256": "3192d21bf47a487adec69f212ccff6756d7dea09ccef78d1b11779543a3027a7",
+  "objects": [
+    {
+      "si": 6881280,
+      "siHex": "0x690000",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000300000067ff03"
+        }
+      ]
+    },
+    {
+      "si": 6881281,
+      "siHex": "0x690001",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000300000067ff030300000067ff020300000067ff07"
+        }
+      ]
+    },
+    {
+      "si": 6881282,
+      "siHex": "0x690002",
+      "showName": "",
+      "slots": []
+    },
+    {
+      "si": 6881283,
+      "siHex": "0x690003",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000300000067ff020300000067ff6e"
+        }
+      ]
+    },
+    {
+      "si": 6881284,
+      "siHex": "0x690004",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881318,
+          "qHex": "0x690026",
+          "kind": "hex",
+          "hex": "67ff02",
+          "siHint": 6881280,
+          "siHintHex": "0x690000"
+        },
+        {
+          "q": 6881356,
+          "qHex": "0x69004c",
+          "kind": "hex",
+          "hex": "67ff07",
+          "siHint": 6881285,
+          "siHintHex": "0x690005"
+        }
+      ]
+    },
+    {
+      "si": 6881285,
+      "siHex": "0x690005",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6881286,
+      "siHex": "0x690006",
+      "showName": "专属调试类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:type:debug-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "专属调试类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "筛选调试知识库 的顶层调试对象类型。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "专属调试类型"
+        }
+      ]
+    },
+    {
+      "si": 6881287,
+      "siHex": "0x690007",
+      "showName": "领域模拟原语类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:type:sim-prim-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "领域模拟原语类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "封装本库提供给沙盒调试库使用的确定性模拟原语（FilterDebugSim）。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "领域模拟原语类型"
+        }
+      ]
+    },
+    {
+      "si": 6881288,
+      "siHex": "0x690008",
+      "showName": "被测本体绑定类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:type:target-bind-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测本体绑定类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "显式指向被测本体知识库权威对象的跨库意向性锚点。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "被测本体绑定类型"
+        }
+      ]
+    },
+    {
+      "si": 6881289,
+      "siHex": "0x690009",
+      "showName": "子图替换方案类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:type:replace-sol-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "子图替换方案类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "用于经 SolutionReplace 替换父方案 Untractable 启发性子任务的模拟方案。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "子图替换方案类型"
+        }
+      ]
+    },
+    {
+      "si": 6881290,
+      "siHex": "0x69000a",
+      "showName": "父子拆分检验案例类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:type:decomp-case-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "父子拆分检验案例类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父解决方案拆分为子任务后完整收敛的声明式回归案例。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "父子拆分检验案例类型"
+        }
+      ]
+    },
+    {
+      "si": 6881291,
+      "siHex": "0x69000b",
+      "showName": "模拟映射符号",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:sim-symbol"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "模拟映射符号"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "C++ 导出的模拟原语 Map 符号名。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "模拟映射符号"
+        }
+      ]
+    },
+    {
+      "si": 6881292,
+      "siHex": "0x69000c",
+      "showName": "沙盒调试原语登记引用",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:sandbox-sim-ref"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "沙盒调试原语登记引用"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指向 SandboxDebug_KRS 中对应模拟原语登记对象的超索引引用。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "沙盒调试原语登记引用"
+        }
+      ]
+    },
+    {
+      "si": 6881293,
+      "siHex": "0x69000d",
+      "showName": "被测库对象锚点引用",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:target-anchor-ref"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测库对象锚点引用"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "指向被测本体知识库独占对象的超索引引用（构成精确意向性依赖）。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "被测库对象锚点引用"
+        }
+      ]
+    },
+    {
+      "si": 6881294,
+      "siHex": "0x69000e",
+      "showName": "被测库目录",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:target-kb-dir"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测库目录"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "被测本体知识库目录标识。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "被测库目录"
+        }
+      ]
+    },
+    {
+      "si": 6881295,
+      "siHex": "0x69000f",
+      "showName": "被替换子任务名",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:replace-target-task"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被替换子任务名"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "父方案后置问答流图中待替换的启发性节点名。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "被替换子任务名"
+        }
+      ]
+    },
+    {
+      "si": 6881296,
+      "siHex": "0x690010",
+      "showName": "替换方案脚本名",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:replace-stem"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "替换方案脚本名"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "本库 solutions/ 目录下的替换脚本 stem。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "替换方案脚本名"
+        }
+      ]
+    },
+    {
+      "si": 6881297,
+      "siHex": "0x690011",
+      "showName": "被测父方案",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:case-parent"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测父方案"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例投递并检验其子任务拆分过程的父方案名。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "被测父方案"
+        }
+      ]
+    },
+    {
+      "si": 6881298,
+      "siHex": "0x690012",
+      "showName": "替换桩集合",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:case-stubs"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "替换桩集合"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "案例运行前注入 DbgRoutes 的子任务→替换方案映射。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "替换桩集合"
+        }
+      ]
+    },
+    {
+      "si": 6881299,
+      "siHex": "0x690013",
+      "showName": "收敛断言",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff08",
+          "siHint": 6881286,
+          "siHintHex": "0x690006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:q:case-expect"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "收敛断言"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "父方案收敛后的输出槽与模拟原语命中轨迹断言。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "收敛断言"
+        }
+      ]
+    },
+    {
+      "si": 6881300,
+      "siHex": "0x690014",
+      "showName": "筛选调试模拟原语（FilterDebugSim）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff09",
+          "siHint": 6881287,
+          "siHintHex": "0x690007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:c:sim-primitive"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "筛选调试模拟原语（FilterDebugSim）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "为 Filter_KRS 家族的后置流图 Untractable 启发性节点提供类型保持输出、共享槽副作用写回与调用轨迹记录。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "筛选调试模拟原语（FilterDebugSim）"
+        },
+        {
+          "q": 6881291,
+          "qHex": "0x69000b",
+          "kind": "utf8_z",
+          "text": "FilterDebugSim"
+        },
+        {
+          "q": 6881292,
+          "qHex": "0x69000c",
+          "kind": "hex",
+          "hex": "53ff4e",
+          "siHint": 5570636,
+          "siHintHex": "0x55004c"
+        }
+      ]
+    },
+    {
+      "si": 6881301,
+      "siHex": "0x690015",
+      "showName": "被测本体锚点·Filter_KRS",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff0a",
+          "siHint": 6881288,
+          "siHintHex": "0x690008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:c:target-kb-0"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "被测本体锚点·Filter_KRS"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "绑定被测本体知识库 Filter_KRS 的权威意向性对象锚点，维护功能完备性与方案拆分正确性。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "被测本体锚点·Filter_KRS"
+        },
+        {
+          "q": 6881293,
+          "qHex": "0x69000d",
+          "kind": "hex",
+          "hex": "2400f3",
+          "siHint": 2425329,
+          "siHintHex": "0x2501f1"
+        },
+        {
+          "q": 6881294,
+          "qHex": "0x69000e",
+          "kind": "utf8_z",
+          "text": "Filter_KRS"
+        }
+      ]
+    },
+    {
+      "si": 6881302,
+      "siHex": "0x690016",
+      "showName": "替换方案·FilterVerifyChild_DbgReplace",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff0b",
+          "siHint": 6881289,
+          "siHintHex": "0x690009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:c:rep-filterverifychild"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "替换方案·FilterVerifyChild_DbgReplace"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "通过 SolutionReplace 替换父方案抛出的启发性子任务 FilterVerifyChild，调用 FilterDebugSim 完成确定性闭环。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "替换方案·FilterVerifyChild_DbgReplace"
+        },
+        {
+          "q": 6881291,
+          "qHex": "0x69000b",
+          "kind": "utf8_z",
+          "text": "FilterDebugSim"
+        },
+        {
+          "q": 6881295,
+          "qHex": "0x69000f",
+          "kind": "utf8_z",
+          "text": "FilterVerifyChild"
+        },
+        {
+          "q": 6881296,
+          "qHex": "0x690010",
+          "kind": "utf8_z",
+          "text": "FilterVerifyChild_DbgReplace"
+        }
+      ]
+    },
+    {
+      "si": 6881303,
+      "siHex": "0x690017",
+      "showName": "拆分检验·filter-decomp-verify",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "67ff0c",
+          "siHint": 6881290,
+          "siHintHex": "0x69000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "dbg_filter:c:case-filter-decomp-verify"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "拆分检验·filter-decomp-verify"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "检验父方案 FilterVerifyParent 的子任务分解与汇聚闭环（替换桩：FilterVerifyChild->FilterVerifyChild_DbgReplace）。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "拆分检验·filter-decomp-verify"
+        },
+        {
+          "q": 6881297,
+          "qHex": "0x690011",
+          "kind": "utf8_z",
+          "text": "FilterVerifyParent"
+        },
+        {
+          "q": 6881298,
+          "qHex": "0x690012",
+          "kind": "utf8_z",
+          "text": "FilterVerifyChild->FilterVerifyChild_DbgReplace"
+        },
+        {
+          "q": 6881299,
+          "qHex": "0x690013",
+          "kind": "utf8_z",
+          "text": "{\"expect\": {\"VerifyDone\": 502}, \"expectStubs\": [\"FilterVerifyChild\"]}"
+        }
+      ]
+    },
+    {
+      "si": 6881320,
+      "siHex": "0x690028",
+      "showName": "FilterVerifyParent",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "FilterVerifyParent"
+        },
+        {
+          "q": 6881319,
+          "qHex": "0x690027",
+          "kind": "hex",
+          "hex": "67ff3c",
+          "siHint": 6881338,
+          "siHintHex": "0x69003a"
+        }
+      ]
+    },
+    {
+      "si": 6881321,
+      "siHex": "0x690029",
+      "showName": "FilterVerifyChild",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "FilterVerifyChild"
+        },
+        {
+          "q": 6881319,
+          "qHex": "0x690027",
+          "kind": "hex",
+          "hex": "67ff4b",
+          "siHint": 6881353,
+          "siHintHex": "0x690049"
+        }
+      ]
+    },
+    {
+      "si": 6881322,
+      "siHex": "0x69002a",
+      "showName": "FilterVerifyChild_DbgReplace",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "FilterVerifyChild_DbgReplace"
+        },
+        {
+          "q": 6881319,
+          "qHex": "0x690027",
+          "kind": "hex",
+          "hex": "67ff5a",
+          "siHint": 6881368,
+          "siHintHex": "0x690058"
+        }
+      ]
+    },
+    {
+      "si": 6881323,
+      "siHex": "0x69002b",
+      "showName": "FilterVerifyParentSource",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "FilterVerifyParentSource"
+        },
+        {
+          "q": 6881319,
+          "qHex": "0x690027",
+          "kind": "hex",
+          "hex": "67ff69",
+          "siHint": 6881383,
+          "siHintHex": "0x690067"
+        }
+      ]
+    },
+    {
+      "si": 6881328,
+      "siHex": "0x690030",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000001300000046696c746572566572696679506172656e7400"
+        }
+      ]
+    },
+    {
+      "si": 6881329,
+      "siHex": "0x690031",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6881330,
+      "siHex": "0x690032",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881331,
+      "siHex": "0x690033",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0200000000000000060000005365656441000000000006000000536565644200000000000b000000566572696679446f6e6500"
+        }
+      ]
+    },
+    {
+      "si": 6881332,
+      "siHex": "0x690034",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "030000000800000055496e74416464001200000046696c7465725665726966794368696c64000c000000436f7079456c656d656e7400"
+        }
+      ]
+    },
+    {
+      "si": 6881333,
+      "siHex": "0x690035",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "020000000400000007000000"
+        }
+      ]
+    },
+    {
+      "si": 6881334,
+      "siHex": "0x690036",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000002000000010000000000000002000000000000000000000002000000020000000000000002000000010000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881335,
+      "siHex": "0x690037",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0200000000000000060000005365656441000000000006000000536565644200000000000d00000046696c7465726564536565640001000000000000000d00000046696c7465726564536565640000000000090000004368696c644f75740000000000090000004368696c644f757400000000000b000000566572696679446f6e6500"
+        }
+      ]
+    },
+    {
+      "si": 6881336,
+      "siHex": "0x690038",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff32",
+          "siHint": 6881328,
+          "siHintHex": "0x690030"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff33",
+          "siHint": 6881329,
+          "siHintHex": "0x690031"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff34",
+          "siHint": 6881330,
+          "siHintHex": "0x690032"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff35",
+          "siHint": 6881331,
+          "siHintHex": "0x690033"
+        }
+      ]
+    },
+    {
+      "si": 6881337,
+      "siHex": "0x690039",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff36",
+          "siHint": 6881332,
+          "siHintHex": "0x690034"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff37",
+          "siHint": 6881333,
+          "siHintHex": "0x690035"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff38",
+          "siHint": 6881334,
+          "siHintHex": "0x690036"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff39",
+          "siHint": 6881335,
+          "siHintHex": "0x690037"
+        }
+      ]
+    },
+    {
+      "si": 6881338,
+      "siHex": "0x69003a",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6881289,
+          "qHex": "0x690009",
+          "kind": "hex",
+          "hex": "67ff3a",
+          "siHint": 6881336,
+          "siHintHex": "0x690038"
+        },
+        {
+          "q": 6881290,
+          "qHex": "0x69000a",
+          "kind": "hex",
+          "hex": "67ff3b",
+          "siHint": 6881337,
+          "siHintHex": "0x690039"
+        },
+        {
+          "q": 6881291,
+          "qHex": "0x69000b",
+          "kind": "hex",
+          "hex": "67ff3d",
+          "siHint": 6881339,
+          "siHintHex": "0x69003b"
+        },
+        {
+          "q": 6881293,
+          "qHex": "0x69000d",
+          "kind": "hex",
+          "hex": "67ff3e",
+          "siHint": 6881340,
+          "siHintHex": "0x69003c"
+        },
+        {
+          "q": 6881295,
+          "qHex": "0x69000f",
+          "kind": "hex",
+          "hex": "67ff40",
+          "siHint": 6881342,
+          "siHintHex": "0x69003e"
+        },
+        {
+          "q": 6881305,
+          "qHex": "0x690019",
+          "kind": "hex",
+          "hex": "67ff3f",
+          "siHint": 6881341,
+          "siHintHex": "0x69003d"
+        }
+      ]
+    },
+    {
+      "si": 6881339,
+      "siHex": "0x69003b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "07000000090000004368696c644f757400040000000c0000000b0000004368696c644f7574233000000000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000209000000456e67696e65233000020000000d00000046696c74657265645365656400040000000b0000000f00000046696c7465726564536565642330000000000006000000536565644100040000000a00000008000000536565644123300002000000060000005365656442000400000014000000080000005365656442233000020000000b000000566572696679446f6e6500040000000d0000000d000000566572696679446f6e6523300000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881340,
+      "siHex": "0x69003c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "03000000090000004368696c644f7574000d00000046696c746572656453656564000b000000566572696679446f6e6500"
+        }
+      ]
+    },
+    {
+      "si": 6881341,
+      "siHex": "0x69003d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6881342,
+      "siHex": "0x69003e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "06000000200000000b000000cdcdcdcd30a127d9b101000002000000cdcdcdcd709c27d9b10100002000000009000000cdcdcdcd70a127d9b101000002000000cdcdcdcd309b27d9b1010000200000000f000000cdcdcdcd50923ad9b101000002000000cdcdcdcdf09f27d9b10100002000000008000000cdcdcdcd309a27d9b101000002000000cdcdcdcdb09e27d9b10100002000000008000000cdcdcdcdb09d27d9b101000002000000cdcdcdcdf09b27d9b1010000200000000d000000cdcdcdcdd0943ad9b101000002000000cdcdcdcdf0a827d9b1010000"
+        }
+      ]
+    },
+    {
+      "si": 6881343,
+      "siHex": "0x69003f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000001200000046696c7465725665726966794368696c6400"
+        }
+      ]
+    },
+    {
+      "si": 6881344,
+      "siHex": "0x690040",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6881345,
+      "siHex": "0x690041",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881346,
+      "siHex": "0x690042",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000000000006000000496e56616c0000000000070000004f757456616c00"
+        }
+      ]
+    },
+    {
+      "si": 6881347,
+      "siHex": "0x690043",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000800000055496e7441646400"
+        }
+      ]
+    },
+    {
+      "si": 6881348,
+      "siHex": "0x690044",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        }
+      ]
+    },
+    {
+      "si": 6881349,
+      "siHex": "0x690045",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881350,
+      "siHex": "0x690046",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "020000000000000006000000496e56616c0000000000040000004f6e650000000000070000004f757456616c00"
+        }
+      ]
+    },
+    {
+      "si": 6881351,
+      "siHex": "0x690047",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff41",
+          "siHint": 6881343,
+          "siHintHex": "0x69003f"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff42",
+          "siHint": 6881344,
+          "siHintHex": "0x690040"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff43",
+          "siHint": 6881345,
+          "siHintHex": "0x690041"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff44",
+          "siHint": 6881346,
+          "siHintHex": "0x690042"
+        }
+      ]
+    },
+    {
+      "si": 6881352,
+      "siHex": "0x690048",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff45",
+          "siHint": 6881347,
+          "siHintHex": "0x690043"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff46",
+          "siHint": 6881348,
+          "siHintHex": "0x690044"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff47",
+          "siHint": 6881349,
+          "siHintHex": "0x690045"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff48",
+          "siHint": 6881350,
+          "siHintHex": "0x690046"
+        }
+      ]
+    },
+    {
+      "si": 6881353,
+      "siHex": "0x690049",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6881289,
+          "qHex": "0x690009",
+          "kind": "hex",
+          "hex": "67ff49",
+          "siHint": 6881351,
+          "siHintHex": "0x690047"
+        },
+        {
+          "q": 6881290,
+          "qHex": "0x69000a",
+          "kind": "hex",
+          "hex": "67ff4a",
+          "siHint": 6881352,
+          "siHintHex": "0x690048"
+        },
+        {
+          "q": 6881291,
+          "qHex": "0x69000b",
+          "kind": "hex",
+          "hex": "67ff4c",
+          "siHint": 6881354,
+          "siHintHex": "0x69004a"
+        },
+        {
+          "q": 6881293,
+          "qHex": "0x69000d",
+          "kind": "hex",
+          "hex": "67ff4d",
+          "siHint": 6881355,
+          "siHintHex": "0x69004b"
+        },
+        {
+          "q": 6881295,
+          "qHex": "0x69000f",
+          "kind": "hex",
+          "hex": "67ff4f",
+          "siHint": 6881357,
+          "siHintHex": "0x69004d"
+        },
+        {
+          "q": 6881305,
+          "qHex": "0x690019",
+          "kind": "hex",
+          "hex": "67ff4e",
+          "siHint": 6881356,
+          "siHintHex": "0x69004c"
+        }
+      ]
+    },
+    {
+      "si": 6881354,
+      "siHex": "0x69004a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "050000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000209000000456e67696e652330000200000006000000496e56616c00040000000500000008000000496e56616c23300002000000040000004f6e65000400000001000000060000004f6e6523300002000000070000004f757456616c00040000000c000000090000004f757456616c23300000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881355,
+      "siHex": "0x69004b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "01000000070000004f757456616c00"
+        }
+      ]
+    },
+    {
+      "si": 6881356,
+      "siHex": "0x69004c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6881357,
+      "siHex": "0x69004d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "040000002000000009000000cdcdcdcdb05f4ad9b101000002000000cdcdcdcdf0594ad9b10100002000000008000000cdcdcdcd70604ad9b101000002000000cdcdcdcd305f4ad9b10100002000000006000000cdcdcdcd30614ad9b101000002000000cdcdcdcd705f4ad9b10100002000000009000000cdcdcdcdf05f4ad9b101000002000000cdcdcdcd70614ad9b1010000"
+        }
+      ]
+    },
+    {
+      "si": 6881358,
+      "siHex": "0x69004e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000001200000046696c7465725665726966794368696c6400"
+        }
+      ]
+    },
+    {
+      "si": 6881359,
+      "siHex": "0x69004f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6881360,
+      "siHex": "0x690050",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881361,
+      "siHex": "0x690051",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000000000006000000496e56616c0000000000070000004f757456616c00"
+        }
+      ]
+    },
+    {
+      "si": 6881362,
+      "siHex": "0x690052",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000f00000046696c746572446562756753696d00"
+        }
+      ]
+    },
+    {
+      "si": 6881363,
+      "siHex": "0x690053",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        }
+      ]
+    },
+    {
+      "si": 6881364,
+      "siHex": "0x690054",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881365,
+      "siHex": "0x690055",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "02000000000000000800000053696d4b65795300000000000e00000053696d44656661756c744f75740000000000070000004f757456616c00"
+        }
+      ]
+    },
+    {
+      "si": 6881366,
+      "siHex": "0x690056",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff50",
+          "siHint": 6881358,
+          "siHintHex": "0x69004e"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff51",
+          "siHint": 6881359,
+          "siHintHex": "0x69004f"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff52",
+          "siHint": 6881360,
+          "siHintHex": "0x690050"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff53",
+          "siHint": 6881361,
+          "siHintHex": "0x690051"
+        }
+      ]
+    },
+    {
+      "si": 6881367,
+      "siHex": "0x690057",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff54",
+          "siHint": 6881362,
+          "siHintHex": "0x690052"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff55",
+          "siHint": 6881363,
+          "siHintHex": "0x690053"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff56",
+          "siHint": 6881364,
+          "siHintHex": "0x690054"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff57",
+          "siHint": 6881365,
+          "siHintHex": "0x690055"
+        }
+      ]
+    },
+    {
+      "si": 6881368,
+      "siHex": "0x690058",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6881289,
+          "qHex": "0x690009",
+          "kind": "hex",
+          "hex": "67ff58",
+          "siHint": 6881366,
+          "siHintHex": "0x690056"
+        },
+        {
+          "q": 6881290,
+          "qHex": "0x69000a",
+          "kind": "hex",
+          "hex": "67ff59",
+          "siHint": 6881367,
+          "siHintHex": "0x690057"
+        },
+        {
+          "q": 6881291,
+          "qHex": "0x69000b",
+          "kind": "hex",
+          "hex": "67ff5b",
+          "siHint": 6881369,
+          "siHintHex": "0x690059"
+        },
+        {
+          "q": 6881293,
+          "qHex": "0x69000d",
+          "kind": "hex",
+          "hex": "67ff5c",
+          "siHint": 6881370,
+          "siHintHex": "0x69005a"
+        },
+        {
+          "q": 6881295,
+          "qHex": "0x69000f",
+          "kind": "hex",
+          "hex": "67ff5e",
+          "siHint": 6881372,
+          "siHintHex": "0x69005c"
+        },
+        {
+          "q": 6881305,
+          "qHex": "0x690019",
+          "kind": "hex",
+          "hex": "67ff5d",
+          "siHint": 6881371,
+          "siHintHex": "0x69005b"
+        }
+      ]
+    },
+    {
+      "si": 6881369,
+      "siHex": "0x690059",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "060000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000209000000456e67696e652330000200000006000000496e56616c00040000000500000008000000496e56616c23300002000000070000004f757456616c00040000000c000000090000004f757456616c233000000000000e00000053696d44656661756c744f75740004000000000000001000000053696d44656661756c744f7574233000020000000800000053696d4b657953001200000046696c7465725665726966794368696c64000a00000053696d4b65795323300002000000"
+        }
+      ]
+    },
+    {
+      "si": 6881370,
+      "siHex": "0x69005a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "01000000070000004f757456616c00"
+        }
+      ]
+    },
+    {
+      "si": 6881371,
+      "siHex": "0x69005b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6881372,
+      "siHex": "0x69005c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "050000002000000009000000cdcdcdcd70cd48d9b101000002000000cdcdcdcd30d848d9b10100002000000008000000cdcdcdcdf0d348d9b101000002000000cdcdcdcd30dd48d9b10100002000000009000000cdcdcdcd30e548d9b101000002000000cdcdcdcd30e248d9b10100002000000010000000cdcdcdcd90b829d9b101000002000000cdcdcdcdf0e148d9b1010000200000000a000000cdcdcdcd70e348d9b101000002000000cdcdcdcd70ee48d9b1010000"
+        }
+      ]
+    },
+    {
+      "si": 6881373,
+      "siHex": "0x69005d",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 66170,
+          "qHex": "0x1027a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 66223,
+          "qHex": "0x102af",
+          "kind": "utf8_z",
+          "text": "{\"66050\":1,\"66206\":1}"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 6881374,
+      "siHex": "0x69005e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": ""
+        }
+      ]
+    },
+    {
+      "si": 6881375,
+      "siHex": "0x69005f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": ""
+        }
+      ]
+    },
+    {
+      "si": 6881376,
+      "siHex": "0x690060",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": ""
+        }
+      ]
+    },
+    {
+      "si": 6881377,
+      "siHex": "0x690061",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000001300000046696c746572566572696679506172656e7400"
+        }
+      ]
+    },
+    {
+      "si": 6881378,
+      "siHex": "0x690062",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 6881379,
+      "siHex": "0x690063",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881380,
+      "siHex": "0x690064",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "0200000000000000060000005365656441000000000006000000536565644200000000000b000000566572696679446f6e6500"
+        }
+      ]
+    },
+    {
+      "si": 6881381,
+      "siHex": "0x690065",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff5f",
+          "siHint": 6881373,
+          "siHintHex": "0x69005d"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff60",
+          "siHint": 6881374,
+          "siHintHex": "0x69005e"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff61",
+          "siHint": 6881375,
+          "siHintHex": "0x69005f"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff62",
+          "siHint": 6881376,
+          "siHintHex": "0x690060"
+        }
+      ]
+    },
+    {
+      "si": 6881382,
+      "siHex": "0x690066",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 6881285,
+          "qHex": "0x690005",
+          "kind": "hex",
+          "hex": "67ff63",
+          "siHint": 6881377,
+          "siHintHex": "0x690061"
+        },
+        {
+          "q": 6881286,
+          "qHex": "0x690006",
+          "kind": "hex",
+          "hex": "67ff64",
+          "siHint": 6881378,
+          "siHintHex": "0x690062"
+        },
+        {
+          "q": 6881287,
+          "qHex": "0x690007",
+          "kind": "hex",
+          "hex": "67ff65",
+          "siHint": 6881379,
+          "siHintHex": "0x690063"
+        },
+        {
+          "q": 6881288,
+          "qHex": "0x690008",
+          "kind": "hex",
+          "hex": "67ff66",
+          "siHint": 6881380,
+          "siHintHex": "0x690064"
+        }
+      ]
+    },
+    {
+      "si": 6881383,
+      "siHex": "0x690067",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 6881289,
+          "qHex": "0x690009",
+          "kind": "hex",
+          "hex": "67ff67",
+          "siHint": 6881381,
+          "siHintHex": "0x690065"
+        },
+        {
+          "q": 6881290,
+          "qHex": "0x69000a",
+          "kind": "hex",
+          "hex": "67ff68",
+          "siHint": 6881382,
+          "siHintHex": "0x690066"
+        },
+        {
+          "q": 6881291,
+          "qHex": "0x69000b",
+          "kind": "hex",
+          "hex": "67ff6a",
+          "siHint": 6881384,
+          "siHintHex": "0x690068"
+        },
+        {
+          "q": 6881293,
+          "qHex": "0x69000d",
+          "kind": "hex",
+          "hex": "67ff6b",
+          "siHint": 6881385,
+          "siHintHex": "0x690069"
+        },
+        {
+          "q": 6881295,
+          "qHex": "0x69000f",
+          "kind": "hex",
+          "hex": "67ff6d",
+          "siHint": 6881387,
+          "siHintHex": "0x69006b"
+        },
+        {
+          "q": 6881305,
+          "qHex": "0x690019",
+          "kind": "hex",
+          "hex": "67ff6c",
+          "siHint": 6881386,
+          "siHintHex": "0x69006a"
+        }
+      ]
+    },
+    {
+      "si": 6881384,
+      "siHex": "0x690068",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "050000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000209000000456e67696e652330000200000006000000536565644100040000000a00000008000000536565644123300002000000060000005365656442000400000014000000080000005365656442233000020000000b000000566572696679446f6e6500040000000d0000000d000000566572696679446f6e6523300000000000"
+        }
+      ]
+    },
+    {
+      "si": 6881385,
+      "siHex": "0x690069",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "010000000b000000566572696679446f6e6500"
+        }
+      ]
+    },
+    {
+      "si": 6881386,
+      "siHex": "0x69006a",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 6881387,
+      "siHex": "0x69006b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 6881282,
+          "qHex": "0x690002",
+          "kind": "hex",
+          "hex": "040000002000000009000000cdcdcdcd70bce0558901000002000000cdcdcdcd70bae055890100002000000008000000cdcdcdcd70bde0558901000002000000cdcdcdcd70c1e055890100002000000008000000cdcdcdcdb0bce0558901000002000000cdcdcdcdf0bee05589010000200000000d000000cdcdcdcd60e9aa558901000002000000cdcdcdcd70bfe05589010000"
+        }
+      ]
+    },
+    {
+      "si": 6881388,
+      "siHex": "0x69006c",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.debug:domain_debug_filter:debug_sim"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Filter_Debug_KRS\",\"kbName\":\"筛选调试知识库\",\"entry\":66216,\"offsetHex\":\"0x690000\",\"objectCount\":88,\"coreTypes\":[\"专属调试类型\",\"领域模拟原语类型\",\"被测本体绑定类型\",\"子图替换方案类型\",\"父子拆分检验案例类型\"],\"coreQualities\":[\"模拟映射符号\",\"沙盒调试原语登记引用\",\"被测库对象锚点引用\",\"被测库目录\",\"被替换子任务名\",\"替换方案脚本名\"],\"summary\":\"筛选调试知识库管辖私域段 0x690000，承载 88 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"debug_sim\",\"exportedMaps\":[\"FilterDebugSim\"],\"ownedSolutions\":[\"FilterVerifyChild\",\"FilterVerifyChild_DbgReplace\",\"FilterVerifyParent\",\"FilterVerifyParentSource\"],\"acceptedTasks\":[\"FilterVerifyChild\",\"FilterVerifyChild_DbgReplace\",\"FilterVerifyParent\"],\"conceptTopics\":[\"筛选调试知识库\",\"Filter_Debug_KRS\",\"domain_debug_filter\",\"专属调试类型\",\"领域模拟原语类型\",\"被测本体绑定类型\",\"子图替换方案类型\",\"筛选调试模拟原语（FilterDebugSim）\",\"被测本体锚点·Filter_KRS\",\"替换方案·FilterVerifyChild_DbgReplace\",\"拆分检验·filter-decomp-verify\",\"解决方案前问题流图\",\"解决方案后问题流图\",\"解决方案信息字典信息集合\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"筛选调试知识库（专属调试知识库）：提供模拟原语 FilterDebugSim 与 *_DbgReplace 子图替换解决方案，配合沙盒调试知识库经 SolutionReplace 检验对应本体知识库父→子任务拆分与汇聚逻辑正确性。\",\"outOfScope\":[\"严禁介入非 --sandbox 正式生产业务问答流图\",\"不替代被测本体知识库对外提供正式业务推理或领域概念权威定义\"],\"delegatedTo\":{\"SandboxDebug_KRS\":\"沙盒调试知识库：意向性概念/类型引用(1处)\",\"Filter_KRS\":\"筛选辅助知识库：意向性概念/类型引用(1处)\"},\"rejectRule\":\"仅在 --sandbox 隔离调试引擎中响应子图替换请求；正式生产流图一律拒绝激活。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】筛选调试知识库（Filter_Debug_KRS，范畴域 dom.debug:domain_debug_filter:debug_sim）：筛选调试知识库（专属调试知识库）：提供模拟原语 FilterDebugSim 与 *_DbgReplace 子图替换解决方案，配合沙盒调试知识库经 SolutionReplace 检验对应本体知识库父→子任务拆分与汇聚逻辑正确性。 供给模式=debug_sim，导出原语 1 项，归档方案 4 套，协同委派目标 2 个。"
+        },
+        {
+          "q": 6881284,
+          "qHex": "0x690004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    }
+  ]
+}

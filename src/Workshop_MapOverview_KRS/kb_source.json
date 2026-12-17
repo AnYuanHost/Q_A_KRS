@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Workshop_MapOverview_KRS",
   "name": "工作坊映射概述知识库",
   "anchoring": {
@@ -19,9 +19,28 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 47,
+  "mergedSha256": "c7002555a6f06dc9e4d03f78f27b7a9369d6ef7e0bfdecb6fb32b45071dbc909",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/Workshop_Base/WorkshopDebugOutput.md",
+    "docs/maps/Workshop_Base/WorkshopDebugTail.md",
+    "docs/maps/Workshop_Base/WorkshopGuard.md",
+    "docs/maps/Workshop_Base/WorkshopISMDrop.md",
+    "docs/maps/Workshop_Base/WorkshopKRSCreate.md",
+    "docs/maps/Workshop_Base/WorkshopObjectLogin.md",
+    "docs/maps/Workshop_Base/WorkshopObjectLogout.md",
+    "docs/maps/Workshop_Base/WorkshopObjectPut.md",
+    "docs/maps/Workshop_Base/WorkshopPersist.md",
+    "docs/maps/Workshop_Base/WorkshopRouteRegister.md",
+    "docs/maps/Workshop_Base/WorkshopSolutionArchive.md",
+    "docs/maps/Workshop_Base/WorkshopSolutionCompile.md",
+    "docs/maps/Workshop_Base/WorkshopVersion.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +48,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

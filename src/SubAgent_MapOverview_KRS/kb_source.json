@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "SubAgent_MapOverview_KRS",
   "name": "子智能体映射概述知识库",
   "anchoring": {
@@ -19,9 +19,27 @@
   },
   "loadProfile": "PureData",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 41,
+  "mergedSha256": "88365b51b1934ceddb1307723849489551b564ad791a1404553b9d0814e4c501",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/maps/SubAgent_Base-Project.md",
+    "docs/maps/SubAgent_Base/SubAgentAttachHost.md",
+    "docs/maps/SubAgent_Base/SubAgentBroadcast.md",
+    "docs/maps/SubAgent_Base/SubAgentHeartbeat.md",
+    "docs/maps/SubAgent_Base/SubAgentList.md",
+    "docs/maps/SubAgent_Base/SubAgentPost.md",
+    "docs/maps/SubAgent_Base/SubAgentRegister.md",
+    "docs/maps/SubAgent_Base/SubAgentStart.md",
+    "docs/maps/SubAgent_Base/SubAgentStop.md",
+    "docs/maps/SubAgent_Base/SubAgentTake.md",
+    "docs/maps/SubAgent_Base/SubAgentUnregister.md",
+    "docs/maps/SubAgent_Base/SubAgentVersion.md"
+  ],
   "hasSolutions": false,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -29,8 +47,8 @@
     "spec/map_overview_tool.py"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.map_overview",

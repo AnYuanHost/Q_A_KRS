@@ -1,0 +1,2694 @@
+{
+  "formatVersion": 1,
+  "kbId": "Paradigm_Core_KRS",
+  "isiOffset": "0x3E0000",
+  "objectCount": 75,
+  "mergedSha256": "d3597e19801699484a5996830fea400fefbb11564e6fe24a38c1a8608cfca684",
+  "objects": [
+    {
+      "si": 4063232,
+      "siHex": "0x3e0000",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "01000000030000003cff03"
+        }
+      ]
+    },
+    {
+      "si": 4063233,
+      "siHex": "0x3e0001",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "01000000030000003cff03030000003cff02030000003cff07"
+        }
+      ]
+    },
+    {
+      "si": 4063235,
+      "siHex": "0x3e0003",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "01000000030000003cff02030000003cff6d"
+        }
+      ]
+    },
+    {
+      "si": 4063236,
+      "siHex": "0x3e0004",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063270,
+          "qHex": "0x3e0026",
+          "kind": "hex",
+          "hex": "3cff02",
+          "siHint": 4063232,
+          "siHintHex": "0x3e0000"
+        },
+        {
+          "q": 4063308,
+          "qHex": "0x3e004c",
+          "kind": "hex",
+          "hex": "3cff07",
+          "siHint": 4063237,
+          "siHintHex": "0x3e0005"
+        }
+      ]
+    },
+    {
+      "si": 4063237,
+      "siHex": "0x3e0005",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4063238,
+      "siHex": "0x3e0006",
+      "showName": "范式类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:paradigm-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范式类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式相关对象的元类型：范式、范式族、实例、源头范式。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "范式类型"
+        }
+      ]
+    },
+    {
+      "si": 4063239,
+      "siHex": "0x3e0007",
+      "showName": "范式部件类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:part-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范式部件类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式五段部件的类型：目标、前置图、步骤链、后置图、收尾。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "范式部件类型"
+        }
+      ]
+    },
+    {
+      "si": 4063240,
+      "siHex": "0x3e0008",
+      "showName": "步骤类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:step-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "步骤算子的类型：绑定、调用、分支、产出、收尾。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤类型"
+        }
+      ]
+    },
+    {
+      "si": 4063241,
+      "siHex": "0x3e0009",
+      "showName": "判据类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:criterion-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "判据类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "良构判据对象的类型，每位对应一个位权。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "判据类型"
+        }
+      ]
+    },
+    {
+      "si": 4063242,
+      "siHex": "0x3e000a",
+      "showName": "槽类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:slot-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "槽类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式槽类别的类型：输入、输出、语境、共享、占用。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "槽类型"
+        }
+      ]
+    },
+    {
+      "si": 4063243,
+      "siHex": "0x3e000b",
+      "showName": "质性类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:quality-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "以本库模式登记的质性对象所归属的类型。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "质性类型"
+        }
+      ]
+    },
+    {
+      "si": 4063244,
+      "siHex": "0x3e000c",
+      "showName": "方法解法契约类型",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:type:contract-type"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "方法解法契约类型"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "方法解法契约对象的类型（对应 Epi_Schema 786451）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "方法解法契约类型"
+        }
+      ]
+    },
+    {
+      "si": 4063245,
+      "siHex": "0x3e000d",
+      "showName": "具有部件",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:has-part"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "具有部件"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式与其五段部件之一的关系。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "具有部件"
+        }
+      ]
+    },
+    {
+      "si": 4063246,
+      "siHex": "0x3e000e",
+      "showName": "具有步骤",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:has-step"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "具有步骤"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式族/范式与其步骤序列的关系。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "具有步骤"
+        }
+      ]
+    },
+    {
+      "si": 4063247,
+      "siHex": "0x3e000f",
+      "showName": "步骤序号",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:step-order"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤序号"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "步骤在链中的序位（从 1 起）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤序号"
+        }
+      ]
+    },
+    {
+      "si": 4063248,
+      "siHex": "0x3e0010",
+      "showName": "步骤使用映射",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:step-uses"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤使用映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "该步骤调用的映射名或子范式名。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤使用映射"
+        }
+      ]
+    },
+    {
+      "si": 4063249,
+      "siHex": "0x3e0011",
+      "showName": "步骤取用槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:step-from"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤取用槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "该步骤读取的输入槽名（须由前步/前置图/语境提供）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤取用槽"
+        }
+      ]
+    },
+    {
+      "si": 4063250,
+      "siHex": "0x3e0012",
+      "showName": "步骤写入槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:step-to"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤写入槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "该步骤写出的输出槽名。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤写入槽"
+        }
+      ]
+    },
+    {
+      "si": 4063251,
+      "siHex": "0x3e0013",
+      "showName": "槽类别",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:slot-kind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "槽类别"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "槽属于输入/输出/语境/共享/被占用写。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "槽类别"
+        }
+      ]
+    },
+    {
+      "si": 4063252,
+      "siHex": "0x3e0014",
+      "showName": "满足判据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:satisfies"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "满足判据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对象满足某条良构判据。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "满足判据"
+        }
+      ]
+    },
+    {
+      "si": 4063253,
+      "siHex": "0x3e0015",
+      "showName": "违反判据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:violates"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "违反判据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "对象违反某条良构判据，及其后果说明。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "违反判据"
+        }
+      ]
+    },
+    {
+      "si": 4063254,
+      "siHex": "0x3e0016",
+      "showName": "位权",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:bit-weight"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "位权"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "判据位在 Mask 中的权值（1/2/4/8/16/32）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "位权"
+        }
+      ]
+    },
+    {
+      "si": 4063255,
+      "siHex": "0x3e0017",
+      "showName": "实例属于范式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:instance-of"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "实例属于范式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "实例与范式的对应关系。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "实例属于范式"
+        }
+      ]
+    },
+    {
+      "si": 4063256,
+      "siHex": "0x3e0018",
+      "showName": "按此流程判良构",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:wellformed-by"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "按此流程判良构"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式按哪条流程判定良构性。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "按此流程判良构"
+        }
+      ]
+    },
+    {
+      "si": 4063257,
+      "siHex": "0x3e0019",
+      "showName": "属于范式族",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:belongs-to-family"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "属于范式族"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式归属的范式族。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "属于范式族"
+        }
+      ]
+    },
+    {
+      "si": 4063258,
+      "siHex": "0x3e001a",
+      "showName": "接口约定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:contract-io"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "接口约定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "方法解法契约的输入输出编码。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "接口约定"
+        }
+      ]
+    },
+    {
+      "si": 4063259,
+      "siHex": "0x3e001b",
+      "showName": "例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:example"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "典型实例。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "例"
+        }
+      ]
+    },
+    {
+      "si": 4063260,
+      "siHex": "0x3e001c",
+      "showName": "注释",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0d",
+          "siHint": 4063243,
+          "siHintHex": "0x3e000b"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:q:note"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "注释"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "补充说明与解释学提示。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "注释"
+        }
+      ]
+    },
+    {
+      "si": 4063261,
+      "siHex": "0x3e001d",
+      "showName": "目标槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff09",
+          "siHint": 4063239,
+          "siHintHex": "0x3e0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:part-goal"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "目标槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式回答什么问题：图1 头节点 MI 与适用条件。缺 W1 即无法被匹配。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "目标槽"
+        }
+      ]
+    },
+    {
+      "si": 4063262,
+      "siHex": "0x3e001e",
+      "showName": "前置图",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff09",
+          "siHint": 4063239,
+          "siHintHex": "0x3e0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:part-preflow"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "前置图"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "进入范式时必须被消费的问答流图节点，对应 .lan 第一个 {} 块。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "前置图"
+        }
+      ]
+    },
+    {
+      "si": 4063263,
+      "siHex": "0x3e001f",
+      "showName": "步骤链",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff09",
+          "siHint": 4063239,
+          "siHintHex": "0x3e0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:part-steps"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤链"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "有序推理步骤，对应 .lan 第二个 {} 块（串行/并行构造）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤链"
+        }
+      ]
+    },
+    {
+      "si": 4063264,
+      "siHex": "0x3e0020",
+      "showName": "后置图",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff09",
+          "siHint": 4063239,
+          "siHintHex": "0x3e0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:part-postflow"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "后置图"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "范式完成时生产的节点；需他人执行的写为启发占位节点。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "后置图"
+        }
+      ]
+    },
+    {
+      "si": 4063265,
+      "siHex": "0x3e0021",
+      "showName": "收尾",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff09",
+          "siHint": 4063239,
+          "siHintHex": "0x3e0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:part-closeout"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "收尾"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "释放、写回、记账；必须与占位并行，不得抢前置。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "收尾"
+        }
+      ]
+    },
+    {
+      "si": 4063266,
+      "siHex": "0x3e0022",
+      "showName": "步骤·绑定",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0a",
+          "siHint": 4063240,
+          "siHintHex": "0x3e0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:step-bind"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤·绑定"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "把输入槽绑定到语境项（不产生新节点）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤·绑定"
+        }
+      ]
+    },
+    {
+      "si": 4063267,
+      "siHex": "0x3e0023",
+      "showName": "步骤·调用",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0a",
+          "siHint": 4063240,
+          "siHintHex": "0x3e0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:step-invoke"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤·调用"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "调用一个映射或子范式，读输入槽写输出槽。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤·调用"
+        }
+      ]
+    },
+    {
+      "si": 4063268,
+      "siHex": "0x3e0024",
+      "showName": "步骤·分支",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0a",
+          "siHint": 4063240,
+          "siHintHex": "0x3e0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:step-branch"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤·分支"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "按 Bool 条件择一继续，两支互斥。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤·分支"
+        }
+      ]
+    },
+    {
+      "si": 4063269,
+      "siHex": "0x3e0025",
+      "showName": "步骤·产出",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0a",
+          "siHint": 4063240,
+          "siHintHex": "0x3e0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:step-emit"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤·产出"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "在图2 产出一个节点（含启发占位）。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤·产出"
+        }
+      ]
+    },
+    {
+      "si": 4063270,
+      "siHex": "0x3e0026",
+      "showName": "步骤·收尾",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0a",
+          "siHint": 4063240,
+          "siHintHex": "0x3e0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:step-close"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "步骤·收尾"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "释放/写回/记账，作为并行分支的收尾端。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "步骤·收尾"
+        }
+      ]
+    },
+    {
+      "si": 4063271,
+      "siHex": "0x3e0027",
+      "showName": "输入槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0c",
+          "siHint": 4063242,
+          "siHintHex": "0x3e000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:slot-input"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "输入槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "本范式从图1/语境读取的槽。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "输入槽"
+        },
+        {
+          "q": 4063251,
+          "qHex": "0x3e0013",
+          "kind": "utf8_z",
+          "text": "input"
+        }
+      ]
+    },
+    {
+      "si": 4063272,
+      "siHex": "0x3e0028",
+      "showName": "输出槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0c",
+          "siHint": 4063242,
+          "siHintHex": "0x3e000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:slot-output"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "输出槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "本范式写出的槽；被 Map Occupy 写入者须在 .pi 登录。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "输出槽"
+        },
+        {
+          "q": 4063251,
+          "qHex": "0x3e0013",
+          "kind": "utf8_z",
+          "text": "output"
+        }
+      ]
+    },
+    {
+      "si": 4063273,
+      "siHex": "0x3e0029",
+      "showName": "语境槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0c",
+          "siHint": 4063242,
+          "siHintHex": "0x3e000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:slot-context"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "语境槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "由父任务继承或语境构造填写的槽。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "语境槽"
+        },
+        {
+          "q": 4063251,
+          "qHex": "0x3e0013",
+          "kind": "utf8_z",
+          "text": "context"
+        }
+      ]
+    },
+    {
+      "si": 4063274,
+      "siHex": "0x3e002a",
+      "showName": "共享槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0c",
+          "siHint": 4063242,
+          "siHintHex": "0x3e000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:slot-shared"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "共享槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "跨方案复用的槽，须声明所有权，不得双写。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "共享槽"
+        },
+        {
+          "q": 4063251,
+          "qHex": "0x3e0013",
+          "kind": "utf8_z",
+          "text": "shared"
+        }
+      ]
+    },
+    {
+      "si": 4063275,
+      "siHex": "0x3e002b",
+      "showName": "占用写槽",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0c",
+          "siHint": 4063242,
+          "siHintHex": "0x3e000a"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:slot-occupied"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "占用写槽"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "被 Occupy 写入的输出槽，未登录即越界。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "占用写槽"
+        },
+        {
+          "q": 4063251,
+          "qHex": "0x3e0013",
+          "kind": "utf8_z",
+          "text": "occupied"
+        }
+      ]
+    },
+    {
+      "si": 4063276,
+      "siHex": "0x3e002c",
+      "showName": "W1 目标明确",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0b",
+          "siHint": 4063241,
+          "siHintHex": "0x3e0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:criterion-w1"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "W1 目标明确"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "goal 非空且等于图1 头节点 MI；违规则无法匹配、永远待前驱。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "W1 目标明确"
+        },
+        {
+          "q": 4063254,
+          "qHex": "0x3e0016",
+          "kind": "hex",
+          "hex": "01000000",
+          "siHint": 33620221,
+          "siHintHex": "0x20100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063277,
+      "siHex": "0x3e002d",
+      "showName": "W2 前置有据",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0b",
+          "siHint": 4063241,
+          "siHintHex": "0x3e0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:criterion-w2"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "W2 前置有据"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "preflow 非空，或显式标记源头范式（图1 空 + 图2 单节点）；违规即断链。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "W2 前置有据"
+        },
+        {
+          "q": 4063254,
+          "qHex": "0x3e0016",
+          "kind": "hex",
+          "hex": "02000000",
+          "siHint": 50397437,
+          "siHintHex": "0x30100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063278,
+      "siHex": "0x3e002e",
+      "showName": "W3 步骤有序",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0b",
+          "siHint": 4063241,
+          "siHintHex": "0x3e0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:criterion-w3"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "W3 步骤有序"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "steps 非空且每步输入由前步输出/前置图/语境提供；违规即 SubEES miss 或错槽。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "W3 步骤有序"
+        },
+        {
+          "q": 4063254,
+          "qHex": "0x3e0016",
+          "kind": "hex",
+          "hex": "04000000",
+          "siHint": 83951869,
+          "siHintHex": "0x50100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063279,
+      "siHex": "0x3e002f",
+      "showName": "W4 产消守恒",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0b",
+          "siHint": 4063241,
+          "siHintHex": "0x3e0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:criterion-w4"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "W4 产消守恒"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "postflow 非空且每个占位都有生产方；违规即抛出的任务无人接。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "W4 产消守恒"
+        },
+        {
+          "q": 4063254,
+          "qHex": "0x3e0016",
+          "kind": "hex",
+          "hex": "08000000",
+          "siHint": 151060733,
+          "siHintHex": "0x90100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063280,
+      "siHex": "0x3e0030",
+      "showName": "W5 收尾唯一",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0b",
+          "siHint": 4063241,
+          "siHintHex": "0x3e0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:criterion-w5"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "W5 收尾唯一"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "closeout 恰好一处且与占位并行；违规即循环里 Untractable 堆积。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "W5 收尾唯一"
+        },
+        {
+          "q": 4063254,
+          "qHex": "0x3e0016",
+          "kind": "hex",
+          "hex": "10000000",
+          "siHint": 285278461,
+          "siHintHex": "0x110100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063281,
+      "siHex": "0x3e0031",
+      "showName": "W6 状态词合法",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0b",
+          "siHint": 4063241,
+          "siHintHex": "0x3e0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:criterion-w6"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "W6 状态词合法"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "无前置→Tractable（工作）/Pending（占位）；有前置→Untractable 或 TraUntractable。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "W6 状态词合法"
+        },
+        {
+          "q": 4063254,
+          "qHex": "0x3e0016",
+          "kind": "hex",
+          "hex": "20000000",
+          "siHint": 553713917,
+          "siHintHex": "0x210100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063282,
+      "siHex": "0x3e0032",
+      "showName": "范式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:paradigm"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "可复用、可追踪的理性推理结构：目标/前置图/步骤链/后置图/收尾五段齐全。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "范式"
+        },
+        {
+          "q": 4063245,
+          "qHex": "0x3e000d",
+          "kind": "hex",
+          "hex": "3cff1f",
+          "siHint": 4063261,
+          "siHintHex": "0x3e001d"
+        },
+        {
+          "q": 4063260,
+          "qHex": "0x3e001c",
+          "kind": "utf8_z",
+          "text": "五段部件逐个登记为独立对象；同一对象不得重复 has-part（E0 契约）。"
+        }
+      ]
+    },
+    {
+      "si": 4063283,
+      "siHex": "0x3e0033",
+      "showName": "范式族",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:paradigm-family"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范式族"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "同一目标问题类型下的一组范式，按适用条件与优先级排序。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "范式族"
+        },
+        {
+          "q": 4063260,
+          "qHex": "0x3e001c",
+          "kind": "utf8_z",
+          "text": "范式族是匹配的检索单位；族内范式共享目标键。"
+        }
+      ]
+    },
+    {
+      "si": 4063284,
+      "siHex": "0x3e0034",
+      "showName": "范式实例",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:paradigm-instance"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范式实例"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "一次具体执行：范式键 + 实例键 + 已走步骤 + 轨迹。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "范式实例"
+        },
+        {
+          "q": 4063260,
+          "qHex": "0x3e001c",
+          "kind": "utf8_z",
+          "text": "实例键用于按实例回放轨迹。"
+        }
+      ]
+    },
+    {
+      "si": 4063285,
+      "siHex": "0x3e0035",
+      "showName": "源头范式",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:paradigm-source"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "源头范式"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "图1 为空、图2 单节点的范式：职责是抛出最开始那个问题。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "源头范式"
+        },
+        {
+          "q": 4063260,
+          "qHex": "0x3e001c",
+          "kind": "utf8_z",
+          "text": "源头范式允许被指向，不按\"凭空消费\"判错。"
+        }
+      ]
+    },
+    {
+      "si": 4063286,
+      "siHex": "0x3e0036",
+      "showName": "良构判定流程",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:wellformed-procedure"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "良构判定流程"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "逐条核验 W1–W6，把违规位累加成 Mask，Mask==0 即良构。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "良构判定流程"
+        },
+        {
+          "q": 4063256,
+          "qHex": "0x3e0018",
+          "kind": "hex",
+          "hex": "3cff2e",
+          "siHint": 4063276,
+          "siHintHex": "0x3e002c"
+        }
+      ]
+    },
+    {
+      "si": 4063287,
+      "siHex": "0x3e0037",
+      "showName": "良构范式示例（三段论判定）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:ex-wellformed-ok"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "良构范式示例（三段论判定）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "W1–W6 全满足：目标=LogicSyllogismCheck、前置=该任务键占位、步骤=3 步、后置=结论占位、收尾=释放。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "良构范式示例（三段论判定）"
+        },
+        {
+          "q": 4063252,
+          "qHex": "0x3e0014",
+          "kind": "hex",
+          "hex": "3cff2e",
+          "siHint": 4063276,
+          "siHintHex": "0x3e002c"
+        },
+        {
+          "q": 4063259,
+          "qHex": "0x3e001b",
+          "kind": "utf8_z",
+          "text": "Mask=0"
+        }
+      ]
+    },
+    {
+      "si": 4063288,
+      "siHex": "0x3e0038",
+      "showName": "非良构范式示例（收尾抢前置）",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff08",
+          "siHint": 4063238,
+          "siHintHex": "0x3e0006"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:ex-wellformed-bad"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "非良构范式示例（收尾抢前置）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "占位节点排在收尾链之后：占位的前驱包含 ImGuiDestroy/CopyElement/SemRelease，循环里必然堆积。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "非良构范式示例（收尾抢前置）"
+        },
+        {
+          "q": 4063253,
+          "qHex": "0x3e0015",
+          "kind": "hex",
+          "hex": "3cff32",
+          "siHint": 4063280,
+          "siHintHex": "0x3e0030"
+        },
+        {
+          "q": 4063259,
+          "qHex": "0x3e001b",
+          "kind": "utf8_z",
+          "text": "Mask=16"
+        }
+      ]
+    },
+    {
+      "si": 4063289,
+      "siHex": "0x3e0039",
+      "showName": "良构判定契约",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "3cff0e",
+          "siHint": 4063244,
+          "siHintHex": "0x3e000c"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "p01:c:contract-paradigm-wellformed"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "良构判定契约"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "接口：ParadigmWellFormed {W1..W6} → {Mask, Ok}。Mask = W1*1 + W2*2 + W3*4 + W4*8 + W5*16 + W6*32；Ok = (Mask==0)。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "良构判定契约"
+        },
+        {
+          "q": 4063258,
+          "qHex": "0x3e001a",
+          "kind": "utf8_z",
+          "text": "ParadigmWellFormed {W1..W6} → {Mask, Ok}"
+        },
+        {
+          "q": 4063260,
+          "qHex": "0x3e001c",
+          "kind": "utf8_z",
+          "text": "Mask = W1*1 + W2*2 + W3*4 + W4*8 + W5*16 + W6*32；Ok = (Mask==0)。"
+        }
+      ]
+    },
+    {
+      "si": 4063291,
+      "siHex": "0x3e003b",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "0100000013000000506172616469676d57656c6c466f726d656400"
+        }
+      ]
+    },
+    {
+      "si": 4063292,
+      "siHex": "0x3e003c",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "03000000",
+          "siHint": 67174653,
+          "siHintHex": "0x40100fd"
+        }
+      ]
+    },
+    {
+      "si": 4063293,
+      "siHex": "0x3e003d",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4063294,
+      "siHex": "0x3e003e",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "0600000000000000030000005731000000000003000000573200000000000300000057330000000000030000005734000000000003000000573500000000000300000057360000000000050000004d61736b00"
+        }
+      ]
+    },
+    {
+      "si": 4063295,
+      "siHex": "0x3e003f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "0c0000000800000055496e744d756c000800000055496e744d756c000800000055496e744d756c000800000055496e744d756c000800000055496e744d756c000800000055496e74416464000800000055496e74416464000800000055496e74416464000800000055496e74416464000800000055496e74416464000900000055496e744c6573730014000000426f6f74737472617053656d52656c6561736500"
+        }
+      ]
+    },
+    {
+      "si": 4063296,
+      "siHex": "0x3e0040",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "020000000400000004000000040000000400000004000000040000000400000004000000040000000400000007000000"
+        }
+      ]
+    },
+    {
+      "si": 4063297,
+      "siHex": "0x3e0041",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "00000000020000000100000000000000020000000000000000000000020000000200000000000000020000000100000000000000020000000300000000000000020000000200000000000000020000000400000000000000020000000300000000000000020000000500000000000000020000000400000000000000020000000600000000000000020000000500000000000000020000000700000000000000020000000600000000000000020000000800000000000000020000000700000000000000020000000900000000000000020000000800000000000000020000000a00000000000000020000000900000000000000020000000b00000000000000020000000a0000000000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 4063298,
+      "siHex": "0x3e0042",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "020000000000000003000000573200000000000400000054776f0000000000030000004d32000200000000000000030000005733000000000005000000466f75720000000000030000004d3300020000000000000003000000573400000000000600000045696768740000000000030000004d340002000000000000000300000057350000000000080000005369787465656e0000000000030000004d3500020000000000000003000000573600000000000a00000054686972747954776f0000000000030000004d36000200000000000000030000004d32000000000003000000573100000000000300000041310002000000000000000300000041310000000000030000004d3300000000000300000041320002000000000000000300000041320000000000030000004d3400000000000300000041330002000000000000000300000041330000000000030000004d3500000000000300000041340002000000000000000300000041340000000000030000004d360000000000050000004d61736b000200000000000000050000004d61736b0000000000040000004f6e650000000000030000004f6b00020000000000000007000000456e67696e6500000000001700000053656d4b506172616469676d57656c6c466f726d656400000000001900000053656d52656c506172616469676d57656c6c466f726d656400"
+        }
+      ]
+    },
+    {
+      "si": 4063299,
+      "siHex": "0x3e0043",
+      "showName": "解决方案前问题流图",
+      "slots": [
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "gbk_z",
+          "text": "解决方案前问题流图"
+        },
+        {
+          "q": 4063237,
+          "qHex": "0x3e0005",
+          "kind": "hex",
+          "hex": "3cff3d",
+          "siHint": 4063291,
+          "siHintHex": "0x3e003b"
+        },
+        {
+          "q": 4063238,
+          "qHex": "0x3e0006",
+          "kind": "hex",
+          "hex": "3cff3e",
+          "siHint": 4063292,
+          "siHintHex": "0x3e003c"
+        },
+        {
+          "q": 4063239,
+          "qHex": "0x3e0007",
+          "kind": "hex",
+          "hex": "3cff3f",
+          "siHint": 4063293,
+          "siHintHex": "0x3e003d"
+        },
+        {
+          "q": 4063240,
+          "qHex": "0x3e0008",
+          "kind": "hex",
+          "hex": "3cff40",
+          "siHint": 4063294,
+          "siHintHex": "0x3e003e"
+        }
+      ]
+    },
+    {
+      "si": 4063300,
+      "siHex": "0x3e0044",
+      "showName": "解决方案后问题流图",
+      "slots": [
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "gbk_z",
+          "text": "解决方案后问题流图"
+        },
+        {
+          "q": 4063237,
+          "qHex": "0x3e0005",
+          "kind": "hex",
+          "hex": "3cff41",
+          "siHint": 4063295,
+          "siHintHex": "0x3e003f"
+        },
+        {
+          "q": 4063238,
+          "qHex": "0x3e0006",
+          "kind": "hex",
+          "hex": "3cff42",
+          "siHint": 4063296,
+          "siHintHex": "0x3e0040"
+        },
+        {
+          "q": 4063239,
+          "qHex": "0x3e0007",
+          "kind": "hex",
+          "hex": "3cff43",
+          "siHint": 4063297,
+          "siHintHex": "0x3e0041"
+        },
+        {
+          "q": 4063240,
+          "qHex": "0x3e0008",
+          "kind": "hex",
+          "hex": "3cff44",
+          "siHint": 4063298,
+          "siHintHex": "0x3e0042"
+        }
+      ]
+    },
+    {
+      "si": 4063301,
+      "siHex": "0x3e0045",
+      "showName": "解决方案信息字典信息集合",
+      "slots": [
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "gbk_z",
+          "text": "解决方案信息字典信息集合"
+        },
+        {
+          "q": 4063241,
+          "qHex": "0x3e0009",
+          "kind": "hex",
+          "hex": "3cff45",
+          "siHint": 4063299,
+          "siHintHex": "0x3e0043"
+        },
+        {
+          "q": 4063242,
+          "qHex": "0x3e000a",
+          "kind": "hex",
+          "hex": "3cff46",
+          "siHint": 4063300,
+          "siHintHex": "0x3e0044"
+        },
+        {
+          "q": 4063243,
+          "qHex": "0x3e000b",
+          "kind": "hex",
+          "hex": "3cff48",
+          "siHint": 4063302,
+          "siHintHex": "0x3e0046"
+        },
+        {
+          "q": 4063245,
+          "qHex": "0x3e000d",
+          "kind": "hex",
+          "hex": "3cff49",
+          "siHint": 4063303,
+          "siHintHex": "0x3e0047"
+        },
+        {
+          "q": 4063247,
+          "qHex": "0x3e000f",
+          "kind": "hex",
+          "hex": "3cff4b",
+          "siHint": 4063305,
+          "siHintHex": "0x3e0049"
+        },
+        {
+          "q": 4063257,
+          "qHex": "0x3e0019",
+          "kind": "hex",
+          "hex": "3cff4a",
+          "siHint": 4063304,
+          "siHintHex": "0x3e0048"
+        }
+      ]
+    },
+    {
+      "si": 4063302,
+      "siHex": "0x3e0046",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "1b00000003000000413100040000000b000000030000004131000000000003000000413200040000000c000000030000004132000000000003000000413300040000000d000000030000004133000000000003000000413400040000000e000000030000004134000000000006000000456967687400040000000800000006000000456967687400020000000d000000456d707479456c656d656e740000000000000000000200000007000000456e67696e6500010000000207000000456e67696e65000200000005000000466f757200040000000400000005000000466f75720002000000030000004d32000400000006000000030000004d320000000000030000004d33000400000007000000030000004d330000000000030000004d34000400000008000000030000004d340000000000030000004d35000400000009000000030000004d350000000000030000004d3600040000000a000000030000004d360000000000050000004d61736b00040000000f000000050000004d61736b0000000000030000004f6b000100000000030000004f6b0000000000040000004f6e65000400000001000000040000004f6e6500020000001700000053656d4b506172616469676d57656c6c466f726d65640013000000506172616469676d57656c6c466f726d6564001700000053656d4b506172616469676d57656c6c466f726d656400020000001900000053656d52656c506172616469676d57656c6c466f726d6564001900000053656d52656c506172616469676d57656c6c466f726d6564001900000053656d52656c506172616469676d57656c6c466f726d65640000000000080000005369787465656e000400000010000000080000005369787465656e00020000000a00000054686972747954776f0004000000200000000a00000054686972747954776f00020000000400000054776f0004000000020000000400000054776f0002000000030000005731000400000001000000030000005731000200000003000000573200040000000000000003000000573200020000000300000057330004000000010000000300000057330002000000030000005734000400000000000000030000005734000200000003000000573500040000000000000003000000573500020000000300000057360004000000000000000300000057360002000000"
+        }
+      ]
+    },
+    {
+      "si": 4063303,
+      "siHex": "0x3e0047",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "0c00000003000000413100030000004132000300000041330003000000413400030000004d3200030000004d3300030000004d3400030000004d3500030000004d3600050000004d61736b00030000004f6b001900000053656d52656c506172616469676d57656c6c466f726d656400"
+        }
+      ]
+    },
+    {
+      "si": 4063304,
+      "siHex": "0x3e0048",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "00000000"
+        }
+      ]
+    },
+    {
+      "si": 4063305,
+      "siHex": "0x3e0049",
+      "showName": "",
+      "slots": [
+        {
+          "q": 4063234,
+          "qHex": "0x3e0002",
+          "kind": "hex",
+          "hex": "1a000000030000004131000300000041320003000000413300030000004134000600000045696768740007000000456e67696e650005000000466f757200030000004d3200030000004d3300030000004d3400030000004d3500030000004d3600050000004d61736b00030000004f6b00040000004f6e65001700000053656d4b506172616469676d57656c6c466f726d6564001900000053656d52656c506172616469676d57656c6c466f726d656400080000005369787465656e000a00000054686972747954776f000400000054776f00030000005731000300000057320003000000573300030000005734000300000057350003000000573600"
+        }
+      ]
+    },
+    {
+      "si": 4063338,
+      "siHex": "0x3e006a",
+      "showName": "连接信息",
+      "slots": [
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "ConnInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        }
+      ]
+    },
+    {
+      "si": 4063339,
+      "siHex": "0x3e006b",
+      "showName": "范畴信息",
+      "slots": [
+        {
+          "q": 66226,
+          "qHex": "0x102b2",
+          "kind": "utf8_z",
+          "text": "dom.paradigm_doc:paradigm_ontology:solution"
+        },
+        {
+          "q": 66227,
+          "qHex": "0x102b3",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Paradigm_Core_KRS\",\"kbName\":\"范式本体知识库\",\"entry\":66197,\"offsetHex\":\"0x3E0000\",\"objectCount\":75,\"coreTypes\":[\"范式类型\",\"范式部件类型\",\"步骤类型\",\"判据类型\",\"槽类型\",\"质性类型\"],\"coreQualities\":[\"具有部件\",\"具有步骤\",\"步骤序号\",\"步骤使用映射\",\"步骤取用槽\",\"步骤写入槽\"],\"summary\":\"范式本体知识库管辖私域段 0x3E0000，承载 75 个意向性对象。\"}"
+        },
+        {
+          "q": 66228,
+          "qHex": "0x102b4",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"solution\",\"exportedMaps\":[],\"ownedSolutions\":[\"ParadigmWellFormed\"],\"acceptedTasks\":[\"ParadigmWellFormed\"],\"conceptTopics\":[\"范式本体知识库\",\"Paradigm_Core_KRS\",\"paradigm_ontology\",\"范式类型\",\"范式部件类型\",\"步骤类型\",\"判据类型\",\"目标槽\",\"前置图\",\"步骤链\",\"后置图\",\"收尾\",\"步骤·绑定\",\"步骤·调用\",\"步骤·分支\"]}"
+        },
+        {
+          "q": 66229,
+          "qHex": "0x102b5",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"范式本体知识库：定义通用管理/推理范式的核心元概念、阶段契约、输入前提槽与结论输出槽规范。\",\"outOfScope\":[\"具体三段论格与式真值计算（委派 Logic_Syllogism_KRS）\",\"具体案例表单展示（归属 Paradigm_SyllogismView_KRS）\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 66230,
+          "qHex": "0x102b6",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "CategoryInfo"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】范式本体知识库（Paradigm_Core_KRS，范畴域 dom.paradigm_doc:paradigm_ontology:solution）：范式本体知识库：定义通用管理/推理范式的核心元概念、阶段契约、输入前提槽与结论输出槽规范。 供给模式=solution，导出原语 0 项，归档方案 1 套，协同委派目标 1 个。"
+        },
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        }
+      ]
+    },
+    {
+      "si": 4063290,
+      "siHex": "0x3e003a",
+      "showName": "ParadigmWellFormed",
+      "slots": [
+        {
+          "q": 4063236,
+          "qHex": "0x3e0004",
+          "kind": "utf8_z",
+          "text": "ParadigmWellFormed"
+        },
+        {
+          "q": 4063271,
+          "qHex": "0x3e0027",
+          "kind": "hex",
+          "hex": "3cff47",
+          "siHint": 4063301,
+          "siHintHex": "0x3e0045"
+        }
+      ]
+    }
+  ]
+}

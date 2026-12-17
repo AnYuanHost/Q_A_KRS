@@ -1,5 +1,5 @@
 {
-  "sourceFormatVersion": 2,
+  "sourceFormatVersion": 3,
   "kbId": "Epi_Schema_KRS",
   "name": "认识论模式知识库",
   "anchoring": {
@@ -13,9 +13,17 @@
   },
   "loadProfile": "SolutionLib",
   "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 118,
+  "mergedSha256": "3ddda18a3a50a2421aad27e2b66decb531ed1d27afb1a806a46ac5a6917c77aa",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
+  "docFiles": [
+    "docs/design/意向性认识论知识库群-扩展设计方案.md",
+    "docs/design/认识论知识库群-建设计划.md"
+  ],
   "hasSolutions": true,
   "hasBranchFilters": false,
   "ownedSolutions": [],
@@ -24,8 +32,8 @@
     "spec/epi_b0_spec.json"
   ],
   "version": {
-    "rev": 1,
-    "semver": "1.0.0"
+    "rev": 2,
+    "semver": "1.1.0"
   },
   "evalProfile": {
     "domain": "dom.epistemology",
