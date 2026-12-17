@@ -2,7 +2,7 @@
 
 本仓库遵循 **《Q_A 知识库包与 GitHub / 服务器端同步发布标准（v1.0）》**（详见 [`KB_PACKAGE_STANDARD.md`](./KB_PACKAGE_STANDARD.md)），采用 **「源码直接入仓、编译态知识库包发布为 GitHub Release、主名录统一索引」** 的双载体架构：
 
-- **远端主名录**：[`kb_catalog.remote.json`](./kb_catalog.remote.json)（共 **119** 个可动态加载知识库：含 **93** 个领域/服务/界面/范式知识库与 **26** 个配套调试知识库；其中 **9** 个含 C++ 插件 DLL、**59** 个含归档解决方案）
+- **远端主名录**：[`kb_catalog.remote.json`](./kb_catalog.remote.json)（共 **121** 个可动态加载知识库：含 **94** 个领域/服务/界面/范式知识库与 **27** 个配套调试知识库；其中 **9** 个含 C++ 插件 DLL、**61** 个含归档解决方案）
 - **直接发布的知识库源码**：[`src/<KBId>/`](./src/)（含 `kb_source.json`、`意向性对象手册.md`、`.lan`/`.pi` 解决方案脚本、声明式建库规范 `spec/` 及 C++ 插件工程源码 `cpp/`）
 - **编译打包好的知识库包（`.krs.zip`）**：发布于 [**GitHub Releases**](https://github.com/AnYuanHost/Q_A_KRS/releases)，供 `KBComm_KRS` / `KBSync_KRS` / `KBLoadFlow_KRS` / `KBVersion_KRS` 按需同步、双重 SHA-256 校验与动态热装载
 
@@ -129,3 +129,5 @@
 | 117 | `UiFrame_MapOverview_KRS` | 界面框架映射概述知识库 | `68129` | `0x9B0000` | `PureData` | `v1.0.0` (`r1`) | [`src/UiFrame_MapOverview_KRS`](./src/UiFrame_MapOverview_KRS) | [`UiFrame_MapOverview_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/UiFrame_MapOverview_KRS-v1.0.0-r1.krs.zip) |
 | 118 | `UiRender_MapOverview_KRS` | 界面渲染映射概述知识库 | `68130` | `0x9C0000` | `PureData` | `v1.0.0` (`r1`) | [`src/UiRender_MapOverview_KRS`](./src/UiRender_MapOverview_KRS) | [`UiRender_MapOverview_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/UiRender_MapOverview_KRS-v1.0.0-r1.krs.zip) |
 | 119 | `SandboxDebug_MapOverview_KRS` | 沙盒调试映射概述知识库 | `68131` | `0x9D0000` | `PureData` | `v1.0.0` (`r1`) | [`src/SandboxDebug_MapOverview_KRS`](./src/SandboxDebug_MapOverview_KRS) | [`SandboxDebug_MapOverview_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SandboxDebug_MapOverview_KRS-v1.0.0-r1.krs.zip) |
+| 120 | `SolutionOverview_KRS` | 解决方案概述知识库 | `68132` | `0x7B0000` | `SolutionLib` | `v1.0.0` (`r1`) | [`src/SolutionOverview_KRS`](./src/SolutionOverview_KRS) | [`SolutionOverview_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SolutionOverview_KRS-v1.0.0-r1.krs.zip) |
+| 121 | `SolutionOverview_Debug_KRS` | 解决方案概述调试知识库 | `68133` | `0x7C0000` | `SolutionLib` | `v1.0.0` (`r1`) | [`src/SolutionOverview_Debug_KRS`](./src/SolutionOverview_Debug_KRS) | [`SolutionOverview_Debug_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/SolutionOverview_Debug_KRS-v1.0.0-r1.krs.zip) |

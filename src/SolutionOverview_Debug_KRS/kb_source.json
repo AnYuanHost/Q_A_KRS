@@ -1,0 +1,41 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "SolutionOverview_Debug_KRS",
+  "name": "解决方案概述调试知识库",
+  "anchoring": {
+    "anchorUid": 68133,
+    "isiOffset": "0x7C0000",
+    "dictSI": 8126467
+  },
+  "dependencies": {
+    "depends": [
+      68132,
+      66206
+    ],
+    "dependKBIds": [
+      "SolutionOverview_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "SolutionOverviewAuditStep_DbgReplace",
+    "SolutionOverviewResolveStep_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/map_overview_curated.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "解决方案概述调试知识库：提供 SolutionOverviewDebugSim 与子图替换方案检验解决方案概述父子拆分流程。",
+    "keywordsText": "SolutionOverview_Debug_KRS 解决方案概述调试知识库 SolutionOverviewDebugSim 调试 替换"
+  }
+}
