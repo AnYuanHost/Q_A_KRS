@@ -2,7 +2,7 @@
 
 本仓库遵循 **《Q_A 知识库包与 GitHub / 服务器端同步发布标准（v1.0）》**（详见 [`KB_PACKAGE_STANDARD.md`](./KB_PACKAGE_STANDARD.md)），采用 **「源码直接入仓、编译态知识库包发布为 GitHub Release、主名录统一索引」** 的双载体架构：
 
-- **远端主名录**：[`kb_catalog.remote.json`](./kb_catalog.remote.json)（共 **86** 个可动态加载知识库：含 **61** 个领域/服务/界面/范式知识库与 **25** 个配套调试知识库；其中 **9** 个含 C++ 插件 DLL、**56** 个含归档解决方案）
+- **远端主名录**：[`kb_catalog.remote.json`](./kb_catalog.remote.json)（共 **87** 个可动态加载知识库：含 **62** 个领域/服务/界面/范式知识库与 **25** 个配套调试知识库；其中 **9** 个含 C++ 插件 DLL、**57** 个含归档解决方案）
 - **直接发布的知识库源码**：[`src/<KBId>/`](./src/)（含 `kb_source.json`、`意向性对象手册.md`、`.lan`/`.pi` 解决方案脚本、声明式建库规范 `spec/` 及 C++ 插件工程源码 `cpp/`）
 - **编译打包好的知识库包（`.krs.zip`）**：发布于 [**GitHub Releases**](https://github.com/AnYuanHost/Q_A_KRS/releases)，供 `KBComm_KRS` / `KBSync_KRS` / `KBLoadFlow_KRS` / `KBVersion_KRS` 按需同步、双重 SHA-256 校验与动态热装载
 
@@ -96,3 +96,4 @@
 | 84 | `KBUnloadFlow_Debug_KRS` | 卸载流程调试知识库 | `66247` | `0x780000` | `SolutionLib` | `v1.0.0` (`r1`) | [`src/KBUnloadFlow_Debug_KRS`](./src/KBUnloadFlow_Debug_KRS) | [`KBUnloadFlow_Debug_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBUnloadFlow_Debug_KRS-v1.0.0-r1.krs.zip) |
 | 85 | `KBVersion_Debug_KRS` | 版本控制调试知识库 | `66248` | `0x760000` | `SolutionLib` | `v1.0.0` (`r1`) | [`src/KBVersion_Debug_KRS`](./src/KBVersion_Debug_KRS) | [`KBVersion_Debug_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBVersion_Debug_KRS-v1.0.0-r1.krs.zip) |
 | 86 | `KBPublish_Debug_KRS` | 发布调试知识库 | `66249` | `0x770000` | `SolutionLib` | `v1.0.0` (`r1`) | [`src/KBPublish_Debug_KRS`](./src/KBPublish_Debug_KRS) | [`KBPublish_Debug_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-bundle-v1.0.0/KBPublish_Debug_KRS-v1.0.0-r1.krs.zip) |
+| 87 | `GitHubSyncDemo_KRS` | GitHub远端同步演示知识库 | `68000` | `0x790000` | `SolutionLib` | `v1.0.0` (`r1`) | [`src/GitHubSyncDemo_KRS`](./src/GitHubSyncDemo_KRS) | [`GitHubSyncDemo_KRS-v1.0.0-r1.krs.zip`](https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-GitHubSyncDemo_KRS-v1.0.0-r1/GitHubSyncDemo_KRS-v1.0.0-r1.krs.zip) |
