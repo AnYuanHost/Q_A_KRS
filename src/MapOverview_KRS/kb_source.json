@@ -1,0 +1,55 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "MapOverview_KRS",
+  "name": "映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68100,
+    "isiOffset": "0x5F0000",
+    "dictSI": 6225923
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      65623,
+      65638,
+      65633,
+      66231
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "Service_KRS",
+      "Assist_KRS",
+      "Workshop_KRS",
+      "CategoryService_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "MapOverviewAuditStep",
+    "MapOverviewLookup",
+    "MapOverviewLookupSource",
+    "MapOverviewMaintain",
+    "MapOverviewMaintainSource",
+    "MapOverviewResolveStep"
+  ],
+  "specFiles": [
+    "spec/map_overview_curated.py",
+    "spec/map_overview_tool.py",
+    "spec/map_overview_verify.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.service",
+    "summary": "映射概述中心知识库：构建内核四大映射检索器与『映射-概述-文档手册』意向性元网络及全覆盖审计解决方案。",
+    "keywordsText": "MapOverview_KRS 映射概述知识库 MapSearcherEnum MapOverviewQuery MapOverviewSync MapOverviewAudit 映射概述 映射检索器 文档手册"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "MapOverview_Debug_KRS",
+  "name": "映射概述调试知识库",
+  "anchoring": {
+    "anchorUid": 68101,
+    "isiOffset": "0x7A0000",
+    "dictSI": 7995395
+  },
+  "dependencies": {
+    "depends": [
+      68100,
+      66206
+    ],
+    "dependKBIds": [
+      "MapOverview_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "MapOverviewAuditStep_DbgReplace",
+    "MapOverviewResolveStep_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/map_overview_curated.py",
+    "spec/map_overview_tool.py",
+    "spec/map_overview_verify.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "映射概述调试知识库：提供 MapOverviewDebugSim 与子图替换方案检验映射概述父子拆分流程。",
+    "keywordsText": "MapOverview_Debug_KRS 映射概述调试知识库 MapOverviewDebugSim 调试 替换"
+  }
+}

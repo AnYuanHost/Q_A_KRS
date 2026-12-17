@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Workshop_MapOverview_KRS",
+  "name": "工作坊映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68107,
+    "isiOffset": "0x850000",
+    "dictSI": 8716291
+  },
+  "dependencies": {
+    "depends": [
+      65633,
+      68100
+    ],
+    "dependKBIds": [
+      "Workshop_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "工作坊映射概述知识库：通过意向性网络维护 工作坊知识库（Workshop_KRS）全部 13 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Workshop_MapOverview_KRS 工作坊映射概述知识库 Workshop_KRS 工作坊知识库 映射概述 WorkshopDebugOutput WorkshopDebugTail WorkshopGuard WorkshopISMDrop WorkshopKRSCreate WorkshopObjectLogin WorkshopObjectLogout WorkshopObjectPut WorkshopPersist WorkshopRouteRegister WorkshopSolutionArchive WorkshopSolutionCompile WorkshopVersion"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "ZeroPollingRun_MapOverview_KRS",
+  "name": "零轮询机运行映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68126,
+    "isiOffset": "0x980000",
+    "dictSI": 9961475
+  },
+  "dependencies": {
+    "depends": [
+      66192,
+      68100
+    ],
+    "dependKBIds": [
+      "ZeroPollingRun_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "零轮询机运行映射概述知识库：通过意向性网络维护 零轮询机运行知识库（ZeroPollingRun_KRS）全部 14 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "ZeroPollingRun_MapOverview_KRS 零轮询机运行映射概述知识库 ZeroPollingRun_KRS 零轮询机运行知识库 映射概述 SubZpdCreate SubZpdDestroy SubZpdIsValid SubZpdList SubZpdListContexts SubZpdMetric SubZpdMountKRS SubZpdPrivateMap SubZpdShareContext SubZpdStart SubZpdStatus SubZpdStep SubZpdStop ZeroPollingAttachHost"
+  }
+}

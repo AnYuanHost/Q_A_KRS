@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "KBUnloadFlow_MapOverview_KRS",
+  "name": "卸载流程映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68119,
+    "isiOffset": "0x910000",
+    "dictSI": 9502723
+  },
+  "dependencies": {
+    "depends": [
+      66239,
+      68100
+    ],
+    "dependKBIds": [
+      "KBUnloadFlow_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "卸载流程映射概述知识库：通过意向性网络维护 卸载流程知识库（KBUnloadFlow_KRS）全部 3 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "KBUnloadFlow_MapOverview_KRS 卸载流程映射概述知识库 KBUnloadFlow_KRS 卸载流程知识库 映射概述 KBUnloadDrainRemainingDeps KBUnloadFirstDependent KBUnloadFlowEvalCandidate"
+  }
+}

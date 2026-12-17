@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "SubAgent_MapOverview_KRS",
+  "name": "子智能体映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68127,
+    "isiOffset": "0x990000",
+    "dictSI": 10027011
+  },
+  "dependencies": {
+    "depends": [
+      66193,
+      68100
+    ],
+    "dependKBIds": [
+      "SubAgent_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "子智能体映射概述知识库：通过意向性网络维护 子智能体知识库（SubAgent_KRS）全部 11 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "SubAgent_MapOverview_KRS 子智能体映射概述知识库 SubAgent_KRS 子智能体知识库 映射概述 SubAgentAttachHost SubAgentBroadcast SubAgentHeartbeat SubAgentList SubAgentPost SubAgentRegister SubAgentStart SubAgentStop SubAgentTake SubAgentUnregister SubAgentVersion"
+  }
+}

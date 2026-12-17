@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "KBSync_MapOverview_KRS",
+  "name": "本地化与同步映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68116,
+    "isiOffset": "0x8E0000",
+    "dictSI": 9306115
+  },
+  "dependencies": {
+    "depends": [
+      66236,
+      68100
+    ],
+    "dependKBIds": [
+      "KBSync_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "本地化与同步映射概述知识库：通过意向性网络维护 本地化与同步知识库（KBSync_KRS）全部 4 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "KBSync_MapOverview_KRS 本地化与同步映射概述知识库 KBSync_KRS 本地化与同步知识库 映射概述 KBSyncAtomicCommitKB KBSyncCommitRoster KBSyncEvalInvertedRoute KBSyncEvalPrimaryRoute"
+  }
+}

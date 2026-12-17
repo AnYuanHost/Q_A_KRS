@@ -1,0 +1,36 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "KRS_Base_MapOverview_KRS",
+  "name": "系统内核映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68102,
+    "isiOffset": "0x800000",
+    "dictSI": 8388611
+  },
+  "dependencies": {
+    "depends": [
+      68100
+    ],
+    "dependKBIds": [
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "系统内核映射概述知识库：通过意向性网络维护 系统内核知识库（KRS_Base）全部 652 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "KRS_Base_MapOverview_KRS 系统内核映射概述知识库 KRS_Base 系统内核知识库 映射概述 ActiveMapExecute AddIntentionalityObject AddPollingDrivenManager AddTestScorePair AddressCreaterTransform ApplySubEESSuperIndex BackPushQuestionFlowMap BoolAddTestScorePair CMDGetLine CMDPutHelloWorld CMDPutLine CareElement CarePointer CharNext CharZero ClearFstream CloseFstream ConstructKRSPollingDrivenZeroEESMap"
+  }
+}

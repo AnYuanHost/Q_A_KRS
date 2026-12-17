@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Monitor_MapOverview_KRS",
+  "name": "监控映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68128,
+    "isiOffset": "0x9A0000",
+    "dictSI": 10092547
+  },
+  "dependencies": {
+    "depends": [
+      66194,
+      68100
+    ],
+    "dependKBIds": [
+      "Monitor_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "监控映射概述知识库：通过意向性网络维护 监控知识库（Monitor_KRS）全部 11 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Monitor_MapOverview_KRS 监控映射概述知识库 Monitor_KRS 监控知识库 映射概述 MonitorAttachProvider MonitorEvaluate MonitorGetPlan MonitorGetSelect MonitorReport MonitorReset MonitorSample MonitorSetPlan MonitorSetSelect MonitorStatus MonitorVersion"
+  }
+}

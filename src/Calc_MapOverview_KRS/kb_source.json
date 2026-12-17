@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Calc_MapOverview_KRS",
+  "name": "计算器核心映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68121,
+    "isiOffset": "0x930000",
+    "dictSI": 9633795
+  },
+  "dependencies": {
+    "depends": [
+      66139,
+      68100
+    ],
+    "dependKBIds": [
+      "Calc_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "计算器核心映射概述知识库：通过意向性网络维护 计算器核心知识库（Calc_KRS）全部 10 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Calc_MapOverview_KRS 计算器核心映射概述知识库 Calc_KRS 计算器核心知识库 映射概述 CalcIntStr CalcParseExpr CalcPostKeyedIf CalcPostKeyedTask CalcUIntStr CalcWaitItem DoubleFromStream IntFromStream IntIsZero UIntFromStream"
+  }
+}

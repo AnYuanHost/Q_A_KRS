@@ -1,0 +1,39 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Math_MapOverview_KRS",
+  "name": "数学映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68120,
+    "isiOffset": "0x920000",
+    "dictSI": 9568259
+  },
+  "dependencies": {
+    "depends": [
+      66055,
+      68100
+    ],
+    "dependKBIds": [
+      "Math_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py",
+    "spec/map_overview_verify.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "数学映射概述知识库：通过意向性网络维护 数学知识库（Math_KRS）全部 66 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Math_MapOverview_KRS 数学映射概述知识库 Math_KRS 数学知识库 映射概述 BoolAnd BoolNot BoolOr BoolXOR ConstExpressionAssigning ConstExpressionDomainAssigning DoubleAdd DoubleDiv DoubleMod DoubleMul DoublePow DoubleSub ExpressionDomainQuote ExpressionParameterization ExpressionStreamNodeToSuperIndexNode ExpressionSuperIndexNodeToExpression GetExpressionRange GetExpressionValue"
+  }
+}

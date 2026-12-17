@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Context_MapOverview_KRS",
+  "name": "语境映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68106,
+    "isiOffset": "0x840000",
+    "dictSI": 8650755
+  },
+  "dependencies": {
+    "depends": [
+      65628,
+      68100
+    ],
+    "dependKBIds": [
+      "Context_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "语境映射概述知识库：通过意向性网络维护 语境知识库（Context_KRS）全部 8 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Context_MapOverview_KRS 语境映射概述知识库 Context_KRS 语境知识库 映射概述 ContextApply ContextAssign ContextAssignUnset ContextEnsure ContextInherit ContextLogout ContextNew ContextSelect"
+  }
+}

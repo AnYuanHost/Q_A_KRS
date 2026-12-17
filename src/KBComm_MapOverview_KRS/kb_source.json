@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "KBComm_MapOverview_KRS",
+  "name": "通信映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68115,
+    "isiOffset": "0x8D0000",
+    "dictSI": 9240579
+  },
+  "dependencies": {
+    "depends": [
+      66235,
+      68100
+    ],
+    "dependKBIds": [
+      "KBComm_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "通信映射概述知识库：通过意向性网络维护 通信知识库（KBComm_KRS）全部 7 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "KBComm_MapOverview_KRS 通信映射概述知识库 KBComm_KRS 通信知识库 映射概述 KBCommPackVerify KBGitPing KBGitTransferRoster KBGitTransferSingleKB KBServerPing KBServerTransferRoster KBServerTransferSingleKB"
+  }
+}

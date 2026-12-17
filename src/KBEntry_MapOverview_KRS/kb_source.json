@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "KBEntry_MapOverview_KRS",
+  "name": "条目维护映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68112,
+    "isiOffset": "0x8A0000",
+    "dictSI": 9043971
+  },
+  "dependencies": {
+    "depends": [
+      66234,
+      68100
+    ],
+    "dependKBIds": [
+      "KBEntry_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "条目维护映射概述知识库：通过意向性网络维护 条目维护知识库（KBEntry_KRS）全部 12 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "KBEntry_MapOverview_KRS 条目维护映射概述知识库 KBEntry_KRS 条目维护知识库 映射概述 KBEntryAllocContext KBEntryLoadIntentionality KBEntryLoadPluginDll KBEntryQueryRecord KBEntryRegisterSolutions KBEntryReleaseContext KBEntryReloadCatalog KBEntryTryLock KBEntryUnloadPluginDll KBEntryUnlock KBEntryUnregisterSolutions KBEntryUpsertState"
+  }
+}

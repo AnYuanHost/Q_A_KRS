@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Assist_MapOverview_KRS",
+  "name": "辅助映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68108,
+    "isiOffset": "0x860000",
+    "dictSI": 8781827
+  },
+  "dependencies": {
+    "depends": [
+      65638,
+      68100
+    ],
+    "dependKBIds": [
+      "Assist_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "辅助映射概述知识库：通过意向性网络维护 辅助知识库（Assist_KRS）全部 1 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Assist_MapOverview_KRS 辅助映射概述知识库 Assist_KRS 辅助知识库 映射概述 AssistKBOpCall"
+  }
+}

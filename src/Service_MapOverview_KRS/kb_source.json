@@ -1,0 +1,38 @@
+{
+  "sourceFormatVersion": 1,
+  "kbId": "Service_MapOverview_KRS",
+  "name": "服务映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68105,
+    "isiOffset": "0x830000",
+    "dictSI": 8585219
+  },
+  "dependencies": {
+    "depends": [
+      65623,
+      68100
+    ],
+    "dependKBIds": [
+      "Service_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "cppPluginProject": "",
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.0.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "服务映射概述知识库：通过意向性网络维护 服务知识库（Service_KRS）全部 32 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "Service_MapOverview_KRS 服务映射概述知识库 Service_KRS 服务知识库 映射概述 KBOpFetch KBOpFindLibrary KBOpFindObject ServiceAnd ServiceDecode ServiceEncode ServiceField ServiceFieldEq ServiceFieldSeq ServiceGateBusy ServiceGateMark ServiceInspectContexts ServiceInspectMachine ServiceInspectQFlow ServiceInspectQFlowGuarded ServiceKBaseList ServiceKBaseObject ServiceKBaseObjects"
+  }
+}
