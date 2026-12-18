@@ -2,8 +2,8 @@
   "formatVersion": 1,
   "kbId": "SandboxDebug_MapOverview_KRS",
   "isiOffset": "0x9D0000",
-  "objectCount": 89,
-  "mergedSha256": "6a53f40be6d96d2456af221c1d64e2a376ad86b6b613346b2a2d6a41616a8e35",
+  "objectCount": 92,
+  "mergedSha256": "57db88c37cd69c597846da1d7b46f2eb4ec24d23853444a93abde8efa71d5872",
   "objects": [
     {
       "si": 10289152,
@@ -33,7 +33,7 @@
           "q": 10289154,
           "qHex": "0x9d0002",
           "kind": "hex",
-          "hex": "01000000030000009bff03030000009bff02030000009bff5a"
+          "hex": "01000000030000009bff03030000009bff02030000009bff5d"
         },
         {
           "q": 10289156,
@@ -65,7 +65,7 @@
           "q": 10289154,
           "qHex": "0x9d0002",
           "kind": "hex",
-          "hex": "01000000030000009bff02030000009bff5a"
+          "hex": "01000000030000009bff02030000009bff5d"
         },
         {
           "q": 10289156,
@@ -1335,6 +1335,251 @@
     {
       "si": 10289173,
       "siHex": "0x9d0015",
+      "showName": "映射·DebugSuiteDebugSim",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff09",
+          "siHint": 6225927,
+          "siHintHex": "0x5f0007"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:map:DebugSuiteDebugSim"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "DebugSuiteDebugSim（`DebugSuiteDebugSim` 目标数据元素·执行映射变换映射）"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "内核在册映射 DebugSuiteDebugSim：定义域 UniversalSet -> 值域 UniversalSet。"
+        },
+        {
+          "q": 6225930,
+          "qHex": "0x5f000a",
+          "kind": "hex",
+          "hex": "5dff1e",
+          "siHint": 6225948,
+          "siHintHex": "0x5f001c"
+        },
+        {
+          "q": 6225931,
+          "qHex": "0x5f000b",
+          "kind": "hex",
+          "hex": "53ff61",
+          "siHint": 5570655,
+          "siHintHex": "0x55005f"
+        },
+        {
+          "q": 6225932,
+          "qHex": "0x5f000c",
+          "kind": "hex",
+          "hex": "9bff18",
+          "siHint": 10289174,
+          "siHintHex": "0x9d0016"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "9bff19",
+          "siHint": 10289175,
+          "siHintHex": "0x9d0017"
+        },
+        {
+          "q": 6225936,
+          "qHex": "0x5f0010",
+          "kind": "utf8_z",
+          "text": "DebugSuiteDebugSim"
+        },
+        {
+          "q": 6225937,
+          "qHex": "0x5f0011",
+          "kind": "utf8_z",
+          "text": "KRSPDZ_PMapSet"
+        },
+        {
+          "q": 6225938,
+          "qHex": "0x5f0012",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 6225939,
+          "qHex": "0x5f0013",
+          "kind": "utf8_z",
+          "text": "UniversalSet"
+        },
+        {
+          "q": 10289156,
+          "qHex": "0x9d0004",
+          "kind": "utf8_z",
+          "text": "映射·DebugSuiteDebugSim"
+        }
+      ]
+    },
+    {
+      "si": 10289174,
+      "siHex": "0x9d0016",
+      "showName": "概述·DebugSuiteDebugSim",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0a",
+          "siHint": 6225928,
+          "siHintHex": "0x5f0008"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:ov:DebugSuiteDebugSim"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "`DebugSuiteDebugSim` 目标数据元素·执行映射变换映射"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "接收 `UniversalSet` 定义域元素，围绕 `DebugSuiteDebugSim` 目标数据元素 执行「执行映射变换」核心原语任务，并将产出写回 `UniversalSet` 值域元素。"
+        },
+        {
+          "q": 6225933,
+          "qHex": "0x5f000d",
+          "kind": "hex",
+          "hex": "9bff17",
+          "siHint": 10289173,
+          "siHintHex": "0x9d0015"
+        },
+        {
+          "q": 6225934,
+          "qHex": "0x5f000e",
+          "kind": "hex",
+          "hex": "9bff19",
+          "siHint": 10289175,
+          "siHintHex": "0x9d0017"
+        },
+        {
+          "q": 6225940,
+          "qHex": "0x5f0014",
+          "kind": "utf8_z",
+          "text": "通用任意元素（Element，可接受字节流 Stream、4B UInt、变长 SuperIndex 或多槽序列 ElementOrder） —— 承载待执行「执行映射变换」操作的 `DebugSuiteDebugSim` 目标数据元素 输入载荷"
+        },
+        {
+          "q": 6225941,
+          "qHex": "0x5f0015",
+          "kind": "utf8_z",
+          "text": "7 槽 ElementOrder 元素序列（写入 `DebugSuiteDebugSim` 目标数据元素 执行「执行映射变换」后的状态码与结果分量）"
+        },
+        {
+          "q": 6225942,
+          "qHex": "0x5f0016",
+          "kind": "utf8_z",
+          "text": "接收 `UniversalSet` 定义域元素，围绕 `DebugSuiteDebugSim` 目标数据元素 执行「执行映射变换」核心原语任务，并将产出写回 `UniversalSet` 值域元素。"
+        },
+        {
+          "q": 6225943,
+          "qHex": "0x5f0017",
+          "kind": "utf8_z",
+          "text": "7 槽 ElementOrder 元素序列（写入 `DebugSuiteDebugSim` 目标数据元素 执行「执行映射变换」后的状态码与结果分量） C++ 实现位于 `Service_Base/h.cpp/ServiceEngine.cpp`（函数 `DebugSuiteDebugSimFunction`），经内核映射检索器 `KRSPDZ_PMapSet` 解析激活。"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "DebugSuiteDebugSim\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 10289156,
+          "qHex": "0x9d0004",
+          "kind": "utf8_z",
+          "text": "概述·DebugSuiteDebugSim"
+        }
+      ]
+    },
+    {
+      "si": 10289175,
+      "siHex": "0x9d0017",
+      "showName": "手册·DebugSuiteDebugSim",
+      "slots": [
+        {
+          "q": 786462,
+          "qHex": "0xc001e",
+          "kind": "hex",
+          "hex": "5dff0b",
+          "siHint": 6225929,
+          "siHintHex": "0x5f0009"
+        },
+        {
+          "q": 786463,
+          "qHex": "0xc001f",
+          "kind": "utf8_z",
+          "text": "mov:doc:DebugSuiteDebugSim"
+        },
+        {
+          "q": 786464,
+          "qHex": "0xc0020",
+          "kind": "utf8_z",
+          "text": "DebugSuiteDebugSim 文档手册"
+        },
+        {
+          "q": 786466,
+          "qHex": "0xc0022",
+          "kind": "utf8_z",
+          "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/ServiceEngine/DebugSuiteDebugSim.md"
+        },
+        {
+          "q": 6225935,
+          "qHex": "0x5f000f",
+          "kind": "hex",
+          "hex": "9bff17",
+          "siHint": 10289173,
+          "siHintHex": "0x9d0015"
+        },
+        {
+          "q": 6225944,
+          "qHex": "0x5f0018",
+          "kind": "utf8_z",
+          "text": "DebugSuiteDebugSim\nInElem\nOutElem\nTractable"
+        },
+        {
+          "q": 6225945,
+          "qHex": "0x5f0019",
+          "kind": "utf8_z",
+          "text": "Lib_Introduce/Service_Base-Project/ServiceEngine/DebugSuiteDebugSim.md"
+        },
+        {
+          "q": 6225946,
+          "qHex": "0x5f001a",
+          "kind": "utf8_z",
+          "text": "DebugSuiteDebugSim —— `DebugSuiteDebugSim` 目标数据元素·执行映射变换映射"
+        },
+        {
+          "q": 10289156,
+          "qHex": "0x9d0004",
+          "kind": "utf8_z",
+          "text": "手册·DebugSuiteDebugSim"
+        }
+      ]
+    },
+    {
+      "si": 10289176,
+      "siHex": "0x9d0018",
       "showName": "映射·FilterDebugSim",
       "slots": [
         {
@@ -1383,17 +1628,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff18",
-          "siHint": 10289174,
-          "siHintHex": "0x9d0016"
+          "hex": "9bff1b",
+          "siHint": 10289177,
+          "siHintHex": "0x9d0019"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff19",
-          "siHint": 10289175,
-          "siHintHex": "0x9d0017"
+          "hex": "9bff1c",
+          "siHint": 10289178,
+          "siHintHex": "0x9d001a"
         },
         {
           "q": 6225936,
@@ -1428,8 +1673,8 @@
       ]
     },
     {
-      "si": 10289174,
-      "siHex": "0x9d0016",
+      "si": 10289177,
+      "siHex": "0x9d0019",
       "showName": "概述·FilterDebugSim",
       "slots": [
         {
@@ -1462,17 +1707,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff17",
-          "siHint": 10289173,
-          "siHintHex": "0x9d0015"
+          "hex": "9bff1a",
+          "siHint": 10289176,
+          "siHintHex": "0x9d0018"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff19",
-          "siHint": 10289175,
-          "siHintHex": "0x9d0017"
+          "hex": "9bff1c",
+          "siHint": 10289178,
+          "siHintHex": "0x9d001a"
         },
         {
           "q": 6225940,
@@ -1513,8 +1758,8 @@
       ]
     },
     {
-      "si": 10289175,
-      "siHex": "0x9d0017",
+      "si": 10289178,
+      "siHex": "0x9d001a",
       "showName": "手册·FilterDebugSim",
       "slots": [
         {
@@ -1547,9 +1792,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff17",
-          "siHint": 10289173,
-          "siHintHex": "0x9d0015"
+          "hex": "9bff1a",
+          "siHint": 10289176,
+          "siHintHex": "0x9d0018"
         },
         {
           "q": 6225944,
@@ -1578,8 +1823,8 @@
       ]
     },
     {
-      "si": 10289176,
-      "siHex": "0x9d0018",
+      "si": 10289179,
+      "siHex": "0x9d001b",
       "showName": "映射·ImGuiDebugSim",
       "slots": [
         {
@@ -1628,17 +1873,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff1b",
-          "siHint": 10289177,
-          "siHintHex": "0x9d0019"
+          "hex": "9bff1e",
+          "siHint": 10289180,
+          "siHintHex": "0x9d001c"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff1c",
-          "siHint": 10289178,
-          "siHintHex": "0x9d001a"
+          "hex": "9bff1f",
+          "siHint": 10289181,
+          "siHintHex": "0x9d001d"
         },
         {
           "q": 6225936,
@@ -1673,8 +1918,8 @@
       ]
     },
     {
-      "si": 10289177,
-      "siHex": "0x9d0019",
+      "si": 10289180,
+      "siHex": "0x9d001c",
       "showName": "概述·ImGuiDebugSim",
       "slots": [
         {
@@ -1707,17 +1952,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff1a",
-          "siHint": 10289176,
-          "siHintHex": "0x9d0018"
+          "hex": "9bff1d",
+          "siHint": 10289179,
+          "siHintHex": "0x9d001b"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff1c",
-          "siHint": 10289178,
-          "siHintHex": "0x9d001a"
+          "hex": "9bff1f",
+          "siHint": 10289181,
+          "siHintHex": "0x9d001d"
         },
         {
           "q": 6225940,
@@ -1758,8 +2003,8 @@
       ]
     },
     {
-      "si": 10289178,
-      "siHex": "0x9d001a",
+      "si": 10289181,
+      "siHex": "0x9d001d",
       "showName": "手册·ImGuiDebugSim",
       "slots": [
         {
@@ -1792,9 +2037,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff1a",
-          "siHint": 10289176,
-          "siHintHex": "0x9d0018"
+          "hex": "9bff1d",
+          "siHint": 10289179,
+          "siHintHex": "0x9d001b"
         },
         {
           "q": 6225944,
@@ -1823,8 +2068,8 @@
       ]
     },
     {
-      "si": 10289179,
-      "siHex": "0x9d001b",
+      "si": 10289182,
+      "siHex": "0x9d001e",
       "showName": "映射·KBCommDebugSim",
       "slots": [
         {
@@ -1873,17 +2118,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff1e",
-          "siHint": 10289180,
-          "siHintHex": "0x9d001c"
+          "hex": "9bff21",
+          "siHint": 10289183,
+          "siHintHex": "0x9d001f"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff1f",
-          "siHint": 10289181,
-          "siHintHex": "0x9d001d"
+          "hex": "9bff22",
+          "siHint": 10289184,
+          "siHintHex": "0x9d0020"
         },
         {
           "q": 6225936,
@@ -1918,8 +2163,8 @@
       ]
     },
     {
-      "si": 10289180,
-      "siHex": "0x9d001c",
+      "si": 10289183,
+      "siHex": "0x9d001f",
       "showName": "概述·KBCommDebugSim",
       "slots": [
         {
@@ -1952,17 +2197,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff1d",
-          "siHint": 10289179,
-          "siHintHex": "0x9d001b"
+          "hex": "9bff20",
+          "siHint": 10289182,
+          "siHintHex": "0x9d001e"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff1f",
-          "siHint": 10289181,
-          "siHintHex": "0x9d001d"
+          "hex": "9bff22",
+          "siHint": 10289184,
+          "siHintHex": "0x9d0020"
         },
         {
           "q": 6225940,
@@ -2003,8 +2248,8 @@
       ]
     },
     {
-      "si": 10289181,
-      "siHex": "0x9d001d",
+      "si": 10289184,
+      "siHex": "0x9d0020",
       "showName": "手册·KBCommDebugSim",
       "slots": [
         {
@@ -2037,9 +2282,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff1d",
-          "siHint": 10289179,
-          "siHintHex": "0x9d001b"
+          "hex": "9bff20",
+          "siHint": 10289182,
+          "siHintHex": "0x9d001e"
         },
         {
           "q": 6225944,
@@ -2068,8 +2313,8 @@
       ]
     },
     {
-      "si": 10289182,
-      "siHex": "0x9d001e",
+      "si": 10289185,
+      "siHex": "0x9d0021",
       "showName": "映射·KBDependDebugSim",
       "slots": [
         {
@@ -2118,17 +2363,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff21",
-          "siHint": 10289183,
-          "siHintHex": "0x9d001f"
+          "hex": "9bff24",
+          "siHint": 10289186,
+          "siHintHex": "0x9d0022"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff22",
-          "siHint": 10289184,
-          "siHintHex": "0x9d0020"
+          "hex": "9bff25",
+          "siHint": 10289187,
+          "siHintHex": "0x9d0023"
         },
         {
           "q": 6225936,
@@ -2163,8 +2408,8 @@
       ]
     },
     {
-      "si": 10289183,
-      "siHex": "0x9d001f",
+      "si": 10289186,
+      "siHex": "0x9d0022",
       "showName": "概述·KBDependDebugSim",
       "slots": [
         {
@@ -2197,17 +2442,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff20",
-          "siHint": 10289182,
-          "siHintHex": "0x9d001e"
+          "hex": "9bff23",
+          "siHint": 10289185,
+          "siHintHex": "0x9d0021"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff22",
-          "siHint": 10289184,
-          "siHintHex": "0x9d0020"
+          "hex": "9bff25",
+          "siHint": 10289187,
+          "siHintHex": "0x9d0023"
         },
         {
           "q": 6225940,
@@ -2248,8 +2493,8 @@
       ]
     },
     {
-      "si": 10289184,
-      "siHex": "0x9d0020",
+      "si": 10289187,
+      "siHex": "0x9d0023",
       "showName": "手册·KBDependDebugSim",
       "slots": [
         {
@@ -2282,9 +2527,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff20",
-          "siHint": 10289182,
-          "siHintHex": "0x9d001e"
+          "hex": "9bff23",
+          "siHint": 10289185,
+          "siHintHex": "0x9d0021"
         },
         {
           "q": 6225944,
@@ -2313,8 +2558,8 @@
       ]
     },
     {
-      "si": 10289185,
-      "siHex": "0x9d0021",
+      "si": 10289188,
+      "siHex": "0x9d0024",
       "showName": "映射·KBEntryDebugSim",
       "slots": [
         {
@@ -2363,17 +2608,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff24",
-          "siHint": 10289186,
-          "siHintHex": "0x9d0022"
+          "hex": "9bff27",
+          "siHint": 10289189,
+          "siHintHex": "0x9d0025"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff25",
-          "siHint": 10289187,
-          "siHintHex": "0x9d0023"
+          "hex": "9bff28",
+          "siHint": 10289190,
+          "siHintHex": "0x9d0026"
         },
         {
           "q": 6225936,
@@ -2408,8 +2653,8 @@
       ]
     },
     {
-      "si": 10289186,
-      "siHex": "0x9d0022",
+      "si": 10289189,
+      "siHex": "0x9d0025",
       "showName": "概述·KBEntryDebugSim",
       "slots": [
         {
@@ -2442,17 +2687,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff23",
-          "siHint": 10289185,
-          "siHintHex": "0x9d0021"
+          "hex": "9bff26",
+          "siHint": 10289188,
+          "siHintHex": "0x9d0024"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff25",
-          "siHint": 10289187,
-          "siHintHex": "0x9d0023"
+          "hex": "9bff28",
+          "siHint": 10289190,
+          "siHintHex": "0x9d0026"
         },
         {
           "q": 6225940,
@@ -2493,8 +2738,8 @@
       ]
     },
     {
-      "si": 10289187,
-      "siHex": "0x9d0023",
+      "si": 10289190,
+      "siHex": "0x9d0026",
       "showName": "手册·KBEntryDebugSim",
       "slots": [
         {
@@ -2527,9 +2772,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff23",
-          "siHint": 10289185,
-          "siHintHex": "0x9d0021"
+          "hex": "9bff26",
+          "siHint": 10289188,
+          "siHintHex": "0x9d0024"
         },
         {
           "q": 6225944,
@@ -2558,8 +2803,8 @@
       ]
     },
     {
-      "si": 10289188,
-      "siHex": "0x9d0024",
+      "si": 10289191,
+      "siHex": "0x9d0027",
       "showName": "映射·KBLoadFlowDebugSim",
       "slots": [
         {
@@ -2608,17 +2853,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff27",
-          "siHint": 10289189,
-          "siHintHex": "0x9d0025"
+          "hex": "9bff2a",
+          "siHint": 10289192,
+          "siHintHex": "0x9d0028"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff28",
-          "siHint": 10289190,
-          "siHintHex": "0x9d0026"
+          "hex": "9bff2b",
+          "siHint": 10289193,
+          "siHintHex": "0x9d0029"
         },
         {
           "q": 6225936,
@@ -2653,8 +2898,8 @@
       ]
     },
     {
-      "si": 10289189,
-      "siHex": "0x9d0025",
+      "si": 10289192,
+      "siHex": "0x9d0028",
       "showName": "概述·KBLoadFlowDebugSim",
       "slots": [
         {
@@ -2687,17 +2932,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff26",
-          "siHint": 10289188,
-          "siHintHex": "0x9d0024"
+          "hex": "9bff29",
+          "siHint": 10289191,
+          "siHintHex": "0x9d0027"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff28",
-          "siHint": 10289190,
-          "siHintHex": "0x9d0026"
+          "hex": "9bff2b",
+          "siHint": 10289193,
+          "siHintHex": "0x9d0029"
         },
         {
           "q": 6225940,
@@ -2738,8 +2983,8 @@
       ]
     },
     {
-      "si": 10289190,
-      "siHex": "0x9d0026",
+      "si": 10289193,
+      "siHex": "0x9d0029",
       "showName": "手册·KBLoadFlowDebugSim",
       "slots": [
         {
@@ -2772,9 +3017,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff26",
-          "siHint": 10289188,
-          "siHintHex": "0x9d0024"
+          "hex": "9bff29",
+          "siHint": 10289191,
+          "siHintHex": "0x9d0027"
         },
         {
           "q": 6225944,
@@ -2803,8 +3048,8 @@
       ]
     },
     {
-      "si": 10289191,
-      "siHex": "0x9d0027",
+      "si": 10289194,
+      "siHex": "0x9d002a",
       "showName": "映射·KBPublishDebugSim",
       "slots": [
         {
@@ -2853,17 +3098,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff2a",
-          "siHint": 10289192,
-          "siHintHex": "0x9d0028"
+          "hex": "9bff2d",
+          "siHint": 10289195,
+          "siHintHex": "0x9d002b"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff2b",
-          "siHint": 10289193,
-          "siHintHex": "0x9d0029"
+          "hex": "9bff2e",
+          "siHint": 10289196,
+          "siHintHex": "0x9d002c"
         },
         {
           "q": 6225936,
@@ -2898,8 +3143,8 @@
       ]
     },
     {
-      "si": 10289192,
-      "siHex": "0x9d0028",
+      "si": 10289195,
+      "siHex": "0x9d002b",
       "showName": "概述·KBPublishDebugSim",
       "slots": [
         {
@@ -2932,17 +3177,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff29",
-          "siHint": 10289191,
-          "siHintHex": "0x9d0027"
+          "hex": "9bff2c",
+          "siHint": 10289194,
+          "siHintHex": "0x9d002a"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff2b",
-          "siHint": 10289193,
-          "siHintHex": "0x9d0029"
+          "hex": "9bff2e",
+          "siHint": 10289196,
+          "siHintHex": "0x9d002c"
         },
         {
           "q": 6225940,
@@ -2983,8 +3228,8 @@
       ]
     },
     {
-      "si": 10289193,
-      "siHex": "0x9d0029",
+      "si": 10289196,
+      "siHex": "0x9d002c",
       "showName": "手册·KBPublishDebugSim",
       "slots": [
         {
@@ -3017,9 +3262,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff29",
-          "siHint": 10289191,
-          "siHintHex": "0x9d0027"
+          "hex": "9bff2c",
+          "siHint": 10289194,
+          "siHintHex": "0x9d002a"
         },
         {
           "q": 6225944,
@@ -3048,8 +3293,8 @@
       ]
     },
     {
-      "si": 10289194,
-      "siHex": "0x9d002a",
+      "si": 10289197,
+      "siHex": "0x9d002d",
       "showName": "映射·KBSyncDebugSim",
       "slots": [
         {
@@ -3098,17 +3343,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff2d",
-          "siHint": 10289195,
-          "siHintHex": "0x9d002b"
+          "hex": "9bff30",
+          "siHint": 10289198,
+          "siHintHex": "0x9d002e"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff2e",
-          "siHint": 10289196,
-          "siHintHex": "0x9d002c"
+          "hex": "9bff31",
+          "siHint": 10289199,
+          "siHintHex": "0x9d002f"
         },
         {
           "q": 6225936,
@@ -3143,8 +3388,8 @@
       ]
     },
     {
-      "si": 10289195,
-      "siHex": "0x9d002b",
+      "si": 10289198,
+      "siHex": "0x9d002e",
       "showName": "概述·KBSyncDebugSim",
       "slots": [
         {
@@ -3177,17 +3422,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff2c",
-          "siHint": 10289194,
-          "siHintHex": "0x9d002a"
+          "hex": "9bff2f",
+          "siHint": 10289197,
+          "siHintHex": "0x9d002d"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff2e",
-          "siHint": 10289196,
-          "siHintHex": "0x9d002c"
+          "hex": "9bff31",
+          "siHint": 10289199,
+          "siHintHex": "0x9d002f"
         },
         {
           "q": 6225940,
@@ -3228,8 +3473,8 @@
       ]
     },
     {
-      "si": 10289196,
-      "siHex": "0x9d002c",
+      "si": 10289199,
+      "siHex": "0x9d002f",
       "showName": "手册·KBSyncDebugSim",
       "slots": [
         {
@@ -3262,9 +3507,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff2c",
-          "siHint": 10289194,
-          "siHintHex": "0x9d002a"
+          "hex": "9bff2f",
+          "siHint": 10289197,
+          "siHintHex": "0x9d002d"
         },
         {
           "q": 6225944,
@@ -3293,8 +3538,8 @@
       ]
     },
     {
-      "si": 10289197,
-      "siHex": "0x9d002d",
+      "si": 10289200,
+      "siHex": "0x9d0030",
       "showName": "映射·KBUnloadFlowDebugSim",
       "slots": [
         {
@@ -3343,17 +3588,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff30",
-          "siHint": 10289198,
-          "siHintHex": "0x9d002e"
+          "hex": "9bff33",
+          "siHint": 10289201,
+          "siHintHex": "0x9d0031"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff31",
-          "siHint": 10289199,
-          "siHintHex": "0x9d002f"
+          "hex": "9bff34",
+          "siHint": 10289202,
+          "siHintHex": "0x9d0032"
         },
         {
           "q": 6225936,
@@ -3388,8 +3633,8 @@
       ]
     },
     {
-      "si": 10289198,
-      "siHex": "0x9d002e",
+      "si": 10289201,
+      "siHex": "0x9d0031",
       "showName": "概述·KBUnloadFlowDebugSim",
       "slots": [
         {
@@ -3422,17 +3667,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff2f",
-          "siHint": 10289197,
-          "siHintHex": "0x9d002d"
+          "hex": "9bff32",
+          "siHint": 10289200,
+          "siHintHex": "0x9d0030"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff31",
-          "siHint": 10289199,
-          "siHintHex": "0x9d002f"
+          "hex": "9bff34",
+          "siHint": 10289202,
+          "siHintHex": "0x9d0032"
         },
         {
           "q": 6225940,
@@ -3473,8 +3718,8 @@
       ]
     },
     {
-      "si": 10289199,
-      "siHex": "0x9d002f",
+      "si": 10289202,
+      "siHex": "0x9d0032",
       "showName": "手册·KBUnloadFlowDebugSim",
       "slots": [
         {
@@ -3507,9 +3752,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff2f",
-          "siHint": 10289197,
-          "siHintHex": "0x9d002d"
+          "hex": "9bff32",
+          "siHint": 10289200,
+          "siHintHex": "0x9d0030"
         },
         {
           "q": 6225944,
@@ -3538,8 +3783,8 @@
       ]
     },
     {
-      "si": 10289200,
-      "siHex": "0x9d0030",
+      "si": 10289203,
+      "siHex": "0x9d0033",
       "showName": "映射·KBVersionDebugSim",
       "slots": [
         {
@@ -3588,17 +3833,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff33",
-          "siHint": 10289201,
-          "siHintHex": "0x9d0031"
+          "hex": "9bff36",
+          "siHint": 10289204,
+          "siHintHex": "0x9d0034"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff34",
-          "siHint": 10289202,
-          "siHintHex": "0x9d0032"
+          "hex": "9bff37",
+          "siHint": 10289205,
+          "siHintHex": "0x9d0035"
         },
         {
           "q": 6225936,
@@ -3633,8 +3878,8 @@
       ]
     },
     {
-      "si": 10289201,
-      "siHex": "0x9d0031",
+      "si": 10289204,
+      "siHex": "0x9d0034",
       "showName": "概述·KBVersionDebugSim",
       "slots": [
         {
@@ -3667,17 +3912,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff32",
-          "siHint": 10289200,
-          "siHintHex": "0x9d0030"
+          "hex": "9bff35",
+          "siHint": 10289203,
+          "siHintHex": "0x9d0033"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff34",
-          "siHint": 10289202,
-          "siHintHex": "0x9d0032"
+          "hex": "9bff37",
+          "siHint": 10289205,
+          "siHintHex": "0x9d0035"
         },
         {
           "q": 6225940,
@@ -3718,8 +3963,8 @@
       ]
     },
     {
-      "si": 10289202,
-      "siHex": "0x9d0032",
+      "si": 10289205,
+      "siHex": "0x9d0035",
       "showName": "手册·KBVersionDebugSim",
       "slots": [
         {
@@ -3752,9 +3997,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff32",
-          "siHint": 10289200,
-          "siHintHex": "0x9d0030"
+          "hex": "9bff35",
+          "siHint": 10289203,
+          "siHintHex": "0x9d0033"
         },
         {
           "q": 6225944,
@@ -3783,8 +4028,8 @@
       ]
     },
     {
-      "si": 10289203,
-      "siHex": "0x9d0033",
+      "si": 10289206,
+      "siHex": "0x9d0036",
       "showName": "映射·LogicDebugSim",
       "slots": [
         {
@@ -3833,17 +4078,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff36",
-          "siHint": 10289204,
-          "siHintHex": "0x9d0034"
+          "hex": "9bff39",
+          "siHint": 10289207,
+          "siHintHex": "0x9d0037"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff37",
-          "siHint": 10289205,
-          "siHintHex": "0x9d0035"
+          "hex": "9bff3a",
+          "siHint": 10289208,
+          "siHintHex": "0x9d0038"
         },
         {
           "q": 6225936,
@@ -3878,8 +4123,8 @@
       ]
     },
     {
-      "si": 10289204,
-      "siHex": "0x9d0034",
+      "si": 10289207,
+      "siHex": "0x9d0037",
       "showName": "概述·LogicDebugSim",
       "slots": [
         {
@@ -3912,17 +4157,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff35",
-          "siHint": 10289203,
-          "siHintHex": "0x9d0033"
+          "hex": "9bff38",
+          "siHint": 10289206,
+          "siHintHex": "0x9d0036"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff37",
-          "siHint": 10289205,
-          "siHintHex": "0x9d0035"
+          "hex": "9bff3a",
+          "siHint": 10289208,
+          "siHintHex": "0x9d0038"
         },
         {
           "q": 6225940,
@@ -3963,8 +4208,8 @@
       ]
     },
     {
-      "si": 10289205,
-      "siHex": "0x9d0035",
+      "si": 10289208,
+      "siHex": "0x9d0038",
       "showName": "手册·LogicDebugSim",
       "slots": [
         {
@@ -3997,9 +4242,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff35",
-          "siHint": 10289203,
-          "siHintHex": "0x9d0033"
+          "hex": "9bff38",
+          "siHint": 10289206,
+          "siHintHex": "0x9d0036"
         },
         {
           "q": 6225944,
@@ -4028,8 +4273,8 @@
       ]
     },
     {
-      "si": 10289206,
-      "siHex": "0x9d0036",
+      "si": 10289209,
+      "siHex": "0x9d0039",
       "showName": "映射·MapOverviewDebugSim",
       "slots": [
         {
@@ -4078,17 +4323,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff39",
-          "siHint": 10289207,
-          "siHintHex": "0x9d0037"
+          "hex": "9bff3c",
+          "siHint": 10289210,
+          "siHintHex": "0x9d003a"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff3a",
-          "siHint": 10289208,
-          "siHintHex": "0x9d0038"
+          "hex": "9bff3d",
+          "siHint": 10289211,
+          "siHintHex": "0x9d003b"
         },
         {
           "q": 6225936,
@@ -4123,8 +4368,8 @@
       ]
     },
     {
-      "si": 10289207,
-      "siHex": "0x9d0037",
+      "si": 10289210,
+      "siHex": "0x9d003a",
       "showName": "概述·MapOverviewDebugSim",
       "slots": [
         {
@@ -4157,17 +4402,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff38",
-          "siHint": 10289206,
-          "siHintHex": "0x9d0036"
+          "hex": "9bff3b",
+          "siHint": 10289209,
+          "siHintHex": "0x9d0039"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff3a",
-          "siHint": 10289208,
-          "siHintHex": "0x9d0038"
+          "hex": "9bff3d",
+          "siHint": 10289211,
+          "siHintHex": "0x9d003b"
         },
         {
           "q": 6225940,
@@ -4208,8 +4453,8 @@
       ]
     },
     {
-      "si": 10289208,
-      "siHex": "0x9d0038",
+      "si": 10289211,
+      "siHex": "0x9d003b",
       "showName": "手册·MapOverviewDebugSim",
       "slots": [
         {
@@ -4242,9 +4487,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff38",
-          "siHint": 10289206,
-          "siHintHex": "0x9d0036"
+          "hex": "9bff3b",
+          "siHint": 10289209,
+          "siHintHex": "0x9d0039"
         },
         {
           "q": 6225944,
@@ -4273,8 +4518,8 @@
       ]
     },
     {
-      "si": 10289209,
-      "siHex": "0x9d0039",
+      "si": 10289212,
+      "siHex": "0x9d003c",
       "showName": "映射·MathDebugSim",
       "slots": [
         {
@@ -4323,17 +4568,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff3c",
-          "siHint": 10289210,
-          "siHintHex": "0x9d003a"
+          "hex": "9bff3f",
+          "siHint": 10289213,
+          "siHintHex": "0x9d003d"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff3d",
-          "siHint": 10289211,
-          "siHintHex": "0x9d003b"
+          "hex": "9bff40",
+          "siHint": 10289214,
+          "siHintHex": "0x9d003e"
         },
         {
           "q": 6225936,
@@ -4368,8 +4613,8 @@
       ]
     },
     {
-      "si": 10289210,
-      "siHex": "0x9d003a",
+      "si": 10289213,
+      "siHex": "0x9d003d",
       "showName": "概述·MathDebugSim",
       "slots": [
         {
@@ -4402,17 +4647,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff3b",
-          "siHint": 10289209,
-          "siHintHex": "0x9d0039"
+          "hex": "9bff3e",
+          "siHint": 10289212,
+          "siHintHex": "0x9d003c"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff3d",
-          "siHint": 10289211,
-          "siHintHex": "0x9d003b"
+          "hex": "9bff40",
+          "siHint": 10289214,
+          "siHintHex": "0x9d003e"
         },
         {
           "q": 6225940,
@@ -4453,8 +4698,8 @@
       ]
     },
     {
-      "si": 10289211,
-      "siHex": "0x9d003b",
+      "si": 10289214,
+      "siHex": "0x9d003e",
       "showName": "手册·MathDebugSim",
       "slots": [
         {
@@ -4487,9 +4732,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff3b",
-          "siHint": 10289209,
-          "siHintHex": "0x9d0039"
+          "hex": "9bff3e",
+          "siHint": 10289212,
+          "siHintHex": "0x9d003c"
         },
         {
           "q": 6225944,
@@ -4518,8 +4763,8 @@
       ]
     },
     {
-      "si": 10289212,
-      "siHex": "0x9d003c",
+      "si": 10289215,
+      "siHex": "0x9d003f",
       "showName": "映射·MonitorDebugSim",
       "slots": [
         {
@@ -4568,17 +4813,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff3f",
-          "siHint": 10289213,
-          "siHintHex": "0x9d003d"
+          "hex": "9bff42",
+          "siHint": 10289216,
+          "siHintHex": "0x9d0040"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff40",
-          "siHint": 10289214,
-          "siHintHex": "0x9d003e"
+          "hex": "9bff43",
+          "siHint": 10289217,
+          "siHintHex": "0x9d0041"
         },
         {
           "q": 6225936,
@@ -4613,8 +4858,8 @@
       ]
     },
     {
-      "si": 10289213,
-      "siHex": "0x9d003d",
+      "si": 10289216,
+      "siHex": "0x9d0040",
       "showName": "概述·MonitorDebugSim",
       "slots": [
         {
@@ -4647,17 +4892,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff3e",
-          "siHint": 10289212,
-          "siHintHex": "0x9d003c"
+          "hex": "9bff41",
+          "siHint": 10289215,
+          "siHintHex": "0x9d003f"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff40",
-          "siHint": 10289214,
-          "siHintHex": "0x9d003e"
+          "hex": "9bff43",
+          "siHint": 10289217,
+          "siHintHex": "0x9d0041"
         },
         {
           "q": 6225940,
@@ -4698,8 +4943,8 @@
       ]
     },
     {
-      "si": 10289214,
-      "siHex": "0x9d003e",
+      "si": 10289217,
+      "siHex": "0x9d0041",
       "showName": "手册·MonitorDebugSim",
       "slots": [
         {
@@ -4732,9 +4977,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff3e",
-          "siHint": 10289212,
-          "siHintHex": "0x9d003c"
+          "hex": "9bff41",
+          "siHint": 10289215,
+          "siHintHex": "0x9d003f"
         },
         {
           "q": 6225944,
@@ -4763,8 +5008,8 @@
       ]
     },
     {
-      "si": 10289215,
-      "siHex": "0x9d003f",
+      "si": 10289218,
+      "siHex": "0x9d0042",
       "showName": "映射·ParadigmDebugSim",
       "slots": [
         {
@@ -4813,17 +5058,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff42",
-          "siHint": 10289216,
-          "siHintHex": "0x9d0040"
+          "hex": "9bff45",
+          "siHint": 10289219,
+          "siHintHex": "0x9d0043"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff43",
-          "siHint": 10289217,
-          "siHintHex": "0x9d0041"
+          "hex": "9bff46",
+          "siHint": 10289220,
+          "siHintHex": "0x9d0044"
         },
         {
           "q": 6225936,
@@ -4858,8 +5103,8 @@
       ]
     },
     {
-      "si": 10289216,
-      "siHex": "0x9d0040",
+      "si": 10289219,
+      "siHex": "0x9d0043",
       "showName": "概述·ParadigmDebugSim",
       "slots": [
         {
@@ -4892,17 +5137,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff41",
-          "siHint": 10289215,
-          "siHintHex": "0x9d003f"
+          "hex": "9bff44",
+          "siHint": 10289218,
+          "siHintHex": "0x9d0042"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff43",
-          "siHint": 10289217,
-          "siHintHex": "0x9d0041"
+          "hex": "9bff46",
+          "siHint": 10289220,
+          "siHintHex": "0x9d0044"
         },
         {
           "q": 6225940,
@@ -4943,8 +5188,8 @@
       ]
     },
     {
-      "si": 10289217,
-      "siHex": "0x9d0041",
+      "si": 10289220,
+      "siHex": "0x9d0044",
       "showName": "手册·ParadigmDebugSim",
       "slots": [
         {
@@ -4977,9 +5222,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff41",
-          "siHint": 10289215,
-          "siHintHex": "0x9d003f"
+          "hex": "9bff44",
+          "siHint": 10289218,
+          "siHintHex": "0x9d0042"
         },
         {
           "q": 6225944,
@@ -5008,8 +5253,8 @@
       ]
     },
     {
-      "si": 10289218,
-      "siHex": "0x9d0042",
+      "si": 10289221,
+      "siHex": "0x9d0045",
       "showName": "映射·QfmDebugSim",
       "slots": [
         {
@@ -5058,17 +5303,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff45",
-          "siHint": 10289219,
-          "siHintHex": "0x9d0043"
+          "hex": "9bff48",
+          "siHint": 10289222,
+          "siHintHex": "0x9d0046"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff46",
-          "siHint": 10289220,
-          "siHintHex": "0x9d0044"
+          "hex": "9bff49",
+          "siHint": 10289223,
+          "siHintHex": "0x9d0047"
         },
         {
           "q": 6225936,
@@ -5103,8 +5348,8 @@
       ]
     },
     {
-      "si": 10289219,
-      "siHex": "0x9d0043",
+      "si": 10289222,
+      "siHex": "0x9d0046",
       "showName": "概述·QfmDebugSim",
       "slots": [
         {
@@ -5137,17 +5382,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff44",
-          "siHint": 10289218,
-          "siHintHex": "0x9d0042"
+          "hex": "9bff47",
+          "siHint": 10289221,
+          "siHintHex": "0x9d0045"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff46",
-          "siHint": 10289220,
-          "siHintHex": "0x9d0044"
+          "hex": "9bff49",
+          "siHint": 10289223,
+          "siHintHex": "0x9d0047"
         },
         {
           "q": 6225940,
@@ -5188,8 +5433,8 @@
       ]
     },
     {
-      "si": 10289220,
-      "siHex": "0x9d0044",
+      "si": 10289223,
+      "siHex": "0x9d0047",
       "showName": "手册·QfmDebugSim",
       "slots": [
         {
@@ -5222,9 +5467,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff44",
-          "siHint": 10289218,
-          "siHintHex": "0x9d0042"
+          "hex": "9bff47",
+          "siHint": 10289221,
+          "siHintHex": "0x9d0045"
         },
         {
           "q": 6225944,
@@ -5253,8 +5498,8 @@
       ]
     },
     {
-      "si": 10289221,
-      "siHex": "0x9d0045",
+      "si": 10289224,
+      "siHex": "0x9d0048",
       "showName": "映射·ServiceDebugSim",
       "slots": [
         {
@@ -5303,17 +5548,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff48",
-          "siHint": 10289222,
-          "siHintHex": "0x9d0046"
+          "hex": "9bff4b",
+          "siHint": 10289225,
+          "siHintHex": "0x9d0049"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff49",
-          "siHint": 10289223,
-          "siHintHex": "0x9d0047"
+          "hex": "9bff4c",
+          "siHint": 10289226,
+          "siHintHex": "0x9d004a"
         },
         {
           "q": 6225936,
@@ -5348,8 +5593,8 @@
       ]
     },
     {
-      "si": 10289222,
-      "siHex": "0x9d0046",
+      "si": 10289225,
+      "siHex": "0x9d0049",
       "showName": "概述·ServiceDebugSim",
       "slots": [
         {
@@ -5382,17 +5627,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff47",
-          "siHint": 10289221,
-          "siHintHex": "0x9d0045"
+          "hex": "9bff4a",
+          "siHint": 10289224,
+          "siHintHex": "0x9d0048"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff49",
-          "siHint": 10289223,
-          "siHintHex": "0x9d0047"
+          "hex": "9bff4c",
+          "siHint": 10289226,
+          "siHintHex": "0x9d004a"
         },
         {
           "q": 6225940,
@@ -5433,8 +5678,8 @@
       ]
     },
     {
-      "si": 10289223,
-      "siHex": "0x9d0047",
+      "si": 10289226,
+      "siHex": "0x9d004a",
       "showName": "手册·ServiceDebugSim",
       "slots": [
         {
@@ -5467,9 +5712,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff47",
-          "siHint": 10289221,
-          "siHintHex": "0x9d0045"
+          "hex": "9bff4a",
+          "siHint": 10289224,
+          "siHintHex": "0x9d0048"
         },
         {
           "q": 6225944,
@@ -5498,8 +5743,8 @@
       ]
     },
     {
-      "si": 10289224,
-      "siHex": "0x9d0048",
+      "si": 10289227,
+      "siHex": "0x9d004b",
       "showName": "映射·SolutionOverviewDebugSim",
       "slots": [
         {
@@ -5548,17 +5793,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff4b",
-          "siHint": 10289225,
-          "siHintHex": "0x9d0049"
+          "hex": "9bff4e",
+          "siHint": 10289228,
+          "siHintHex": "0x9d004c"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff4c",
-          "siHint": 10289226,
-          "siHintHex": "0x9d004a"
+          "hex": "9bff4f",
+          "siHint": 10289229,
+          "siHintHex": "0x9d004d"
         },
         {
           "q": 6225936,
@@ -5593,8 +5838,8 @@
       ]
     },
     {
-      "si": 10289225,
-      "siHex": "0x9d0049",
+      "si": 10289228,
+      "siHex": "0x9d004c",
       "showName": "概述·SolutionOverviewDebugSim",
       "slots": [
         {
@@ -5627,17 +5872,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff4a",
-          "siHint": 10289224,
-          "siHintHex": "0x9d0048"
+          "hex": "9bff4d",
+          "siHint": 10289227,
+          "siHintHex": "0x9d004b"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff4c",
-          "siHint": 10289226,
-          "siHintHex": "0x9d004a"
+          "hex": "9bff4f",
+          "siHint": 10289229,
+          "siHintHex": "0x9d004d"
         },
         {
           "q": 6225940,
@@ -5678,8 +5923,8 @@
       ]
     },
     {
-      "si": 10289226,
-      "siHex": "0x9d004a",
+      "si": 10289229,
+      "siHex": "0x9d004d",
       "showName": "手册·SolutionOverviewDebugSim",
       "slots": [
         {
@@ -5712,9 +5957,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff4a",
-          "siHint": 10289224,
-          "siHintHex": "0x9d0048"
+          "hex": "9bff4d",
+          "siHint": 10289227,
+          "siHintHex": "0x9d004b"
         },
         {
           "q": 6225944,
@@ -5743,8 +5988,8 @@
       ]
     },
     {
-      "si": 10289227,
-      "siHex": "0x9d004b",
+      "si": 10289230,
+      "siHex": "0x9d004e",
       "showName": "映射·SubAgentDebugSim",
       "slots": [
         {
@@ -5793,17 +6038,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff4e",
-          "siHint": 10289228,
-          "siHintHex": "0x9d004c"
+          "hex": "9bff51",
+          "siHint": 10289231,
+          "siHintHex": "0x9d004f"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff4f",
-          "siHint": 10289229,
-          "siHintHex": "0x9d004d"
+          "hex": "9bff52",
+          "siHint": 10289232,
+          "siHintHex": "0x9d0050"
         },
         {
           "q": 6225936,
@@ -5838,8 +6083,8 @@
       ]
     },
     {
-      "si": 10289228,
-      "siHex": "0x9d004c",
+      "si": 10289231,
+      "siHex": "0x9d004f",
       "showName": "概述·SubAgentDebugSim",
       "slots": [
         {
@@ -5872,17 +6117,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff4d",
-          "siHint": 10289227,
-          "siHintHex": "0x9d004b"
+          "hex": "9bff50",
+          "siHint": 10289230,
+          "siHintHex": "0x9d004e"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff4f",
-          "siHint": 10289229,
-          "siHintHex": "0x9d004d"
+          "hex": "9bff52",
+          "siHint": 10289232,
+          "siHintHex": "0x9d0050"
         },
         {
           "q": 6225940,
@@ -5923,8 +6168,8 @@
       ]
     },
     {
-      "si": 10289229,
-      "siHex": "0x9d004d",
+      "si": 10289232,
+      "siHex": "0x9d0050",
       "showName": "手册·SubAgentDebugSim",
       "slots": [
         {
@@ -5957,9 +6202,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff4d",
-          "siHint": 10289227,
-          "siHintHex": "0x9d004b"
+          "hex": "9bff50",
+          "siHint": 10289230,
+          "siHintHex": "0x9d004e"
         },
         {
           "q": 6225944,
@@ -5988,8 +6233,8 @@
       ]
     },
     {
-      "si": 10289230,
-      "siHex": "0x9d004e",
+      "si": 10289233,
+      "siHex": "0x9d0051",
       "showName": "映射·UiFrameDebugSim",
       "slots": [
         {
@@ -6038,17 +6283,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff51",
-          "siHint": 10289231,
-          "siHintHex": "0x9d004f"
+          "hex": "9bff54",
+          "siHint": 10289234,
+          "siHintHex": "0x9d0052"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff52",
-          "siHint": 10289232,
-          "siHintHex": "0x9d0050"
+          "hex": "9bff55",
+          "siHint": 10289235,
+          "siHintHex": "0x9d0053"
         },
         {
           "q": 6225936,
@@ -6083,8 +6328,8 @@
       ]
     },
     {
-      "si": 10289231,
-      "siHex": "0x9d004f",
+      "si": 10289234,
+      "siHex": "0x9d0052",
       "showName": "概述·UiFrameDebugSim",
       "slots": [
         {
@@ -6117,17 +6362,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff50",
-          "siHint": 10289230,
-          "siHintHex": "0x9d004e"
+          "hex": "9bff53",
+          "siHint": 10289233,
+          "siHintHex": "0x9d0051"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff52",
-          "siHint": 10289232,
-          "siHintHex": "0x9d0050"
+          "hex": "9bff55",
+          "siHint": 10289235,
+          "siHintHex": "0x9d0053"
         },
         {
           "q": 6225940,
@@ -6168,8 +6413,8 @@
       ]
     },
     {
-      "si": 10289232,
-      "siHex": "0x9d0050",
+      "si": 10289235,
+      "siHex": "0x9d0053",
       "showName": "手册·UiFrameDebugSim",
       "slots": [
         {
@@ -6202,9 +6447,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff50",
-          "siHint": 10289230,
-          "siHintHex": "0x9d004e"
+          "hex": "9bff53",
+          "siHint": 10289233,
+          "siHintHex": "0x9d0051"
         },
         {
           "q": 6225944,
@@ -6233,8 +6478,8 @@
       ]
     },
     {
-      "si": 10289233,
-      "siHex": "0x9d0051",
+      "si": 10289236,
+      "siHex": "0x9d0054",
       "showName": "映射·WorkshopDebugSim",
       "slots": [
         {
@@ -6283,17 +6528,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff54",
-          "siHint": 10289234,
-          "siHintHex": "0x9d0052"
+          "hex": "9bff57",
+          "siHint": 10289237,
+          "siHintHex": "0x9d0055"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff55",
-          "siHint": 10289235,
-          "siHintHex": "0x9d0053"
+          "hex": "9bff58",
+          "siHint": 10289238,
+          "siHintHex": "0x9d0056"
         },
         {
           "q": 6225936,
@@ -6328,8 +6573,8 @@
       ]
     },
     {
-      "si": 10289234,
-      "siHex": "0x9d0052",
+      "si": 10289237,
+      "siHex": "0x9d0055",
       "showName": "概述·WorkshopDebugSim",
       "slots": [
         {
@@ -6362,17 +6607,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff53",
-          "siHint": 10289233,
-          "siHintHex": "0x9d0051"
+          "hex": "9bff56",
+          "siHint": 10289236,
+          "siHintHex": "0x9d0054"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff55",
-          "siHint": 10289235,
-          "siHintHex": "0x9d0053"
+          "hex": "9bff58",
+          "siHint": 10289238,
+          "siHintHex": "0x9d0056"
         },
         {
           "q": 6225940,
@@ -6413,8 +6658,8 @@
       ]
     },
     {
-      "si": 10289235,
-      "siHex": "0x9d0053",
+      "si": 10289238,
+      "siHex": "0x9d0056",
       "showName": "手册·WorkshopDebugSim",
       "slots": [
         {
@@ -6447,9 +6692,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff53",
-          "siHint": 10289233,
-          "siHintHex": "0x9d0051"
+          "hex": "9bff56",
+          "siHint": 10289236,
+          "siHintHex": "0x9d0054"
         },
         {
           "q": 6225944,
@@ -6478,8 +6723,8 @@
       ]
     },
     {
-      "si": 10289236,
-      "siHex": "0x9d0054",
+      "si": 10289239,
+      "siHex": "0x9d0057",
       "showName": "映射·ZeroPollingDebugSim",
       "slots": [
         {
@@ -6528,17 +6773,17 @@
           "q": 6225932,
           "qHex": "0x5f000c",
           "kind": "hex",
-          "hex": "9bff57",
-          "siHint": 10289237,
-          "siHintHex": "0x9d0055"
+          "hex": "9bff5a",
+          "siHint": 10289240,
+          "siHintHex": "0x9d0058"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff58",
-          "siHint": 10289238,
-          "siHintHex": "0x9d0056"
+          "hex": "9bff5b",
+          "siHint": 10289241,
+          "siHintHex": "0x9d0059"
         },
         {
           "q": 6225936,
@@ -6573,8 +6818,8 @@
       ]
     },
     {
-      "si": 10289237,
-      "siHex": "0x9d0055",
+      "si": 10289240,
+      "siHex": "0x9d0058",
       "showName": "概述·ZeroPollingDebugSim",
       "slots": [
         {
@@ -6607,17 +6852,17 @@
           "q": 6225933,
           "qHex": "0x5f000d",
           "kind": "hex",
-          "hex": "9bff56",
-          "siHint": 10289236,
-          "siHintHex": "0x9d0054"
+          "hex": "9bff59",
+          "siHint": 10289239,
+          "siHintHex": "0x9d0057"
         },
         {
           "q": 6225934,
           "qHex": "0x5f000e",
           "kind": "hex",
-          "hex": "9bff58",
-          "siHint": 10289238,
-          "siHintHex": "0x9d0056"
+          "hex": "9bff5b",
+          "siHint": 10289241,
+          "siHintHex": "0x9d0059"
         },
         {
           "q": 6225940,
@@ -6658,8 +6903,8 @@
       ]
     },
     {
-      "si": 10289238,
-      "siHex": "0x9d0056",
+      "si": 10289241,
+      "siHex": "0x9d0059",
       "showName": "手册·ZeroPollingDebugSim",
       "slots": [
         {
@@ -6692,9 +6937,9 @@
           "q": 6225935,
           "qHex": "0x5f000f",
           "kind": "hex",
-          "hex": "9bff56",
-          "siHint": 10289236,
-          "siHintHex": "0x9d0054"
+          "hex": "9bff59",
+          "siHint": 10289239,
+          "siHintHex": "0x9d0057"
         },
         {
           "q": 6225944,
@@ -6723,8 +6968,8 @@
       ]
     },
     {
-      "si": 10289239,
-      "siHex": "0x9d0057",
+      "si": 10289242,
+      "siHex": "0x9d005a",
       "showName": "连接信息",
       "slots": [
         {
@@ -6739,7 +6984,7 @@
           "q": 66223,
           "qHex": "0x102af",
           "kind": "utf8_z",
-          "text": "{\"66206\": 27, \"68100\": 27}"
+          "text": "{\"66206\": 28, \"68100\": 28}"
         },
         {
           "q": 786463,
@@ -6768,8 +7013,8 @@
       ]
     },
     {
-      "si": 10289240,
-      "siHex": "0x9d0058",
+      "si": 10289243,
+      "siHex": "0x9d005b",
       "showName": "范畴信息",
       "slots": [
         {
@@ -6782,7 +7027,7 @@
           "q": 66227,
           "qHex": "0x102b3",
           "kind": "utf8_z",
-          "text": "{\"kbDir\":\"SandboxDebug_MapOverview_KRS\",\"kbName\":\"沙盒调试映射概述知识库\",\"entry\":68131,\"offsetHex\":\"0x9D0000\",\"objectCount\":89,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"沙盒调试映射概述知识库管辖私域段 0x9D0000，承载 89 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+          "text": "{\"kbDir\":\"SandboxDebug_MapOverview_KRS\",\"kbName\":\"沙盒调试映射概述知识库\",\"entry\":68131,\"offsetHex\":\"0x9D0000\",\"objectCount\":92,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"沙盒调试映射概述知识库管辖私域段 0x9D0000，承载 92 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
         },
         {
           "q": 66228,
@@ -6794,7 +7039,7 @@
           "q": 66229,
           "qHex": "0x102b5",
           "kind": "utf8_z",
-          "text": "{\"inScope\":\"专职维护 沙盒调试知识库（SandboxDebug_KRS）对外提供的 27 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 SandboxDebug_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"SandboxDebug_KRS\":\"沙盒调试知识库：提供被描述的 27 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+          "text": "{\"inScope\":\"专职维护 沙盒调试知识库（SandboxDebug_KRS）对外提供的 28 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 SandboxDebug_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"SandboxDebug_KRS\":\"沙盒调试知识库：提供被描述的 28 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
         },
         {
           "q": 66230,
@@ -6820,7 +7065,7 @@
           "q": 786466,
           "qHex": "0xc0022",
           "kind": "utf8_z",
-          "text": "【自身范畴认识】沙盒调试映射概述知识库（SandboxDebug_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 沙盒调试知识库（SandboxDebug_KRS）对外提供的 27 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
+          "text": "【自身范畴认识】沙盒调试映射概述知识库（SandboxDebug_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 沙盒调试知识库（SandboxDebug_KRS）对外提供的 28 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
         },
         {
           "q": 10289156,
