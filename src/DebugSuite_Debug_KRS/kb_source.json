@@ -1,0 +1,48 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "DebugSuite_Debug_KRS",
+  "name": "调试方案群调试知识库",
+  "anchoring": {
+    "anchorUid": 68139,
+    "isiOffset": "0xA30000",
+    "dictSI": 10682371
+  },
+  "dependencies": {
+    "depends": [
+      68138,
+      66206
+    ],
+    "dependKBIds": [
+      "DebugSuite_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 41,
+  "mergedSha256": "3d3ab4d62cd4076666a1dd5c6aeff6ef4859c4030795970bc3b2e5079556100e",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "DebugSuiteAuditStep_DbgReplace",
+    "DebugSuiteResolveGroupStep_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/debug_suite_tool.py"
+  ],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "调试方案群调试知识库：提供 DebugSuiteDebugSim 与子图替换方案检验调试方案群知识库父子拆分流程。",
+    "keywordsText": "DebugSuite_Debug_KRS 调试方案群调试知识库 DebugSuiteDebugSim 调试 替换"
+  }
+}

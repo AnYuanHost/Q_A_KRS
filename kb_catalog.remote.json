@@ -6312,6 +6312,55 @@
         "summary": "调试方案群知识库：构建全平台 28 个专属调试知识库的『调试库-80个解决方案群-77条检验案例』意向性元网络。",
         "keywordsText": "DebugSuite_KRS 调试方案群知识库 DebugSuiteGroupInspect DebugSuiteCaseVerify 调试方案群 子图替换 系统调试"
       }
+    },
+    {
+      "kbId": "DebugSuite_Debug_KRS",
+      "name": "调试方案群调试知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 68139,
+        "isiOffset": "0xA30000",
+        "dictSI": 10682371
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DebugSuite_Debug_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          68138,
+          66206
+        ],
+        "dependKBIds": [
+          "DebugSuite_KRS",
+          "SandboxDebug_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 2,
+        "semver": "1.1.0",
+        "manifestSha256": "57587a6a0f70635e1141359fcdb7ec3852b41243962c74490953d7010bc3327a",
+        "originChannel": "github",
+        "packageSha256": "42d09eb132b6dced1e5da93b47b4d4c3cef95792930072a7d0cf802272940dcb",
+        "releaseTag": "kb-DebugSuite_Debug_KRS-v1.1.0-r2",
+        "releaseAssetName": "DebugSuite_Debug_KRS-v1.1.0-r2.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-DebugSuite_Debug_KRS-v1.1.0-r2/DebugSuite_Debug_KRS-v1.1.0-r2.krs.zip",
+        "sourcePath": "src/DebugSuite_Debug_KRS",
+        "objectsSourcePath": "src/DebugSuite_Debug_KRS/objects/objects.json"
+      },
+      "evalProfile": {
+        "domain": "dom.debug",
+        "summary": "调试方案群调试知识库：提供 DebugSuiteDebugSim 与子图替换方案检验调试方案群知识库父子拆分流程。",
+        "keywordsText": "DebugSuite_Debug_KRS 调试方案群调试知识库 DebugSuiteDebugSim 调试 替换"
+      }
     }
   ]
 }
