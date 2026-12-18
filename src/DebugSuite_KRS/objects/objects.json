@@ -3,7 +3,7 @@
   "kbId": "DebugSuite_KRS",
   "isiOffset": "0xA20000",
   "objectCount": 315,
-  "mergedSha256": "f3cfc9035a986f2d3fe6979c042075eff4a74324fb6c14fbe8f3cc342bf61008",
+  "mergedSha256": "22d66e751aa31650c04413a21b53f5fe4e890218c8779cd5e165d86cfa9dc25f",
   "objects": [
     {
       "si": 10616832,
@@ -1048,65 +1048,13 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "00000000"
+          "hex": "010000001d0000004465627567537569746547726f7570496e7370656374536f7572636500"
         }
       ]
     },
     {
       "si": 10616881,
       "siHex": "0xa20031",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": ""
-        }
-      ]
-    },
-    {
-      "si": 10616882,
-      "siHex": "0xa20032",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": ""
-        }
-      ]
-    },
-    {
-      "si": 10616883,
-      "siHex": "0xa20033",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": ""
-        }
-      ]
-    },
-    {
-      "si": 10616884,
-      "siHex": "0xa20034",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": "01000000170000004465627567537569746547726f7570496e737065637400"
-        }
-      ]
-    },
-    {
-      "si": 10616885,
-      "siHex": "0xa20035",
       "showName": "",
       "slots": [
         {
@@ -1120,6 +1068,58 @@
       ]
     },
     {
+      "si": 10616882,
+      "siHex": "0xa20032",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 10616883,
+      "siHex": "0xa20033",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "01000000000000000800000044756d6d79496e00000000000e000000537569746547726f75704f757400"
+        }
+      ]
+    },
+    {
+      "si": 10616884,
+      "siHex": "0xa20034",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "020000000c000000436f7079456c656d656e7400170000004465627567537569746547726f7570496e737065637400"
+        }
+      ]
+    },
+    {
+      "si": 10616885,
+      "siHex": "0xa20035",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "0200000004000000"
+        }
+      ]
+    },
+    {
       "si": 10616886,
       "siHex": "0xa20036",
       "showName": "",
@@ -1128,7 +1128,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "0000000000000000"
+          "hex": "0000000002000000010000000000000002000000000000000000000000000000"
         }
       ]
     },
@@ -1141,7 +1141,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "01000000000000001000000050726f6265506172656e745374656d00000000000e000000537569746547726f75704f757400"
+          "hex": "000000001000000050726f6265506172656e745374656d00000000000f000000436f7079506172656e745374656d0001000000000000000f000000436f7079506172656e745374656d00000000000e000000537569746547726f75704f757400"
         }
       ]
     },
@@ -1305,7 +1305,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "030000000d000000456d707479456c656d656e74000000000000000000020000001000000050726f6265506172656e745374656d000b00000043616c63496e74416464001200000050726f6265506172656e745374656d233000020000000e000000537569746547726f75704f7574001d000000536c6f745f537569746547726f75704f75745f4462734772705372630010000000537569746547726f75704f757423300000000000"
+          "hex": "050000000f000000436f7079506172656e745374656d001e000000536c6f745f436f7079506172656e745374656d5f4462734772705372630011000000436f7079506172656e745374656d233000000000000800000044756d6d79496e002600000044756d6d7956616c5f4465627567537569746547726f7570496e7370656374536f75726365000a00000044756d6d79496e233000020000000d000000456d707479456c656d656e74000000000000000000020000001000000050726f6265506172656e745374656d000b00000043616c63496e74416464001200000050726f6265506172656e745374656d233000020000000e000000537569746547726f75704f7574001d000000536c6f745f537569746547726f75704f75745f4462734772705372630010000000537569746547726f75704f757423300000000000"
         }
       ]
     },
@@ -1318,7 +1318,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "010000000e000000537569746547726f75704f757400"
+          "hex": "020000000f000000436f7079506172656e745374656d000e000000537569746547726f75704f757400"
         }
       ]
     },
@@ -1344,7 +1344,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "020000002000000012000000cdcdcdcd9049551ab501000002000000cdcdcdcdb012691ab50100002000000010000000cdcdcdcd204b551ab501000002000000cdcdcdcd7018691ab5010000"
+          "hex": "040000002000000011000000cdcdcdcdb0a248a47a02000002000000cdcdcdcdb05266a47a020000200000000a000000cdcdcdcdb05366a47a02000002000000cdcdcdcdf0d733a47a0200002000000012000000cdcdcdcd70a148a47a02000002000000cdcdcdcdb0df33a47a0200002000000010000000cdcdcdcd90a448a47a02000002000000cdcdcdcdf0e233a47a020000"
         }
       ]
     },
@@ -1653,7 +1653,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "08000000200000000b000000cdcdcdcdf05b311ab501000002000000cdcdcdcd3069311ab50100002000000012000000cdcdcdcd8012561ab501000002000000cdcdcdcdb070311ab5010000200000000a000000cdcdcdcdf075311ab501000002000000cdcdcdcd707e311ab50100002000000012000000cdcdcdcd6019561ab501000002000000cdcdcdcdf083311ab5010000200000000f000000cdcdcdcdb014561ab501000002000000cdcdcdcdb089311ab50100002000000010000000cdcdcdcd9016561ab501000002000000cdcdcdcdb091311ab5010000200000000e000000cdcdcdcd7013561ab501000002000000cdcdcdcdb099311ab5010000200000000d000000cdcdcdcdf01f561ab501000002000000cdcdcdcdb0ab311ab5010000"
+          "hex": "08000000200000000b000000cdcdcdcd30de76a47a02000002000000cdcdcdcd702077a47a0200002000000012000000cdcdcdcd90b348a47a02000002000000cdcdcdcdb0d676a47a020000200000000a000000cdcdcdcd703c77a47a02000002000000cdcdcdcd702c32a47a0200002000000012000000cdcdcdcd40b348a47a02000002000000cdcdcdcdf03631a47a020000200000000f000000cdcdcdcd50b748a47a02000002000000cdcdcdcdb03c31a47a0200002000000010000000cdcdcdcd50b248a47a02000002000000cdcdcdcdb04d31a47a020000200000000e000000cdcdcdcdc0ba48a47a02000002000000cdcdcdcdf05531a47a020000200000000d000000cdcdcdcd60bb48a47a02000002000000cdcdcdcd306331a47a020000"
         }
       ]
     },
@@ -1962,7 +1962,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "05000000200000000b000000cdcdcdcd708d691ab501000002000000cdcdcdcdf089691ab50100002000000011000000cdcdcdcdd0ae551ab501000002000000cdcdcdcdf091681ab50100002000000013000000cdcdcdcd90b2551ab501000002000000cdcdcdcdf098681ab50100002000000013000000cdcdcdcda0bb551ab501000002000000cdcdcdcdb094681ab5010000200000000e000000cdcdcdcd20be551ab501000002000000cdcdcdcdb091681ab5010000"
+          "hex": "05000000200000000b000000cdcdcdcd700668a47a02000002000000cdcdcdcdf03868a47a0200002000000011000000cdcdcdcdc00049a47a02000002000000cdcdcdcd30e767a47a0200002000000013000000cdcdcdcd200549a47a02000002000000cdcdcdcdb08d67a47a0200002000000013000000cdcdcdcd800449a47a02000002000000cdcdcdcd300f68a47a020000200000000e000000cdcdcdcd300449a47a02000002000000cdcdcdcdb0fb67a47a020000"
         }
       ]
     },
@@ -1975,65 +1975,13 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "00000000"
+          "hex": "010000001b0000004465627567537569746543617365566572696679536f7572636500"
         }
       ]
     },
     {
       "si": 10616926,
       "siHex": "0xa2005e",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": ""
-        }
-      ]
-    },
-    {
-      "si": 10616927,
-      "siHex": "0xa2005f",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": ""
-        }
-      ]
-    },
-    {
-      "si": 10616928,
-      "siHex": "0xa20060",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": ""
-        }
-      ]
-    },
-    {
-      "si": 10616929,
-      "siHex": "0xa20061",
-      "showName": "",
-      "slots": [
-        {
-          "q": 10616834,
-          "qHex": "0xa20002",
-          "kind": "hex",
-          "hex": "0100000015000000446562756753756974654361736556657269667900"
-        }
-      ]
-    },
-    {
-      "si": 10616930,
-      "siHex": "0xa20062",
       "showName": "",
       "slots": [
         {
@@ -2047,6 +1995,58 @@
       ]
     },
     {
+      "si": 10616927,
+      "siHex": "0xa2005f",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "0000000000000000"
+        }
+      ]
+    },
+    {
+      "si": 10616928,
+      "siHex": "0xa20060",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "01000000000000000800000044756d6d79496e00000000000f00000053756974655665726966794f757400"
+        }
+      ]
+    },
+    {
+      "si": 10616929,
+      "siHex": "0xa20061",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "020000000c000000436f7079456c656d656e740015000000446562756753756974654361736556657269667900"
+        }
+      ]
+    },
+    {
+      "si": 10616930,
+      "siHex": "0xa20062",
+      "showName": "",
+      "slots": [
+        {
+          "q": 10616834,
+          "qHex": "0xa20002",
+          "kind": "hex",
+          "hex": "0200000004000000"
+        }
+      ]
+    },
+    {
       "si": 10616931,
       "siHex": "0xa20063",
       "showName": "",
@@ -2055,7 +2055,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "0000000000000000"
+          "hex": "0000000002000000010000000000000002000000000000000000000000000000"
         }
       ]
     },
@@ -2068,7 +2068,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "01000000000000000f00000056657269667953636f706544627300000000000f00000053756974655665726966794f757400"
+          "hex": "000000000f00000056657269667953636f7065446273000000000010000000436f707953636f706544627353726300010000000000000010000000436f707953636f706544627353726300000000000f00000053756974655665726966794f757400"
         }
       ]
     },
@@ -2232,7 +2232,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "030000000d000000456d707479456c656d656e74000000000000000000020000000f00000053756974655665726966794f7574001e000000536c6f745f53756974655665726966794f75745f446273566572537263001100000053756974655665726966794f7574233000000000000f00000056657269667953636f70654462730004000000616c6c001100000056657269667953636f706544627323300002000000"
+          "hex": "0500000010000000436f707953636f7065446273537263001f000000536c6f745f436f707953636f70654462735372635f4462735665725372630012000000436f707953636f7065446273537263233000000000000800000044756d6d79496e002400000044756d6d7956616c5f4465627567537569746543617365566572696679536f75726365000a00000044756d6d79496e233000020000000d000000456d707479456c656d656e74000000000000000000020000000f00000053756974655665726966794f7574001e000000536c6f745f53756974655665726966794f75745f446273566572537263001100000053756974655665726966794f7574233000000000000f00000056657269667953636f70654462730004000000616c6c001100000056657269667953636f706544627323300002000000"
         }
       ]
     },
@@ -2245,7 +2245,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "010000000f00000053756974655665726966794f757400"
+          "hex": "0200000010000000436f707953636f7065446273537263000f00000053756974655665726966794f757400"
         }
       ]
     },
@@ -2271,7 +2271,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "020000002000000011000000cdcdcdcdf03e551ab501000002000000cdcdcdcd7053711ab50100002000000011000000cdcdcdcd6042551ab501000002000000cdcdcdcd3058711ab5010000"
+          "hex": "040000002000000012000000cdcdcdcdc05a49a47a02000002000000cdcdcdcd704f6ba47a020000200000000a000000cdcdcdcdf0496ba47a02000002000000cdcdcdcd30516ba47a0200002000000011000000cdcdcdcd106549a47a02000002000000cdcdcdcd304e6ba47a0200002000000011000000cdcdcdcdc06449a47a02000002000000cdcdcdcdf04e6ba47a020000"
         }
       ]
     },
@@ -2580,7 +2580,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "03000000200000000f000000cdcdcdcde034561ab501000002000000cdcdcdcdb0167e1ab5010000200000000d000000cdcdcdcda02e561ab501000002000000cdcdcdcd70157e1ab5010000200000000f000000cdcdcdcd6032561ab501000002000000cdcdcdcd30217e1ab5010000"
+          "hex": "03000000200000000f000000cdcdcdcd50cc85a47a02000002000000cdcdcdcd70586ba47a020000200000000d000000cdcdcdcd70d485a47a02000002000000cdcdcdcdf0536ba47a020000200000000f000000cdcdcdcda0d185a47a02000002000000cdcdcdcdf05e6ba47a020000"
         }
       ]
     },
@@ -2889,7 +2889,7 @@
           "q": 10616834,
           "qHex": "0xa20002",
           "kind": "hex",
-          "hex": "05000000200000000b000000cdcdcdcdb0058f1ab501000002000000cdcdcdcdf00c8f1ab50100002000000013000000cdcdcdcd1019561ab501000002000000cdcdcdcd700f8f1ab5010000200000000f000000cdcdcdcd5010561ab501000002000000cdcdcdcd700d8f1ab50100002000000012000000cdcdcdcd9011561ab501000002000000cdcdcdcd300b8f1ab5010000200000000e000000cdcdcdcda010561ab501000002000000cdcdcdcd700c8f1ab5010000"
+          "hex": "05000000200000000b000000cdcdcdcd30209aa47a02000002000000cdcdcdcdb01e9aa47a0200002000000013000000cdcdcdcd40f986a47a02000002000000cdcdcdcd701a9aa47a020000200000000f000000cdcdcdcda0fd86a47a02000002000000cdcdcdcdf01a9aa47a0200002000000012000000cdcdcdcdd0fa86a47a02000002000000cdcdcdcd70279aa47a020000200000000e000000cdcdcdcde0f986a47a02000002000000cdcdcdcd702d9aa47a020000"
         }
       ]
     },
@@ -19501,7 +19501,7 @@
     {
       "si": 10617781,
       "siHex": "0xa203b5",
-      "showName": "方案群·DebugSuite_Debug_KRS::DebugSuiteGroupInspect",
+      "showName": "方案群·DebugSuite_Debug_KRS::DebugSuiteGroupInspectSource",
       "slots": [
         {
           "q": 786462,
@@ -19515,25 +19515,25 @@
           "q": 786463,
           "qHex": "0xc001f",
           "kind": "utf8_z",
-          "text": "dbs:grp:DebugSuite_Debug_KRS::DebugSuiteGroupInspect"
+          "text": "dbs:grp:DebugSuite_Debug_KRS::DebugSuiteGroupInspectSource"
         },
         {
           "q": 786464,
           "qHex": "0xc0020",
           "kind": "utf8_z",
-          "text": "调试方案群调试知识库·DebugSuiteGroupInspect 解决方案群"
+          "text": "调试方案群调试知识库·DebugSuiteGroupInspectSource 解决方案群"
         },
         {
           "q": 786466,
           "qHex": "0xc0022",
           "kind": "utf8_z",
-          "text": "【子图替换拆解方案】归属 `DebugSuite_KRS`（调试方案群知识库）：捕获待解父问题 `DebugSuiteGroupInspect` 后，将其替换为 5 层、共 5 个节点的后置问答流图；通过 组合调用 `SolutionCatalogEnum`, `UIntFromStream`, `ServiceOrderItemKeep`, `UIntAdd` 原子映射，并拆解派出 `DebugSuiteResolveGroupStep` 等 1 项启发性子任务，最终将计算结果写回父节点输出槽。"
+          "text": "【源头自启动生产方案】归属 `DebugSuite_KRS`（调试方案群知识库）：作为零前置依赖的源头入口方案初始化参数槽并启动 2 层后置问答流图，直接编排 `CopyElement` 等原子映射，向下游抛出 `DebugSuiteGroupInspect` 子问题，驱动完整业务或检验链路自举运行直至末端槽收敛。"
         },
         {
           "q": 10616836,
           "qHex": "0xa20004",
           "kind": "utf8_z",
-          "text": "方案群·DebugSuite_Debug_KRS::DebugSuiteGroupInspect"
+          "text": "方案群·DebugSuite_Debug_KRS::DebugSuiteGroupInspectSource"
         },
         {
           "q": 10616844,
@@ -19547,9 +19547,9 @@
           "q": 10616845,
           "qHex": "0xa2000d",
           "kind": "hex",
-          "hex": "7a041c",
-          "siHint": 8062234,
-          "siHintHex": "0x7b051a"
+          "hex": "7a041f",
+          "siHint": 8062237,
+          "siHintHex": "0x7b051d"
         },
         {
           "q": 10616846,
@@ -19571,19 +19571,19 @@
           "q": 10616853,
           "qHex": "0xa20015",
           "kind": "utf8_z",
-          "text": "DebugSuite_Debug_KRS::DebugSuiteGroupInspect"
+          "text": "DebugSuite_Debug_KRS::DebugSuiteGroupInspectSource"
         },
         {
           "q": 10616854,
           "qHex": "0xa20016",
           "kind": "utf8_z",
-          "text": "源头自举触发"
+          "text": "单层父子拆分"
         },
         {
           "q": 10616855,
           "qHex": "0xa20017",
           "kind": "utf8_z",
-          "text": "DebugSuiteGroupInspect"
+          "text": "DebugSuiteGroupInspectSource"
         },
         {
           "q": 10616856,
@@ -19595,13 +19595,13 @@
           "q": 10616857,
           "qHex": "0xa20019",
           "kind": "utf8_z",
-          "text": "DebugSuiteResolveGroupStep_DbgReplace"
+          "text": "DebugSuiteGroupInspect_DbgReplace|DebugSuiteResolveGroupStep_DbgReplace"
         },
         {
           "q": 10616858,
           "qHex": "0xa2001a",
           "kind": "utf8_z",
-          "text": "S|o|l|u|t|i|o|n|C|a|t|a|l|o|g|E|n|u|m|||U|I|n|t|F|r|o|m|S|t|r|e|a|m|||S|e|r|v|i|c|e|O|r|d|e|r|I|t|e|m|K|e|e|p|||U|I|n|t|A|d|d"
+          "text": "C|o|p|y|E|l|e|m|e|n|t"
         }
       ]
     },
@@ -19628,7 +19628,7 @@
           "q": 786464,
           "qHex": "0xc0020",
           "kind": "utf8_z",
-          "text": "dbgsuite_group_inspect_split（DebugSuiteGroupInspect）"
+          "text": "dbgsuite_group_inspect_split（DebugSuiteGroupInspectSource）"
         },
         {
           "q": 786466,
@@ -19687,7 +19687,7 @@
     {
       "si": 10617783,
       "siHex": "0xa203b7",
-      "showName": "方案群·DebugSuite_Debug_KRS::DebugSuiteCaseVerify",
+      "showName": "方案群·DebugSuite_Debug_KRS::DebugSuiteCaseVerifySource",
       "slots": [
         {
           "q": 786462,
@@ -19701,25 +19701,25 @@
           "q": 786463,
           "qHex": "0xc001f",
           "kind": "utf8_z",
-          "text": "dbs:grp:DebugSuite_Debug_KRS::DebugSuiteCaseVerify"
+          "text": "dbs:grp:DebugSuite_Debug_KRS::DebugSuiteCaseVerifySource"
         },
         {
           "q": 786464,
           "qHex": "0xc0020",
           "kind": "utf8_z",
-          "text": "调试方案群调试知识库·DebugSuiteCaseVerify 解决方案群"
+          "text": "调试方案群调试知识库·DebugSuiteCaseVerifySource 解决方案群"
         },
         {
           "q": 786466,
           "qHex": "0xc0022",
           "kind": "utf8_z",
-          "text": "【子图替换拆解方案】归属 `DebugSuite_KRS`（调试方案群知识库）：捕获待解父问题 `DebugSuiteCaseVerify` 后，将其替换为 2 层、共 2 个节点的后置问答流图；通过 组合调用 `CopyElement` 原子映射，并拆解派出 `DebugSuiteAuditStep` 等 1 项启发性子任务，最终将计算结果写回父节点输出槽。"
+          "text": "【源头自启动生产方案】归属 `DebugSuite_KRS`（调试方案群知识库）：作为零前置依赖的源头入口方案初始化参数槽并启动 2 层后置问答流图，直接编排 `CopyElement` 等原子映射，向下游抛出 `DebugSuiteCaseVerify` 子问题，驱动完整业务或检验链路自举运行直至末端槽收敛。"
         },
         {
           "q": 10616836,
           "qHex": "0xa20004",
           "kind": "utf8_z",
-          "text": "方案群·DebugSuite_Debug_KRS::DebugSuiteCaseVerify"
+          "text": "方案群·DebugSuite_Debug_KRS::DebugSuiteCaseVerifySource"
         },
         {
           "q": 10616844,
@@ -19733,9 +19733,9 @@
           "q": 10616845,
           "qHex": "0xa2000d",
           "kind": "hex",
-          "hex": "7a0416",
-          "siHint": 8062228,
-          "siHintHex": "0x7b0514"
+          "hex": "7a0419",
+          "siHint": 8062231,
+          "siHintHex": "0x7b0517"
         },
         {
           "q": 10616846,
@@ -19757,19 +19757,19 @@
           "q": 10616853,
           "qHex": "0xa20015",
           "kind": "utf8_z",
-          "text": "DebugSuite_Debug_KRS::DebugSuiteCaseVerify"
+          "text": "DebugSuite_Debug_KRS::DebugSuiteCaseVerifySource"
         },
         {
           "q": 10616854,
           "qHex": "0xa20016",
           "kind": "utf8_z",
-          "text": "源头自举触发"
+          "text": "单层父子拆分"
         },
         {
           "q": 10616855,
           "qHex": "0xa20017",
           "kind": "utf8_z",
-          "text": "DebugSuiteCaseVerify"
+          "text": "DebugSuiteCaseVerifySource"
         },
         {
           "q": 10616856,
@@ -19781,7 +19781,7 @@
           "q": 10616857,
           "qHex": "0xa20019",
           "kind": "utf8_z",
-          "text": "DebugSuiteAuditStep_DbgReplace"
+          "text": "DebugSuiteCaseVerify_DbgReplace|DebugSuiteAuditStep_DbgReplace"
         },
         {
           "q": 10616858,
@@ -19814,7 +19814,7 @@
           "q": 786464,
           "qHex": "0xc0020",
           "kind": "utf8_z",
-          "text": "dbgsuite_case_verify_split（DebugSuiteCaseVerify）"
+          "text": "dbgsuite_case_verify_split（DebugSuiteCaseVerifySource）"
         },
         {
           "q": 786466,
