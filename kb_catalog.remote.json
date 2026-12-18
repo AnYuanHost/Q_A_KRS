@@ -6040,6 +6040,57 @@
         "summary": "GitHub远端同步演示知识库（L0，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubDemoCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS']。",
         "keywordsText": "GitHubSyncDemo_KRS GitHub远端同步演示知识库 GitHubDemoCompute L0 GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
       }
+    },
+    {
+      "kbId": "GitHubNetHub_KRS",
+      "name": "GitHub网络中枢枢纽知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 68134,
+        "isiOffset": "0x9E0000",
+        "dictSI": 10354691
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\GitHubNetHub_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          65618,
+          68000
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "Constant_KRS",
+          "GitHubSyncDemo_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.3.0",
+        "manifestSha256": "aa1d8193efe4c70d15f89ede438cea065fcf61e98ae40d9ce89d0a7e92461345",
+        "originChannel": "github",
+        "packageSha256": "d6c24c7cc65b1155a4fa9d374587328e91687251bffded533733f3b56717a3ab",
+        "releaseTag": "kb-GitHubNetHub_KRS-v1.3.0-r1",
+        "releaseAssetName": "GitHubNetHub_KRS-v1.3.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-GitHubNetHub_KRS-v1.3.0-r1/GitHubNetHub_KRS-v1.3.0-r1.krs.zip",
+        "sourcePath": "src/GitHubNetHub_KRS",
+        "objectsSourcePath": "src/GitHubNetHub_KRS/objects/objects.json"
+      },
+      "evalProfile": {
+        "domain": "dom.github.net.hub",
+        "summary": "GitHub网络中枢枢纽知识库（L1，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubNetHubCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS', 'GitHubSyncDemo_KRS']。",
+        "keywordsText": "GitHubNetHub_KRS GitHub网络中枢枢纽知识库 GitHubNetHubCompute L1 GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
+      }
     }
   ]
 }
