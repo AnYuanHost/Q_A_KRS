@@ -22,7 +22,7 @@
   "dllPath": "",
   "objectsSource": "objects/objects.json",
   "objectCount": 25,
-  "mergedSha256": "e42a3ac1d8534e8a22db10da9a111bc624a856a2bd00e8c35a1850e27de63602",
+  "mergedSha256": "5a302c1e71e7a20b34d040837e04cd7d247ed6a8b5b0f9f572768a0a0f3db1d7",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,15 +33,15 @@
     "GitHubDemoCompute"
   ],
   "specFiles": [
-    "spec/demo_build_spec.json"
+    "spec/network_node_spec.json"
   ],
   "version": {
-    "rev": 11,
-    "semver": "1.2.0"
+    "rev": 12,
+    "semver": "1.3.0"
   },
   "evalProfile": {
     "domain": "dom.github.sync.demo",
-    "summary": "GitHub远端同步演示知识库（v1.0.0）：验证从快速建库、方案归档、GitHub 源码与 Release 包双轨发布到远端拉取加载及在线热更新的完整闭环。",
-    "keywordsText": "GitHubSyncDemo_KRS GitHub远端同步演示知识库 GitHubDemoCompute GitHub Release 远端同步 热更新 演示测试知识库"
+    "summary": "GitHub远端同步演示知识库（L0，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubDemoCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS']。",
+    "keywordsText": "GitHubSyncDemo_KRS GitHub远端同步演示知识库 GitHubDemoCompute L0 GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
   }
 }

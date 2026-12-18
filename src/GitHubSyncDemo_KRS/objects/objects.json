@@ -3,7 +3,7 @@
   "kbId": "GitHubSyncDemo_KRS",
   "isiOffset": "0x790000",
   "objectCount": 25,
-  "mergedSha256": "e42a3ac1d8534e8a22db10da9a111bc624a856a2bd00e8c35a1850e27de63602",
+  "mergedSha256": "5a302c1e71e7a20b34d040837e04cd7d247ed6a8b5b0f9f572768a0a0f3db1d7",
   "objects": [
     {
       "si": 7929856,
@@ -83,7 +83,7 @@
     {
       "si": 7929862,
       "siHex": "0x790006",
-      "showName": "远端知识包同步协议概念",
+      "showName": "远端知识包网络底层基石契约",
       "slots": [
         {
           "q": 7929858,
@@ -97,14 +97,14 @@
           "q": 7929860,
           "qHex": "0x790004",
           "kind": "utf8_z",
-          "text": "远端知识包同步协议概念"
+          "text": "远端知识包网络底层基石契约"
         }
       ]
     },
     {
       "si": 7929863,
       "siHex": "0x790007",
-      "showName": "GitHub同步演示计算契约",
+      "showName": "GitHubDemoCompute方案契约",
       "slots": [
         {
           "q": 7929858,
@@ -118,7 +118,7 @@
           "q": 7929860,
           "qHex": "0x790004",
           "kind": "utf8_z",
-          "text": "GitHub同步演示计算契约"
+          "text": "GitHubDemoCompute方案契约"
         }
       ]
     },
@@ -409,7 +409,7 @@
           "q": 7929858,
           "qHex": "0x790002",
           "kind": "hex",
-          "hex": "050000000a000000416464656e64547874000500000032303031000c000000416464656e645478742330000200000008000000416464656e6455001f000000536c6f745f416464656e64555f47697448756244656d6f436f6d70757465000a000000416464656e6455233000000000000d000000456d707479456c656d656e740000000000000000000200000006000000496e56616c001d000000536c6f745f496e56616c5f47697448756244656d6f436f6d707574650008000000496e56616c23300000000000070000004f757456616c001e000000536c6f745f4f757456616c5f47697448756244656d6f436f6d7075746500090000004f757456616c23300000000000"
+          "hex": "050000000a000000416464656e64547874000500000031303030000c000000416464656e645478742330000200000008000000416464656e6455001f000000536c6f745f416464656e64555f47697448756244656d6f436f6d70757465000a000000416464656e6455233000000000000d000000456d707479456c656d656e740000000000000000000200000006000000496e56616c001d000000536c6f745f496e56616c5f47697448756244656d6f436f6d707574650008000000496e56616c23300000000000070000004f757456616c001e000000536c6f745f4f757456616c5f47697448756244656d6f436f6d7075746500090000004f757456616c23300000000000"
         }
       ]
     },
@@ -448,7 +448,7 @@
           "q": 7929858,
           "qHex": "0x790002",
           "kind": "hex",
-          "hex": "04000000200000000c000000cdcdcdcd700ce8042b01000002000000cdcdcdcdb013e8042b010000200000000a000000cdcdcdcd7022e8042b01000002000000cdcdcdcdb029e8042b0100002000000008000000cdcdcdcdf034e8042b01000002000000cdcdcdcd7036e8042b0100002000000009000000cdcdcdcd3035e8042b01000002000000cdcdcdcd3039e8042b010000"
+          "hex": "04000000200000000c000000cdcdcdcdf071037ddd01000002000000cdcdcdcdf073037ddd010000200000000a000000cdcdcdcdf079037ddd01000002000000cdcdcdcdf07f037ddd0100002000000008000000cdcdcdcd7089037ddd01000002000000cdcdcdcd7088037ddd0100002000000009000000cdcdcdcd7085037ddd01000002000000cdcdcdcd308a037ddd010000"
         }
       ]
     },
@@ -506,25 +506,25 @@
           "q": 66226,
           "qHex": "0x102b2",
           "kind": "utf8_z",
-          "text": "dom.domain|远端知识包同步与热更新演示"
+          "text": "dom.domain|GitHub远端同步演示知识库(L0)"
         },
         {
           "q": 66227,
           "qHex": "0x102b3",
           "kind": "utf8_z",
-          "text": "{\"kbDir\":\"GitHubSyncDemo_KRS\",\"kbName\":\"GitHub远端同步演示知识库\",\"entry\":66250,\"offsetHex\":\"0x790000\",\"objectCount\":8,\"coreTypes\":[\"远端知识包同步协议概念\",\"GitHub同步演示计算契约\"],\"coreQualities\":[\"CannedData\",\"ShowStream\"],\"summary\":\"GitHub远端同步演示知识库管辖私域段 0x790000，验证 GitHub 源码与 Release 双轨发布及在线热更新。\"}"
+          "text": "{\"kbDir\":\"GitHubSyncDemo_KRS\",\"kbName\":\"GitHub远端同步演示知识库\",\"entry\":66250,\"offsetHex\":\"0x790000\",\"objectCount\":8,\"coreTypes\":[\"远端知识包网络底层基石契约\",\"GitHubDemoCompute方案契约\"],\"coreQualities\":[\"CannedData\",\"ShowStream\"],\"summary\":\"GitHub远端同步演示知识库（L0，私域段 0x790000），验证复杂依赖网络远端同步、拓扑加载与逆拓扑级联卸载。\"}"
         },
         {
           "q": 66228,
           "qHex": "0x102b4",
           "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"SolutionLibrary\",\"exportedMaps\":[],\"ownedSolutions\":[\"GitHubDemoCompute\"],\"acceptedTasks\":[\"GitHubDemoCompute\"],\"conceptTopics\":[\"GitHub远端同步演示知识库\",\"GitHubSyncDemo_KRS\",\"GitHubDemoCompute\",\"GitHub Release 远端同步\"]}"
+          "text": "{\"serviceMode\":\"SolutionLibrary\",\"exportedMaps\":[],\"ownedSolutions\":[\"GitHubDemoCompute\"],\"acceptedTasks\":[\"GitHubDemoCompute\"],\"conceptTopics\":[\"GitHub远端同步演示知识库\",\"GitHubSyncDemo_KRS\",\"GitHubDemoCompute\",\"L0\",\"GitHub复杂依赖网络同步\"]}"
         },
         {
           "q": 66229,
           "qHex": "0x102b5",
           "kind": "utf8_z",
-          "text": "{\"inScope\":\"受理 GitHubDemoCompute 远端同步与版本热更新计算验证请求（v1.1.0）。\",\"outOfScope\":\"不直接承载底层算术 C++ 原语、GUI 渲染或内核静态种子登记职责。\",\"delegatedTo\":{\"KRS_Base\":\"系统内核知识库：脚本子任务/映射协同(UIntAdd)\",\"Bootstrap_KRS\":\"引导知识库：挂载期声明协同依赖\",\"Constant_KRS\":\"常量加载知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库归档方案与概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0)。\"}"
+          "text": "{\"inScope\":\"受理 GitHubDemoCompute（L0 层，v1.3.0）网络协同计算与依赖治理验证请求。\",\"outOfScope\":\"不直接承载底层 C++ 算术原语或静态内核种子管理职责。\",\"delegatedTo\":{\"KRS_Base\":\"系统内核知识库：基础算术映射协同(UIntAdd/UIntFromStream)\",\"Bootstrap_KRS\":\"引导知识库：自举启发替换协同\",\"Constant_KRS\":\"常量加载知识库：常量流解析协同\"},\"rejectRule\":\"凡不命中本库归档方案与概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0)。\"}"
         },
         {
           "q": 66230,
@@ -550,7 +550,7 @@
           "q": 786466,
           "qHex": "0xc0022",
           "kind": "utf8_z",
-          "text": "【自身范畴认识】GitHub远端同步演示知识库（GitHubSyncDemo_KRS，v1.1.0）：供给模式=SolutionLibrary，归档方案 1 套（GitHubDemoCompute）。"
+          "text": "【自身范畴认识】GitHub远端同步演示知识库（GitHubSyncDemo_KRS，L0，v1.3.0）：归档方案 GitHubDemoCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS']。"
         },
         {
           "q": 7929860,
