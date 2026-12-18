@@ -1,0 +1,49 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "GitHubNetLeft_KRS",
+  "name": "GitHub网络左翼推演知识库",
+  "anchoring": {
+    "anchorUid": 68135,
+    "isiOffset": "0x9F0000",
+    "dictSI": 10420227
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      68134
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "GitHubNetHub_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 25,
+  "mergedSha256": "b774f0f20f3dc3787ca36c17acaf42e8c156ecfda29628629dd8e3fd0bb289e6",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "GitHubNetLeftCompute"
+  ],
+  "specFiles": [
+    "spec/network_node_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.3.0"
+  },
+  "evalProfile": {
+    "domain": "dom.github.net.left",
+    "summary": "GitHub网络左翼推演知识库（L2-Left，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubNetLeftCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS', 'GitHubNetHub_KRS']。",
+    "keywordsText": "GitHubNetLeft_KRS GitHub网络左翼推演知识库 GitHubNetLeftCompute L2-Left GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
+  }
+}
