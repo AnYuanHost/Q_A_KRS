@@ -1,0 +1,62 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "SubAgent_Demo_KRS",
+  "name": "子智能体演示案例知识库",
+  "anchoring": {
+    "anchorUid": 68147,
+    "isiOffset": "0x000000",
+    "dictSI": 3
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      65623,
+      68140,
+      68138,
+      66211,
+      66193,
+      66192
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "Service_KRS",
+      "DemoCase_KRS",
+      "DebugSuite_KRS",
+      "SubAgent_Debug_KRS",
+      "SubAgent_KRS",
+      "ZeroPollingRun_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 119,
+  "mergedSha256": "75aaa3e98078e163ab01f5c57f02ca7387ba514e3083457207578b64ece670c0",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "SubAgentBootstrap_Demo",
+    "SubAgentCollectResult_Demo",
+    "SubAgentDispatchTask_Demo",
+    "SubAgentLifecycle_Demo",
+    "SubAgentMailbox_Demo",
+    "SubAgent_SuiteDemo"
+  ],
+  "specFiles": [],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.demo",
+    "summary": "子智能体演示案例知识库：绑定 SubAgent_Debug_KRS 与本体库，归档 SubAgentBootstrap_Demo, SubAgentMailbox_Demo, SubAgentCollectResult_Demo, SubAgentDispatchTask_Demo 等 6 套问答流图演示案例解决方案。",
+    "keywordsText": "SubAgent_Demo_KRS 子智能体演示案例知识库 SubAgent_Debug_KRS SubAgentBootstrap_Demo SubAgentMailbox_Demo SubAgentCollectResult_Demo SubAgentDispatchTask_Demo SubAgentLifecycle_Demo SubAgent_SuiteDemo 演示案例 抛问题 子图替换"
+  }
+}

@@ -4,8 +4,8 @@
   "name": "调试方案群调试知识库",
   "anchoring": {
     "anchorUid": 68139,
-    "isiOffset": "0xA30000",
-    "dictSI": 10682371
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 41,
-  "mergedSha256": "3d3ab4d62cd4076666a1dd5c6aeff6ef4859c4030795970bc3b2e5079556100e",
+  "objectCount": 42,
+  "mergedSha256": "843bb1aed663a3166525bead9dd8da730c258774952acea5f8ff76a4fb96d15d",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -34,11 +34,12 @@
     "DebugSuiteResolveGroupStep_DbgReplace"
   ],
   "specFiles": [
-    "spec/debug_suite_tool.py"
+    "spec/debug_suite_tool.py",
+    "spec/map_overview_curated.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

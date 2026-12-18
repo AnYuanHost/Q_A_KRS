@@ -4,8 +4,8 @@
   "name": "沙盒调试知识库",
   "anchoring": {
     "anchorUid": 66206,
-    "isiOffset": "0x550000",
-    "dictSI": 5570563
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [],
@@ -15,8 +15,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 96,
-  "mergedSha256": "d82027f62573327fdf9d7ce609613a2d66cfe60708e6796ce4dca2decc37718c",
+  "objectCount": 97,
+  "mergedSha256": "9b7b1f2f9b75482976350d57e2bbf7f51dc34dfe47e5b8a5017985c7227475e6",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -26,6 +26,8 @@
   "ownedSolutions": [],
   "specFiles": [
     "spec/category_service_kb_gen.py",
+    "spec/debug_suite_tool.py",
+    "spec/demo_case_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
@@ -35,8 +37,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

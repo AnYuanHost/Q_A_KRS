@@ -1,3647 +1,3866 @@
 {
   "formatVersion": 1,
   "kbId": "ZeroPollingRun_MapOverview_KRS",
-  "isiOffset": "0x980000",
-  "objectCount": 50,
-  "mergedSha256": "0c35d06ff7f1d537f9db9220d75afc667d88e65ef278fe7aeb2c8d75cf2f575e",
+  "isiOffset": "0x000000",
+  "objectCount": 51,
+  "mergedSha256": "e8f6e023c63a8356f17258d5027571b54b7d6d01fb1179c6e441b44b0b8c777d",
   "objects": [
     {
-      "si": 9961472,
-      "siHex": "0x980000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 9961474,
-          "qHex": "0x980002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000096ff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 9961473,
-      "siHex": "0x980001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 9961474,
-          "qHex": "0x980002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000096ff030300000096ff020300000096ff33"
+          "hex": "01000000010000000101000000000100000032"
         },
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 9961474,
-      "siHex": "0x980002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 9961475,
-      "siHex": "0x980003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 9961474,
-          "qHex": "0x980002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000096ff020300000096ff33"
+          "hex": "0100000001000000000100000032"
         },
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 9961476,
-      "siHex": "0x980004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "32",
+          "siHint": 50,
+          "siHintHex": "0x32"
         }
       ]
     },
     {
-      "si": 9961477,
-      "siHex": "0x980005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 9961474,
-          "qHex": "0x980002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 9961478,
-      "siHex": "0x980006",
-      "showName": "映射·SubZpdCreate",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "内核在册映射 SubZpdCreate：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdCreate"
+          "text": "映射·SubZpdCreate"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a706443726561746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdCreate（`SubZpdCreate` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdCreate：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff09",
-          "siHint": 9961479,
-          "siHintHex": "0x980007"
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff0a",
-          "siHint": 9961480,
-          "siHintHex": "0x980008"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdCreate"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdCreate"
         }
       ]
     },
     {
-      "si": 9961479,
-      "siHex": "0x980007",
-      "showName": "概述·SubZpdCreate",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "装配一台全新的子零轮询机实例并返回单调递增句柄。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdCreate"
+          "text": "概述·SubZpdCreate"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a706443726561746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdCreate` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "装配一台全新的子零轮询机实例并返回单调递增句柄。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff08",
-          "siHint": 9961478,
-          "siHintHex": "0x980006"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff0a",
-          "siHint": 9961480,
-          "siHintHex": "0x980008"
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] EES（宿主环境检索器引用）；[1] Name（Stream：子机标识名）；[2] Capacity（UInt：初始问答流图节点容量）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UIntSet（大于 0 的子机句柄 UInt；若未执行 ZeroPollingAttachHost 或参数非法则返回 0）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "装配一台全新的子零轮询机实例并返回单调递增句柄。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "句柄表受互斥锁保护且单调递增永不复用（防 ABA 问题）；子机共享宿主 UniversalMapSearcherElement 以继承全部公开原语，初始处于静止态（未起驱动线程）。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdCreate\n( EES ZpdNameS CapU )\nZpdHandle\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdCreate"
         }
       ]
     },
     {
-      "si": 9961480,
-      "siHex": "0x980008",
-      "showName": "手册·SubZpdCreate",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdCreate.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdCreate"
+          "text": "手册·SubZpdCreate"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a706443726561746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdCreate 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdCreate.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff08",
-          "siHint": 9961478,
-          "siHintHex": "0x980006"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdCreate\n( EES ZpdNameS CapU )\nZpdHandle\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdCreate.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdCreate —— `SubZpdCreate` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdCreate"
         }
       ]
     },
     {
-      "si": 9961481,
-      "siHex": "0x980009",
-      "showName": "映射·SubZpdDestroy",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "内核在册映射 SubZpdDestroy：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdDestroy"
+          "text": "映射·SubZpdDestroy"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a706444657374726f7900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdDestroy（`SubZpdDestroy` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdDestroy：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff0c",
-          "siHint": 9961482,
-          "siHintHex": "0x98000a"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff0d",
-          "siHint": 9961483,
-          "siHintHex": "0x98000b"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdDestroy"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdDestroy"
         }
       ]
     },
     {
-      "si": 9961482,
-      "siHex": "0x98000a",
-      "showName": "概述·SubZpdDestroy",
+      "si": 10,
+      "siHex": "0xa",
+      "showName": "停止子零轮询机（若在运行）、释放整机问答流图与语境资源并从句柄表摘除。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdDestroy"
+          "text": "概述·SubZpdDestroy"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a706444657374726f7900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdDestroy` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "停止子零轮询机（若在运行）、释放整机问答流图与语境资源并从句柄表摘除。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff0b",
-          "siHint": 9961481,
-          "siHintHex": "0x980009"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff0d",
-          "siHint": 9961483,
-          "siHintHex": "0x98000b"
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（成功销毁返回 true，句柄已销毁或无效返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "停止子零轮询机（若在运行）、释放整机问答流图与语境资源并从句柄表摘除。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "内部自动先执行 `SubZpdStop` 同步停机再销毁整机结构；销毁后原句柄永久失效，后续对其调用任何 `SubZpd*` 均安全返回 false/0。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdDestroy\n( ZpdHandle )\nDestroyOk\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdDestroy"
         }
       ]
     },
     {
-      "si": 9961483,
-      "siHex": "0x98000b",
-      "showName": "手册·SubZpdDestroy",
+      "si": 11,
+      "siHex": "0xb",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdDestroy.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdDestroy"
+          "text": "手册·SubZpdDestroy"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a706444657374726f7900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdDestroy 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdDestroy.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff0b",
-          "siHint": 9961481,
-          "siHintHex": "0x980009"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdDestroy\n( ZpdHandle )\nDestroyOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdDestroy.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdDestroy —— `SubZpdDestroy` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdDestroy"
         }
       ]
     },
     {
-      "si": 9961484,
-      "siHex": "0x98000c",
-      "showName": "映射·SubZpdIsValid",
+      "si": 12,
+      "siHex": "0xc",
+      "showName": "内核在册映射 SubZpdIsValid：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdIsValid"
+          "text": "映射·SubZpdIsValid"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a7064497356616c696400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdIsValid（`SubZpdIsValid` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdIsValid：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff0f",
-          "siHint": 9961485,
-          "siHintHex": "0x98000d"
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff10",
-          "siHint": 9961486,
-          "siHintHex": "0x98000e"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdIsValid"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdIsValid"
         }
       ]
     },
     {
-      "si": 9961485,
-      "siHex": "0x98000d",
-      "showName": "概述·SubZpdIsValid",
+      "si": 13,
+      "siHex": "0xd",
+      "showName": "判定子零轮询机句柄在句柄表中是否存活有效。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdIsValid"
+          "text": "概述·SubZpdIsValid"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a7064497356616c696400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdIsValid` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "判定子零轮询机句柄在句柄表中是否存活有效。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff0e",
-          "siHint": 9961484,
-          "siHintHex": "0x98000c"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff10",
-          "siHint": 9961486,
-          "siHintHex": "0x98000e"
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：待测子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（存活返回 true，0 或已销毁句柄返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "判定子零轮询机句柄在句柄表中是否存活有效。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "O(1)/O(logN) 句柄表只读查询，不触碰子机引擎内部锁。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdIsValid\n( ZpdHandle )\nValidB\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdIsValid"
         }
       ]
     },
     {
-      "si": 9961486,
-      "siHex": "0x98000e",
-      "showName": "手册·SubZpdIsValid",
+      "si": 14,
+      "siHex": "0xe",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdIsValid.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdIsValid"
+          "text": "手册·SubZpdIsValid"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a7064497356616c696400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdIsValid 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdIsValid.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff0e",
-          "siHint": 9961484,
-          "siHintHex": "0x98000c"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdIsValid\n( ZpdHandle )\nValidB\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdIsValid.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdIsValid —— `SubZpdIsValid` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdIsValid"
         }
       ]
     },
     {
-      "si": 9961487,
-      "siHex": "0x98000f",
-      "showName": "映射·SubZpdList",
+      "si": 15,
+      "siHex": "0xf",
+      "showName": "内核在册映射 SubZpdList：定义域 NullElementSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdList"
+          "text": "映射·SubZpdList"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a70644c69737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdList（`SubZpdList` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdList：定义域 NullElementSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff12",
-          "siHint": 9961488,
-          "siHintHex": "0x980010"
+          "hex": "10",
+          "siHint": 16,
+          "siHintHex": "0x10"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff13",
-          "siHint": 9961489,
-          "siHintHex": "0x980011"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdList"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "NullElementSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdList"
         }
       ]
     },
     {
-      "si": 9961488,
-      "siHex": "0x980010",
-      "showName": "概述·SubZpdList",
+      "si": 16,
+      "siHex": "0x10",
+      "showName": "枚举当前进程内全部存活的子零轮询机摘要列表。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdList"
+          "text": "概述·SubZpdList"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a70644c69737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdList` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "枚举当前进程内全部存活的子零轮询机摘要列表。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff11",
-          "siHint": 9961487,
-          "siHintHex": "0x98000f"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff13",
-          "siHint": 9961489,
-          "siHintHex": "0x980011"
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "EmptyElement（空定义域）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "ElementOrderSet（每项为 `{handle:UInt, running:Bool, rounds:UInt, lastError:UInt}` 的 4 槽子序）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "枚举当前进程内全部存活的子零轮询机摘要列表。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "为 Daemon 监控智能体（`MonProviderEnumTargets`）提供动态子机发现能力，返回深拷贝快照。 ElementOrderSet（每项为 `{handle:UInt, running:Bool, rounds:UInt, lastError:UInt}` 的 4 槽子序）"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdList\nEmptyElement\nZpdListOrd\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdList"
         }
       ]
     },
     {
-      "si": 9961489,
-      "siHex": "0x980011",
-      "showName": "手册·SubZpdList",
+      "si": 17,
+      "siHex": "0x11",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdList.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdList"
+          "text": "手册·SubZpdList"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a70644c69737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdList 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdList.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff11",
-          "siHint": 9961487,
-          "siHintHex": "0x98000f"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdList\nEmptyElement\nZpdListOrd\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdList.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdList —— `SubZpdList` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdList"
         }
       ]
     },
     {
-      "si": 9961490,
-      "siHex": "0x980012",
-      "showName": "映射·SubZpdListContexts",
+      "si": 18,
+      "siHex": "0x12",
+      "showName": "内核在册映射 SubZpdListContexts：定义域 ElementOrderSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdListContexts"
+          "text": "映射·SubZpdListContexts"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a70644c697374436f6e746578747300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdListContexts（`SubZpdListContexts` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdListContexts：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff15",
-          "siHint": 9961491,
-          "siHintHex": "0x980013"
+          "hex": "13",
+          "siHint": 19,
+          "siHintHex": "0x13"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff16",
-          "siHint": 9961492,
-          "siHintHex": "0x980014"
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdListContexts"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdListContexts"
         }
       ]
     },
     {
-      "si": 9961491,
-      "siHex": "0x980013",
-      "showName": "概述·SubZpdListContexts",
+      "si": 19,
+      "siHex": "0x13",
+      "showName": "列出指定子零轮询机已挂载或共享的全部语境清单。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdListContexts"
+          "text": "概述·SubZpdListContexts"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a70644c697374436f6e746578747300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdListContexts` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "列出指定子零轮询机已挂载或共享的全部语境清单。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff14",
-          "siHint": 9961490,
-          "siHintHex": "0x980012"
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff16",
-          "siHint": 9961492,
-          "siHintHex": "0x980014"
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "ElementOrderSet（每项为 `{ctxSI:UInt, isShared:Bool, source:Stream}` 的 3 槽描述序）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "列出指定子零轮询机已挂载或共享的全部语境清单。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "清晰区分每个语境来自通道 A（共享）还是通道 B（独立挂载），便于审计子智能体的知识边界。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdListContexts\n( ZpdHandle )\nCtxListOrd\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdListContexts"
         }
       ]
     },
     {
-      "si": 9961492,
-      "siHex": "0x980014",
-      "showName": "手册·SubZpdListContexts",
+      "si": 20,
+      "siHex": "0x14",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdListContexts.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdListContexts"
+          "text": "手册·SubZpdListContexts"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a70644c697374436f6e746578747300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdListContexts 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdListContexts.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff14",
-          "siHint": 9961490,
-          "siHintHex": "0x980012"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdListContexts\n( ZpdHandle )\nCtxListOrd\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdListContexts.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdListContexts —— `SubZpdListContexts` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdListContexts"
         }
       ]
     },
     {
-      "si": 9961493,
-      "siHex": "0x980015",
-      "showName": "映射·SubZpdMetric",
+      "si": 21,
+      "siHex": "0x15",
+      "showName": "内核在册映射 SubZpdMetric：定义域 ElementOrderSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdMetric"
+          "text": "映射·SubZpdMetric"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a70644d657472696300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdMetric（`SubZpdMetric` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdMetric：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff18",
-          "siHint": 9961494,
-          "siHintHex": "0x980016"
+          "hex": "16",
+          "siHint": 22,
+          "siHintHex": "0x16"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff19",
-          "siHint": 9961495,
-          "siHintHex": "0x980017"
+          "hex": "17",
+          "siHint": 23,
+          "siHintHex": "0x17"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdMetric"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdMetric"
         }
       ]
     },
     {
-      "si": 9961494,
-      "siHex": "0x980016",
-      "showName": "概述·SubZpdMetric",
+      "si": 22,
+      "siHex": "0x16",
+      "showName": "按指标键名读取指定子零轮询机的单项量化运行指标。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdMetric"
+          "text": "概述·SubZpdMetric"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a70644d657472696300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdMetric` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "按指标键名读取指定子零轮询机的单项量化运行指标。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff17",
-          "siHint": 9961493,
-          "siHintHex": "0x980015"
+          "hex": "17",
+          "siHint": 23,
+          "siHintHex": "0x17"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff19",
-          "siHint": 9961495,
-          "siHintHex": "0x980017"
+          "hex": "15",
+          "siHint": 21,
+          "siHintHex": "0x15"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）；[1] MetricKey（Stream：指标键名流，如轮次、队列深度、错误数）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "ElementOrderSet（3 槽序：`[0] code:UInt, [1] value:Double, [2] unit:Stream`）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "按指标键名读取指定子零轮询机的单项量化运行指标。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "与 `MonitorProvider` v2 按作用域采集接口直接对齐，未知指标键或无效句柄通过 `code != 0` 显式报错而非静默回 0。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdMetric\n( ZpdHandle MetricKeyS )\nMetricOrd\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdMetric"
         }
       ]
     },
     {
-      "si": 9961495,
-      "siHex": "0x980017",
-      "showName": "手册·SubZpdMetric",
+      "si": 23,
+      "siHex": "0x17",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdMetric.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdMetric"
+          "text": "手册·SubZpdMetric"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a70644d657472696300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdMetric 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdMetric.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff17",
-          "siHint": 9961493,
-          "siHintHex": "0x980015"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdMetric\n( ZpdHandle MetricKeyS )\nMetricOrd\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "15",
+          "siHint": 21,
+          "siHintHex": "0x15"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdMetric.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdMetric —— `SubZpdMetric` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdMetric"
         }
       ]
     },
     {
-      "si": 9961496,
-      "siHex": "0x980018",
-      "showName": "映射·SubZpdMountKRS",
+      "si": 24,
+      "siHex": "0x18",
+      "showName": "内核在册映射 SubZpdMountKRS：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdMountKRS"
+          "text": "映射·SubZpdMountKRS"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a70644d6f756e744b525300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdMountKRS（`SubZpdMountKRS` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdMountKRS：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff1b",
-          "siHint": 9961497,
-          "siHintHex": "0x980019"
+          "hex": "19",
+          "siHint": 25,
+          "siHintHex": "0x19"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff1c",
-          "siHint": 9961498,
-          "siHintHex": "0x98001a"
+          "hex": "1a",
+          "siHint": 26,
+          "siHintHex": "0x1a"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdMountKRS"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdMountKRS"
         }
       ]
     },
     {
-      "si": 9961497,
-      "siHex": "0x980019",
-      "showName": "概述·SubZpdMountKRS",
+      "si": 25,
+      "siHex": "0x19",
+      "showName": "在子零轮询机自己的 EES 上独立挂载一个知识库副本（通道 B：状态隔离）。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdMountKRS"
+          "text": "概述·SubZpdMountKRS"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a70644d6f756e744b525300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdMountKRS` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "在子零轮询机自己的 EES 上独立挂载一个知识库副本（通道 B：状态隔离）。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff1a",
-          "siHint": 9961496,
-          "siHintHex": "0x980018"
+          "hex": "1a",
+          "siHint": 26,
+          "siHintHex": "0x1a"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff1c",
-          "siHint": 9961498,
-          "siHintHex": "0x98001a"
+          "hex": "18",
+          "siHint": 24,
+          "siHintHex": "0x18"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）；[1] DictEntrySI（UInt：目标知识库字典登记超索引）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UIntSet（子机侧新分配的独立语境超索引号；失败返回 0）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "在子零轮询机自己的 EES 上独立挂载一个知识库副本（通道 B：状态隔离）。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "通道 B 强隔离语义：从磁盘独立装载意向性对象入子机私有 SubEES，主/子机任意一侧修改对象对另一侧均不可见，避免并发写争用。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdMountKRS\n( ZpdHandle EntrySIU )\nSubCtxU\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdMountKRS"
         }
       ]
     },
     {
-      "si": 9961498,
-      "siHex": "0x98001a",
-      "showName": "手册·SubZpdMountKRS",
+      "si": 26,
+      "siHex": "0x1a",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdMountKRS.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdMountKRS"
+          "text": "手册·SubZpdMountKRS"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a70644d6f756e744b525300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdMountKRS 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdMountKRS.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff1a",
-          "siHint": 9961496,
-          "siHintHex": "0x980018"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdMountKRS\n( ZpdHandle EntrySIU )\nSubCtxU\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "18",
+          "siHint": 24,
+          "siHintHex": "0x18"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdMountKRS.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdMountKRS —— `SubZpdMountKRS` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdMountKRS"
         }
       ]
     },
     {
-      "si": 9961499,
-      "siHex": "0x98001b",
-      "showName": "映射·SubZpdPrivateMap",
+      "si": 27,
+      "siHex": "0x1b",
+      "showName": "内核在册映射 SubZpdPrivateMap：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdPrivateMap"
+          "text": "映射·SubZpdPrivateMap"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a7064507269766174654d617000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdPrivateMap（`SubZpdPrivateMap` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdPrivateMap：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff1e",
-          "siHint": 9961500,
-          "siHintHex": "0x98001c"
+          "hex": "1c",
+          "siHint": 28,
+          "siHintHex": "0x1c"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff1f",
-          "siHint": 9961501,
-          "siHintHex": "0x98001d"
+          "hex": "1d",
+          "siHint": 29,
+          "siHintHex": "0x1d"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdPrivateMap"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdPrivateMap"
         }
       ]
     },
     {
-      "si": 9961500,
-      "siHex": "0x98001c",
-      "showName": "概述·SubZpdPrivateMap",
+      "si": 28,
+      "siHex": "0x1c",
+      "showName": "向指定子零轮询机的私有映射检索表（PMapSet）注入专属原语映射。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdPrivateMap"
+          "text": "概述·SubZpdPrivateMap"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a7064507269766174654d617000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdPrivateMap` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "向指定子零轮询机的私有映射检索表（PMapSet）注入专属原语映射。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff1d",
-          "siHint": 9961499,
-          "siHintHex": "0x98001b"
+          "hex": "1d",
+          "siHint": 29,
+          "siHintHex": "0x1d"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff1f",
-          "siHint": 9961501,
-          "siHintHex": "0x98001d"
+          "hex": "1b",
+          "siHint": 27,
+          "siHintHex": "0x1b"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）；[1] MapName（Stream：映射符号名流）；[2] MapView（Map 元素视图，Size == sizeof(Map)）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（成功注入子机私有表返回 true，句柄或 Map 视图非法返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "向指定子零轮询机的私有映射检索表（PMapSet）注入专属原语映射。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "作用域严格受限于该台子机：注入的映射不会污染宿主全局 `UniversalMapSearcherElement`，是赋予不同子智能体差异化私有能力的核心机制。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdPrivateMap\n( ZpdHandle MapNameS MapViewE )\nBindOk\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdPrivateMap"
         }
       ]
     },
     {
-      "si": 9961501,
-      "siHex": "0x98001d",
-      "showName": "手册·SubZpdPrivateMap",
+      "si": 29,
+      "siHex": "0x1d",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdPrivateMap.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdPrivateMap"
+          "text": "手册·SubZpdPrivateMap"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a7064507269766174654d617000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdPrivateMap 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdPrivateMap.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff1d",
-          "siHint": 9961499,
-          "siHintHex": "0x98001b"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdPrivateMap\n( ZpdHandle MapNameS MapViewE )\nBindOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "1b",
+          "siHint": 27,
+          "siHintHex": "0x1b"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdPrivateMap.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdPrivateMap —— `SubZpdPrivateMap` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdPrivateMap"
         }
       ]
     },
     {
-      "si": 9961502,
-      "siHex": "0x98001e",
-      "showName": "映射·SubZpdShareContext",
+      "si": 30,
+      "siHex": "0x1e",
+      "showName": "内核在册映射 SubZpdShareContext：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdShareContext"
+          "text": "映射·SubZpdShareContext"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a70645368617265436f6e7465787400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdShareContext（`SubZpdShareContext` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdShareContext：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff21",
-          "siHint": 9961503,
-          "siHintHex": "0x98001f"
+          "hex": "1f",
+          "siHint": 31,
+          "siHintHex": "0x1f"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff22",
-          "siHint": 9961504,
-          "siHintHex": "0x980020"
+          "hex": "20",
+          "siHint": 32,
+          "siHintHex": "0x20"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdShareContext"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdShareContext"
         }
       ]
     },
     {
-      "si": 9961503,
-      "siHex": "0x98001f",
-      "showName": "概述·SubZpdShareContext",
+      "si": 31,
+      "siHex": "0x1f",
+      "showName": "将宿主的只读知识库语境直接共享映射给子零轮询机（通道 A：零拷贝共享）。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdShareContext"
+          "text": "概述·SubZpdShareContext"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a70645368617265436f6e7465787400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdShareContext` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "将宿主的只读知识库语境直接共享映射给子零轮询机（通道 A：零拷贝共享）。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff20",
-          "siHint": 9961502,
-          "siHintHex": "0x98001e"
+          "hex": "20",
+          "siHint": 32,
+          "siHintHex": "0x20"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff22",
-          "siHint": 9961504,
-          "siHintHex": "0x980020"
+          "hex": "1e",
+          "siHint": 30,
+          "siHintHex": "0x1e"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）；[1] HostCtxSI（UInt/SuperIndex：宿主已挂载语境超索引）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UIntSet（子机侧绑定的共享语境编号；失败返回 0）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "将宿主的只读知识库语境直接共享映射给子零轮询机（通道 A：零拷贝共享）。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "通道 A 真共享视图：底层指向同一份 SubEES 存储，零内存复制开销，仅适用于静态概念库或只读规则库，禁止在共享语境上做并发写签出。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdShareContext\n( ZpdHandle HostCtxU )\nSharedCtxU\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdShareContext"
         }
       ]
     },
     {
-      "si": 9961504,
-      "siHex": "0x980020",
-      "showName": "手册·SubZpdShareContext",
+      "si": 32,
+      "siHex": "0x20",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdShareContext.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdShareContext"
+          "text": "手册·SubZpdShareContext"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a70645368617265436f6e7465787400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdShareContext 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdShareContext.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff20",
-          "siHint": 9961502,
-          "siHintHex": "0x98001e"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdShareContext\n( ZpdHandle HostCtxU )\nSharedCtxU\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "1e",
+          "siHint": 30,
+          "siHintHex": "0x1e"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdShareContext.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdShareContext —— `SubZpdShareContext` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdShareContext"
         }
       ]
     },
     {
-      "si": 9961505,
-      "siHex": "0x980021",
-      "showName": "映射·SubZpdStart",
+      "si": 33,
+      "siHex": "0x21",
+      "showName": "内核在册映射 SubZpdStart：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdStart"
+          "text": "映射·SubZpdStart"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a7064537461727400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStart（`SubZpdStart` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdStart：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff24",
-          "siHint": 9961506,
-          "siHintHex": "0x980022"
+          "hex": "22",
+          "siHint": 34,
+          "siHintHex": "0x22"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff25",
-          "siHint": 9961507,
-          "siHintHex": "0x980023"
+          "hex": "23",
+          "siHint": 35,
+          "siHintHex": "0x23"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdStart"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdStart"
         }
       ]
     },
     {
-      "si": 9961506,
-      "siHex": "0x980022",
-      "showName": "概述·SubZpdStart",
+      "si": 34,
+      "siHex": "0x22",
+      "showName": "为指定句柄的子零轮询机启动后台四相位驱动线程。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdStart"
+          "text": "概述·SubZpdStart"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a7064537461727400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdStart` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "为指定句柄的子零轮询机启动后台四相位驱动线程。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff23",
-          "siHint": 9961505,
-          "siHintHex": "0x980021"
+          "hex": "23",
+          "siHint": 35,
+          "siHintHex": "0x23"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff25",
-          "siHint": 9961507,
-          "siHintHex": "0x980023"
+          "hex": "21",
+          "siHint": 33,
+          "siHintHex": "0x21"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：SubZpdCreate 返回的子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（成功启动或已在运行返回 true，句柄无效返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "为指定句柄的子零轮询机启动后台四相位驱动线程。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "驱动线程运行期间严禁对该句柄并发调用同步 `SubZpdStep`（本库内部做互斥拦截以防问答流图并发撕裂）。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStart\n( ZpdHandle )\nStartOk\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdStart"
         }
       ]
     },
     {
-      "si": 9961507,
-      "siHex": "0x980023",
-      "showName": "手册·SubZpdStart",
+      "si": 35,
+      "siHex": "0x23",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStart.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdStart"
+          "text": "手册·SubZpdStart"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a7064537461727400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStart 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStart.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff23",
-          "siHint": 9961505,
-          "siHintHex": "0x980021"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStart\n( ZpdHandle )\nStartOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "21",
+          "siHint": 33,
+          "siHintHex": "0x21"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStart.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdStart —— `SubZpdStart` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdStart"
         }
       ]
     },
     {
-      "si": 9961508,
-      "siHex": "0x980024",
-      "showName": "映射·SubZpdStatus",
+      "si": 36,
+      "siHex": "0x24",
+      "showName": "内核在册映射 SubZpdStatus：定义域 ElementOrderSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdStatus"
+          "text": "映射·SubZpdStatus"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a706453746174757300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStatus（`SubZpdStatus` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdStatus：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff27",
-          "siHint": 9961509,
-          "siHintHex": "0x980025"
+          "hex": "25",
+          "siHint": 37,
+          "siHintHex": "0x25"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff28",
-          "siHint": 9961510,
-          "siHintHex": "0x980026"
+          "hex": "26",
+          "siHint": 38,
+          "siHintHex": "0x26"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdStatus"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdStatus"
         }
       ]
     },
     {
-      "si": 9961509,
-      "siHex": "0x980025",
-      "showName": "概述·SubZpdStatus",
+      "si": 37,
+      "siHex": "0x25",
+      "showName": "读取子零轮询机当前 8 槽运行状态快照。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdStatus"
+          "text": "概述·SubZpdStatus"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a706453746174757300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdStatus` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "读取子零轮询机当前 8 槽运行状态快照。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff26",
-          "siHint": 9961508,
-          "siHintHex": "0x980024"
+          "hex": "26",
+          "siHint": 38,
+          "siHintHex": "0x26"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff28",
-          "siHint": 9961510,
-          "siHintHex": "0x980026"
+          "hex": "24",
+          "siHint": 36,
+          "siHintHex": "0x24"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "ElementOrderSet（8 槽 `SubZpdStatus_Order`：有效性、运行标志、累计轮次、挂起数、可执行数、在途数、最近错误码、名称流）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "读取子零轮询机当前 8 槽运行状态快照。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "只读无锁/短锁快照拷贝，可在子机后台运行期间安全轮询，供主智能体或 Monitor 守护线程观测子机健康度。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStatus\n( ZpdHandle )\nStatusOrd\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdStatus"
         }
       ]
     },
     {
-      "si": 9961510,
-      "siHex": "0x980026",
-      "showName": "手册·SubZpdStatus",
+      "si": 38,
+      "siHex": "0x26",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStatus.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdStatus"
+          "text": "手册·SubZpdStatus"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a706453746174757300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStatus 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStatus.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff26",
-          "siHint": 9961508,
-          "siHintHex": "0x980024"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStatus\n( ZpdHandle )\nStatusOrd\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "24",
+          "siHint": 36,
+          "siHintHex": "0x24"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStatus.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdStatus —— `SubZpdStatus` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdStatus"
         }
       ]
     },
     {
-      "si": 9961511,
-      "siHex": "0x980027",
-      "showName": "映射·SubZpdStep",
+      "si": 39,
+      "siHex": "0x27",
+      "showName": "内核在册映射 SubZpdStep：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdStep"
+          "text": "映射·SubZpdStep"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a70645374657000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStep（`SubZpdStep` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdStep：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff2a",
-          "siHint": 9961512,
-          "siHintHex": "0x980028"
+          "hex": "28",
+          "siHint": 40,
+          "siHintHex": "0x28"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff2b",
-          "siHint": 9961513,
-          "siHintHex": "0x980029"
+          "hex": "29",
+          "siHint": 41,
+          "siHintHex": "0x29"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdStep"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdStep"
         }
       ]
     },
     {
-      "si": 9961512,
-      "siHex": "0x980028",
-      "showName": "概述·SubZpdStep",
+      "si": 40,
+      "siHex": "0x28",
+      "showName": "在静止态（无后台线程）下同步驱动子零轮询机执行一轮四相位泵进。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdStep"
+          "text": "概述·SubZpdStep"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a70645374657000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdStep` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "在静止态（无后台线程）下同步驱动子零轮询机执行一轮四相位泵进。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff29",
-          "siHint": 9961511,
-          "siHintHex": "0x980027"
+          "hex": "29",
+          "siHint": 41,
+          "siHintHex": "0x29"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff2b",
-          "siHint": 9961513,
-          "siHintHex": "0x980029"
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：处于停止态的子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UIntSet（`SubZpdStepCode` 状态码：正常推进/空闲收敛/句柄无效/后台线程冲突拒绝）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "在静止态（无后台线程）下同步驱动子零轮询机执行一轮四相位泵进。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "确定性单步调试核心原语：若该子机后台线程正在运行（`running=true`），本映射立即拒绝并返回冲突码，绝不并发踩图。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStep\n( ZpdHandle )\nStepCode\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdStep"
         }
       ]
     },
     {
-      "si": 9961513,
-      "siHex": "0x980029",
-      "showName": "手册·SubZpdStep",
+      "si": 41,
+      "siHex": "0x29",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStep.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdStep"
+          "text": "手册·SubZpdStep"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a70645374657000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStep 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStep.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff29",
-          "siHint": 9961511,
-          "siHintHex": "0x980027"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStep\n( ZpdHandle )\nStepCode\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStep.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdStep —— `SubZpdStep` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdStep"
         }
       ]
     },
     {
-      "si": 9961514,
-      "siHex": "0x98002a",
-      "showName": "映射·SubZpdStop",
+      "si": 42,
+      "siHex": "0x2a",
+      "showName": "内核在册映射 SubZpdStop：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:SubZpdStop"
+          "text": "映射·SubZpdStop"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5375625a706453746f7000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStop（`SubZpdStop` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 SubZpdStop：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff2d",
-          "siHint": 9961515,
-          "siHintHex": "0x98002b"
+          "hex": "2b",
+          "siHint": 43,
+          "siHintHex": "0x2b"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff2e",
-          "siHint": 9961516,
-          "siHintHex": "0x98002c"
+          "hex": "2c",
+          "siHint": 44,
+          "siHintHex": "0x2c"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "SubZpdStop"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·SubZpdStop"
         }
       ]
     },
     {
-      "si": 9961515,
-      "siHex": "0x98002b",
-      "showName": "概述·SubZpdStop",
+      "si": 43,
+      "siHex": "0x2b",
+      "showName": "置子零轮询机退出门闩并阻塞等待其后台驱动线程安全退出。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:SubZpdStop"
+          "text": "概述·SubZpdStop"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5375625a706453746f7000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`SubZpdStop` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "置子零轮询机退出门闩并阻塞等待其后台驱动线程安全退出。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff2c",
-          "siHint": 9961514,
-          "siHintHex": "0x98002a"
+          "hex": "2c",
+          "siHint": 44,
+          "siHintHex": "0x2c"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff2e",
-          "siHint": 9961516,
-          "siHintHex": "0x98002c"
+          "hex": "2a",
+          "siHint": 42,
+          "siHintHex": "0x2a"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Handle（UInt：子机句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（线程已完全退出且 `PDZEngineLoopActive` 归零返回 true，句柄无效返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "置子零轮询机退出门闩并阻塞等待其后台驱动线程安全退出。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "强同步语义：必须等到工作线程真正离开四相位循环才返回，确保随后的 `SubZpdDestroy` 不会释放线程仍在读取的问答流图。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStop\n( ZpdHandle )\nStopOk\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·SubZpdStop"
         }
       ]
     },
     {
-      "si": 9961516,
-      "siHex": "0x98002c",
-      "showName": "手册·SubZpdStop",
+      "si": 44,
+      "siHex": "0x2c",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStop.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:SubZpdStop"
+          "text": "手册·SubZpdStop"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5375625a706453746f7000"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "SubZpdStop 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStop.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff2c",
-          "siHint": 9961514,
-          "siHintHex": "0x98002a"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "SubZpdStop\n( ZpdHandle )\nStopOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "2a",
+          "siHint": 42,
+          "siHintHex": "0x2a"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/SubZpdStop.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "SubZpdStop —— `SubZpdStop` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·SubZpdStop"
         }
       ]
     },
     {
-      "si": 9961517,
-      "siHex": "0x98002d",
-      "showName": "映射·ZeroPollingAttachHost",
+      "si": 45,
+      "siHex": "0x2d",
+      "showName": "内核在册映射 ZeroPollingAttachHost：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ZeroPollingAttachHost"
+          "text": "映射·ZeroPollingAttachHost"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a5a65726f506f6c6c696e67417474616368486f737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ZeroPollingAttachHost（`ZeroPollingAttachHost` 目标数据元素·清零解绑视图映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ZeroPollingAttachHost：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "37ff43",
-          "siHint": 3735617,
-          "siHintHex": "0x390041"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "96ff30",
-          "siHint": 9961518,
-          "siHintHex": "0x98002e"
+          "hex": "2e",
+          "siHint": 46,
+          "siHintHex": "0x2e"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff31",
-          "siHint": 9961519,
-          "siHintHex": "0x98002f"
+          "hex": "2f",
+          "siHint": 47,
+          "siHintHex": "0x2f"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ZeroPollingAttachHost"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "映射·ZeroPollingAttachHost"
         }
       ]
     },
     {
-      "si": 9961518,
-      "siHex": "0x98002e",
-      "showName": "概述·ZeroPollingAttachHost",
+      "si": 46,
+      "siHex": "0x2e",
+      "showName": "将宿主进程的全局通用映射检索器（UniversalMapSearcherElement）视图挂接至本 DLL。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ZeroPollingAttachHost"
+          "text": "概述·ZeroPollingAttachHost"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a5a65726f506f6c6c696e67417474616368486f737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ZeroPollingAttachHost` 目标数据元素·清零解绑视图映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "将宿主进程的全局通用映射检索器（UniversalMapSearcherElement）视图挂接至本 DLL。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "96ff2f",
-          "siHint": 9961517,
-          "siHintHex": "0x98002d"
+          "hex": "2f",
+          "siHint": 47,
+          "siHintHex": "0x2f"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "96ff31",
-          "siHint": 9961519,
-          "siHintHex": "0x98002f"
+          "hex": "2d",
+          "siHint": 45,
+          "siHintHex": "0x2d"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] HostUMSView（宿主 UniversalMapSearcherElement 三槽视图元素）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（视图结构合法并完成静态绑定返回 true，否则返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "将宿主进程的全局通用映射检索器（UniversalMapSearcherElement）视图挂接至本 DLL。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "跨 DLL 必需前置：因每个 DLL 拥有独立的全局变量副本，未调用本原语挂接宿主真表时 `SubZpdCreate` 会显式拒绝创建，避免子机在 Replace/Active 相位解空指针崩溃；内部仅持浅视图不释放宿主内存。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ZeroPollingAttachHost\n( HostUms )\nAttachOk\nTractable"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "概述·ZeroPollingAttachHost"
         }
       ]
     },
     {
-      "si": 9961519,
-      "siHex": "0x98002f",
-      "showName": "手册·ZeroPollingAttachHost",
+      "si": 47,
+      "siHex": "0x2f",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/ZeroPollingAttachHost.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ZeroPollingAttachHost"
+          "text": "手册·ZeroPollingAttachHost"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a5a65726f506f6c6c696e67417474616368486f737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ZeroPollingAttachHost 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/ZeroPollingAttachHost.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "96ff2f",
-          "siHint": 9961517,
-          "siHintHex": "0x98002d"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ZeroPollingAttachHost\n( HostUms )\nAttachOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "2d",
+          "siHint": 45,
+          "siHintHex": "0x2d"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/ZeroPollingRun_Base-Project/ZeroPollingRun_Base/ZeroPollingAttachHost.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ZeroPollingAttachHost —— `ZeroPollingAttachHost` 目标数据元素·清零解绑视图映射"
-        },
-        {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "手册·ZeroPollingAttachHost"
         }
       ]
     },
     {
-      "si": 9961520,
-      "siHex": "0x980030",
-      "showName": "连接信息",
+      "si": 48,
+      "siHex": "0x30",
+      "showName": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"66192\": 14, \"68100\": 14}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 9961476,
-          "qHex": "0x980004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 9961521,
-      "siHex": "0x980031",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.paradigm_doc|专属映射概述网络|concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"ZeroPollingRun_MapOverview_KRS\",\"kbName\":\"零轮询机运行映射概述知识库\",\"entry\":68126,\"offsetHex\":\"0x980000\",\"objectCount\":50,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"零轮询机运行映射概述知识库管辖私域段 0x980000，承载 50 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"零轮询机运行映射概述知识库\",\"ZeroPollingRun_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"专职维护 零轮询机运行知识库（ZeroPollingRun_KRS）对外提供的 14 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 ZeroPollingRun_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"ZeroPollingRun_KRS\":\"零轮询机运行知识库：提供被描述的 14 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165850,
+          "qHex": "0x180001a",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165851,
+          "qHex": "0x180001b",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"66192\": 14, \"68100\": 14}"
+        }
+      ]
+    },
+    {
+      "si": 49,
+      "siHex": "0x31",
+      "showName": "【自身范畴认识】零轮询机运行映射概述知识库（ZeroPollingRun_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 零轮询机运行知识库（ZeroPollingRun_KRS）对外提供的 14 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "【自身范畴认识】零轮询机运行映射概述知识库（ZeroPollingRun_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 零轮询机运行知识库（ZeroPollingRun_KRS）对外提供的 14 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
         },
         {
-          "q": 9961476,
-          "qHex": "0x980004",
+          "q": 25165852,
+          "qHex": "0x180001c",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"ZeroPollingRun_MapOverview_KRS\",\"kbName\":\"零轮询机运行映射概述知识库\",\"entry\":68126,\"offsetHex\":\"0x980000\",\"objectCount\":50,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"零轮询机运行映射概述知识库管辖私域段 0x980000，承载 50 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"零轮询机运行映射概述知识库\",\"ZeroPollingRun_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 零轮询机运行知识库（ZeroPollingRun_KRS）对外提供的 14 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 ZeroPollingRun_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"ZeroPollingRun_KRS\":\"零轮询机运行知识库：提供被描述的 14 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 50,
+      "siHex": "0x32",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "030000000009060100000007"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "03000000000906010000000a"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "03000000000906010000001d"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "03000000000906010000000b"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "03000000000192010000000a"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "03000000000906010000000c"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "03000000000906010000000e"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000009060100000010"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "030000000009060100000011"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000009060100000012"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "030000000009060100000013"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "030000000009060100000008"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "03000000000906010000000d"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "030000000009060100000014"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "030000000009060100000015"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "030000000009060100000016"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "030000000009060100000017"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "030000000009060100000018"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "030000000009060100000009"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "03000000000906010000000f"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "030000000009060100000019"
+        },
+        {
+          "q": 25165849,
+          "qHex": "0x1800019",
+          "kind": "hex",
+          "hex": "03000000000906010000001a"
+        },
+        {
+          "q": 25165850,
+          "qHex": "0x180001a",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

@@ -4,8 +4,8 @@
   "name": "映射概述调试知识库",
   "anchoring": {
     "anchorUid": 68101,
-    "isiOffset": "0x7A0000",
-    "dictSI": 7995395
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 41,
-  "mergedSha256": "7c7c0cbe0c925523ad205b0166e44a45dfe3a7932cd4b05bd58e82a843b26a01",
+  "objectCount": 42,
+  "mergedSha256": "be2e0cbfa41ad1cf8b7ee7d037a46fd43dec7242319e1e518395a74a84875d80",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -34,13 +34,14 @@
     "MapOverviewResolveStep_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/map_overview_curated.py",
     "spec/map_overview_tool.py",
     "spec/map_overview_verify.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

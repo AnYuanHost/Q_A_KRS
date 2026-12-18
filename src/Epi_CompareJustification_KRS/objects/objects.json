@@ -1,933 +1,1158 @@
 {
   "formatVersion": 1,
   "kbId": "Epi_CompareJustification_KRS",
-  "isiOffset": "0x1B0000",
-  "objectCount": 22,
-  "mergedSha256": "b6a1b557d851f6da1bbb65d4904e009db5d126b833ad6b17357a7fa7f63839b3",
+  "isiOffset": "0x000000",
+  "objectCount": 23,
+  "mergedSha256": "82fac15cb74840bb2c9004dc3e9ba06fe28e34db4bb3d710222e5887304c04e3",
   "objects": [
     {
-      "si": 1769472,
-      "siHex": "0x1b0000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 1769474,
-          "qHex": "0x1b0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000019ff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 1769473,
-      "siHex": "0x1b0001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 1769474,
-          "qHex": "0x1b0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000019ff030300000019ff020300000019ff07"
+          "hex": "01000000010000000101000000000100000016"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 1769474,
-      "siHex": "0x1b0002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 1769475,
-      "siHex": "0x1b0003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 1769474,
-          "qHex": "0x1b0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000019ff020300000019ff17"
+          "hex": "0100000001000000000100000016"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 1769476,
-      "siHex": "0x1b0004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
         },
         {
-          "q": 1769510,
-          "qHex": "0x1b0026",
+          "q": 38,
+          "qHex": "0x26",
           "kind": "hex",
-          "hex": "19ff02",
-          "siHint": 1769472,
-          "siHintHex": "0x1b0000"
+          "hex": "00",
+          "siHint": 0,
+          "siHintHex": "0x0"
         },
         {
-          "q": 1769548,
-          "qHex": "0x1b004c",
+          "q": 76,
+          "qHex": "0x4c",
           "kind": "hex",
-          "hex": "19ff07",
-          "siHint": 1769477,
-          "siHintHex": "0x1b0005"
+          "hex": "05",
+          "siHint": 5,
+          "siHintHex": "0x5"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "16",
+          "siHint": 22,
+          "siHintHex": "0x16"
         }
       ]
     },
     {
-      "si": 1769477,
-      "siHex": "0x1b0005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 1769474,
-          "qHex": "0x1b0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 1769478,
-      "siHex": "0x1b0006",
-      "showName": "知识观比较：JTB/直观/印象/先验",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "comparing knowledge accounts",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff18",
-          "siHint": 786454,
-          "siHintHex": "0xc0016"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:cmp:knowledge-analysis"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "知识观比较：JTB/直观/印象/先验"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a636d703a6b6e6f776c656467652d616e616c7973697300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "知识观比较：JTB/直观/印象/先验"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "comparing knowledge accounts"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "就“何为知识”比较分析传统与三大近代路线。"
         },
         {
-          "q": 786483,
-          "qHex": "0xc0033",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "15ff0e",
-          "siHint": 1507340,
-          "siHintHex": "0x17000c"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786485,
-          "qHex": "0xc0035",
+          "q": 25165832,
+          "qHex": "0x1800008",
           "kind": "hex",
-          "hex": "19ff0c",
-          "siHint": 1769482,
-          "siHintHex": "0x1b000a"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
+          "hex": "007eff0d",
+          "siHint": 25165834,
+          "siHintHex": "0x180000a"
         },
         {
-          "q": 786499,
-          "qHex": "0xc0043",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "知识的标准与来源"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "知识观比较：JTB/直观/印象/先验"
         }
       ]
     },
     {
-      "si": 1769479,
-      "siHex": "0x1b0007",
-      "showName": "证成结构比较：基础/融贯/我思",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "comparing justification structures",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff18",
-          "siHint": 786454,
-          "siHintHex": "0xc0016"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:cmp:foundations"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "证成结构比较：基础/融贯/我思"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a636d703a666f756e646174696f6e7300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "证成结构比较：基础/融贯/我思"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "comparing justification structures"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "近代基础寻求与现代证成结构立场之对应与差异。"
         },
         {
-          "q": 786483,
-          "qHex": "0xc0033",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "16ff10",
-          "siHint": 1572878,
-          "siHintHex": "0x18000e"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         },
         {
-          "q": 786485,
-          "qHex": "0xc0035",
+          "q": 25165832,
+          "qHex": "0x1800008",
           "kind": "hex",
-          "hex": "19ff10",
-          "siHint": 1769486,
-          "siHintHex": "0x1b000e"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
+          "hex": "007eff0d",
+          "siHint": 25165834,
+          "siHintHex": "0x180000a"
         },
         {
-          "q": 786499,
-          "qHex": "0xc0043",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "证成是否有基础"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "证成结构比较：基础/融贯/我思"
         }
       ]
     },
     {
-      "si": 1769480,
-      "siHex": "0x1b0008",
-      "showName": "天赋观念 vs 白板",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "innateness vs experience",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff18",
-          "siHint": 786454,
-          "siHintHex": "0xc0016"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:cmp:innate-vs-tabula"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "天赋观念 vs 白板"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a636d703a696e6e6174652d76732d746162756c6100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "天赋观念 vs 白板"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "innateness vs experience"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "理性主义天赋论与经验主义白板说的经典对立。"
         },
         {
-          "q": 786483,
-          "qHex": "0xc0033",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0fff15",
-          "siHint": 1114131,
-          "siHintHex": "0x110013"
+          "hex": "007eff10",
+          "siHint": 25165837,
+          "siHintHex": "0x180000d"
         },
         {
-          "q": 786485,
-          "qHex": "0xc0035",
+          "q": 25165832,
+          "qHex": "0x1800008",
           "kind": "hex",
-          "hex": "10ff14",
-          "siHint": 1179666,
-          "siHintHex": "0x120012"
+          "hex": "007eff11",
+          "siHint": 25165838,
+          "siHintHex": "0x180000e"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
+          "hex": "007eff0d",
+          "siHint": 25165834,
+          "siHintHex": "0x180000a"
         },
         {
-          "q": 786499,
-          "qHex": "0xc0043",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "观念与原则的来源"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "天赋观念 vs 白板"
         }
       ]
     },
     {
-      "si": 1769481,
-      "siHex": "0x1b0009",
-      "showName": "认识界限：休谟归纳/康德界限/盖梯尔",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "comparing epistemic limits",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff18",
-          "siHint": 786454,
-          "siHintHex": "0xc0016"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:cmp:skepticism-limits"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "认识界限：休谟归纳/康德界限/盖梯尔"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a636d703a736b657074696369736d2d6c696d69747300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "认识界限：休谟归纳/康德界限/盖梯尔"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "comparing epistemic limits"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "三种“知识受挑战”形态：方法怀疑、来源怀疑与分析反例。"
         },
         {
-          "q": 786483,
-          "qHex": "0xc0033",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "10ff19",
-          "siHint": 1179671,
-          "siHintHex": "0x120017"
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
         },
         {
-          "q": 786485,
-          "qHex": "0xc0035",
+          "q": 25165832,
+          "qHex": "0x1800008",
           "kind": "hex",
-          "hex": "19ff13",
-          "siHint": 1769489,
-          "siHintHex": "0x1b0011"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
+          "hex": "007eff0d",
+          "siHint": 25165834,
+          "siHintHex": "0x180000a"
         },
         {
-          "q": 786499,
-          "qHex": "0xc0043",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "挑战类型"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "认识界限：休谟归纳/康德界限/盖梯尔"
         }
       ]
     },
     {
-      "si": 1769482,
-      "siHex": "0x1b000a",
+      "si": 10,
+      "siHex": "0xa",
       "showName": "epi:set:epi:cmp:knowledge-analysis:786485",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff60",
-          "siHint": 786526,
-          "siHintHex": "0xc005e"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:knowledge-analysis:786485"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a636d703a6b6e6f776c656467652d616e616c797369733a37383634383500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "knowledge-analysis·多值集合"
         },
         {
-          "q": 786528,
-          "qHex": "0xc0060",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "19ff0d",
-          "siHint": 1769483,
-          "siHintHex": "0x1b000b"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:knowledge-analysis:786485"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         }
       ]
     },
     {
-      "si": 1769483,
-      "siHex": "0x1b000b",
+      "si": 11,
+      "siHex": "0xb",
       "showName": "epi:set:epi:cmp:knowledge-analysis:786485#0",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:knowledge-analysis:786485#0"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "0fff14",
-          "siHint": 1114130,
-          "siHintHex": "0x110012"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 786530,
-          "qHex": "0xc0062",
+          "q": 25165826,
+          "qHex": "0x1800002",
           "kind": "hex",
-          "hex": "19ff0e",
-          "siHint": 1769484,
-          "siHintHex": "0x1b000c"
+          "hex": "6570693a7365743a6570693a636d703a6b6e6f776c656467652d616e616c797369733a373836343835233000"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:knowledge-analysis:786485#0"
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff17",
+          "siHint": 25165844,
+          "siHintHex": "0x1800014"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
         }
       ]
     },
     {
-      "si": 1769484,
-      "siHex": "0x1b000c",
+      "si": 12,
+      "siHex": "0xc",
       "showName": "epi:set:epi:cmp:knowledge-analysis:786485#1",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:knowledge-analysis:786485#1"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "10ff18",
-          "siHint": 1179670,
-          "siHintHex": "0x120016"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 786530,
-          "qHex": "0xc0062",
+          "q": 25165826,
+          "qHex": "0x1800002",
           "kind": "hex",
-          "hex": "19ff0f",
-          "siHint": 1769485,
-          "siHintHex": "0x1b000d"
+          "hex": "6570693a7365743a6570693a636d703a6b6e6f776c656467652d616e616c797369733a373836343835233100"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:knowledge-analysis:786485#1"
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         }
       ]
     },
     {
-      "si": 1769485,
-      "siHex": "0x1b000d",
+      "si": 13,
+      "siHex": "0xd",
       "showName": "epi:set:epi:cmp:knowledge-analysis:786485#2",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:knowledge-analysis:786485#2"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "11ff13",
-          "siHint": 1245201,
-          "siHintHex": "0x130011"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:knowledge-analysis:786485#2"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a636d703a6b6e6f776c656467652d616e616c797369733a373836343835233200"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff1a",
+          "siHint": 25165847,
+          "siHintHex": "0x1800017"
         }
       ]
     },
     {
-      "si": 1769486,
-      "siHex": "0x1b000e",
+      "si": 14,
+      "siHex": "0xe",
       "showName": "epi:set:epi:cmp:foundations:786485",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff60",
-          "siHint": 786526,
-          "siHintHex": "0xc005e"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:foundations:786485"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a636d703a666f756e646174696f6e733a37383634383500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "foundations·多值集合"
         },
         {
-          "q": 786528,
-          "qHex": "0xc0060",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "19ff11",
-          "siHint": 1769487,
-          "siHintHex": "0x1b000f"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:foundations:786485"
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
         }
       ]
     },
     {
-      "si": 1769487,
-      "siHex": "0x1b000f",
+      "si": 15,
+      "siHex": "0xf",
       "showName": "epi:set:epi:cmp:foundations:786485#0",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:foundations:786485#0"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "16ff11",
-          "siHint": 1572879,
-          "siHintHex": "0x18000f"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 786530,
-          "qHex": "0xc0062",
+          "q": 25165826,
+          "qHex": "0x1800002",
           "kind": "hex",
-          "hex": "19ff12",
-          "siHint": 1769488,
-          "siHintHex": "0x1b0010"
+          "hex": "6570693a7365743a6570693a636d703a666f756e646174696f6e733a373836343835233000"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:foundations:786485#0"
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff1b",
+          "siHint": 25165848,
+          "siHintHex": "0x1800018"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "10",
+          "siHint": 16,
+          "siHintHex": "0x10"
         }
       ]
     },
     {
-      "si": 1769488,
-      "siHex": "0x1b0010",
+      "si": 16,
+      "siHex": "0x10",
       "showName": "epi:set:epi:cmp:foundations:786485#1",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:foundations:786485#1"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "0fff14",
-          "siHint": 1114130,
-          "siHintHex": "0x110012"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:foundations:786485#1"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a636d703a666f756e646174696f6e733a373836343835233100"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff17",
+          "siHint": 25165844,
+          "siHintHex": "0x1800014"
         }
       ]
     },
     {
-      "si": 1769489,
-      "siHex": "0x1b0011",
+      "si": 17,
+      "siHex": "0x11",
       "showName": "epi:set:epi:cmp:skepticism-limits:786485",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff60",
-          "siHint": 786526,
-          "siHintHex": "0xc005e"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:skepticism-limits:786485"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a636d703a736b657074696369736d2d6c696d6974733a37383634383500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "skepticism-limits·多值集合"
         },
         {
-          "q": 786528,
-          "qHex": "0xc0060",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "19ff14",
-          "siHint": 1769490,
-          "siHintHex": "0x1b0012"
-        },
-        {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:skepticism-limits:786485"
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
         }
       ]
     },
     {
-      "si": 1769490,
-      "siHex": "0x1b0012",
+      "si": 18,
+      "siHex": "0x12",
       "showName": "epi:set:epi:cmp:skepticism-limits:786485#0",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:skepticism-limits:786485#0"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "11ff14",
-          "siHint": 1245202,
-          "siHintHex": "0x130012"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 786530,
-          "qHex": "0xc0062",
+          "q": 25165826,
+          "qHex": "0x1800002",
           "kind": "hex",
-          "hex": "19ff15",
-          "siHint": 1769491,
-          "siHintHex": "0x1b0013"
+          "hex": "6570693a7365743a6570693a636d703a736b657074696369736d2d6c696d6974733a373836343835233000"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:skepticism-limits:786485#0"
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff1c",
+          "siHint": 25165849,
+          "siHintHex": "0x1800019"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "13",
+          "siHint": 19,
+          "siHintHex": "0x13"
         }
       ]
     },
     {
-      "si": 1769491,
-      "siHex": "0x1b0013",
+      "si": 19,
+      "siHex": "0x13",
       "showName": "epi:set:epi:cmp:skepticism-limits:786485#1",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:cmp:skepticism-limits:786485#1"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "15ff0f",
-          "siHint": 1507341,
-          "siHintHex": "0x17000d"
+          "hex": "007eff15",
+          "siHint": 25165842,
+          "siHintHex": "0x1800012"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:cmp:skepticism-limits:786485#1"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a636d703a736b657074696369736d2d6c696d6974733a373836343835233100"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "007eff1d",
+          "siHint": 25165850,
+          "siHintHex": "0x180001a"
         }
       ]
     },
     {
-      "si": 1769492,
-      "siHex": "0x1b0014",
+      "si": 20,
+      "siHex": "0x14",
       "showName": "连接信息",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"65791\":18,\"65919\":3,\"65925\":3,\"65931\":2,\"65955\":2,\"65961\":2}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 1769493,
-      "siHex": "0x1b0015",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.epistemology:compare_justification:concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"Epi_CompareJustification_KRS\",\"kbName\":\"认识论证成比较知识库\",\"entry\":65979,\"offsetHex\":\"0x1B0000\",\"objectCount\":22,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论证成比较知识库管辖私域段 0x1B0000，承载 22 个意向性对象。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论证成比较知识库\",\"Epi_CompareJustification_KRS\",\"compare_justification\",\"知识观比较：JTB/直观/印象/先验\",\"证成结构比较：基础/融贯/我思\",\"天赋观念 vs 白板\",\"认识界限：休谟归纳/康德界限/盖梯尔\",\"knowledge-analysis·多值集合\",\"epi:set:epi:cmp:knowledge-analysis:786485#0\",\"epi:set:epi:cmp:knowledge-analysis:786485#1\",\"epi:set:epi:cmp:knowledge-analysis:786485#2\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论证成比较知识库）：负责跨传统认知辩护比较（融贯/基础主义与墨家三表、正理派及因明量果跨文化对照）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"单一传统原典孤立存储\",\"算子执行\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(18处)\",\"Epi_Knowledge_KRS\":\"认识论知识分析知识库：意向性概念/类型引用(2处)\",\"Epi_Justification_KRS\":\"认识论证成知识库：意向性概念/类型引用(2处)\",\"Epi_Rationalism_KRS\":\"认识论理性主义知识库：意向性概念/类型引用(3处)\",\"Epi_Empiricism_KRS\":\"认识论经验主义知识库：意向性概念/类型引用(3处)\",\"Epi_Kant_KRS\":\"认识论康德知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165851,
+          "qHex": "0x180001b",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165852,
+          "qHex": "0x180001c",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"65791\":18,\"65919\":3,\"65925\":3,\"65931\":2,\"65955\":2,\"65961\":2}"
+        }
+      ]
+    },
+    {
+      "si": 21,
+      "siHex": "0x15",
+      "showName": "范畴信息",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "【自身范畴认识】认识论证成比较知识库（Epi_CompareJustification_KRS，范畴域 dom.epistemology:compare_justification:concept）：认识论与意向性理论专库（认识论证成比较知识库）：负责跨传统认知辩护比较（融贯/基础主义与墨家三表、正理派及因明量果跨文化对照）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 6 个。"
         },
         {
-          "q": 1769476,
-          "qHex": "0x1b0004",
+          "q": 25165853,
+          "qHex": "0x180001d",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.epistemology:compare_justification:concept"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_CompareJustification_KRS\",\"kbName\":\"认识论证成比较知识库\",\"entry\":65979,\"offsetHex\":\"0x1B0000\",\"objectCount\":22,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论证成比较知识库管辖私域段 0x1B0000，承载 22 个意向性对象。\"}"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论证成比较知识库\",\"Epi_CompareJustification_KRS\",\"compare_justification\",\"知识观比较：JTB/直观/印象/先验\",\"证成结构比较：基础/融贯/我思\",\"天赋观念 vs 白板\",\"认识界限：休谟归纳/康德界限/盖梯尔\",\"knowledge-analysis·多值集合\",\"epi:set:epi:cmp:knowledge-analysis:786485#0\",\"epi:set:epi:cmp:knowledge-analysis:786485#1\",\"epi:set:epi:cmp:knowledge-analysis:786485#2\"]}"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论证成比较知识库）：负责跨传统认知辩护比较（融贯/基础主义与墨家三表、正理派及因明量果跨文化对照）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"单一传统原典孤立存储\",\"算子执行\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(18处)\",\"Epi_Knowledge_KRS\":\"认识论知识分析知识库：意向性概念/类型引用(2处)\",\"Epi_Justification_KRS\":\"认识论证成知识库：意向性概念/类型引用(2处)\",\"Epi_Rationalism_KRS\":\"认识论理性主义知识库：意向性概念/类型引用(3处)\",\"Epi_Empiricism_KRS\":\"认识论经验主义知识库：意向性概念/类型引用(3处)\",\"Epi_Kant_KRS\":\"认识论康德知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 25165857,
+          "qHex": "0x1800021",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 22,
+      "siHex": "0x16",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "030000000000010100000016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000021"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "030000000000010100000033"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "030000000000a5010000000c"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "030000000000010100000035"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "030000000000010100000037"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "030000000000010100000045"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000000010100000043"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "030000000000ab010000000e"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000000810100000013"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "030000000000870100000012"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "030000000000870100000017"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "03000000000001010000005e"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "030000000000010100000060"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "03000000000001010000005f"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "030000000000010100000061"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "030000000000810100000012"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "030000000000010100000062"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "030000000000870100000016"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0300000000008d0100000011"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "030000000000ab010000000f"
+        },
+        {
+          "q": 25165849,
+          "qHex": "0x1800019",
+          "kind": "hex",
+          "hex": "0300000000008d0100000012"
+        },
+        {
+          "q": 25165850,
+          "qHex": "0x180001a",
+          "kind": "hex",
+          "hex": "030000000000a5010000000d"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165857,
+          "qHex": "0x1800021",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

@@ -4,8 +4,8 @@
   "name": "范式本体知识库",
   "anchoring": {
     "anchorUid": 66197,
-    "isiOffset": "0x3E0000",
-    "dictSI": 4063235
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -19,8 +19,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 75,
-  "mergedSha256": "d3597e19801699484a5996830fea400fefbb11564e6fe24a38c1a8608cfca684",
+  "objectCount": 77,
+  "mergedSha256": "7ee5faaac2c25574bdabc8df7766e8fcaa994eaf4a7eb563446bac07d7c9987a",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,13 +33,14 @@
     "ParadigmWellFormed"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/paradigm_kb_gen.py",
     "spec/paradigm_p01_spec.json"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.paradigm_doc",

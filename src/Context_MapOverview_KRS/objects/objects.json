@@ -1,2177 +1,2396 @@
 {
   "formatVersion": 1,
   "kbId": "Context_MapOverview_KRS",
-  "isiOffset": "0x840000",
-  "objectCount": 32,
-  "mergedSha256": "03bb85fb1228368e41c28892b8137facdf4ea948993088cf473660ee9ae521f2",
+  "isiOffset": "0x000000",
+  "objectCount": 33,
+  "mergedSha256": "3554397e670f2c99a3883daea67e4f8dce6d059021178ed25e9704f545459883",
   "objects": [
     {
-      "si": 8650752,
-      "siHex": "0x840000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 8650754,
-          "qHex": "0x840002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000082ff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 8650753,
-      "siHex": "0x840001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 8650754,
-          "qHex": "0x840002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000082ff030300000082ff020300000082ff21"
+          "hex": "01000000010000000101000000000100000020"
         },
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 8650754,
-      "siHex": "0x840002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 8650755,
-      "siHex": "0x840003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 8650754,
-          "qHex": "0x840002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000082ff020300000082ff21"
+          "hex": "0100000001000000000100000020"
         },
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 8650756,
-      "siHex": "0x840004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "20",
+          "siHint": 32,
+          "siHintHex": "0x20"
         }
       ]
     },
     {
-      "si": 8650757,
-      "siHex": "0x840005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 8650754,
-          "qHex": "0x840002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 8650758,
-      "siHex": "0x840006",
-      "showName": "映射·ContextApply",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "内核在册映射 ContextApply：定义域 ElementEnvironmentSearcher -> 值域 NullElementSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextApply"
+          "text": "映射·ContextApply"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e746578744170706c7900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextApply（`ContextApply` 目标数据元素·申请分配映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextApply：定义域 ElementEnvironmentSearcher -> 值域 NullElementSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff09",
-          "siHint": 8650759,
-          "siHintHex": "0x840007"
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff0a",
-          "siHint": 8650760,
-          "siHintHex": "0x840008"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextApply"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementEnvironmentSearcher"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "NullElementSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextApply"
         }
       ]
     },
     {
-      "si": 8650759,
-      "siHex": "0x840007",
-      "showName": "概述·ContextApply",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "向总环境检索器动态申请并挂载一个全新 SuperIndexSubEES 语境。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextApply"
+          "text": "概述·ContextApply"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e746578744170706c7900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextApply` 目标数据元素·申请分配映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "向总环境检索器动态申请并挂载一个全新 SuperIndexSubEES 语境。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff08",
-          "siHint": 8650758,
-          "siHintHex": "0x840006"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff0a",
-          "siHint": 8650760,
-          "siHintHex": "0x840008"
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] EES（ElementEnvironmentSearcher：总环境检索器，或含 EES 的宿主元素）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "SuperIndex 元素（新分配并完成 LoginSubEESEES 挂载的语境超索引；失败为空）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "向总环境检索器动态申请并挂载一个全新 SuperIndexSubEES 语境。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "内部串联 ApplySubEESSuperIndex → NewSuperIndexSubEESDefaultParameter → NewSuperIndexSubEES → LoginSuperIndexSubEESMapSet → LoginSubEESEES 五步原子装配；返回的新语境可立即用于承载局部会话参数，用毕须配对 ContextLogout 释放。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextApply\n( EES )\nNewCtxSI\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextApply"
         }
       ]
     },
     {
-      "si": 8650760,
-      "siHex": "0x840008",
-      "showName": "手册·ContextApply",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextApply.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextApply"
+          "text": "手册·ContextApply"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e746578744170706c7900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextApply 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextApply.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff08",
-          "siHint": 8650758,
-          "siHintHex": "0x840006"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextApply\n( EES )\nNewCtxSI\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextApply.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextApply —— `ContextApply` 目标数据元素·申请分配映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextApply"
         }
       ]
     },
     {
-      "si": 8650761,
-      "siHex": "0x840009",
-      "showName": "映射·ContextAssign",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "内核在册映射 ContextAssign：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextAssign"
+          "text": "映射·ContextAssign"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e7465787441737369676e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextAssign（`ContextAssign` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextAssign：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff0c",
-          "siHint": 8650762,
-          "siHintHex": "0x84000a"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff0d",
-          "siHint": 8650763,
-          "siHintHex": "0x84000b"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextAssign"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextAssign"
         }
       ]
     },
     {
-      "si": 8650762,
-      "siHex": "0x84000a",
-      "showName": "概述·ContextAssign",
+      "si": 10,
+      "siHex": "0xa",
+      "showName": "对语境指派字典（SLCD）中已存在的单个键显式指派语境超索引。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextAssign"
+          "text": "概述·ContextAssign"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e7465787441737369676e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextAssign` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "对语境指派字典（SLCD）中已存在的单个键显式指派语境超索引。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff0b",
-          "siHint": 8650761,
-          "siHintHex": "0x840009"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff0d",
-          "siHint": 8650763,
-          "siHintHex": "0x84000b"
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] SLCD（目标语境指派字典）；[1] Key（Stream：语境信息键）；[2] CtxSI（SuperIndex：目标语境超索引）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（键存在于 SLCD 且成功写入返回 true，键不存在返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "对语境指派字典（SLCD）中已存在的单个键显式指派语境超索引。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "覆盖式单点指派（Put 语义）：仅当条目已在 SLCD 中声明时才更新其语境 SI 槽，防止拼写错误的幽灵键污染字典。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextAssign\n( CtxDict KeyNameS CtxSI )\nAssignOk\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextAssign"
         }
       ]
     },
     {
-      "si": 8650763,
-      "siHex": "0x84000b",
-      "showName": "手册·ContextAssign",
+      "si": 11,
+      "siHex": "0xb",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextAssign.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextAssign"
+          "text": "手册·ContextAssign"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e7465787441737369676e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextAssign 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextAssign.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff0b",
-          "siHint": 8650761,
-          "siHintHex": "0x840009"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextAssign\n( CtxDict KeyNameS CtxSI )\nAssignOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextAssign.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextAssign —— `ContextAssign` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextAssign"
         }
       ]
     },
     {
-      "si": 8650764,
-      "siHex": "0x84000c",
-      "showName": "映射·ContextAssignUnset",
+      "si": 12,
+      "siHex": "0xc",
+      "showName": "内核在册映射 ContextAssignUnset：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextAssignUnset"
+          "text": "映射·ContextAssignUnset"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e7465787441737369676e556e73657400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextAssignUnset（`ContextAssignUnset` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextAssignUnset：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff0f",
-          "siHint": 8650765,
-          "siHintHex": "0x84000d"
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff10",
-          "siHint": 8650766,
-          "siHintHex": "0x84000e"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextAssignUnset"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextAssignUnset"
         }
       ]
     },
     {
-      "si": 8650765,
-      "siHex": "0x84000d",
-      "showName": "概述·ContextAssignUnset",
+      "si": 13,
+      "siHex": "0xd",
+      "showName": "将语境指派字典（SLCD）中所有尚未指派的空缺条目统一填为默认语境。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextAssignUnset"
+          "text": "概述·ContextAssignUnset"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e7465787441737369676e556e73657400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextAssignUnset` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "将语境指派字典（SLCD）中所有尚未指派的空缺条目统一填为默认语境。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff0e",
-          "siHint": 8650764,
-          "siHintHex": "0x84000c"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff10",
-          "siHint": 8650766,
-          "siHintHex": "0x84000e"
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] SLCD（目标语境指派字典）；[1] DefaultCtxSI（SuperIndex：兜底语境超索引）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UIntSet（本次实际被填充的未指派条目数量）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "将语境指派字典（SLCD）中所有尚未指派的空缺条目统一填为默认语境。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "严格遵守「只填空缺、不踩继承」不变式：仅对 SI 槽为空（NullElementSetTest 为真）的条目写入 DefaultCtxSI，必须在 ContextInherit 之后调用以完成自举语境构造闭环。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextAssignUnset\n( CtxDict DefaultCtxSI )\nFilledCount\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextAssignUnset"
         }
       ]
     },
     {
-      "si": 8650766,
-      "siHex": "0x84000e",
-      "showName": "手册·ContextAssignUnset",
+      "si": 14,
+      "siHex": "0xe",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextAssignUnset.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextAssignUnset"
+          "text": "手册·ContextAssignUnset"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e7465787441737369676e556e73657400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextAssignUnset 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextAssignUnset.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff0e",
-          "siHint": 8650764,
-          "siHintHex": "0x84000c"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextAssignUnset\n( CtxDict DefaultCtxSI )\nFilledCount\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextAssignUnset.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextAssignUnset —— `ContextAssignUnset` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextAssignUnset"
         }
       ]
     },
     {
-      "si": 8650767,
-      "siHex": "0x84000f",
-      "showName": "映射·ContextEnsure",
+      "si": 15,
+      "siHex": "0xf",
+      "showName": "内核在册映射 ContextEnsure：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextEnsure"
+          "text": "映射·ContextEnsure"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e74657874456e7375726500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextEnsure（`ContextEnsure` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextEnsure：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff12",
-          "siHint": 8650768,
-          "siHintHex": "0x840010"
+          "hex": "10",
+          "siHint": 16,
+          "siHintHex": "0x10"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff13",
-          "siHint": 8650769,
-          "siHintHex": "0x840011"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextEnsure"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextEnsure"
         }
       ]
     },
     {
-      "si": 8650768,
-      "siHex": "0x840010",
-      "showName": "概述·ContextEnsure",
+      "si": 16,
+      "siHex": "0x10",
+      "showName": "幂等确保指定固定超索引的语境（SubEES）已创建并挂载。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextEnsure"
+          "text": "概述·ContextEnsure"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e74657874456e7375726500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextEnsure` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "幂等确保指定固定超索引的语境（SubEES）已创建并挂载。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff11",
-          "siHint": 8650767,
-          "siHintHex": "0x84000f"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff13",
-          "siHint": 8650769,
-          "siHintHex": "0x840011"
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] CtxSI（SuperIndex：期望确保的固定语境超索引，如 0xFF00）；[1] EES/Engine（总环境检索器或引擎对象）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（已挂载或本次成功新建挂载返回 true，参数非法返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "幂等确保指定固定超索引的语境（SubEES）已创建并挂载。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "将 0xFF00 固定引导语境模式通用化：先线性扫描 EES[EESSubEES] 探测目标 SI，已存在则零开销直接返回 true；未存在则构造默认 SuperIndexSubEES 直接登录（不消耗 Apply 动态号段），天然幂等。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextEnsure\n( CtxSI Engine )\nReadyB\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextEnsure"
         }
       ]
     },
     {
-      "si": 8650769,
-      "siHex": "0x840011",
-      "showName": "手册·ContextEnsure",
+      "si": 17,
+      "siHex": "0x11",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextEnsure.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextEnsure"
+          "text": "手册·ContextEnsure"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e74657874456e7375726500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextEnsure 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextEnsure.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff11",
-          "siHint": 8650767,
-          "siHintHex": "0x84000f"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextEnsure\n( CtxSI Engine )\nReadyB\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextEnsure.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextEnsure —— `ContextEnsure` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextEnsure"
         }
       ]
     },
     {
-      "si": 8650770,
-      "siHex": "0x840012",
-      "showName": "映射·ContextInherit",
+      "si": 18,
+      "siHex": "0x12",
+      "showName": "内核在册映射 ContextInherit：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextInherit"
+          "text": "映射·ContextInherit"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e74657874496e686572697400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextInherit（`ContextInherit` 目标数据元素·执行映射变换映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextInherit：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff15",
-          "siHint": 8650771,
-          "siHintHex": "0x840013"
+          "hex": "13",
+          "siHint": 19,
+          "siHintHex": "0x13"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff16",
-          "siHint": 8650772,
-          "siHintHex": "0x840014"
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextInherit"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextInherit"
         }
       ]
     },
     {
-      "si": 8650771,
-      "siHex": "0x840013",
-      "showName": "概述·ContextInherit",
+      "si": 19,
+      "siHex": "0x13",
+      "showName": "从父任务匹配包（SMRP/SMPP）或源 SLCD 向目标 SLCD 继承同名参数的语境指派。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextInherit"
+          "text": "概述·ContextInherit"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e74657874496e686572697400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextInherit` 目标数据元素·执行映射变换映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "从父任务匹配包（SMRP/SMPP）或源 SLCD 向目标 SLCD 继承同名参数的语境指派。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff14",
-          "siHint": 8650770,
-          "siHintHex": "0x840012"
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff16",
-          "siHint": 8650772,
-          "siHintHex": "0x840014"
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] Source（SMRP 解决方案匹配结果包、SMPP 参数匹配包或上游 SLCD）；[1] TargetSLCD（当前待构建子方案的 SLCD 副本）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UIntSet（成功匹配并继承语境超索引的参数条目个数）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "从父任务匹配包（SMRP/SMPP）或源 SLCD 向目标 SLCD 继承同名参数的语境指派。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "多态识别源容器形状：若输入为 SMRP 则自动下钻 `SMRP → SMPP → SMPP_Context` 提取父节点实际绑定语境，仅填充目标 SLCD 中同名且尚未指派的槽位，保障父子任务通过同一语境项零拷贝交接数据。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextInherit\n( CurMatchPkg CurCtxDict )\nInheritedCount\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextInherit"
         }
       ]
     },
     {
-      "si": 8650772,
-      "siHex": "0x840014",
-      "showName": "手册·ContextInherit",
+      "si": 20,
+      "siHex": "0x14",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextInherit.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextInherit"
+          "text": "手册·ContextInherit"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e74657874496e686572697400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextInherit 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextInherit.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff14",
-          "siHint": 8650770,
-          "siHintHex": "0x840012"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextInherit\n( CurMatchPkg CurCtxDict )\nInheritedCount\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextInherit.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextInherit —— `ContextInherit` 目标数据元素·执行映射变换映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextInherit"
         }
       ]
     },
     {
-      "si": 8650773,
-      "siHex": "0x840015",
-      "showName": "映射·ContextLogout",
+      "si": 21,
+      "siHex": "0x15",
+      "showName": "内核在册映射 ContextLogout：定义域 ElementOrderSet -> 值域 BoolSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextLogout"
+          "text": "映射·ContextLogout"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e746578744c6f676f757400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextLogout（`ContextLogout` 目标数据元素·注销移除映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextLogout：定义域 ElementOrderSet -> 值域 BoolSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff18",
-          "siHint": 8650774,
-          "siHintHex": "0x840016"
+          "hex": "16",
+          "siHint": 22,
+          "siHintHex": "0x16"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff19",
-          "siHint": 8650775,
-          "siHintHex": "0x840017"
+          "hex": "17",
+          "siHint": 23,
+          "siHintHex": "0x17"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextLogout"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "BoolSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextLogout"
         }
       ]
     },
     {
-      "si": 8650774,
-      "siHex": "0x840016",
-      "showName": "概述·ContextLogout",
+      "si": 22,
+      "siHex": "0x16",
+      "showName": "从总环境检索器摘除指定语境并释放其 SubEES 存储本体。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextLogout"
+          "text": "概述·ContextLogout"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e746578744c6f676f757400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextLogout` 目标数据元素·注销移除映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "从总环境检索器摘除指定语境并释放其 SubEES 存储本体。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff17",
-          "siHint": 8650773,
-          "siHintHex": "0x840015"
+          "hex": "17",
+          "siHint": 23,
+          "siHintHex": "0x17"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff19",
-          "siHint": 8650775,
-          "siHintHex": "0x840017"
+          "hex": "15",
+          "siHint": 21,
+          "siHintHex": "0x15"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] CtxSI（SuperIndex：待注销的语境超索引）；[1] EES（总环境检索器）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "BoolSet（成功摘除并释放返回 true，语境不存在或受保护返回 false）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "从总环境检索器摘除指定语境并释放其 SubEES 存储本体。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "依次执行 LogoutSubEESEES 摘除登记项与 ReleaseSuperIndexSubEES 释放底层页表；调用前须确保无在途轮询节点正签出该语境中的元素，禁止对内核根语境调用。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextLogout\n( CtxSI EES )\nLogoutOk\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextLogout"
         }
       ]
     },
     {
-      "si": 8650775,
-      "siHex": "0x840017",
-      "showName": "手册·ContextLogout",
+      "si": 23,
+      "siHex": "0x17",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextLogout.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextLogout"
+          "text": "手册·ContextLogout"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e746578744c6f676f757400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextLogout 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextLogout.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff17",
-          "siHint": 8650773,
-          "siHintHex": "0x840015"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextLogout\n( CtxSI EES )\nLogoutOk\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "15",
+          "siHint": 21,
+          "siHintHex": "0x15"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextLogout.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextLogout —— `ContextLogout` 目标数据元素·注销移除映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextLogout"
         }
       ]
     },
     {
-      "si": 8650776,
-      "siHex": "0x840018",
-      "showName": "映射·ContextNew",
+      "si": 24,
+      "siHex": "0x18",
+      "showName": "内核在册映射 ContextNew：定义域 NullElementSet -> 值域 SolutionLanguageContextDictionaries。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextNew"
+          "text": "映射·ContextNew"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e746578744e657700"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextNew（`ContextNew` 目标数据元素·新建初始化映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextNew：定义域 NullElementSet -> 值域 SolutionLanguageContextDictionaries。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff1b",
-          "siHint": 8650777,
-          "siHintHex": "0x840019"
+          "hex": "19",
+          "siHint": 25,
+          "siHintHex": "0x19"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff1c",
-          "siHint": 8650778,
-          "siHintHex": "0x84001a"
+          "hex": "1a",
+          "siHint": 26,
+          "siHintHex": "0x1a"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextNew"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "NullElementSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "SolutionLanguageContextDictionaries"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextNew"
         }
       ]
     },
     {
-      "si": 8650777,
-      "siHex": "0x840019",
-      "showName": "概述·ContextNew",
+      "si": 25,
+      "siHex": "0x19",
+      "showName": "构造空的解决方案语境指派字典（SLCD）实例。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextNew"
+          "text": "概述·ContextNew"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e746578744e657700"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextNew` 目标数据元素·新建初始化映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "构造空的解决方案语境指派字典（SLCD）实例。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff1a",
-          "siHint": 8650776,
-          "siHintHex": "0x840018"
+          "hex": "1a",
+          "siHint": 26,
+          "siHintHex": "0x1a"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff1c",
-          "siHint": 8650778,
-          "siHintHex": "0x84001a"
+          "hex": "18",
+          "siHint": 24,
+          "siHintHex": "0x18"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "EmptyElement（空定义域，无需输入参数）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "ElementOrderSet（初始化完毕的空 SLCD 语境字典元素，可供 ContextAssign / ContextInherit 写入）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "构造空的解决方案语境指派字典（SLCD）实例。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "分配全新 SLCD 容器并初始化页表参数，调用方或接收语境槽拥有返回元素所有权。 ElementOrderSet（初始化完毕的空 SLCD 语境字典元素，可供 ContextAssign / ContextInherit 写入）"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextNew\nEmptyElement\nCtxDict\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextNew"
         }
       ]
     },
     {
-      "si": 8650778,
-      "siHex": "0x84001a",
-      "showName": "手册·ContextNew",
+      "si": 26,
+      "siHex": "0x1a",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextNew.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextNew"
+          "text": "手册·ContextNew"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e746578744e657700"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextNew 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextNew.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff1a",
-          "siHint": 8650776,
-          "siHintHex": "0x840018"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextNew\nEmptyElement\nCtxDict\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "18",
+          "siHint": 24,
+          "siHintHex": "0x18"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextNew.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextNew —— `ContextNew` 目标数据元素·新建初始化映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextNew"
         }
       ]
     },
     {
-      "si": 8650779,
-      "siHex": "0x84001b",
-      "showName": "映射·ContextSelect",
+      "si": 27,
+      "siHex": "0x1b",
+      "showName": "内核在册映射 ContextSelect：定义域 ElementOrderSet -> 值域 NullElementSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:ContextSelect"
+          "text": "映射·ContextSelect"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a436f6e7465787453656c65637400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextSelect（`ContextSelect` 目标数据元素·按条件检索定位映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 ContextSelect：定义域 ElementOrderSet -> 值域 NullElementSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1f",
-          "siHint": 6225949,
-          "siHintHex": "0x5f001d"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "07ffba",
-          "siHint": 590008,
-          "siHintHex": "0x900b8"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "82ff1e",
-          "siHint": 8650780,
-          "siHintHex": "0x84001c"
+          "hex": "1c",
+          "siHint": 28,
+          "siHintHex": "0x1c"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff1f",
-          "siHint": 8650781,
-          "siHintHex": "0x84001d"
+          "hex": "1d",
+          "siHint": 29,
+          "siHintHex": "0x1d"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "ContextSelect"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet|KRSPDZ_UMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "NullElementSet"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "映射·ContextSelect"
         }
       ]
     },
     {
-      "si": 8650780,
-      "siHex": "0x84001c",
-      "showName": "概述·ContextSelect",
+      "si": 28,
+      "siHex": "0x1c",
+      "showName": "在语境指派字典（SLCD）中按语境信息键查询已指派的语境超索引。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:ContextSelect"
+          "text": "概述·ContextSelect"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a436f6e7465787453656c65637400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "`ContextSelect` 目标数据元素·按条件检索定位映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "在语境指派字典（SLCD）中按语境信息键查询已指派的语境超索引。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "82ff1d",
-          "siHint": 8650779,
-          "siHintHex": "0x84001b"
+          "hex": "1d",
+          "siHint": 29,
+          "siHintHex": "0x1d"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "82ff1f",
-          "siHint": 8650781,
-          "siHintHex": "0x84001d"
+          "hex": "1b",
+          "siHint": 27,
+          "siHintHex": "0x1b"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] SLCD（语境指派字典元素）；[1] Key（Stream：参数或语境信息键字节流）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "SuperIndex 元素（命中且已指派时返回对应语境 SI 副本；键不存在或尚未指派时返回空元素）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "在语境指派字典（SLCD）中按语境信息键查询已指派的语境超索引。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "纯只读查询原语，不修改 SLCD 内部顺序与槽位；适合在语境构造脚本中检查特定参数是否已获父任务继承。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextSelect\n( CtxDict KeyNameS )\nFoundCtxSI\nTractable"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "概述·ContextSelect"
         }
       ]
     },
     {
-      "si": 8650781,
-      "siHex": "0x84001d",
-      "showName": "手册·ContextSelect",
+      "si": 29,
+      "siHex": "0x1d",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextSelect.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:ContextSelect"
+          "text": "手册·ContextSelect"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a436f6e7465787453656c65637400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "ContextSelect 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Context_Base-Project/Context_Base/ContextSelect.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "82ff1d",
-          "siHint": 8650779,
-          "siHintHex": "0x84001b"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "ContextSelect\n( CtxDict KeyNameS )\nFoundCtxSI\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "1b",
+          "siHint": 27,
+          "siHintHex": "0x1b"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Context_Base-Project/Context_Base/ContextSelect.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "ContextSelect —— `ContextSelect` 目标数据元素·按条件检索定位映射"
-        },
-        {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "手册·ContextSelect"
         }
       ]
     },
     {
-      "si": 8650782,
-      "siHex": "0x84001e",
-      "showName": "连接信息",
+      "si": 30,
+      "siHex": "0x1e",
+      "showName": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"65628\": 8, \"68100\": 8}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 8650756,
-          "qHex": "0x840004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 8650783,
-      "siHex": "0x84001f",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.paradigm_doc|专属映射概述网络|concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"Context_MapOverview_KRS\",\"kbName\":\"语境映射概述知识库\",\"entry\":68106,\"offsetHex\":\"0x840000\",\"objectCount\":32,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"语境映射概述知识库管辖私域段 0x840000，承载 32 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"语境映射概述知识库\",\"Context_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"专职维护 语境知识库（Context_KRS）对外提供的 8 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 Context_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"Context_KRS\":\"语境知识库：提供被描述的 8 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165850,
+          "qHex": "0x180001a",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165851,
+          "qHex": "0x180001b",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"65628\": 8, \"68100\": 8}"
+        }
+      ]
+    },
+    {
+      "si": 31,
+      "siHex": "0x1f",
+      "showName": "【自身范畴认识】语境映射概述知识库（Context_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 语境知识库（Context_KRS）对外提供的 8 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "【自身范畴认识】语境映射概述知识库（Context_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 语境知识库（Context_KRS）对外提供的 8 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
         },
         {
-          "q": 8650756,
-          "qHex": "0x840004",
+          "q": 25165852,
+          "qHex": "0x180001c",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Context_MapOverview_KRS\",\"kbName\":\"语境映射概述知识库\",\"entry\":68106,\"offsetHex\":\"0x840000\",\"objectCount\":32,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"语境映射概述知识库管辖私域段 0x840000，承载 32 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"语境映射概述知识库\",\"Context_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 语境知识库（Context_KRS）对外提供的 8 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 Context_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"Context_KRS\":\"语境知识库：提供被描述的 8 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 32,
+      "siHex": "0x20",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "030000000009060100000007"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "03000000000906010000000a"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "03000000000906010000001d"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "03000000000906010000000b"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "02000000ff5d0100000096"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "03000000000906010000000c"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "03000000000906010000000e"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000009060100000010"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "030000000009060100000011"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000009060100000012"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "030000000009060100000013"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "030000000009060100000008"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "03000000000906010000000d"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "030000000009060100000014"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "030000000009060100000015"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "030000000009060100000016"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "030000000009060100000017"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "030000000009060100000018"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "030000000009060100000009"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "03000000000906010000000f"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "030000000009060100000019"
+        },
+        {
+          "q": 25165849,
+          "qHex": "0x1800019",
+          "kind": "hex",
+          "hex": "03000000000906010000001a"
+        },
+        {
+          "q": 25165850,
+          "qHex": "0x180001a",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

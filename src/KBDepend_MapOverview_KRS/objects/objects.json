@@ -1,1442 +1,1661 @@
 {
   "formatVersion": 1,
   "kbId": "KBDepend_MapOverview_KRS",
-  "isiOffset": "0x8C0000",
-  "objectCount": 23,
-  "mergedSha256": "e2e22be07c96487d5a5e91bb58fbc3b9d0d11c6d61dba4387d24e97963d69dbe",
+  "isiOffset": "0x000000",
+  "objectCount": 24,
+  "mergedSha256": "800e1e7f30c8d7d39ff3de51850d35a63309873865b945db1f22aa15981d71cd",
   "objects": [
     {
-      "si": 9175040,
-      "siHex": "0x8c0000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 9175042,
-          "qHex": "0x8c0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000008aff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 9175041,
-      "siHex": "0x8c0001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 9175042,
-          "qHex": "0x8c0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000008aff03030000008aff02030000008aff18"
+          "hex": "01000000010000000101000000000100000017"
         },
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 9175042,
-      "siHex": "0x8c0002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 9175043,
-      "siHex": "0x8c0003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 9175042,
-          "qHex": "0x8c0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000008aff02030000008aff18"
+          "hex": "0100000001000000000100000017"
         },
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 9175044,
-      "siHex": "0x8c0004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "17",
+          "siHint": 23,
+          "siHintHex": "0x17"
         }
       ]
     },
     {
-      "si": 9175045,
-      "siHex": "0x8c0005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 9175042,
-          "qHex": "0x8c0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 9175046,
-      "siHex": "0x8c0006",
-      "showName": "映射·KBDependBuildTopoPlan",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "内核在册映射 KBDependBuildTopoPlan：定义域 UniversalSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBDependBuildTopoPlan"
+          "text": "映射·KBDependBuildTopoPlan"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b42446570656e644275696c64546f706f506c616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependBuildTopoPlan（目标知识库前置依赖 DAG 拓扑加载计划构造映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBDependBuildTopoPlan：定义域 UniversalSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "58042b",
-          "siHint": 5834025,
-          "siHintHex": "0x590529"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8aff09",
-          "siHint": 9175047,
-          "siHintHex": "0x8c0007"
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff0a",
-          "siHint": 9175048,
-          "siHintHex": "0x8c0008"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBDependBuildTopoPlan"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "UniversalSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "映射·KBDependBuildTopoPlan"
         }
       ]
     },
     {
-      "si": 9175047,
-      "siHex": "0x8c0007",
-      "showName": "概述·KBDependBuildTopoPlan",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "递归解析目标知识库在名录中的所有直接与传递前置依赖（A → {B,C} → D），执行三色 DFS 环检测并生成『被依赖者优先、无重复』的线性拓扑挂载序列。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBDependBuildTopoPlan"
+          "text": "概述·KBDependBuildTopoPlan"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b42446570656e644275696c64546f706f506c616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "目标知识库前置依赖 DAG 拓扑加载计划构造映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "递归解析目标知识库在名录中的所有直接与传递前置依赖（A → {B,C} → D），执行三色 DFS 环检测并生成『被依赖者优先、无重复』的线性拓扑挂载序列。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff08",
-          "siHint": 9175046,
-          "siHintHex": "0x8c0006"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8aff0a",
-          "siHint": 9175048,
-          "siHintHex": "0x8c0008"
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] TargetKBId（UTF-8 字符串流：请求加载的根目标知识库 ID）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "3 槽 ElementOrder：[0] ok:UInt(1=无环合法,0=缺失或存在环)；[1] planId:UInt（计划句柄）；[2] totalSteps:UInt（拓扑序列长度）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "递归解析目标知识库在名录中的所有直接与传递前置依赖（A → {B,C} → D），执行三色 DFS 环检测并生成『被依赖者优先、无重复』的线性拓扑挂载序列。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "自动跳过已处于挂载态的静态种子库，将拓扑队列暂存于 planId 会话句柄供脚本循环逐项消费。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependBuildTopoPlan\nInElem\nOutElem\nTractable"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "概述·KBDependBuildTopoPlan"
         }
       ]
     },
     {
-      "si": 9175048,
-      "siHex": "0x8c0008",
-      "showName": "手册·KBDependBuildTopoPlan",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependBuildTopoPlan.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBDependBuildTopoPlan"
+          "text": "手册·KBDependBuildTopoPlan"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b42446570656e644275696c64546f706f506c616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependBuildTopoPlan 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependBuildTopoPlan.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8aff08",
-          "siHint": 9175046,
-          "siHintHex": "0x8c0006"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependBuildTopoPlan\nInElem\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependBuildTopoPlan.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBDependBuildTopoPlan —— 目标知识库前置依赖 DAG 拓扑加载计划构造映射"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "手册·KBDependBuildTopoPlan"
         }
       ]
     },
     {
-      "si": 9175049,
-      "siHex": "0x8c0009",
-      "showName": "映射·KBDependCheckReverseRefs",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "内核在册映射 KBDependCheckReverseRefs：定义域 UniversalSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBDependCheckReverseRefs"
+          "text": "映射·KBDependCheckReverseRefs"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b42446570656e64436865636b526576657273655265667300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependCheckReverseRefs（知识库逆向被依赖引用安全检查映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBDependCheckReverseRefs：定义域 UniversalSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "58042b",
-          "siHint": 5834025,
-          "siHintHex": "0x590529"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8aff0c",
-          "siHint": 9175050,
-          "siHintHex": "0x8c000a"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff0d",
-          "siHint": 9175051,
-          "siHintHex": "0x8c000b"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBDependCheckReverseRefs"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "UniversalSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "映射·KBDependCheckReverseRefs"
         }
       ]
     },
     {
-      "si": 9175050,
-      "siHex": "0x8c000a",
-      "showName": "概述·KBDependCheckReverseRefs",
+      "si": 10,
+      "siHex": "0xa",
+      "showName": "扫描全部当前已挂载的知识库，统计有多少个活动上游知识库直接依赖目标库，用于卸载前阻断（409）或级联卸载决策。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBDependCheckReverseRefs"
+          "text": "概述·KBDependCheckReverseRefs"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b42446570656e64436865636b526576657273655265667300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "知识库逆向被依赖引用安全检查映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "扫描全部当前已挂载的知识库，统计有多少个活动上游知识库直接依赖目标库，用于卸载前阻断（409）或级联卸载决策。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff0b",
-          "siHint": 9175049,
-          "siHintHex": "0x8c0009"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8aff0d",
-          "siHint": 9175051,
-          "siHintHex": "0x8c000b"
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] TargetKBId（UTF-8 字符串流：拟卸载的目标知识库 ID）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "3 槽 ElementOrder：[0] activeDependentCount:UInt（当前已挂载且依赖本库的上游库数量）；[1] firstDependentKBId:Stream；[2] isSeedProtected:UInt(0/1)"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "扫描全部当前已挂载的知识库，统计有多少个活动上游知识库直接依赖目标库，用于卸载前阻断（409）或级联卸载决策。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "同时检查 DependKBIds 符号列表与 AnchorUid 数值依赖表，确保零漏判。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependCheckReverseRefs\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "概述·KBDependCheckReverseRefs"
         }
       ]
     },
     {
-      "si": 9175051,
-      "siHex": "0x8c000b",
-      "showName": "手册·KBDependCheckReverseRefs",
+      "si": 11,
+      "siHex": "0xb",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependCheckReverseRefs.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBDependCheckReverseRefs"
+          "text": "手册·KBDependCheckReverseRefs"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b42446570656e64436865636b526576657273655265667300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependCheckReverseRefs 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependCheckReverseRefs.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8aff0b",
-          "siHint": 9175049,
-          "siHintHex": "0x8c0009"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependCheckReverseRefs\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependCheckReverseRefs.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBDependCheckReverseRefs —— 知识库逆向被依赖引用安全检查映射"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "手册·KBDependCheckReverseRefs"
         }
       ]
     },
     {
-      "si": 9175052,
-      "siHex": "0x8c000c",
-      "showName": "映射·KBDependDrainMidPrereqs",
+      "si": 12,
+      "siHex": "0xc",
+      "showName": "内核在册映射 KBDependDrainMidPrereqs：定义域 UniversalSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBDependDrainMidPrereqs"
+          "text": "映射·KBDependDrainMidPrereqs"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b42446570656e64447261696e4d69645072657265717300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependDrainMidPrereqs（拓扑计划中间层未挂载前置依赖批量排空挂载映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBDependDrainMidPrereqs：定义域 UniversalSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "58042b",
-          "siHint": 5834025,
-          "siHintHex": "0x590529"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8aff0f",
-          "siHint": 9175053,
-          "siHintHex": "0x8c000d"
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff10",
-          "siHint": 9175054,
-          "siHintHex": "0x8c000e"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBDependDrainMidPrereqs"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "UniversalSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "映射·KBDependDrainMidPrereqs"
         }
       ]
     },
     {
-      "si": 9175053,
-      "siHex": "0x8c000d",
-      "showName": "概述·KBDependDrainMidPrereqs",
+      "si": 13,
+      "siHex": "0xd",
+      "showName": "按拓扑顺序遍历计划中除末尾根目标库以外的所有未挂载中间前置依赖库（含必要远端拉取）并依次完成单库挂载，确保根目标库挂载前全部依赖 100% 就位。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBDependDrainMidPrereqs"
+          "text": "概述·KBDependDrainMidPrereqs"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b42446570656e64447261696e4d69645072657265717300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "拓扑计划中间层未挂载前置依赖批量排空挂载映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "按拓扑顺序遍历计划中除末尾根目标库以外的所有未挂载中间前置依赖库（含必要远端拉取）并依次完成单库挂载，确保根目标库挂载前全部依赖 100% 就位。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff0e",
-          "siHint": 9175052,
-          "siHintHex": "0x8c000c"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8aff10",
-          "siHint": 9175054,
-          "siHintHex": "0x8c000e"
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "2 槽 ElementOrder：[0] Engine（KRSPollingDrivenZero 或空元素）；[1] PlanId（拓扑计划句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "4B UInt 元素（本次排空并成功挂载的中间前置依赖知识库数量）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "按拓扑顺序遍历计划中除末尾根目标库以外的所有未挂载中间前置依赖库（含必要远端拉取）并依次完成单库挂载，确保根目标库挂载前全部依赖 100% 就位。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "支持任意深度多层依赖 DAG，若任一前置库远端同步或挂载失败则立即中止并保留错误现场。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependDrainMidPrereqs\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "概述·KBDependDrainMidPrereqs"
         }
       ]
     },
     {
-      "si": 9175054,
-      "siHex": "0x8c000e",
-      "showName": "手册·KBDependDrainMidPrereqs",
+      "si": 14,
+      "siHex": "0xe",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependDrainMidPrereqs.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBDependDrainMidPrereqs"
+          "text": "手册·KBDependDrainMidPrereqs"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b42446570656e64447261696e4d69645072657265717300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependDrainMidPrereqs 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependDrainMidPrereqs.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8aff0e",
-          "siHint": 9175052,
-          "siHintHex": "0x8c000c"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependDrainMidPrereqs\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependDrainMidPrereqs.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBDependDrainMidPrereqs —— 拓扑计划中间层未挂载前置依赖批量排空挂载映射"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "手册·KBDependDrainMidPrereqs"
         }
       ]
     },
     {
-      "si": 9175055,
-      "siHex": "0x8c000f",
-      "showName": "映射·KBDependPlanNext",
+      "si": 15,
+      "siHex": "0xf",
+      "showName": "内核在册映射 KBDependPlanNext：定义域 ElementOrderSet -> 值域 ElementOrderSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBDependPlanNext"
+          "text": "映射·KBDependPlanNext"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b42446570656e64506c616e4e65787400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependPlanNext（依赖拓扑加载计划逐项游标推进映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBDependPlanNext：定义域 ElementOrderSet -> 值域 ElementOrderSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "58042b",
-          "siHint": 5834025,
-          "siHintHex": "0x590529"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8aff12",
-          "siHint": 9175056,
-          "siHintHex": "0x8c0010"
+          "hex": "10",
+          "siHint": 16,
+          "siHintHex": "0x10"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff13",
-          "siHint": 9175057,
-          "siHintHex": "0x8c0011"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBDependPlanNext"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "映射·KBDependPlanNext"
         }
       ]
     },
     {
-      "si": 9175056,
-      "siHex": "0x8c0010",
-      "showName": "概述·KBDependPlanNext",
+      "si": 16,
+      "siHex": "0x10",
+      "showName": "从指定依赖拓扑计划句柄中按『底层前置依赖 → 顶层目标库』顺序弹出下一个待『只加载（KBLoadOnlySingle）』的知识库 ID。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBDependPlanNext"
+          "text": "概述·KBDependPlanNext"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b42446570656e64506c616e4e65787400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "依赖拓扑加载计划逐项游标推进映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "从指定依赖拓扑计划句柄中按『底层前置依赖 → 顶层目标库』顺序弹出下一个待『只加载（KBLoadOnlySingle）』的知识库 ID。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff11",
-          "siHint": 9175055,
-          "siHintHex": "0x8c000f"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8aff13",
-          "siHint": 9175057,
-          "siHintHex": "0x8c0011"
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] PlanId（4B UInt 或数字字符串流：由 KBDependBuildTopoPlan 返回的计划句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "3 槽 ElementOrder：[0] hasMore:UInt(1=取出下一依赖库,0=队列已排空)；[1] currentKBId:Stream；[2] remainingCount:UInt"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "从指定依赖拓扑计划句柄中按『底层前置依赖 → 顶层目标库』顺序弹出下一个待『只加载（KBLoadOnlySingle）』的知识库 ID。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "游标原子递增，天然保证钻石型共享依赖（D 被 B、C 共同依赖）在单次计划中只被弹出一次。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependPlanNext\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "概述·KBDependPlanNext"
         }
       ]
     },
     {
-      "si": 9175057,
-      "siHex": "0x8c0011",
-      "showName": "手册·KBDependPlanNext",
+      "si": 17,
+      "siHex": "0x11",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependPlanNext.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBDependPlanNext"
+          "text": "手册·KBDependPlanNext"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b42446570656e64506c616e4e65787400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependPlanNext 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependPlanNext.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8aff11",
-          "siHint": 9175055,
-          "siHintHex": "0x8c000f"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependPlanNext\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependPlanNext.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBDependPlanNext —— 依赖拓扑加载计划逐项游标推进映射"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "手册·KBDependPlanNext"
         }
       ]
     },
     {
-      "si": 9175058,
-      "siHex": "0x8c0012",
-      "showName": "映射·KBDependReleasePlan",
+      "si": 18,
+      "siHex": "0x12",
+      "showName": "内核在册映射 KBDependReleasePlan：定义域 UniversalSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBDependReleasePlan"
+          "text": "映射·KBDependReleasePlan"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b42446570656e6452656c65617365506c616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependReleasePlan（依赖拓扑分析计划句柄析构释放映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBDependReleasePlan：定义域 UniversalSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "58042b",
-          "siHint": 5834025,
-          "siHintHex": "0x590529"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8aff15",
-          "siHint": 9175059,
-          "siHintHex": "0x8c0013"
+          "hex": "13",
+          "siHint": 19,
+          "siHintHex": "0x13"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff16",
-          "siHint": 9175060,
-          "siHintHex": "0x8c0014"
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBDependReleasePlan"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "UniversalSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "映射·KBDependReleasePlan"
         }
       ]
     },
     {
-      "si": 9175059,
-      "siHex": "0x8c0013",
-      "showName": "概述·KBDependReleasePlan",
+      "si": 19,
+      "siHex": "0x13",
+      "showName": "在拓扑加载流水线收尾阶段销毁临时依赖分析计划缓冲区，释放内存会话资源。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBDependReleasePlan"
+          "text": "概述·KBDependReleasePlan"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b42446570656e6452656c65617365506c616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "依赖拓扑分析计划句柄析构释放映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "在拓扑加载流水线收尾阶段销毁临时依赖分析计划缓冲区，释放内存会话资源。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8aff14",
-          "siHint": 9175058,
-          "siHintHex": "0x8c0012"
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8aff16",
-          "siHint": 9175060,
-          "siHintHex": "0x8c0014"
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] PlanId（4B UInt 或数字字符串流：待回收的计划句柄）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "4B UInt 元素（1=成功释放，0=句柄不存在）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "在拓扑加载流水线收尾阶段销毁临时依赖分析计划缓冲区，释放内存会话资源。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "幂等清理 gLcTopoPlans 映射表条目。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependReleasePlan\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "概述·KBDependReleasePlan"
         }
       ]
     },
     {
-      "si": 9175060,
-      "siHex": "0x8c0014",
-      "showName": "手册·KBDependReleasePlan",
+      "si": 20,
+      "siHex": "0x14",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependReleasePlan.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBDependReleasePlan"
+          "text": "手册·KBDependReleasePlan"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b42446570656e6452656c65617365506c616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBDependReleasePlan 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependReleasePlan.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8aff14",
-          "siHint": 9175058,
-          "siHintHex": "0x8c0012"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBDependReleasePlan\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "12",
+          "siHint": 18,
+          "siHintHex": "0x12"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBDependReleasePlan.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBDependReleasePlan —— 依赖拓扑分析计划句柄析构释放映射"
-        },
-        {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "手册·KBDependReleasePlan"
         }
       ]
     },
     {
-      "si": 9175061,
-      "siHex": "0x8c0015",
-      "showName": "连接信息",
+      "si": 21,
+      "siHex": "0x15",
+      "showName": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"66237\": 5, \"68100\": 5}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 9175062,
-      "siHex": "0x8c0016",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.paradigm_doc|专属映射概述网络|concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"KBDepend_MapOverview_KRS\",\"kbName\":\"知识库依赖分析映射概述知识库\",\"entry\":68114,\"offsetHex\":\"0x8C0000\",\"objectCount\":23,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"知识库依赖分析映射概述知识库管辖私域段 0x8C0000，承载 23 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"知识库依赖分析映射概述知识库\",\"KBDepend_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"专职维护 知识库依赖分析知识库（KBDepend_KRS）对外提供的 5 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBDepend_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBDepend_KRS\":\"知识库依赖分析知识库：提供被描述的 5 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165850,
+          "qHex": "0x180001a",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165851,
+          "qHex": "0x180001b",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"66237\": 5, \"68100\": 5}"
+        }
+      ]
+    },
+    {
+      "si": 22,
+      "siHex": "0x16",
+      "showName": "【自身范畴认识】知识库依赖分析映射概述知识库（KBDepend_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 知识库依赖分析知识库（KBDepend_KRS）对外提供的 5 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "【自身范畴认识】知识库依赖分析映射概述知识库（KBDepend_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 知识库依赖分析知识库（KBDepend_KRS）对外提供的 5 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
         },
         {
-          "q": 9175044,
-          "qHex": "0x8c0004",
+          "q": 25165852,
+          "qHex": "0x180001c",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"KBDepend_MapOverview_KRS\",\"kbName\":\"知识库依赖分析映射概述知识库\",\"entry\":68114,\"offsetHex\":\"0x8C0000\",\"objectCount\":23,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"知识库依赖分析映射概述知识库管辖私域段 0x8C0000，承载 23 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"知识库依赖分析映射概述知识库\",\"KBDepend_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 知识库依赖分析知识库（KBDepend_KRS）对外提供的 5 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBDepend_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBDepend_KRS\":\"知识库依赖分析知识库：提供被描述的 5 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 23,
+      "siHex": "0x17",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "030000000009060100000007"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "03000000000906010000000a"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "03000000000906010000001c"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "03000000000906010000000b"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "030000000001bf020000000427"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "03000000000906010000000c"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "03000000000906010000000e"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000009060100000010"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "030000000009060100000011"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000009060100000012"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "030000000009060100000013"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "030000000009060100000008"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "03000000000906010000000d"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "030000000009060100000014"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "030000000009060100000015"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "030000000009060100000016"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "030000000009060100000017"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "030000000009060100000018"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "030000000009060100000009"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "03000000000906010000000f"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "030000000009060100000019"
+        },
+        {
+          "q": 25165849,
+          "qHex": "0x1800019",
+          "kind": "hex",
+          "hex": "03000000000906010000001a"
+        },
+        {
+          "q": 25165850,
+          "qHex": "0x180001a",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

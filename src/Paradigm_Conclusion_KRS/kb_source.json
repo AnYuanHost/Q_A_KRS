@@ -4,8 +4,8 @@
   "name": "范式结论知识库",
   "anchoring": {
     "anchorUid": 66201,
-    "isiOffset": "0x420000",
-    "dictSI": 4325379
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -25,8 +25,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 99,
-  "mergedSha256": "a980411e1a949b02e09ec9bbc6391e8ce5f92fa53b0c4994f9d3b3469061da57",
+  "objectCount": 101,
+  "mergedSha256": "82b6244679d915787a007a3fcaa687c949548899c4dbac57ac21494dc5dcefe5",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -39,13 +39,14 @@
     "ParadigmConclusionTrace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/paradigm_conclusion_gen.py",
     "spec/paradigm_p05_spec.json"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.paradigm_doc",

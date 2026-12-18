@@ -4,8 +4,8 @@
   "name": "解决方案概述调试知识库",
   "anchoring": {
     "anchorUid": 68133,
-    "isiOffset": "0x7C0000",
-    "dictSI": 8126467
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 41,
-  "mergedSha256": "868cf65f197625a6e6d8dcec7b7156559fc584c177a28bea63112ba243ef15d6",
+  "objectCount": 42,
+  "mergedSha256": "fef77a5f46b961672dc14d9fdbb2348df95c0bf443fd480ac02b7ffa0181743d",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -34,13 +34,14 @@
     "SolutionOverviewResolveStep_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/map_overview_curated.py",
     "spec/solution_overview_tool.py",
     "spec/solution_overview_verify.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

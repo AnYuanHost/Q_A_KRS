@@ -4,8 +4,8 @@
   "name": "计算调试知识库",
   "anchoring": {
     "anchorUid": 66207,
-    "isiOffset": "0x600000",
-    "dictSI": 6291459
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 224,
-  "mergedSha256": "b2ef5ad1386a5150170aaf318af79f930452c51d791469832ebe7029dd2a0489",
+  "objectCount": 225,
+  "mergedSha256": "87825ed85964e20e331ec03d6dc834a82481a99db3b121f8fbe21c209c967a29",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -45,6 +45,7 @@
     "RealCalc_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -52,8 +53,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

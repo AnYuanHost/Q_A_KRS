@@ -4,8 +4,8 @@
   "name": "子智能体知识库",
   "anchoring": {
     "anchorUid": 66193,
-    "isiOffset": "0x3A0000",
-    "dictSI": 3801091
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": true,
   "dllPath": "..\\..\\x64\\Debug\\SubAgent_Base.dll",
   "objectsSource": "objects/objects.json",
-  "objectCount": 192,
-  "mergedSha256": "829a531d5eaf02ae012ad41c7ee942f299114592f3970bedeba243cb92b41bdb",
+  "objectCount": 193,
+  "mergedSha256": "1f0b5fccc8f9b903eb0bc7aa55ce4ebb9116a59abc15b94086a75cdce1853134",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "SubAgent_Base/h.cpp",
   "cppFiles": [
@@ -68,6 +68,7 @@
     "SubAgentRetire"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_tool.py",
     "spec/plugin_map_docs_gen.py",
@@ -76,8 +77,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.agent_monitor",

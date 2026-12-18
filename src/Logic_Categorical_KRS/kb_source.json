@@ -4,8 +4,8 @@
   "name": "直言命题逻辑知识库",
   "anchoring": {
     "anchorUid": 66167,
-    "isiOffset": "0x310000",
-    "dictSI": 3211267
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 66,
-  "mergedSha256": "3808422d3f772fa18e52fe974b7dcf4e40852b4cb6f8aa92af483b1b96ee9591",
+  "objectCount": 67,
+  "mergedSha256": "0c0159de7621b562faaf3d630e53f5fdc0f4a0b5bb6bfef49581d5b87e85ac82",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -31,13 +31,14 @@
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/logic_kb_gen.py",
     "spec/logic_l02_spec.json"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

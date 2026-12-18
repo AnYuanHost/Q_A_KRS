@@ -4,8 +4,8 @@
   "name": "Calc_KRS",
   "anchoring": {
     "anchorUid": 66139,
-    "isiOffset": "0x0E0000",
-    "dictSI": 917507
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [],
@@ -15,8 +15,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 1998,
-  "mergedSha256": "c1859d7e0c6562981cd990f03defdf3b626980cf8f2d6c7b07e59a67275ea0f5",
+  "objectCount": 1999,
+  "mergedSha256": "ea1d089bbbde991d7c226e129b2bf144fceeb4f9c4224e82da796e9c79568898",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -51,14 +51,15 @@
     "RealCalcToIntSub"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/map_overview_tool.py",
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

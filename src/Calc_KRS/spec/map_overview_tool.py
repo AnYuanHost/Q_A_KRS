@@ -103,6 +103,7 @@ PROVIDER_OVERVIEW_DEFS = [
     ("UiFrame_KRS", "UiFrame_MapOverview_KRS", "界面框架映射概述知识库", 0x9B0000, "界面框架知识库"),
     ("UiRender_KRS", "UiRender_MapOverview_KRS", "界面渲染映射概述知识库", 0x9C0000, "界面渲染知识库"),
     ("SandboxDebug_KRS", "SandboxDebug_MapOverview_KRS", "沙盒调试映射概述知识库", 0x9D0000, "沙盒调试知识库"),
+    ("DemoCase_KRS", "DemoCase_MapOverview_KRS", "演示案例映射概述知识库", 0xA60000, "演示案例知识库"),
 ]
 
 PROVIDER_TO_OV_DEF = {p: (ov_id, ov_nm, off, p_nm) for p, ov_id, ov_nm, off, p_nm in PROVIDER_OVERVIEW_DEFS}
@@ -114,8 +115,16 @@ def log(msg):
 
 def write_utf8(path, text):
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
-    with open(path, "wb") as f:
-        f.write(text.encode("utf-8"))
+    data = text.encode("utf-8")
+    for attempt in range(8):
+        try:
+            with open(path, "wb") as f:
+                f.write(data)
+            return
+        except OSError:
+            if attempt == 7:
+                raise
+            time.sleep(0.15)
 
 
 # -----------------------------------------------------------------------------
@@ -534,6 +543,8 @@ def classify_provider_kb(map_name, cpp_info):
         return "SandboxDebug_KRS"
     if map_name in ("MapSearcherEnum", "MapOverviewQuery", "MapOverviewSync", "MapOverviewAudit"):
         return "MapOverview_KRS"
+    if map_name in ("DemoStageBegin", "DemoThrowPrepare", "DemoSolveVerify", "DemoStageFinalize", "DemoCaseCatalogQuery"):
+        return "DemoCase_KRS"
     if map_name.startswith("ConstantLogin"):
         return "Constant_KRS"
     if map_name in (
@@ -1554,10 +1565,17 @@ def cmd_build_all(_args):
 
         # Archive `.lan/.pi` solutions for MapOverview_KRS and MapOverview_Debug_KRS in builder daemon!
         archived_dirs = {}
+        ok_kl0, kl_raw0 = svc.call("kbase.list", {}, timeout=20, quiet=True)
+        mounted_by_nm = {r.get("name"): int(r.get("id") or 0) for r in (epi.to_py(kl_raw0) if ok_kl0 else []) if isinstance(r, dict)}
         for kb_id, kb_nm, kb_off, stems in [
             (CENTRAL_KB_ID, CENTRAL_KB_NAME, CENTRAL_OFFSET, central_sol_stems),
             (DEBUG_KB_ID, DEBUG_KB_NAME, DEBUG_OFFSET, debug_sol_stems),
         ]:
+            if mounted_by_nm.get(kb_nm):
+                svc.call("assist.kb.unregister", {"entry": mounted_by_nm[kb_nm]}, timeout=15, quiet=True)
+            b_kb_dir = os.path.join(work_root, "KRS", kb_id)
+            if os.path.isdir(b_kb_dir):
+                shutil.rmtree(b_kb_dir, ignore_errors=True)
             ok_cr, pay_cr = svc.call(
                 "assist.kb.create",
                 {
@@ -1569,7 +1587,7 @@ def cmd_build_all(_args):
                 timeout=30,
                 quiet=True,
             )
-            assert ok_cr, f"assist.kb.create {kb_id} failed"
+            assert ok_cr, f"assist.kb.create {kb_id} failed: {pay_cr}"
             cr_py = epi.to_py(pay_cr)
             ent_u = int(cr_py.get("entry") or cr_py.get("id") or 0)
             ctx_u = int(cr_py.get("context") or 0)
@@ -2026,6 +2044,25 @@ def format_frontend_entry(r, prov_id, prov_zh, ov_id, ov_nm, s_m, s_o, s_d, s_sr
 def make_catalog_entry(
     kb_id, name, uid, offset, depends, depend_ids, has_solutions, load_profile, sha, domain, summary, keywords
 ):
+    prev_e = {}
+    if os.path.isfile(REG_PATH):
+        try:
+            with open(REG_PATH, encoding="utf-8") as _rf:
+                for it in json.load(_rf).get("entries", []):
+                    if it.get("kbId") == kb_id:
+                        prev_e = it
+                        break
+        except Exception:
+            prev_e = {}
+    prev_art = dict(prev_e.get("artifact") or {})
+    prev_vi = dict(prev_e.get("versionInfo") or {})
+    is_central_dll = kb_id == CENTRAL_KB_ID or bool(prev_art.get("hasDll"))
+    dll_path = prev_art.get("dllPath") or ("..\\..\\x64\\Debug\\MapOverview_Base.dll" if kb_id == CENTRAL_KB_ID else "")
+    eff_profile = "FullFeatured" if is_central_dll else load_profile
+    prev_vi.setdefault("rev", 2)
+    prev_vi.setdefault("semver", "1.1.0")
+    prev_vi["manifestSha256"] = sha
+    prev_vi.setdefault("originChannel", "local")
     return {
         "kbId": kb_id,
         "name": name,
@@ -2040,23 +2077,18 @@ def make_catalog_entry(
             "storageKind": "merged",
             "localFolder": f"..\\..\\KRS\\{kb_id}",
             "relativeEntry": "merged.txt",
-            "hasDll": False,
-            "dllPath": "",
+            "hasDll": bool(is_central_dll),
+            "dllPath": dll_path if is_central_dll else "",
             "hasSolutions": bool(has_solutions),
             "hasBranchFilters": False,
             "isLocalized": True,
-            "loadProfile": load_profile,
+            "loadProfile": eff_profile,
         },
         "dependencies": {
             "depends": [int(x) for x in depends],
             "dependKBIds": list(depend_ids),
         },
-        "versionInfo": {
-            "rev": 1,
-            "semver": "1.0.0",
-            "manifestSha256": sha,
-            "originChannel": "local",
-        },
+        "versionInfo": prev_vi,
         "evalProfile": {
             "domain": domain,
             "summary": summary,

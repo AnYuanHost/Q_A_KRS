@@ -1,1197 +1,1416 @@
 {
   "formatVersion": 1,
   "kbId": "KBSync_MapOverview_KRS",
-  "isiOffset": "0x8E0000",
-  "objectCount": 20,
-  "mergedSha256": "b20b67ff23975d051be929e433f7f604b305e5098eccd24f382bd2370bea11c6",
+  "isiOffset": "0x000000",
+  "objectCount": 21,
+  "mergedSha256": "75fce00ad11aa6e934e3d59060287588ab216aeb3e5974c2677cbd851ceb6a4e",
   "objects": [
     {
-      "si": 9306112,
-      "siHex": "0x8e0000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 9306114,
-          "qHex": "0x8e0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000008cff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 9306113,
-      "siHex": "0x8e0001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 9306114,
-          "qHex": "0x8e0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000008cff03030000008cff02030000008cff15"
+          "hex": "01000000010000000101000000000100000014"
         },
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 9306114,
-      "siHex": "0x8e0002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 9306115,
-      "siHex": "0x8e0003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 9306114,
-          "qHex": "0x8e0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000008cff02030000008cff15"
+          "hex": "0100000001000000000100000014"
         },
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 9306116,
-      "siHex": "0x8e0004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "14",
+          "siHint": 20,
+          "siHintHex": "0x14"
         }
       ]
     },
     {
-      "si": 9306117,
-      "siHex": "0x8e0005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 9306114,
-          "qHex": "0x8e0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 9306118,
-      "siHex": "0x8e0006",
-      "showName": "映射·KBSyncAtomicCommitKB",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "内核在册映射 KBSyncAtomicCommitKB：定义域 ElementOrderSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBSyncAtomicCommitKB"
+          "text": "映射·KBSyncAtomicCommitKB"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b4253796e6341746f6d6963436f6d6d69744b4200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncAtomicCommitKB（暂存知识库包（含全局方案与插件 DLL）原子落位安装映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBSyncAtomicCommitKB：定义域 ElementOrderSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "5a042a",
-          "siHint": 5965096,
-          "siHintHex": "0x5b0528"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8cff09",
-          "siHint": 9306119,
-          "siHintHex": "0x8e0007"
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff0a",
-          "siHint": 9306120,
-          "siHintHex": "0x8e0008"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBSyncAtomicCommitKB"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "映射·KBSyncAtomicCommitKB"
         }
       ]
     },
     {
-      "si": 9306119,
-      "siHex": "0x8e0007",
-      "showName": "概述·KBSyncAtomicCommitKB",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "将 KB_Staging 中经校验通过的知识库文件原子部署至 KRS/<KBId>/，同时恢复关联的 KRS/Data/KRS_Solution/*.{lan,pi} 与 x64/Debug/*.dll，失败时自动从 .bak 回滚。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBSyncAtomicCommitKB"
+          "text": "概述·KBSyncAtomicCommitKB"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b4253796e6341746f6d6963436f6d6d69744b4200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "暂存知识库包（含全局方案与插件 DLL）原子落位安装映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "将 KB_Staging 中经校验通过的知识库文件原子部署至 KRS/<KBId>/，同时恢复关联的 KRS/Data/KRS_Solution/*.{lan,pi} 与 x64/Debug/*.dll，失败时自动从 .bak 回滚。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff08",
-          "siHint": 9306118,
-          "siHintHex": "0x8e0006"
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8cff0a",
-          "siHint": 9306120,
-          "siHintHex": "0x8e0008"
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "2 槽 ElementOrder：[0] TargetKBId:Stream；[1] ExpectedSha256:Stream（可选期望哈希）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "4B UInt 元素（1=原子替换安装成功并更新名录 isLocalized=true，500=校验或落位失败并回滚备份）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "将 KB_Staging 中经校验通过的知识库文件原子部署至 KRS/<KBId>/，同时恢复关联的 KRS/Data/KRS_Solution/*.{lan,pi} 与 x64/Debug/*.dll，失败时自动从 .bak 回滚。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "对 Windows 进程已映射锁定的旧 DLL 支持先重命名为 .old_locked 再拷入新版 DLL，支持在线热替换。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncAtomicCommitKB\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "概述·KBSyncAtomicCommitKB"
         }
       ]
     },
     {
-      "si": 9306120,
-      "siHex": "0x8e0008",
-      "showName": "手册·KBSyncAtomicCommitKB",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncAtomicCommitKB.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBSyncAtomicCommitKB"
+          "text": "手册·KBSyncAtomicCommitKB"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b4253796e6341746f6d6963436f6d6d69744b4200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncAtomicCommitKB 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncAtomicCommitKB.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8cff08",
-          "siHint": 9306118,
-          "siHintHex": "0x8e0006"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncAtomicCommitKB\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncAtomicCommitKB.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBSyncAtomicCommitKB —— 暂存知识库包（含全局方案与插件 DLL）原子落位安装映射"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "手册·KBSyncAtomicCommitKB"
         }
       ]
     },
     {
-      "si": 9306121,
-      "siHex": "0x8e0009",
-      "showName": "映射·KBSyncCommitRoster",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "内核在册映射 KBSyncCommitRoster：定义域 UniversalSet -> 值域 UIntSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBSyncCommitRoster"
+          "text": "映射·KBSyncCommitRoster"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b4253796e63436f6d6d6974526f7374657200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncCommitRoster（暂存远端知识库名单合并入本地名录映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBSyncCommitRoster：定义域 UniversalSet -> 值域 UIntSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "5a042a",
-          "siHint": 5965096,
-          "siHintHex": "0x5b0528"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8cff0c",
-          "siHint": 9306122,
-          "siHintHex": "0x8e000a"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff0d",
-          "siHint": 9306123,
-          "siHintHex": "0x8e000b"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBSyncCommitRoster"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "UniversalSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UIntSet"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "映射·KBSyncCommitRoster"
         }
       ]
     },
     {
-      "si": 9306122,
-      "siHex": "0x8e000a",
-      "showName": "概述·KBSyncCommitRoster",
+      "si": 10,
+      "siHex": "0xa",
+      "showName": "将暂存区的 kb_catalog.remote.json 与本地 kb_catalog.json 智能合并：自动登记本地未知的远端新知识库，并为本地已有库保留当前 rev/isMounted 以供后续版本比对。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBSyncCommitRoster"
+          "text": "概述·KBSyncCommitRoster"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b4253796e63436f6d6d6974526f7374657200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "暂存远端知识库名单合并入本地名录映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "将暂存区的 kb_catalog.remote.json 与本地 kb_catalog.json 智能合并：自动登记本地未知的远端新知识库，并为本地已有库保留当前 rev/isMounted 以供后续版本比对。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff0b",
-          "siHint": 9306121,
-          "siHintHex": "0x8e0009"
+          "hex": "0b",
+          "siHint": 11,
+          "siHintHex": "0xb"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8cff0d",
-          "siHint": 9306123,
-          "siHintHex": "0x8e000b"
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] GuardFlag（4B UInt 或数字流：1=允许合并提交，0=放弃提交）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "4B UInt 元素（1=成功合并远端新库与远端下载元数据至本地 kb_catalog.json，500=失败）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "将暂存区的 kb_catalog.remote.json 与本地 kb_catalog.json 智能合并：自动登记本地未知的远端新知识库，并为本地已有库保留当前 rev/isMounted 以供后续版本比对。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "同步补写远端最新的 releaseTag / releaseAssetUrl / packageSha256，不覆盖本地尚未升级的旧 rev 版本戳。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncCommitRoster\nInElem\nOutElem\nTractable"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "概述·KBSyncCommitRoster"
         }
       ]
     },
     {
-      "si": 9306123,
-      "siHex": "0x8e000b",
-      "showName": "手册·KBSyncCommitRoster",
+      "si": 11,
+      "siHex": "0xb",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncCommitRoster.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBSyncCommitRoster"
+          "text": "手册·KBSyncCommitRoster"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b4253796e63436f6d6d6974526f7374657200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncCommitRoster 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncCommitRoster.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8cff0b",
-          "siHint": 9306121,
-          "siHintHex": "0x8e0009"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncCommitRoster\nInElem\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncCommitRoster.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBSyncCommitRoster —— 暂存远端知识库名单合并入本地名录映射"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "手册·KBSyncCommitRoster"
         }
       ]
     },
     {
-      "si": 9306124,
-      "siHex": "0x8e000c",
-      "showName": "映射·KBSyncEvalInvertedRoute",
+      "si": 12,
+      "siHex": "0xc",
+      "showName": "内核在册映射 KBSyncEvalInvertedRoute：定义域 ElementOrderSet -> 值域 UniversalSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBSyncEvalInvertedRoute"
+          "text": "映射·KBSyncEvalInvertedRoute"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b4253796e634576616c496e766572746564526f75746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncEvalInvertedRoute（主通道失败后优先级反转备用通道筛选映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBSyncEvalInvertedRoute：定义域 ElementOrderSet -> 值域 UniversalSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "5a042a",
-          "siHint": 5965096,
-          "siHintHex": "0x5b0528"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8cff0f",
-          "siHint": 9306125,
-          "siHintHex": "0x8e000d"
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff10",
-          "siHint": 9306126,
-          "siHintHex": "0x8e000e"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBSyncEvalInvertedRoute"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "ElementOrderSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UniversalSet"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "映射·KBSyncEvalInvertedRoute"
         }
       ]
     },
     {
-      "si": 9306125,
-      "siHex": "0x8e000d",
-      "showName": "概述·KBSyncEvalInvertedRoute",
+      "si": 13,
+      "siHex": "0xd",
+      "showName": "供同步阶段二筛选器（KBSyncFallbackFilter）调用：若主通道已成功则直通收尾；若主通道拉取失败则自动执行 Git ↔ Server 优先级反转重试，双端皆败则显式导向报错终止。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBSyncEvalInvertedRoute"
+          "text": "概述·KBSyncEvalInvertedRoute"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b4253796e634576616c496e766572746564526f75746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "主通道失败后优先级反转备用通道筛选映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "供同步阶段二筛选器（KBSyncFallbackFilter）调用：若主通道已成功则直通收尾；若主通道拉取失败则自动执行 Git ↔ Server 优先级反转重试，双端皆败则显式导向报错终止。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff0e",
-          "siHint": 9306124,
-          "siHintHex": "0x8e000c"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8cff10",
-          "siHint": 9306126,
-          "siHintHex": "0x8e000e"
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "2 槽 ElementOrder：[0] TargetKeyStream（名单标识或 KBId）；[1] PrimaryResultFlag:UInt（阶段一执行结果 0/1）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UTF-8 字符串流反转路由标签（'already_ok' | 'server' | 'git' | 'abort_error'）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "供同步阶段二筛选器（KBSyncFallbackFilter）调用：若主通道已成功则直通收尾；若主通道拉取失败则自动执行 Git ↔ Server 优先级反转重试，双端皆败则显式导向报错终止。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "实现手稿设计的两级筛选容错与优先级反转（Priority Inversion）状态机。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncEvalInvertedRoute\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "概述·KBSyncEvalInvertedRoute"
         }
       ]
     },
     {
-      "si": 9306126,
-      "siHex": "0x8e000e",
-      "showName": "手册·KBSyncEvalInvertedRoute",
+      "si": 14,
+      "siHex": "0xe",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncEvalInvertedRoute.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBSyncEvalInvertedRoute"
+          "text": "手册·KBSyncEvalInvertedRoute"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b4253796e634576616c496e766572746564526f75746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncEvalInvertedRoute 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncEvalInvertedRoute.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8cff0e",
-          "siHint": 9306124,
-          "siHintHex": "0x8e000c"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncEvalInvertedRoute\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncEvalInvertedRoute.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBSyncEvalInvertedRoute —— 主通道失败后优先级反转备用通道筛选映射"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "手册·KBSyncEvalInvertedRoute"
         }
       ]
     },
     {
-      "si": 9306127,
-      "siHex": "0x8e000f",
-      "showName": "映射·KBSyncEvalPrimaryRoute",
+      "si": 15,
+      "siHex": "0xf",
+      "showName": "内核在册映射 KBSyncEvalPrimaryRoute：定义域 UniversalSet -> 值域 UniversalSet。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff09",
-          "siHint": 6225927,
-          "siHintHex": "0x5f0007"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:map:KBSyncEvalPrimaryRoute"
+          "text": "映射·KBSyncEvalPrimaryRoute"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6d61703a4b4253796e634576616c5072696d617279526f75746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncEvalPrimaryRoute（双源本地化同步首选通道筛选评估映射）"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "内核在册映射 KBSyncEvalPrimaryRoute：定义域 UniversalSet -> 值域 UniversalSet。"
         },
         {
-          "q": 6225930,
-          "qHex": "0x5f000a",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "hex",
-          "hex": "5dff1e",
-          "siHint": 6225948,
-          "siHintHex": "0x5f001c"
+          "hex": "007eff09",
+          "siHint": 25165830,
+          "siHintHex": "0x1800006"
         },
         {
-          "q": 6225931,
-          "qHex": "0x5f000b",
+          "q": 25165831,
+          "qHex": "0x1800007",
           "kind": "hex",
-          "hex": "5a042a",
-          "siHint": 5965096,
-          "siHintHex": "0x5b0528"
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
         },
         {
-          "q": 6225932,
-          "qHex": "0x5f000c",
+          "q": 25165833,
+          "qHex": "0x1800009",
           "kind": "hex",
-          "hex": "8cff12",
-          "siHint": 9306128,
-          "siHintHex": "0x8e0010"
+          "hex": "10",
+          "siHint": 16,
+          "siHintHex": "0x10"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff13",
-          "siHint": 9306129,
-          "siHintHex": "0x8e0011"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225936,
-          "qHex": "0x5f0010",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "utf8_z",
           "text": "KBSyncEvalPrimaryRoute"
         },
         {
-          "q": 6225937,
-          "qHex": "0x5f0011",
+          "q": 25165836,
+          "qHex": "0x180000c",
           "kind": "utf8_z",
           "text": "KRSPDZ_PMapSet"
         },
         {
-          "q": 6225938,
-          "qHex": "0x5f0012",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "utf8_z",
           "text": "UniversalSet"
         },
         {
-          "q": 6225939,
-          "qHex": "0x5f0013",
+          "q": 25165838,
+          "qHex": "0x180000e",
           "kind": "utf8_z",
           "text": "UniversalSet"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "映射·KBSyncEvalPrimaryRoute"
         }
       ]
     },
     {
-      "si": 9306128,
-      "siHex": "0x8e0010",
-      "showName": "概述·KBSyncEvalPrimaryRoute",
+      "si": 16,
+      "siHex": "0x10",
+      "showName": "供同步阶段一分支筛选器（KBSyncPrimaryFilter）调用：结合 kb_sync_route.json 首选优先级、两端连通性及远端是否持有目标包选出主拉取通道。",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0a",
-          "siHint": 6225928,
-          "siHintHex": "0x5f0008"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:ov:KBSyncEvalPrimaryRoute"
+          "text": "概述·KBSyncEvalPrimaryRoute"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a6f763a4b4253796e634576616c5072696d617279526f75746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "双源本地化同步首选通道筛选评估映射"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "供同步阶段一分支筛选器（KBSyncPrimaryFilter）调用：结合 kb_sync_route.json 首选优先级、两端连通性及远端是否持有目标包选出主拉取通道。"
         },
         {
-          "q": 6225933,
-          "qHex": "0x5f000d",
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "hex",
-          "hex": "8cff11",
-          "siHint": 9306127,
-          "siHintHex": "0x8e000f"
+          "hex": "11",
+          "siHint": 17,
+          "siHintHex": "0x11"
         },
         {
-          "q": 6225934,
-          "qHex": "0x5f000e",
+          "q": 25165840,
+          "qHex": "0x1800010",
           "kind": "hex",
-          "hex": "8cff13",
-          "siHint": 9306129,
-          "siHintHex": "0x8e0011"
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
         },
         {
-          "q": 6225940,
-          "qHex": "0x5f0014",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "utf8_z",
           "text": "[0] TargetKeyStream（'default_roster' 或目标知识库 ID 字符串流）"
         },
         {
-          "q": 6225941,
-          "qHex": "0x5f0015",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "utf8_z",
           "text": "UTF-8 字符串流路由标签（'git' | 'server' | 'fail'）"
         },
         {
-          "q": 6225942,
-          "qHex": "0x5f0016",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
           "text": "供同步阶段一分支筛选器（KBSyncPrimaryFilter）调用：结合 kb_sync_route.json 首选优先级、两端连通性及远端是否持有目标包选出主拉取通道。"
         },
         {
-          "q": 6225943,
-          "qHex": "0x5f0017",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
           "text": "首选通道不可达而备选通道在线且持有目标库时可直接择优路由；两端均不可用时返回 'fail'。"
         },
         {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncEvalPrimaryRoute\n( Arg0 Arg1 )\nOutElem\nTractable"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "概述·KBSyncEvalPrimaryRoute"
         }
       ]
     },
     {
-      "si": 9306129,
-      "siHex": "0x8e0011",
-      "showName": "手册·KBSyncEvalPrimaryRoute",
+      "si": 17,
+      "siHex": "0x11",
+      "showName": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncEvalPrimaryRoute.md",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "5dff0b",
-          "siHint": 6225929,
-          "siHintHex": "0x5f0009"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "mov:doc:KBSyncEvalPrimaryRoute"
+          "text": "手册·KBSyncEvalPrimaryRoute"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff19",
+          "siHint": 25165846,
+          "siHintHex": "0x1800016"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6d6f763a646f633a4b4253796e634576616c5072696d617279526f75746500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "KBSyncEvalPrimaryRoute 文档手册"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "权威手册路径：Doc/MD/Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncEvalPrimaryRoute.md"
         },
         {
-          "q": 6225935,
-          "qHex": "0x5f000f",
-          "kind": "hex",
-          "hex": "8cff11",
-          "siHint": 9306127,
-          "siHintHex": "0x8e000f"
-        },
-        {
-          "q": 6225944,
-          "qHex": "0x5f0018",
+          "q": 25165845,
+          "qHex": "0x1800015",
           "kind": "utf8_z",
           "text": "KBSyncEvalPrimaryRoute\n( Arg0 Arg1 )\nOutElem\nTractable"
         },
         {
-          "q": 6225945,
-          "qHex": "0x5f0019",
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "utf8_z",
           "text": "Lib_Introduce/Service_Base-Project/KBLifecycle_Base/KBSyncEvalPrimaryRoute.md"
         },
         {
-          "q": 6225946,
-          "qHex": "0x5f001a",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
           "text": "KBSyncEvalPrimaryRoute —— 双源本地化同步首选通道筛选评估映射"
-        },
-        {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "手册·KBSyncEvalPrimaryRoute"
         }
       ]
     },
     {
-      "si": 9306130,
-      "siHex": "0x8e0012",
-      "showName": "连接信息",
+      "si": 18,
+      "siHex": "0x12",
+      "showName": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"66236\": 4, \"68100\": 4}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 9306131,
-      "siHex": "0x8e0013",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.paradigm_doc|专属映射概述网络|concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"KBSync_MapOverview_KRS\",\"kbName\":\"本地化与同步映射概述知识库\",\"entry\":68116,\"offsetHex\":\"0x8E0000\",\"objectCount\":20,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"本地化与同步映射概述知识库管辖私域段 0x8E0000，承载 20 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"本地化与同步映射概述知识库\",\"KBSync_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"专职维护 本地化与同步知识库（KBSync_KRS）对外提供的 4 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBSync_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBSync_KRS\":\"本地化与同步知识库：提供被描述的 4 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165850,
+          "qHex": "0x180001a",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165851,
+          "qHex": "0x180001b",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"66236\": 4, \"68100\": 4}"
+        }
+      ]
+    },
+    {
+      "si": 19,
+      "siHex": "0x13",
+      "showName": "【自身范畴认识】本地化与同步映射概述知识库（KBSync_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 本地化与同步知识库（KBSync_KRS）对外提供的 4 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "【自身范畴认识】本地化与同步映射概述知识库（KBSync_MapOverview_KRS，范畴域 dom.paradigm_doc|专属映射概述网络|concept）：专职维护 本地化与同步知识库（KBSync_KRS）对外提供的 4 个映射的『映射实体—任务概述—文档手册』三元意向性网络。 供给模式=ConceptGraph，导出原语 0 项，归档方案 0 套。"
         },
         {
-          "q": 9306116,
-          "qHex": "0x8e0004",
+          "q": 25165852,
+          "qHex": "0x180001c",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.paradigm_doc|专属映射概述网络|concept"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"KBSync_MapOverview_KRS\",\"kbName\":\"本地化与同步映射概述知识库\",\"entry\":68116,\"offsetHex\":\"0x8E0000\",\"objectCount\":20,\"coreTypes\":[\"内核映射实体类型\",\"映射任务概述类型\",\"映射文档手册类型\"],\"coreQualities\":[\"关联映射概述\",\"关联文档手册\",\"作用输入元素契约\",\"产出输出元素契约\",\"执行任务概述\"],\"summary\":\"本地化与同步映射概述知识库管辖私域段 0x8E0000，承载 20 个意向性对象，构建映射-概述-文档手册三元语义网络。\"}"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"ConceptGraph\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"本地化与同步映射概述知识库\",\"KBSync_MapOverview_KRS\",\"映射概述\",\"作用元素契约\",\"文档手册关联\"]}"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"专职维护 本地化与同步知识库（KBSync_KRS）对外提供的 4 个映射的『映射实体—任务概述—文档手册』三元意向性网络。\",\"outOfScope\":\"不重复实现 KBSync_KRS 的底层 C++ 算子逻辑，亦不跨越管辖其他知识库的私有映射。\",\"delegatedTo\":{\"KBSync_KRS\":\"本地化与同步知识库：提供被描述的 4 个可执行映射本体\",\"MapOverview_KRS\":\"映射概述知识库：提供四大映射检索器实例、三元关系质性词表与统一查询/审计原语\"},\"rejectRule\":\"凡不属于本概述库管辖映射集合且不在 delegatedTo 协同委派范围内的请求，一律判定 OutOfScope(0)。\"}"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 20,
+      "siHex": "0x14",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "030000000009060100000007"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "03000000000906010000000a"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "03000000000906010000001c"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "03000000000906010000000b"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "030000000001be020000000408"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "03000000000906010000000c"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "03000000000906010000000e"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000009060100000010"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "030000000009060100000011"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000009060100000012"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "030000000009060100000013"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "030000000009060100000008"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "03000000000906010000000d"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "030000000009060100000014"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "030000000009060100000015"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "030000000009060100000016"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "030000000009060100000017"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "030000000009060100000018"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "030000000009060100000009"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "03000000000906010000000f"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "030000000009060100000019"
+        },
+        {
+          "q": 25165849,
+          "qHex": "0x1800019",
+          "kind": "hex",
+          "hex": "03000000000906010000001a"
+        },
+        {
+          "q": 25165850,
+          "qHex": "0x180001a",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165855,
+          "qHex": "0x180001f",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165856,
+          "qHex": "0x1800020",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

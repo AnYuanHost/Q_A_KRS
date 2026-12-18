@@ -4,8 +4,8 @@
   "name": "范式调度知识库",
   "anchoring": {
     "anchorUid": 66199,
-    "isiOffset": "0x400000",
-    "dictSI": 4194307
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -25,8 +25,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 136,
-  "mergedSha256": "68c9aa7cd9d483882fae0c1070c386a1fc44d4e80cc46b3465773653c1580a4c",
+  "objectCount": 138,
+  "mergedSha256": "caa81328daa361f900882658d95dad0065c4b153869ff6df5ab8e44ce8cb9132",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -42,13 +42,14 @@
     "ParadigmTrace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/paradigm_kb_gen.py",
     "spec/paradigm_p03_spec.json"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.paradigm_doc",

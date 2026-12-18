@@ -1,0 +1,72 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "DemoCase_KRS",
+  "name": "演示案例知识库",
+  "anchoring": {
+    "anchorUid": 68140,
+    "isiOffset": "0x000000",
+    "dictSI": 3
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      65623,
+      65638,
+      65633,
+      66231,
+      66206,
+      68132,
+      68138
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "Service_KRS",
+      "Assist_KRS",
+      "Workshop_KRS",
+      "CategoryService_KRS",
+      "SandboxDebug_KRS",
+      "SolutionOverview_KRS",
+      "DebugSuite_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 160,
+  "mergedSha256": "42d96271606b72800ed03ec8aa0c150d9756a0e7db53ad8a01f2f3234e143104",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [
+    "docs/design/演示案例知识库体系与系统演示迁移重构方案.md"
+  ],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "DemoCaseAuditStep",
+    "DemoCaseCatalogInspect",
+    "DemoCaseCatalogInspectSource",
+    "DemoCaseResolveStep",
+    "DemoCaseVerifyRun",
+    "DemoCaseVerifyRunSource",
+    "范畴信息"
+  ],
+  "specFiles": [
+    "spec/debug_suite_tool.py",
+    "spec/demo_case_tool.py",
+    "spec/map_overview_curated.py",
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.meta",
+    "summary": "演示案例知识库：提供演示案例意向性理论、DemoStageBegin/DemoThrowPrepare/DemoSolveVerify/DemoStageFinalize 原语及 29 个绑定演示库统领索引。",
+    "keywordsText": "DemoCase_KRS 演示案例知识库 DemoStageBegin DemoThrowPrepare DemoSolveVerify DemoStageFinalize 演示案例 问答流图"
+  }
+}

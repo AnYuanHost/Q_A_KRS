@@ -1,856 +1,925 @@
 {
   "formatVersion": 1,
   "kbId": "Form_KRS",
-  "isiOffset": "0x0C0000",
-  "objectCount": 25,
-  "mergedSha256": "6922ee31275bbeac884a7fc8c03c822d51b9814b895eb34a7ed5e5530de3b745",
+  "isiOffset": "0x000000",
+  "objectCount": 26,
+  "mergedSha256": "600ae25b2f7e9260b61e8a5b8da066471d83d2a974fc80703eb0fa91a375f934",
   "objects": [
     {
-      "si": 786432,
-      "siHex": "0xc0000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 786434,
-          "qHex": "0xc0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000000aff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 786433,
-      "siHex": "0xc0001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 786434,
-          "qHex": "0xc0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000000aff03030000000aff02030000000aff07"
+          "hex": "01000000010000000101000000000100000019"
         },
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 786434,
-      "siHex": "0xc0002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 786435,
-      "siHex": "0xc0003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 786434,
-          "qHex": "0xc0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000000aff02030000000aff79"
+          "hex": "0100000001000000000100000019"
         },
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 786436,
-      "siHex": "0xc0004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
         },
         {
-          "q": 786470,
-          "qHex": "0xc0026",
+          "q": 38,
+          "qHex": "0x26",
           "kind": "hex",
-          "hex": "0aff02",
-          "siHint": 786432,
-          "siHintHex": "0xc0000"
+          "hex": "00",
+          "siHint": 0,
+          "siHintHex": "0x0"
         },
         {
-          "q": 786508,
-          "qHex": "0xc004c",
+          "q": 76,
+          "qHex": "0x4c",
           "kind": "hex",
-          "hex": "0aff07",
-          "siHint": 786437,
-          "siHintHex": "0xc0005"
+          "hex": "05",
+          "siHint": 5,
+          "siHintHex": "0x5"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "19",
+          "siHint": 25,
+          "siHintHex": "0x19"
         }
       ]
     },
     {
-      "si": 786437,
-      "siHex": "0xc0005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 786434,
-          "qHex": "0xc0002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 786531,
-      "siHex": "0xc0063",
+      "si": 6,
+      "siHex": "0x6",
       "showName": "表单概念",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "表单概念"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff65",
-          "siHint": 786531,
-          "siHintHex": "0xc0063"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "表单通道知识库的概念根类型；全部表单通道对象以本类型为 of-type 目标"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:concept"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "表单概念"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "表单通道知识库的概念根类型；全部表单通道对象以本类型为 of-type 目标"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a1a8e58d95e6a682e5bfb500"
         }
       ]
     },
     {
-      "si": 786532,
-      "siHex": "0xc0064",
+      "si": 7,
+      "siHex": "0x7",
       "showName": "表单通道",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "表单通道"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff65",
-          "siHint": 786531,
-          "siHintHex": "0xc0063"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "内核与前端之间的表单交换通道：内核 ServiceFormSubmit 写 forms/<seq>.form（QFRM 帧），前端提交后写 receipts/<seq>.rcpt（QCRP 帧），内核 ServiceFormReceipt 取走回执继续执行。通道目录 = Service_Exchange，主交换目录与各沙盒交换目录同构。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:channel"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "表单通道"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "内核与前端之间的表单交换通道：内核 ServiceFormSubmit 写 forms/<seq>.form（QFRM 帧），前端提交后写 receipts/<seq>.rcpt（QCRP 帧），内核 ServiceFormReceipt 取走回执继续执行。通道目录 = Service_Exchange，主交换目录与各沙盒交换目录同构。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a1a8e58d95e9809ae9819300"
         }
       ]
     },
     {
-      "si": 786533,
-      "siHex": "0xc0065",
+      "si": 8,
+      "siHex": "0x8",
       "showName": "表单种类",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "表单种类"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff65",
-          "siHint": 786531,
-          "siHintHex": "0xc0063"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "表单形态分类：input 输入、result 结果、confirm 确认。显式第三子元素优先；缺省按字段推断——字段带值即 result，有字段为 input，无字段为 confirm。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:kind"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "表单种类"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "表单形态分类：input 输入、result 结果、confirm 确认。显式第三子元素优先；缺省按字段推断——字段带值即 result，有字段为 input，无字段为 confirm。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a1a8e58d95e7a78de7b1bb00"
         }
       ]
     },
     {
-      "si": 786534,
-      "siHex": "0xc0066",
+      "si": 9,
+      "siHex": "0x9",
       "showName": "输入表单",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "输入表单"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff67",
-          "siHint": 786533,
-          "siHintHex": "0xc0065"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "可填写表单：前端弹窗渲染输入框，提交写回执；取消写空值回执立即解除内核等待（不再挂等超时）。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:kind:input"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "输入表单"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "可填写表单：前端弹窗渲染输入框，提交写回执；取消写空值回执立即解除内核等待（不再挂等超时）。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8be93e585a5e8a1a8e58d9500"
         }
       ]
     },
     {
-      "si": 786535,
-      "siHex": "0xc0067",
+      "si": 10,
+      "siHex": "0xa",
       "showName": "结果表单",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结果表单"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff67",
-          "siHint": 786533,
-          "siHintHex": "0xc0065"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "只读表单：字段带静态值，前端弹窗只展示并提供「关闭」；关闭不写回执，内核不等待结果表单。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:kind:result"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "结果表单"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "只读表单：字段带静态值，前端弹窗只展示并提供「关闭」；关闭不写回执，内核不等待结果表单。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e7bb93e69e9ce8a1a8e58d9500"
         }
       ]
     },
     {
-      "si": 786536,
-      "siHex": "0xc0068",
+      "si": 11,
+      "siHex": "0xb",
       "showName": "确认表单",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "确认表单"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff67",
-          "siHint": 786533,
-          "siHintHex": "0xc0065"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "无字段表单：前端弹窗只给「确定」，确定后写空值回执放行内核。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:kind:confirm"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "确认表单"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "无字段表单：前端弹窗只给「确定」，确定后写空值回执放行内核。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e7a1aee8aea4e8a1a8e58d9500"
         }
       ]
     },
     {
-      "si": 786537,
-      "siHex": "0xc0069",
+      "si": 12,
+      "siHex": "0xc",
       "showName": "表单字段",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "表单字段"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff65",
-          "siHint": 786531,
-          "siHintHex": "0xc0063"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "表单包内的字段序偶 {name{3}, label{3}}（输入）或 {name{3},{4,{label{3},val{3}}}}（结果）。name 为参数名，label 为显示名，val 为只读值。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:field"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "表单字段"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "表单包内的字段序偶 {name{3}, label{3}}（输入）或 {name{3},{4,{label{3},val{3}}}}（结果）。name 为参数名，label 为显示名，val 为只读值。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a1a8e58d95e5ad97e6aeb500"
         }
       ]
     },
     {
-      "si": 786538,
-      "siHex": "0xc006a",
+      "si": 13,
+      "siHex": "0xd",
       "showName": "回执语义",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "回执语义"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff65",
-          "siHint": 786531,
-          "siHintHex": "0xc0063"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "前端对表单的三种响应：submit 提交（携带用户值）、cancel 取消（空值回执，立即放行）、dismiss 关闭（不写回执，仅结果表单）。回执帧 = QCRP | version | Order[2]{seq{2}, val{3}}。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:receipt"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "回执语义"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "前端对表单的三种响应：submit 提交（携带用户值）、cancel 取消（空值回执，立即放行）、dismiss 关闭（不写回执，仅结果表单）。回执帧 = QCRP | version | Order[2]{seq{2}, val{3}}。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e59b9ee689a7e8afade4b98900"
         }
       ]
     },
     {
-      "si": 786539,
-      "siHex": "0xc006b",
+      "si": 14,
+      "siHex": "0xe",
       "showName": "提交",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "提交"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff6c",
-          "siHint": 786538,
-          "siHintHex": "0xc006a"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "写入 receipts/<seq>.rcpt，val = 用户填写文本；内核按 seq 精确匹配后取走。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:receipt:submit"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "提交"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "写入 receipts/<seq>.rcpt，val = 用户填写文本；内核按 seq 精确匹配后取走。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e68f90e4baa400"
         }
       ]
     },
     {
-      "si": 786540,
-      "siHex": "0xc006c",
+      "si": 15,
+      "siHex": "0xf",
       "showName": "取消",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "取消"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff6c",
-          "siHint": 786538,
-          "siHintHex": "0xc006a"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "写入空值回执（val 为空流），内核立即结束等待并按空值继续；用于用户主动放弃，避免挂等至超时。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:receipt:cancel"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "取消"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "写入空值回执（val 为空流），内核立即结束等待并按空值继续；用于用户主动放弃，避免挂等至超时。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58f96e6b68800"
         }
       ]
     },
     {
-      "si": 786541,
-      "siHex": "0xc006d",
+      "si": 16,
+      "siHex": "0x10",
       "showName": "关闭",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "关闭"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff6c",
-          "siHint": 786538,
-          "siHintHex": "0xc006a"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "不写回执，只把表单移出前端待填队列；仅用于结果表单（内核不等待其结果）。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:receipt:dismiss"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "关闭"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "不写回执，只把表单移出前端待填队列；仅用于结果表单（内核不等待其结果）。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e585b3e997ad00"
         }
       ]
     },
     {
-      "si": 786544,
-      "siHex": "0xc0070",
+      "si": 17,
+      "siHex": "0x11",
       "showName": "前端弹窗通道",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "前端弹窗通道"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff66",
-          "siHint": 786532,
-          "siHintHex": "0xc0064"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "核心前端 app/web/js/form-modal.js：订阅 SSE /api/v1/forms/events 并轮询兜底，新表单直接弹窗（不再经插件面板），提交/取消/关闭走核心服务端接口。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:modal"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "前端弹窗通道"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "核心前端 app/web/js/form-modal.js：订阅 SSE /api/v1/forms/events 并轮询兜底，新表单直接弹窗（不再经插件面板），提交/取消/关闭走核心服务端接口。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5898de7abafe5bcb9e7aa97e9809ae9819300"
         }
       ]
     },
     {
-      "si": 786545,
-      "siHex": "0xc0071",
+      "si": 18,
+      "siHex": "0x12",
       "showName": "表单服务接口",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "表单服务接口"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff66",
-          "siHint": 786532,
-          "siHintHex": "0xc0064"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "核心服务端 app/server/forms.js：GET /api/v1/forms 列表、POST /api/v1/forms/submit|cancel|dismiss、GET /api/v1/forms/events（SSE）。扫描主交换目录与全部沙盒交换目录，表单带 dirKey 标识来源。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:api"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "表单服务接口"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "核心服务端 app/server/forms.js：GET /api/v1/forms 列表、POST /api/v1/forms/submit|cancel|dismiss、GET /api/v1/forms/events（SSE）。扫描主交换目录与全部沙盒交换目录，表单带 dirKey 标识来源。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a1a8e58d95e69c8de58aa1e68ea5e58fa300"
         }
       ]
     },
     {
-      "si": 786546,
-      "siHex": "0xc0072",
+      "si": 19,
+      "siHex": "0x13",
       "showName": "内核原语：表单提交",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "内核原语：表单提交"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff66",
-          "siHint": 786532,
-          "siHintHex": "0xc0064"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "ServiceFormSubmit {dir, formPkg} → seq：分配序号并原子写 forms/<seq>.form（QFRM 帧）。formPkg = Order{title, field, kind?}。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:primitive:submit"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "内核原语：表单提交"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "ServiceFormSubmit {dir, formPkg} → seq：分配序号并原子写 forms/<seq>.form（QFRM 帧）。formPkg = Order{title, field, kind?}。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58685e6a0b8e58e9fe8afadefbc9ae8a1a8e58d95e68f90e4baa400"
         }
       ]
     },
     {
-      "si": 786547,
-      "siHex": "0xc0073",
+      "si": 20,
+      "siHex": "0x14",
       "showName": "内核原语：表单回执",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "内核原语：表单回执"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff66",
-          "siHint": 786532,
-          "siHintHex": "0xc0064"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "ServiceFormReceipt {dir, timeoutMs, seq?} → {got, pkg, path}：轮询 receipts/，带 seq 时只消费同 seq 回执（其它表单的回执原样保留），取走后删除文件。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:primitive:receipt"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "内核原语：表单回执"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "ServiceFormReceipt {dir, timeoutMs, seq?} → {got, pkg, path}：轮询 receipts/，带 seq 时只消费同 seq 回执（其它表单的回执原样保留），取走后删除文件。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58685e6a0b8e58e9fe8afadefbc9ae8a1a8e58d95e59b9ee689a700"
         }
       ]
     },
     {
-      "si": 786548,
-      "siHex": "0xc0074",
+      "si": 21,
+      "siHex": "0x15",
       "showName": "表单序号",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "表单序号"
         },
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff65",
-          "siHint": 786531,
-          "siHintHex": "0xc0063"
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "表单序号 = forms/ 与 receipts/ 现有数字名最大值 + 1；回执按 seq 精确匹配（ServiceFormReceipt 可选第三参数），不同表单的回执互不吞并。"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "form:seq"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "表单序号"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "表单序号 = forms/ 与 receipts/ 现有数字名最大值 + 1；回执按 seq 精确匹配（ServiceFormReceipt 可选第三参数），不同表单的回执互不吞并。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a1a8e58d95e5ba8fe58fb700"
         }
       ]
     },
     {
-      "si": 786549,
-      "siHex": "0xc0075",
+      "si": 22,
+      "siHex": "0x16",
       "showName": "_kbo_p_76369",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "_kbo_p_76369"
         }
       ]
     },
     {
-      "si": 786550,
-      "siHex": "0xc0076",
+      "si": 23,
+      "siHex": "0x17",
       "showName": "连接信息",
       "slots": [
         {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "ConnInfo"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
-          "kind": "utf8_z",
-          "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8bf9ee68ea5e4bfa1e681af00"
         }
       ]
     },
     {
-      "si": 786551,
-      "siHex": "0xc0077",
-      "showName": "范畴信息",
+      "si": 24,
+      "siHex": "0x18",
+      "showName": "{\"kbDir\":\"Form_KRS\",\"kbName\":\"Form_KRS\",\"entry\":66135,\"offsetHex\":\"0x0C0000\",\"objectCount\":25,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"Form_KRS管辖私域段 0x0C0000，承载 25 个意向性对象。\"}",
       "slots": [
         {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.formal:formal_structure:concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"Form_KRS\",\"kbName\":\"Form_KRS\",\"entry\":66135,\"offsetHex\":\"0x0C0000\",\"objectCount\":25,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"Form_KRS管辖私域段 0x0C0000，承载 25 个意向性对象。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"Form_KRS\",\"formal_structure\",\"表单概念\",\"表单通道\",\"表单种类\",\"输入表单\",\"结果表单\",\"确认表单\",\"表单字段\",\"回执语义\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"形式知识库：定义抽象形式符号、语法结构与形式化表达规范，作为逻辑与数学知识库的概念底座。\",\"outOfScope\":[\"有副作用的运行时系统调用\",\"GUI 窗口绘制\"],\"delegatedTo\":{},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 786436,
-          "qHex": "0xc0004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 34,
+          "qHex": "0x22",
+          "kind": "utf8_z",
+          "text": "【自身范畴认识】Form_KRS（Form_KRS，范畴域 dom.formal:formal_structure:concept）：形式知识库：定义抽象形式符号、语法结构与形式化表达规范，作为逻辑与数学知识库的概念底座。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 0 个。"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "CategoryInfo"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "范畴信息"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e88c83e795b4e4bfa1e681af00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
-          "text": "【自身范畴认识】Form_KRS（Form_KRS，范畴域 dom.formal:formal_structure:concept）：形式知识库：定义抽象形式符号、语法结构与形式化表达规范，作为逻辑与数学知识库的概念底座。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 0 个。"
+          "text": "dom.formal:formal_structure:concept"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Form_KRS\",\"kbName\":\"Form_KRS\",\"entry\":66135,\"offsetHex\":\"0x0C0000\",\"objectCount\":25,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"Form_KRS管辖私域段 0x0C0000，承载 25 个意向性对象。\"}"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"Form_KRS\",\"formal_structure\",\"表单概念\",\"表单通道\",\"表单种类\",\"输入表单\",\"结果表单\",\"确认表单\",\"表单字段\",\"回执语义\"]}"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"形式知识库：定义抽象形式符号、语法结构与形式化表达规范，作为逻辑与数学知识库的概念底座。\",\"outOfScope\":[\"有副作用的运行时系统调用\",\"GUI 窗口绘制\"],\"delegatedTo\":{},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 25,
+      "siHex": "0x19",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

@@ -4,8 +4,8 @@
   "name": "演绎推理知识库",
   "anchoring": {
     "anchorUid": 66169,
-    "isiOffset": "0x330000",
-    "dictSI": 3342339
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 50,
-  "mergedSha256": "ebb91bde96b67994dbb8883e55d16b592a50d8605dda88a94aa92662d352108d",
+  "objectCount": 51,
+  "mergedSha256": "a0c03b4a9274a6060885450eb108f1b8f3e9b89ae2cbaf760691cc05df98f103",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,13 +33,14 @@
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/logic_kb_gen.py",
     "spec/logic_l04_spec.json"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

@@ -4,8 +4,8 @@
   "name": "界面框架调试知识库",
   "anchoring": {
     "anchorUid": 66213,
-    "isiOffset": "0x660000",
-    "dictSI": 6684675
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -25,8 +25,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 411,
-  "mergedSha256": "aee09cbf4563ceab743b1ecbe073b68ec6e4ac8ea6b0f858172f43d72905d7c5",
+  "objectCount": 412,
+  "mergedSha256": "615c9647f6b0ac7a36ca98e1a128dfde47596f4c40ddb62d2d6bf94eec5df1cd",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -58,6 +58,7 @@
     "UiPageWork_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -65,8 +66,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

@@ -151,7 +151,10 @@ namespace Q_A {
 	// ===== 外部条目字典配置（kb_catalog.json）与内核 65558 种子解耦接口 =====
 	void CoreKRSMarkEntryAsSeed(unsigned int EntryU, bool IsSeed);
 	bool CoreKRSIsEntrySeed(unsigned int EntryU);
+	void CoreKRSSetDeferNonSeedCatalogMount(bool Defer);
 	unsigned int CoreKRSMountAutoCatalogEntries(Element& Domain);
+	unsigned int CoreKRSMountDeferredCatalogEntries(Element& Domain,
+		const volatile bool* AbortFlag = nullptr, unsigned int YieldEveryN = 2);
 	bool CoreKRSCatalogEnsureInMemoryEntry(Element& Domain, unsigned int EntryU,
 		const std::string& NameUtf8, const std::string& Folder,
 		const std::string& Relative, unsigned int DictSIU,
@@ -163,6 +166,18 @@ namespace Q_A {
 	bool CoreKRSCatalogUnbridgeDllOnly(Element& Domain, unsigned int EntryU);
 	bool CoreKRSCatalogUnmountContextOnly(Element& Domain, unsigned int EntryU,
 		bool RemoveFromInMemoryDict = false);
+
+	// ===== 0基知识库统一跨库引用符号表解析与驻留接口 =====
+	// 格式：<SI(LocalSymU)> -> <[u32 len1][SI(TargetKRSU)][u32 len2][SI(TargetObjU)]>，
+	// 符号表实例对象挂接在各库对象 4（BaseInformation）质性 CoreKRSCrossSymbolHook (0x8100) 槽上。
+	bool CoreKRSResolveCrossSymbolInContext(Element& EES, unsigned int ContextU,
+		unsigned int LocalSymU, unsigned int& OutTargetKRSU, unsigned int& OutTargetObjU);
+	bool CoreKRSFindLocalSymbolForTargetInContext(Element& EES, unsigned int ContextU,
+		unsigned int TargetKRSU, unsigned int TargetObjU, unsigned int& OutLocalSymU);
+	bool CoreKRSResolveKRSContextUInt(Element& Domain, unsigned int TargetKRSU,
+		unsigned int& OutContextU);
+	bool CoreKRSInternCrossSymbolInEntry(Element& Domain, unsigned int EntryU,
+		unsigned int TargetKRSU, unsigned int TargetObjU, unsigned int& OutLocalSymU);
 
 	bool CoreKRSManagerCMDMainPrintfFunction(Element& Domain, Element& Range);
 

@@ -4,8 +4,8 @@
   "name": "数学调试知识库",
   "anchoring": {
     "anchorUid": 66208,
-    "isiOffset": "0x610000",
-    "dictSI": 6356995
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 48,
-  "mergedSha256": "bf521de88a1e1b167d62f4d9480e6f7e76b8027cb1b5ace34cec9555c9b18d0d",
+  "objectCount": 49,
+  "mergedSha256": "2ee532b6ef104b94f364397ce612278fbb8d7c6bd50e0de7bc14c489f94bc03c",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -35,6 +35,7 @@
     "MathUIntAdd_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -42,8 +43,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

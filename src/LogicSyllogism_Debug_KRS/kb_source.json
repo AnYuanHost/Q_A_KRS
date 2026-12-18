@@ -4,8 +4,8 @@
   "name": "三段论逻辑调试知识库",
   "anchoring": {
     "anchorUid": 66209,
-    "isiOffset": "0x620000",
-    "dictSI": 6422531
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -27,8 +27,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 81,
-  "mergedSha256": "1828988f68bc2d743f468e4f02c636113ea2114b14d4b6da09742e62da66746b",
+  "objectCount": 82,
+  "mergedSha256": "82ecab595508a2535385ebfe884c665a8178f1779954935fdcd677f441636e86",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -41,6 +41,7 @@
     "SyllogismStage2_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -48,8 +49,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

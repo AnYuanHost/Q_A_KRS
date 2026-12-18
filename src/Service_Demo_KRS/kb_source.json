@@ -1,0 +1,53 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "Service_Demo_KRS",
+  "name": "服务演示案例知识库",
+  "anchoring": {
+    "anchorUid": 68156,
+    "isiOffset": "0x000000",
+    "dictSI": 3
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      65623,
+      68140,
+      68138,
+      66219
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "Service_KRS",
+      "DemoCase_KRS",
+      "DebugSuite_KRS",
+      "Service_Debug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 28,
+  "mergedSha256": "4be69dc2c683e350047d8f53b9643055f1b9350427d2336c255fe20cb81228f8",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "ServiceVerifyParent_Demo"
+  ],
+  "specFiles": [],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.demo",
+    "summary": "服务演示案例知识库：绑定 Service_Debug_KRS 与本体库，归档 ServiceVerifyParent_Demo 等 1 套问答流图演示案例解决方案。",
+    "keywordsText": "Service_Demo_KRS 服务演示案例知识库 Service_Debug_KRS ServiceVerifyParent_Demo 演示案例 抛问题 子图替换"
+  }
+}

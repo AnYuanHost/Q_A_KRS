@@ -4,8 +4,8 @@
   "name": "计算器前后端服务知识库",
   "anchoring": {
     "anchorUid": 66175,
-    "isiOffset": "0x340000",
-    "dictSI": 3407875
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 43,
-  "mergedSha256": "e2daf9e13ba1b3f053271116e5942ce645751d2fedeec2245502a581d4830a25",
+  "objectCount": 45,
+  "mergedSha256": "e060b78fbe044fda3b34d59462dbca37c2c3efabda6a436bc482e60158602929",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -35,14 +35,15 @@
     "CalculatorStart"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_tool.py",
     "spec/mk_calc_service_krs.py",
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

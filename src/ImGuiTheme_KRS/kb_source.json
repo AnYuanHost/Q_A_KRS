@@ -4,8 +4,8 @@
   "name": "ImGui主题知识库",
   "anchoring": {
     "anchorUid": 66186,
-    "isiOffset": "0x370000",
-    "dictSI": 3604483
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": true,
   "dllPath": "..\\..\\x64\\Debug\\ImGuiTheme_Base.dll",
   "objectsSource": "objects/objects.json",
-  "objectCount": 8,
-  "mergedSha256": "d164486f617aef21329f916b9159b4996054ef08278d3768adf9fa36d7b0b34d",
+  "objectCount": 9,
+  "mergedSha256": "d386956183bea5e43aae8b9f0c0be55f0f7a1f350567c058608758def6268653",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ImGuiTheme_Base/h.cpp",
   "cppFiles": [
@@ -47,13 +47,14 @@
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_tool.py",
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.ui",

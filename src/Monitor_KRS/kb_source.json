@@ -4,8 +4,8 @@
   "name": "监控知识库",
   "anchoring": {
     "anchorUid": 66194,
-    "isiOffset": "0x3B0000",
-    "dictSI": 3866627
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": true,
   "dllPath": "..\\..\\x64\\Debug\\Monitor_Base.dll",
   "objectsSource": "objects/objects.json",
-  "objectCount": 1016,
-  "mergedSha256": "0f3599e5836e1a3dfccffbeec35af827dd35cb46e95867692178af0a5b1382d7",
+  "objectCount": 1017,
+  "mergedSha256": "d9ce0edb2dfd0a8ba3901ed543b72f08605235e9b1a568f570d4d8e3ce39e2b0",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "Monitor_Base/h.cpp",
   "cppFiles": [
@@ -105,6 +105,7 @@
     "UiMinTest4"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_tool.py",
     "spec/plugin_map_docs_gen.py",
@@ -113,8 +114,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.agent_monitor",

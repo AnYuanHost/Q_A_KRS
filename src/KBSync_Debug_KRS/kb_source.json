@@ -4,8 +4,8 @@
   "name": "本地化与同步调试知识库",
   "anchoring": {
     "anchorUid": 66244,
-    "isiOffset": "0x750000",
-    "dictSI": 7667715
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 283,
-  "mergedSha256": "a52fc49effbbdee2dfb14b3bb0e4e798c852e2c4efda40e84215e8f3ed5e6637",
+  "objectCount": 284,
+  "mergedSha256": "49c164f43115cbf5be8d7eaa3c2af2048f6af0579359b3709d5e6047e0469153",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -34,14 +34,15 @@
     "KBSyncPullKBRetry_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
     "spec/sandbox_debug_kb.spec.json",
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

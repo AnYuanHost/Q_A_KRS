@@ -1,0 +1,51 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "DemoCase_MapOverview_KRS",
+  "name": "演示案例映射概述知识库",
+  "anchoring": {
+    "anchorUid": 68142,
+    "isiOffset": "0x000000",
+    "dictSI": 3
+  },
+  "dependencies": {
+    "depends": [
+      68140,
+      68100
+    ],
+    "dependKBIds": [
+      "DemoCase_KRS",
+      "MapOverview_KRS"
+    ]
+  },
+  "loadProfile": "PureData",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 24,
+  "mergedSha256": "671fcfd84f58480f87ca04b764bf79e6afb0da6477fb0599a14e834d80016369",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [
+    "docs/maps/ServiceEngine/DemoCaseCatalogQuery.md",
+    "docs/maps/ServiceEngine/DemoSolveVerify.md",
+    "docs/maps/ServiceEngine/DemoStageBegin.md",
+    "docs/maps/ServiceEngine/DemoStageFinalize.md",
+    "docs/maps/ServiceEngine/DemoThrowPrepare.md"
+  ],
+  "hasSolutions": false,
+  "hasBranchFilters": false,
+  "ownedSolutions": [],
+  "specFiles": [
+    "spec/map_overview_tool.py"
+  ],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.map_overview",
+    "summary": "演示案例映射概述知识库：通过意向性网络维护 演示案例知识库（DemoCase_KRS）全部 5 个映射的作用元素契约、任务概述与文档手册关联。",
+    "keywordsText": "DemoCase_MapOverview_KRS 演示案例映射概述知识库 DemoCase_KRS 演示案例知识库 映射概述 DemoCaseCatalogQuery DemoSolveVerify DemoStageBegin DemoStageFinalize DemoThrowPrepare"
+  }
+}

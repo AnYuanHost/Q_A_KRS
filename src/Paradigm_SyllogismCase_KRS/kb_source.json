@@ -4,8 +4,8 @@
   "name": "范式三段论案例知识库",
   "anchoring": {
     "anchorUid": 66202,
-    "isiOffset": "0x430000",
-    "dictSI": 4390915
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -27,8 +27,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 264,
-  "mergedSha256": "eb41c26e2a0d310617cd2d9b9eb869b750c3a2fb400b682a6cf28bf50d0fabe4",
+  "objectCount": 265,
+  "mergedSha256": "0d60a3651790d27a22114d935f46c7fedf0b313da9a5db3a827fccb450d58709",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -48,13 +48,14 @@
     "ParadigmSyllogismCaseRun"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/paradigm_p06_spec.json",
     "spec/paradigm_syllogism_case_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.paradigm_doc",

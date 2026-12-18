@@ -4,8 +4,8 @@
   "name": "三段论逻辑知识库",
   "anchoring": {
     "anchorUid": 66168,
-    "isiOffset": "0x320000",
-    "dictSI": 3276803
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -23,8 +23,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 142,
-  "mergedSha256": "26566d7d2062bde2e0dcbbbd66534f53c4f7b60a99698d07cca8077c0d30c538",
+  "objectCount": 144,
+  "mergedSha256": "55aa329d6c056594e6dfd3ed7949bd327c3cc75c2b30a6d9b0eefb86ca932faf",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -37,6 +37,7 @@
     "SyllogismStage2"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/logic_kb_gen.py",
     "spec/logic_l03_spec.json",
@@ -45,8 +46,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

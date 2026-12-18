@@ -4,8 +4,8 @@
   "name": "卸载流程调试知识库",
   "anchoring": {
     "anchorUid": 66247,
-    "isiOffset": "0x780000",
-    "dictSI": 7864323
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 78,
-  "mergedSha256": "33a3f2291fd1d5706e6dadea4dbdb4cc89b45b8b507af750bd506af22558d57a",
+  "objectCount": 79,
+  "mergedSha256": "6231bb9b52157975c2bf28663ab1b72d60def8e585dc03b36573a8c0811aa9bd",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,14 +33,15 @@
     "KBUnloadExecute_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
     "spec/sandbox_debug_kb.spec.json",
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

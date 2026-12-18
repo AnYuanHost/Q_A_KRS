@@ -4,8 +4,8 @@
   "name": "零轮询机运行知识库",
   "anchoring": {
     "anchorUid": 66192,
-    "isiOffset": "0x390000",
-    "dictSI": 3735555
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": true,
   "dllPath": "..\\..\\x64\\Debug\\ZeroPollingRun_Base.dll",
   "objectsSource": "objects/objects.json",
-  "objectCount": 11,
-  "mergedSha256": "f3938a88069818cccb477308aafcf5953ee143b65e59d1dc83b58ba0e56e1c42",
+  "objectCount": 12,
+  "mergedSha256": "9d4af1abc4c52a71b23c3beef0aeaaf515cb4eb5a8bf5ab22d2972279768725e",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ZeroPollingRun_Base/h.cpp",
   "cppFiles": [
@@ -59,6 +59,7 @@
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_tool.py",
     "spec/plugin_map_docs_gen.py",
@@ -67,8 +68,8 @@
     "spec/solution_overview_tool.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.engine",

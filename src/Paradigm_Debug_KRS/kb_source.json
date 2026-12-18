@@ -4,8 +4,8 @@
   "name": "管理范式调试知识库",
   "anchoring": {
     "anchorUid": 66210,
-    "isiOffset": "0x630000",
-    "dictSI": 6488067
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -35,8 +35,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 312,
-  "mergedSha256": "188f65b56a921eccd67bca8b9fcc0c997ba10391c2e442f2b9eb0d1fcce77836",
+  "objectCount": 313,
+  "mergedSha256": "7d2deb748fa6e9300fea04856c34ddd5b5b5004d4310a36409a3703acad53119",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -62,6 +62,7 @@
     "ParadigmTrace_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -69,8 +70,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

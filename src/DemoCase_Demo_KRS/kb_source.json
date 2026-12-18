@@ -1,0 +1,57 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "DemoCase_Demo_KRS",
+  "name": "演示案例自检演示案例知识库",
+  "anchoring": {
+    "anchorUid": 68171,
+    "isiOffset": "0x000000",
+    "dictSI": 3
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      65623,
+      68140,
+      68138,
+      68141
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "Service_KRS",
+      "DemoCase_KRS",
+      "DebugSuite_KRS",
+      "DemoCase_Debug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 65,
+  "mergedSha256": "36ff947b981fe7bce496d4ebf6ef10b1a9d7cd41a113047e067e72804506f598",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "DemoCaseCatalogInspect_Demo",
+    "DemoCaseVerifyRun_Demo",
+    "DemoCase_SuiteDemo"
+  ],
+  "specFiles": [
+    "spec/demo_case_tool.py"
+  ],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.demo",
+    "summary": "演示案例自检演示案例知识库：绑定 DemoCase_Debug_KRS 与本体库，归档 DemoCaseCatalogInspect_Demo, DemoCaseVerifyRun_Demo, DemoCase_SuiteDemo 等 3 套问答流图演示案例解决方案。",
+    "keywordsText": "DemoCase_Demo_KRS 演示案例自检演示案例知识库 DemoCase_Debug_KRS DemoCaseCatalogInspect_Demo DemoCaseVerifyRun_Demo DemoCase_SuiteDemo 演示案例 抛问题 子图替换"
+  }
+}

@@ -4,8 +4,8 @@
   "name": "范畴服务调试知识库",
   "anchoring": {
     "anchorUid": 66232,
-    "isiOffset": "0x700000",
-    "dictSI": 7340035
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 77,
-  "mergedSha256": "0df38c7efa58606d169e1e849cf5b27f8e43986ec45bd5e820d32a4866fda00b",
+  "objectCount": 78,
+  "mergedSha256": "f3ac7d3584c0c06eaa35783ce562e7829da71c08b8600f49f3e684507e0acb50",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -36,14 +36,15 @@
   ],
   "specFiles": [
     "spec/category_service_kb_gen.py",
+    "spec/debug_suite_tool.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
     "spec/sandbox_debug_kb.spec.json",
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

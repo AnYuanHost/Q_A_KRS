@@ -1,2811 +1,2902 @@
 {
   "formatVersion": 1,
   "kbId": "Logic_Term_KRS",
-  "isiOffset": "0x300000",
-  "objectCount": 65,
-  "mergedSha256": "d6955984d0ee1b24a9d91f324900020614194f88b6d4d2ed5b305b65f2b097d2",
+  "isiOffset": "0x000000",
+  "objectCount": 66,
+  "mergedSha256": "4caa38bd8f6d62f050320195a2f4910cfde65790afa0604f1478e07e70a6e48e",
   "objects": [
     {
-      "si": 3145728,
-      "siHex": "0x300000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "",
       "slots": [
         {
-          "q": 3145730,
-          "qHex": "0x300002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000002eff03"
+          "hex": "010000000100000001"
         }
       ]
     },
     {
-      "si": 3145729,
-      "siHex": "0x300001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "",
       "slots": [
         {
-          "q": 3145730,
-          "qHex": "0x300002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000002eff03030000002eff02030000002eff07"
+          "hex": "01000000010000000101000000000100000041"
         }
       ]
     },
     {
-      "si": 3145730,
-      "siHex": "0x300002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "",
       "slots": []
     },
     {
-      "si": 3145731,
-      "siHex": "0x300003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "",
       "slots": [
         {
-          "q": 3145730,
-          "qHex": "0x300002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "01000000030000002eff02030000002eff42"
+          "hex": "0100000001000000000100000041"
         }
       ]
     },
     {
-      "si": 3145732,
-      "siHex": "0x300004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "",
       "slots": [
         {
-          "q": 3145766,
-          "qHex": "0x300026",
+          "q": 38,
+          "qHex": "0x26",
           "kind": "hex",
-          "hex": "2eff02",
-          "siHint": 3145728,
-          "siHintHex": "0x300000"
+          "hex": "00",
+          "siHint": 0,
+          "siHintHex": "0x0"
         },
         {
-          "q": 3145804,
-          "qHex": "0x30004c",
+          "q": 76,
+          "qHex": "0x4c",
           "kind": "hex",
-          "hex": "2eff07",
-          "siHint": 3145733,
-          "siHintHex": "0x300005"
+          "hex": "05",
+          "siHint": 5,
+          "siHintHex": "0x5"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "41",
+          "siHint": 65,
+          "siHintHex": "0x41"
         }
       ]
     },
     {
-      "si": 3145733,
-      "siHex": "0x300005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "",
       "slots": [
         {
-          "q": 3145730,
-          "qHex": "0x300002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         }
       ]
     },
     {
-      "si": 3145734,
-      "siHex": "0x300006",
+      "si": 6,
+      "siHex": "0x6",
       "showName": "逻辑类型",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff08",
-          "siHint": 3145734,
-          "siHintHex": "0x300006"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "逻辑类型"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:type:logic-type"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "逻辑类型"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e980bbe8be91e7b1bbe59e8b00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "逻辑知识库群的类型元类型：一切逻辑类型对象的归属类型。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "逻辑类型"
         }
       ]
     },
     {
-      "si": 3145735,
-      "siHex": "0x300007",
+      "si": 7,
+      "siHex": "0x7",
       "showName": "词项类型",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff08",
-          "siHint": 3145734,
-          "siHintHex": "0x300006"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "词项类型"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:type:term-type"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "词项类型"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8af8de9a1b9e7b1bbe59e8b00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项相关对象的类型（词项、普遍词项、个体词项）。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "词项类型"
         }
       ]
     },
     {
-      "si": 3145736,
-      "siHex": "0x300008",
+      "si": 8,
+      "siHex": "0x8",
       "showName": "范畴类型",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff08",
-          "siHint": 3145734,
-          "siHintHex": "0x300006"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "范畴类型"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:type:category-type"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "范畴类型"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e88c83e795b4e7b1bbe59e8b00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "范畴与十范畴对象的类型（《范畴篇》第 4 章）。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "范畴类型"
         }
       ]
     },
     {
-      "si": 3145737,
-      "siHex": "0x300009",
+      "si": 9,
+      "siHex": "0x9",
       "showName": "谓词类型",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff08",
-          "siHint": 3145734,
-          "siHintHex": "0x300006"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "谓词类型"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:type:predicable-type"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "谓词类型"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8b093e8af8de7b1bbe59e8b00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词对象的类型：定义、属、种差、固有属性、偶性。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "谓词类型"
         }
       ]
     },
     {
-      "si": 3145738,
-      "siHex": "0x30000a",
+      "si": 10,
+      "siHex": "0xa",
       "showName": "定义与划分类型",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff08",
-          "siHint": 3145734,
-          "siHintHex": "0x300006"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "定义与划分类型"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:type:definition-type"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "定义与划分类型"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5ae9ae4b989e4b88ee58892e58886e7b1bbe59e8b00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "定义、划分、二分法等构造方法的类型。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "定义与划分类型"
         }
       ]
     },
     {
-      "si": 3145739,
-      "siHex": "0x30000b",
+      "si": 11,
+      "siHex": "0xb",
       "showName": "属于",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "属于"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:is-a"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "属于"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5b19ee4ba8e00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项与范畴/属种之间的归类关系。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "属于"
         }
       ]
     },
     {
-      "si": 3145740,
-      "siHex": "0x30000c",
+      "si": 12,
+      "siHex": "0xc",
       "showName": "外延为",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "外延为"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:has-extension"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "外延为"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5a496e5bbb6e4b8ba00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项所适用的对象总体。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "外延为"
         }
       ]
     },
     {
-      "si": 3145741,
-      "siHex": "0x30000d",
+      "si": 13,
+      "siHex": "0xd",
       "showName": "内涵为",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "内涵为"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:has-intension"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "内涵为"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58685e6b6b5e4b8ba00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项所表达的性质或定义内容。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "内涵为"
         }
       ]
     },
     {
-      "si": 3145742,
-      "siHex": "0x30000e",
+      "si": 14,
+      "siHex": "0xe",
       "showName": "在该命题中周延",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "在该命题中周延"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:is-distributed-in"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "在该命题中周延"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e59ca8e8afa5e591bde9a298e4b8ade591a8e5bbb600"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项在给定直言命题与位置上的周延性。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "在该命题中周延"
         }
       ]
     },
     {
-      "si": 3145743,
-      "siHex": "0x30000f",
+      "si": 15,
+      "siHex": "0xf",
       "showName": "为属",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "为属"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:genus-of"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "为属"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4b8bae5b19e00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "上位词项关系。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "为属"
         }
       ]
     },
     {
-      "si": 3145744,
-      "siHex": "0x300010",
+      "si": 16,
+      "siHex": "0x10",
       "showName": "为种差",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "为种差"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:differentia-of"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "为种差"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4b8bae7a78de5b7ae00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "限定属以构成种的性质。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "为种差"
         }
       ]
     },
     {
-      "si": 3145745,
-      "siHex": "0x300011",
+      "si": 17,
+      "siHex": "0x11",
       "showName": "被定义为",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "被定义为"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:defined-by"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "被定义为"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8a2abe5ae9ae4b989e4b8ba00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "定义项与被定义项的关系。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "被定义为"
         }
       ]
     },
     {
-      "si": 3145746,
-      "siHex": "0x300012",
+      "si": 18,
+      "siHex": "0x12",
       "showName": "划分为",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "划分为"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:divided-into"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "划分为"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58892e58886e4b8ba00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "划分方法所分的子类。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "划分为"
         }
       ]
     },
     {
-      "si": 3145747,
-      "siHex": "0x300013",
+      "si": 19,
+      "siHex": "0x13",
       "showName": "谓述方式",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "谓述方式"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:predicated-as"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "谓述方式"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8b093e8bfb0e696b9e5bc8f00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "按四谓词划分的谓述方式。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "谓述方式"
         }
       ]
     },
     {
-      "si": 3145748,
-      "siHex": "0x300014",
+      "si": 20,
+      "siHex": "0x14",
       "showName": "属于范畴",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "属于范畴"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:part-of-category"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "属于范畴"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5b19ee4ba8ee88c83e795b400"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项所属的范畴。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "属于范畴"
         }
       ]
     },
     {
-      "si": 3145749,
-      "siHex": "0x300015",
+      "si": 21,
+      "siHex": "0x15",
       "showName": "关联于",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "关联于"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:associated-with"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "关联于"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e585b3e88194e4ba8e00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "思想史/术语关联，不构成硬依赖。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "关联于"
         }
       ]
     },
     {
-      "si": 3145750,
-      "siHex": "0x300016",
+      "si": 22,
+      "siHex": "0x16",
       "showName": "例",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "例"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:example"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "例"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4be8b00",
+          "siHint": 3854535677,
+          "siHintHex": "0xe5bf8bfd"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "典型实例。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "例"
         }
       ]
     },
     {
-      "si": 3145751,
-      "siHex": "0x300017",
+      "si": 23,
+      "siHex": "0x17",
       "showName": "希腊术语",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "希腊术语"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:greek-term"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "希腊术语"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5b88ce8858ae69cafe8afad00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "亚里士多德原文术语。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "希腊术语"
         }
       ]
     },
     {
-      "si": 3145752,
-      "siHex": "0x300018",
+      "si": 24,
+      "siHex": "0x18",
       "showName": "注释",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff40",
-          "siHint": 3145790,
-          "siHintHex": "0x30003e"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "注释"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "3e",
+          "siHint": 62,
+          "siHintHex": "0x3e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:q:note"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "注释"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e6b3a8e9878a00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "补充说明与解释学提示。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "注释"
         }
       ]
     },
     {
-      "si": 3145753,
-      "siHex": "0x300019",
-      "showName": "词项",
+      "si": 25,
+      "siHex": "0x19",
+      "showName": "Term",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "词项"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 23,
+          "qHex": "0x17",
+          "kind": "utf8_z",
+          "text": "horos"
+        },
+        {
+          "q": 24,
+          "qHex": "0x18",
+          "kind": "utf8_z",
+          "text": "谓词只能是普遍词项；个体词项不能作真正谓词。"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:term"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "词项"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8af8de9a1b900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Term"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "断言的主词或谓词（horos）。词项可以是个体（苏格拉底）或普遍（人、动物），但谓词只能是普遍词项——《前分析篇》I.1。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "Term"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "horos"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "词项"
-        },
-        {
-          "q": 3145751,
-          "qHex": "0x300017",
-          "kind": "utf8_z",
-          "text": "horos"
-        },
-        {
-          "q": 3145752,
-          "qHex": "0x300018",
-          "kind": "utf8_z",
-          "text": "谓词只能是普遍词项；个体词项不能作真正谓词。"
         }
       ]
     },
     {
-      "si": 3145754,
-      "siHex": "0x30001a",
-      "showName": "普遍词项",
+      "si": 26,
+      "siHex": "0x1a",
+      "showName": "Universal term",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "普遍词项"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:universal-term"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "普遍词项"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e699aee9818de8af8de9a1b900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Universal term"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "能充当谓词的词项，指示普遍物（katholou，\"就整体而言\"）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "katholou"
+          "text": "Universal term"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "普遍词项"
+          "text": "katholou"
         }
       ]
     },
     {
-      "si": 3145755,
-      "siHex": "0x30001b",
-      "showName": "个体词项",
+      "si": 27,
+      "siHex": "0x1b",
+      "showName": "Individual term",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "个体词项"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:individual-term"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "个体词项"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4b8aae4bd93e8af8de9a1b900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Individual term"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "指示个体物的词项（如\"苏格拉底\"），不能充当真正的谓词。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "kath' hekaston"
+          "text": "Individual term"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "个体词项"
+          "text": "kath' hekaston"
         }
       ]
     },
     {
-      "si": 3145756,
-      "siHex": "0x30001c",
-      "showName": "范畴",
+      "si": 28,
+      "siHex": "0x1c",
+      "showName": "Category",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "范畴"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:category"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "范畴"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e88c83e795b400"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Category"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "存在的最一般分类，共十类（《范畴篇》第 4 章）；范畴约束了什么能被述说。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "kategoria"
+          "text": "Category"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "范畴"
+          "text": "kategoria"
         }
       ]
     },
     {
-      "si": 3145757,
-      "siHex": "0x30001d",
-      "showName": "实体",
+      "si": 29,
+      "siHex": "0x1d",
+      "showName": "Substance",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "实体"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-substance"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "实体"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5ae9ee4bd9300"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Substance"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：这是什么（人、马）。其他范畴皆依存于实体。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "ousia"
+          "text": "Substance"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "实体"
+          "text": "ousia"
         }
       ]
     },
     {
-      "si": 3145758,
-      "siHex": "0x30001e",
-      "showName": "数量",
+      "si": 30,
+      "siHex": "0x1e",
+      "showName": "Quantity",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "数量"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-quantity"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "数量"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e695b0e9878f00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Quantity"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：多大、多少（两尺长、三个）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "poson"
+          "text": "Quantity"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "数量"
+          "text": "poson"
         }
       ]
     },
     {
-      "si": 3145759,
-      "siHex": "0x30001f",
-      "showName": "性质",
+      "si": 31,
+      "siHex": "0x1f",
+      "showName": "Quality",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "性质"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-quality"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "性质"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e680a7e8b4a800"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Quality"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：何种（白的、通文法的）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "poion"
+          "text": "Quality"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "性质"
+          "text": "poion"
         }
       ]
     },
     {
-      "si": 3145760,
-      "siHex": "0x300020",
-      "showName": "关系",
+      "si": 32,
+      "siHex": "0x20",
+      "showName": "Relation",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "关系"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-relation"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "关系"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e585b3e7b3bb00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Relation"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：相对于什么（一倍、较大）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "pros ti"
+          "text": "Relation"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "关系"
+          "text": "pros ti"
         }
       ]
     },
     {
-      "si": 3145761,
-      "siHex": "0x300021",
-      "showName": "地点",
+      "si": 33,
+      "siHex": "0x21",
+      "showName": "Place",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "地点"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-place"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "地点"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e59cb0e782b900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Place"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：在哪里（在市场上）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "pou"
+          "text": "Place"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "地点"
+          "text": "pou"
         }
       ]
     },
     {
-      "si": 3145762,
-      "siHex": "0x300022",
-      "showName": "时间",
+      "si": 34,
+      "siHex": "0x22",
+      "showName": "Time",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "时间"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-time"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "时间"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e697b6e997b400"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Time"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：何时（昨天、去年）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "pote"
+          "text": "Time"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "时间"
+          "text": "pote"
         }
       ]
     },
     {
-      "si": 3145763,
-      "siHex": "0x300023",
-      "showName": "姿态",
+      "si": 35,
+      "siHex": "0x23",
+      "showName": "Posture",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "姿态"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-posture"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "姿态"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5a7bfe6808100"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Posture"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：处于何种姿势（躺着、坐着）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "keisthai"
+          "text": "Posture"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "姿态"
+          "text": "keisthai"
         }
       ]
     },
     {
-      "si": 3145764,
-      "siHex": "0x300024",
-      "showName": "所有",
+      "si": 36,
+      "siHex": "0x24",
+      "showName": "Having",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "所有"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-having"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "所有"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e68980e69c8900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Having"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：拥有什么（穿鞋、持剑）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "echein"
+          "text": "Having"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "所有"
+          "text": "echein"
         }
       ]
     },
     {
-      "si": 3145765,
-      "siHex": "0x300025",
-      "showName": "动作",
+      "si": 37,
+      "siHex": "0x25",
+      "showName": "Action",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "动作"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-action"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "动作"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58aa8e4bd9c00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Action"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：做什么（切、烧）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "poiein"
+          "text": "Action"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "动作"
+          "text": "poiein"
         }
       ]
     },
     {
-      "si": 3145766,
-      "siHex": "0x300026",
-      "showName": "承受",
+      "si": 38,
+      "siHex": "0x26",
+      "showName": "Affection",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0a",
-          "siHint": 3145736,
-          "siHintHex": "0x300008"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "承受"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "08",
+          "siHint": 8,
+          "siHintHex": "0x8"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:cat-affection"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "承受"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e689bfe58f9700"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Affection"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴之一：遭受什么（被切、被烧）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "paschein"
+          "text": "Affection"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "承受"
+          "text": "paschein"
         }
       ]
     },
     {
-      "si": 3145767,
-      "siHex": "0x300027",
-      "showName": "四谓词",
+      "si": 39,
+      "siHex": "0x27",
+      "showName": "Predicable",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0b",
-          "siHint": 3145737,
-          "siHintHex": "0x300009"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "四谓词"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:predicable"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "四谓词"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e59b9be8b093e8af8d00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Predicable"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "谓述一个主词的四种方式：定义、属、种差、固有属性、偶性（《论题篇》I.4–5、I.8）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "predicabilia"
+          "text": "Predicable"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "四谓词"
+          "text": "predicabilia"
         }
       ]
     },
     {
-      "si": 3145768,
-      "siHex": "0x300028",
-      "showName": "定义（谓述）",
+      "si": 40,
+      "siHex": "0x28",
+      "showName": "Definition (predicable)",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0b",
-          "siHint": 3145737,
-          "siHintHex": "0x300009"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "定义（谓述）"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:definition-predicable"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "定义（谓述）"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5ae9ae4b989efbc88e8b093e8bfb0efbc8900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Definition (predicable)"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词之一：说出事物本质的短语，等价于属加种差。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "Definition (predicable)"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "horismos"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "定义（谓述）"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff29",
-          "siHint": 3145767,
-          "siHintHex": "0x300027"
         }
       ]
     },
     {
-      "si": 3145769,
-      "siHex": "0x300029",
-      "showName": "属",
+      "si": 41,
+      "siHex": "0x29",
+      "showName": "Genus",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0b",
-          "siHint": 3145737,
-          "siHintHex": "0x300009"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "属"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:genus"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "属"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5b19e00",
+          "siHint": 3870465789,
+          "siHintHex": "0xe6b29efd"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Genus"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词之一：在\"是什么\"上述说多个不同种的普遍者（动物之于人、马）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "Genus"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "genos"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "属"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff29",
-          "siHint": 3145767,
-          "siHintHex": "0x300027"
         }
       ]
     },
     {
-      "si": 3145770,
-      "siHex": "0x30002a",
-      "showName": "种差",
+      "si": 42,
+      "siHex": "0x2a",
+      "showName": "Differentia",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0b",
-          "siHint": 3145737,
-          "siHintHex": "0x300009"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "种差"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:differentia"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "种差"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e7a78de5b7ae00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Differentia"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词之一：在\"何种\"上把种从同属其他种区分开的性质（理性之于人）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "Differentia"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "diaphora"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "种差"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff29",
-          "siHint": 3145767,
-          "siHintHex": "0x300027"
         }
       ]
     },
     {
-      "si": 3145771,
-      "siHex": "0x30002b",
-      "showName": "固有属性",
+      "si": 43,
+      "siHex": "0x2b",
+      "showName": "Property",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0b",
-          "siHint": 3145737,
-          "siHintHex": "0x300009"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "固有属性"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:property"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "固有属性"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e59bbae69c89e5b19ee680a700"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Property"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词之一：不属于本质但为该种独有并可换位谓述的性质（能学习文法之于人）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "Property"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "idion"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "固有属性"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff29",
-          "siHint": 3145767,
-          "siHintHex": "0x300027"
         }
       ]
     },
     {
-      "si": 3145772,
-      "siHex": "0x30002c",
-      "showName": "偶性",
+      "si": 44,
+      "siHex": "0x2c",
+      "showName": "Accident",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0b",
-          "siHint": 3145737,
-          "siHintHex": "0x300009"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "偶性"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "09",
+          "siHint": 9,
+          "siHintHex": "0x9"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:accident"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "偶性"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e581b6e680a700"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Accident"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词之一：既可属于也可不属于同一主体的性质（坐着之于人）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "utf8_z",
+          "text": "Accident"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "sumbebekos"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "偶性"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff29",
-          "siHint": 3145767,
-          "siHintHex": "0x300027"
         }
       ]
     },
     {
-      "si": 3145773,
-      "siHex": "0x30002d",
-      "showName": "外延",
+      "si": 45,
+      "siHex": "0x2d",
+      "showName": "Extension",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "外延"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:extension"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "外延"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5a496e5bbb600"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Extension"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项所适用的对象总体；外延决定全称/特称命题的真值条件。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "外延"
+          "text": "Extension"
         }
       ]
     },
     {
-      "si": 3145774,
-      "siHex": "0x30002e",
-      "showName": "内涵",
+      "si": 46,
+      "siHex": "0x2e",
+      "showName": "Intension",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "内涵"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:intension"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "内涵"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58685e6b6b500"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Intension"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项表达的性质内容；属加种差定义即以外延与内涵的对应构造。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "内涵"
+          "text": "Intension"
         }
       ]
     },
     {
-      "si": 3145775,
-      "siHex": "0x30002f",
-      "showName": "周延",
+      "si": 47,
+      "siHex": "0x2f",
+      "showName": "Distribution",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "周延"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 24,
+          "qHex": "0x18",
+          "kind": "utf8_z",
+          "text": "A 主词周延；E 主谓皆周延；I 皆不周延；O 谓词周延。"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:distribution"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "周延"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e591a8e5bbb600"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Distribution"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "词项在命题中是否指称其全部外延。全称命题主词周延、否定命题谓词周延；周延性是三段论有效性判定的核心量。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "周延"
-        },
-        {
-          "q": 3145752,
-          "qHex": "0x300018",
-          "kind": "utf8_z",
-          "text": "A 主词周延；E 主谓皆周延；I 皆不周延；O 谓词周延。"
+          "text": "Distribution"
         }
       ]
     },
     {
-      "si": 3145776,
-      "siHex": "0x300030",
-      "showName": "周延规则：全称主词",
+      "si": 48,
+      "siHex": "0x30",
+      "showName": "Distribution rule: universal subject",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "周延规则：全称主词"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:dist-rule-universal-subject"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "周延规则：全称主词"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e591a8e5bbb6e8a784e58899efbc9ae585a8e7a7b0e4b8bbe8af8d00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Distribution rule: universal subject"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "全称命题（A/E）的主词周延——该命题对整个外延作出断言。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "周延规则：全称主词"
+          "text": "Distribution rule: universal subject"
         }
       ]
     },
     {
-      "si": 3145777,
-      "siHex": "0x300031",
-      "showName": "周延规则：否定谓词",
+      "si": 49,
+      "siHex": "0x31",
+      "showName": "Distribution rule: negative predicate",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "周延规则：否定谓词"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:dist-rule-negative-predicate"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "周延规则：否定谓词"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e591a8e5bbb6e8a784e58899efbc9ae590a6e5ae9ae8b093e8af8d00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Distribution rule: negative predicate"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "否定命题（E/O）的谓词周延——否定把整个谓词外延排除在外。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "周延规则：否定谓词"
+          "text": "Distribution rule: negative predicate"
         }
       ]
     },
     {
-      "si": 3145778,
-      "siHex": "0x300032",
-      "showName": "定义",
+      "si": 50,
+      "siHex": "0x32",
+      "showName": "Definition",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0c",
-          "siHint": 3145738,
-          "siHintHex": "0x30000a"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "定义"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:definition"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "定义"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5ae9ae4b98900"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Definition"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "以属加种差说出事物本质的陈述；既是四谓词之一，也是一种知识构造方法。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "horismos"
+          "text": "Definition"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "定义"
+          "text": "horismos"
         }
       ]
     },
     {
-      "si": 3145779,
-      "siHex": "0x300033",
-      "showName": "属加种差定义法",
+      "si": 51,
+      "siHex": "0x33",
+      "showName": "Definition by genus and differentia",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0c",
-          "siHint": 3145738,
-          "siHintHex": "0x30000a"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "属加种差定义法"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 17,
+          "qHex": "0x11",
+          "kind": "hex",
+          "hex": "29",
+          "siHint": 41,
+          "siHintHex": "0x29"
+        },
+        {
+          "q": 21,
+          "qHex": "0x15",
+          "kind": "hex",
+          "hex": "2a",
+          "siHint": 42,
+          "siHintHex": "0x2a"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:definition-by-genus-differentia"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "属加种差定义法"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e5b19ee58aa0e7a78de5b7aee5ae9ae4b989e6b39500"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Definition by genus and differentia"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "把被定义项放入属、再以种差限定，得到等价于本质的短语。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "属加种差定义法"
-        },
-        {
-          "q": 3145745,
-          "qHex": "0x300011",
-          "kind": "hex",
-          "hex": "2eff2b",
-          "siHint": 3145769,
-          "siHintHex": "0x300029"
-        },
-        {
-          "q": 3145749,
-          "qHex": "0x300015",
-          "kind": "hex",
-          "hex": "2eff2c",
-          "siHint": 3145770,
-          "siHintHex": "0x30002a"
+          "text": "Definition by genus and differentia"
         }
       ]
     },
     {
-      "si": 3145780,
-      "siHex": "0x300034",
-      "showName": "划分",
+      "si": 52,
+      "siHex": "0x34",
+      "showName": "Division",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0c",
-          "siHint": 3145738,
-          "siHintHex": "0x30000a"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "划分"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:division"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "划分"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e58892e5888600"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Division"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "按单一标准把属分为若干种；划分与定义互为补充（《后分析篇》II.13）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "diairesis"
+          "text": "Division"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "划分"
+          "text": "diairesis"
         }
       ]
     },
     {
-      "si": 3145781,
-      "siHex": "0x300035",
-      "showName": "二分法",
+      "si": 53,
+      "siHex": "0x35",
+      "showName": "Dichotomous division",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff0c",
-          "siHint": 3145738,
-          "siHintHex": "0x30000a"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "二分法"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:dichotomy"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "二分法"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4ba8ce58886e6b39500"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Dichotomous division"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "划分的特例：按有无某性质把属分为两支，逐层下分直至不可分。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "二分法"
+          "text": "Dichotomous division"
         }
       ]
     },
     {
-      "si": 3145782,
-      "siHex": "0x300036",
-      "showName": "述说主体",
+      "si": 54,
+      "siHex": "0x36",
+      "showName": "Said of a subject",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "述说主体"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:said-of"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "述说主体"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8bfb0e8afb4e4b8bbe4bd9300"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "Said of a subject"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "《范畴篇》第 2 章的述说关系：普遍者述说主体（人述说苏格拉底）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "kath' hypokeimenou"
+          "text": "Said of a subject"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "述说主体"
+          "text": "kath' hypokeimenou"
         }
       ]
     },
     {
-      "si": 3145783,
-      "siHex": "0x300037",
-      "showName": "在主体中",
+      "si": 55,
+      "siHex": "0x37",
+      "showName": "In a subject",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "在主体中"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:in-subject"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "在主体中"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e59ca8e4b8bbe4bd93e4b8ad00"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
-          "kind": "utf8_z",
-          "text": "In a subject"
-        },
-        {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "《范畴篇》第 2 章：不存在于主体中而不可分离者（知识在灵魂中）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
-          "text": "en hypokeimenoi"
+          "text": "In a subject"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
-          "text": "在主体中"
+          "text": "en hypokeimenoi"
         }
       ]
     },
     {
-      "si": 3145784,
-      "siHex": "0x300038",
+      "si": 56,
+      "siHex": "0x38",
       "showName": "例：苏格拉底是人",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "例：苏格拉底是人"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 22,
+          "qHex": "0x16",
+          "kind": "utf8_z",
+          "text": "苏格拉底是人（个体 + 普遍谓词）"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:ex-socrates-human"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "例：苏格拉底是人"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4be8befbc9ae88b8fe6a0bce68b89e5ba95e698afe4baba00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "个体词项作主词、普遍词项作谓词的典型单称断言。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "例：苏格拉底是人"
-        },
-        {
-          "q": 3145750,
-          "qHex": "0x300016",
-          "kind": "utf8_z",
-          "text": "苏格拉底是人（个体 + 普遍谓词）"
         }
       ]
     },
     {
-      "si": 3145785,
-      "siHex": "0x300039",
+      "si": 57,
+      "siHex": "0x39",
       "showName": "例：人是动物",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "例：人是动物"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 22,
+          "qHex": "0x16",
+          "kind": "utf8_z",
+          "text": "人是动物（种 + 属）"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:ex-human-animal"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "例：人是动物"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e4be8befbc9ae4babae698afe58aa8e789a900"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "属（动物）述说种（人）的典型全称断言，构成属加种差定义的属项。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "例：人是动物"
-        },
-        {
-          "q": 3145750,
-          "qHex": "0x300016",
-          "kind": "utf8_z",
-          "text": "人是动物（种 + 属）"
         }
       ]
     },
     {
-      "si": 3145786,
-      "siHex": "0x30003a",
+      "si": 58,
+      "siHex": "0x3a",
       "showName": "来源：《范畴篇》1–4",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "来源：《范畴篇》1–4"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "1c",
+          "siHint": 28,
+          "siHintHex": "0x1c"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:source-categories"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "来源：《范畴篇》1–4"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e69da5e6ba90efbc9ae3808ae88c83e795b4e7af87e3808b31e280933400"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "十范畴与述说/在主体中关系的文本依据。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "来源：《范畴篇》1–4"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff1e",
-          "siHint": 3145756,
-          "siHintHex": "0x30001c"
         }
       ]
     },
     {
-      "si": 3145787,
-      "siHex": "0x30003b",
+      "si": 59,
+      "siHex": "0x3b",
       "showName": "来源：《论题篇》I.4–5、I.8",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "来源：《论题篇》I.4–5、I.8"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 11,
+          "qHex": "0xb",
+          "kind": "hex",
+          "hex": "27",
+          "siHint": 39,
+          "siHintHex": "0x27"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:source-topics"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "来源：《论题篇》I.4–5、I.8"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e69da5e6ba90efbc9ae3808ae8aebae9a298e7af87e3808b492e34e2809335e38081492e3800"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "四谓词体系及其与范畴交叉的文本依据。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "来源：《论题篇》I.4–5、I.8"
-        },
-        {
-          "q": 3145739,
-          "qHex": "0x30000b",
-          "kind": "hex",
-          "hex": "2eff29",
-          "siHint": 3145767,
-          "siHintHex": "0x300027"
         }
       ]
     },
     {
-      "si": 3145788,
-      "siHex": "0x30003c",
+      "si": 60,
+      "siHex": "0x3c",
       "showName": "来源：《解释篇》6–7",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff09",
-          "siHint": 3145735,
-          "siHintHex": "0x300007"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "来源：《解释篇》6–7"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "07",
+          "siHint": 7,
+          "siHintHex": "0x7"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:c:source-de-interpretation"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "来源：《解释篇》6–7"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e69da5e6ba90efbc9ae3808ae8a7a3e9878ae7af87e3808b36e280933700"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "肯定/否定与矛盾关系的文本依据。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "来源：《解释篇》6–7"
         }
       ]
     },
     {
-      "si": 3145789,
-      "siHex": "0x30003d",
+      "si": 61,
+      "siHex": "0x3d",
       "showName": "_t",
       "slots": [
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "_t"
         }
       ]
     },
     {
-      "si": 3145790,
-      "siHex": "0x30003e",
+      "si": 62,
+      "siHex": "0x3e",
       "showName": "质性类型",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "2eff08",
-          "siHint": 3145734,
-          "siHintHex": "0x300006"
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "质性类型"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "06",
+          "siHint": 6,
+          "siHintHex": "0x6"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "lt:type:quality-type"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "质性类型"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8b4a8e680a7e7b1bbe59e8b00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "以本库模式登记的质性对象所归属的类型。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "质性类型"
         }
       ]
     },
     {
-      "si": 3145791,
-      "siHex": "0x30003f",
+      "si": 63,
+      "siHex": "0x3f",
       "showName": "连接信息",
       "slots": [
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "ConnInfo"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "连接信息"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e8bf9ee68ea5e4bfa1e681af00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
-        },
-        {
-          "q": 3145732,
-          "qHex": "0x300004",
-          "kind": "utf8_z",
-          "text": "连接信息"
         }
       ]
     },
     {
-      "si": 3145792,
-      "siHex": "0x300040",
+      "si": 64,
+      "siHex": "0x40",
       "showName": "范畴信息",
       "slots": [
         {
-          "q": 66226,
-          "qHex": "0x102b2",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
-          "text": "dom.formal:logic_term:concept"
+          "text": "范畴信息"
         },
         {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"Logic_Term_KRS\",\"kbName\":\"词项逻辑知识库\",\"entry\":66166,\"offsetHex\":\"0x300000\",\"objectCount\":64,\"coreTypes\":[\"逻辑类型\",\"词项类型\",\"范畴类型\",\"谓词类型\",\"定义与划分类型\",\"质性类型\"],\"coreQualities\":[\"属于\",\"外延为\",\"内涵为\",\"在该命题中周延\",\"为属\",\"为种差\"],\"summary\":\"词项逻辑知识库管辖私域段 0x300000，承载 64 个意向性对象。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"词项逻辑知识库\",\"Logic_Term_KRS\",\"logic_term\",\"逻辑类型\",\"词项类型\",\"范畴类型\",\"谓词类型\",\"词项\",\"普遍词项\",\"个体词项\",\"范畴\",\"实体\",\"数量\",\"性质\",\"关系\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"词项逻辑知识库：定义主项、谓项、中项、周延性、外延与内涵等传统词项逻辑基础概念与槽结构。\",\"outOfScope\":[\"完整三段论格与式有效性判定（归属 Logic_Syllogism_KRS）\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：挂载期声明协同依赖\",\"Epi_Concepts_KRS\":\"认识论概念知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165825,
+          "qHex": "0x1800001",
           "kind": "utf8_z",
           "text": "CategoryInfo"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
-          "kind": "utf8_z",
-          "text": "范畴信息"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "e88c83e795b4e4bfa1e681af00"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "【自身范畴认识】词项逻辑知识库（Logic_Term_KRS，范畴域 dom.formal:logic_term:concept）：词项逻辑知识库：定义主项、谓项、中项、周延性、外延与内涵等传统词项逻辑基础概念与槽结构。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
         },
         {
-          "q": 3145732,
-          "qHex": "0x300004",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.formal:logic_term:concept"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Logic_Term_KRS\",\"kbName\":\"词项逻辑知识库\",\"entry\":66166,\"offsetHex\":\"0x300000\",\"objectCount\":64,\"coreTypes\":[\"逻辑类型\",\"词项类型\",\"范畴类型\",\"谓词类型\",\"定义与划分类型\",\"质性类型\"],\"coreQualities\":[\"属于\",\"外延为\",\"内涵为\",\"在该命题中周延\",\"为属\",\"为种差\"],\"summary\":\"词项逻辑知识库管辖私域段 0x300000，承载 64 个意向性对象。\"}"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"词项逻辑知识库\",\"Logic_Term_KRS\",\"logic_term\",\"逻辑类型\",\"词项类型\",\"范畴类型\",\"谓词类型\",\"词项\",\"普遍词项\",\"个体词项\",\"范畴\",\"实体\",\"数量\",\"性质\",\"关系\"]}"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"词项逻辑知识库：定义主项、谓项、中项、周延性、外延与内涵等传统词项逻辑基础概念与槽结构。\",\"outOfScope\":[\"完整三段论格与式有效性判定（归属 Logic_Syllogism_KRS）\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：挂载期声明协同依赖\",\"Epi_Concepts_KRS\":\"认识论概念知识库：挂载期声明协同依赖\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 65,
+      "siHex": "0x41",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000021"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "030000000000010100000023"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

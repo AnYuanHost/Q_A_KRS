@@ -1,1358 +1,1529 @@
 {
   "formatVersion": 1,
   "kbId": "Epi_ChineseClassical_KRS",
-  "isiOffset": "0x140000",
-  "objectCount": 27,
-  "mergedSha256": "3218fabf2f7cff1a99f1d61d0302e6f2c29668d069a6e64b4091455901e359af",
+  "isiOffset": "0x000000",
+  "objectCount": 28,
+  "mergedSha256": "39b015edecc2325450617c2cb873316f0583771c7fcd0c79cb95c4f264e65ee5",
   "objects": [
     {
-      "si": 1310720,
-      "siHex": "0x140000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 1310722,
-          "qHex": "0x140002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000012ff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 1310721,
-      "siHex": "0x140001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 1310722,
-          "qHex": "0x140002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000012ff030300000012ff020300000012ff07"
+          "hex": "0100000001000000010100000000010000001b"
         },
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 1310722,
-      "siHex": "0x140002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 1310723,
-      "siHex": "0x140003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 1310722,
-          "qHex": "0x140002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000012ff020300000012ff1c"
+          "hex": "010000000100000000010000001b"
         },
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 1310724,
-      "siHex": "0x140004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
         },
         {
-          "q": 1310758,
-          "qHex": "0x140026",
+          "q": 38,
+          "qHex": "0x26",
           "kind": "hex",
-          "hex": "12ff02",
-          "siHint": 1310720,
-          "siHintHex": "0x140000"
+          "hex": "00",
+          "siHint": 0,
+          "siHintHex": "0x0"
         },
         {
-          "q": 1310796,
-          "qHex": "0x14004c",
+          "q": 76,
+          "qHex": "0x4c",
           "kind": "hex",
-          "hex": "12ff07",
-          "siHint": 1310725,
-          "siHintHex": "0x140005"
+          "hex": "05",
+          "siHint": 5,
+          "siHintHex": "0x5"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "1b",
+          "siHint": 27,
+          "siHintHex": "0x1b"
         }
       ]
     },
     {
-      "si": 1310725,
-      "siHex": "0x140005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 1310722,
-          "qHex": "0x140002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 1310726,
-      "siHex": "0x140006",
-      "showName": "先秦儒家",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "Classical Confucianism",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:confucian"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "先秦儒家"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a636f6e66756369616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "先秦儒家"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Classical Confucianism"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "孔子、孟子、荀子一系；知行与正名问题。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "先秦儒家"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310727,
-      "siHex": "0x140007",
-      "showName": "墨家与后期墨家",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "Mohism and Later Mohists",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:mohist"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "墨家与后期墨家"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a6d6f6869737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "墨家与后期墨家"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Mohism and Later Mohists"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "三表法、《墨经》知/名/辩理论。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "墨家与后期墨家"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310728,
-      "siHex": "0x140008",
-      "showName": "名家",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "School of Names",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:names"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "名家"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a6e616d657300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "名家"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "School of Names"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "惠施、公孙龙；名实与指称论题。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "名家"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310729,
-      "siHex": "0x140009",
-      "showName": "道家",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "Daoism",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:daoist"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "道家"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a64616f69737400"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "道家"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Daoism"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "老庄；对知与言的限度、成心与齐物的反思。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "道家"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310730,
-      "siHex": "0x14000a",
-      "showName": "孔子",
+      "si": 10,
+      "siHex": "0xa",
+      "showName": "Confucius",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:confucius"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "孔子"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a636f6e66756369757300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "孔子"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Confucius"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "知之为知之；学思关系。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "孔子"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310731,
-      "siHex": "0x14000b",
-      "showName": "孟子",
+      "si": 11,
+      "siHex": "0xb",
+      "showName": "Mencius",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:mencius"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "孟子"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a6d656e6369757300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "孟子"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Mencius"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "良知良能；心之官则思。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "孟子"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310732,
-      "siHex": "0x14000c",
-      "showName": "荀子",
+      "si": 12,
+      "siHex": "0xc",
+      "showName": "Xunzi",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:xunzi"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "荀子"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a78756e7a6900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "荀子"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Xunzi"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "解蔽；心知道然后可道。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "荀子"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310733,
-      "siHex": "0x14000d",
-      "showName": "墨子",
+      "si": 13,
+      "siHex": "0xd",
+      "showName": "Mozi",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:mozi"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "墨子"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a6d6f7a6900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "墨子"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Mozi"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "三表法；言必立仪。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "墨子"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310734,
-      "siHex": "0x14000e",
-      "showName": "公孙龙",
+      "si": 14,
+      "siHex": "0xe",
+      "showName": "Gongsun Long",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:gongsunlong"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "公孙龙"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a676f6e6773756e6c6f6e6700"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "公孙龙"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Gongsun Long"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "白马非马；指物论。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "公孙龙"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310735,
-      "siHex": "0x14000f",
-      "showName": "庄子",
+      "si": 15,
+      "siHex": "0xf",
+      "showName": "Zhuangzi",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:zhuangzi"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "庄子"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a7a6875616e677a6900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "庄子"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Zhuangzi"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "成心、齐物与知无涯。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "庄子"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1310736,
-      "siHex": "0x140010",
-      "showName": "知与行",
+      "si": 16,
+      "siHex": "0x10",
+      "showName": "knowing and acting",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:zhi-xing"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "知与行"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a7a68692d78696e6700"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "知与行"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "knowing and acting"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "知识来源及其与行为关系的先秦问题。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "知 行"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4c",
-          "siHint": 786506,
-          "siHintHex": "0xc004a"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         },
         {
-          "q": 786469,
-          "qHex": "0xc0025",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "hex",
-          "hex": "0cff1a",
-          "siHint": 917528,
-          "siHintHex": "0xe0018"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "知与行"
+          "hex": "007eff11",
+          "siHint": 25165838,
+          "siHintHex": "0x180000e"
         }
       ]
     },
     {
-      "si": 1310737,
-      "siHex": "0x140011",
-      "showName": "名实",
+      "si": 17,
+      "siHex": "0x11",
+      "showName": "names and actualities",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:ming-shi"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "名实"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a6d696e672d73686900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "名实"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "names and actualities"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "名称与其所指对象之关系问题。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "名 實"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4c",
-          "siHint": 786506,
-          "siHintHex": "0xc004a"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         },
         {
-          "q": 786469,
-          "qHex": "0xc0025",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "hex",
-          "hex": "0cff21",
-          "siHint": 917535,
-          "siHintHex": "0xe001f"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "名实"
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
         }
       ]
     },
     {
-      "si": 1310738,
-      "siHex": "0x140012",
-      "showName": "辩",
+      "si": 18,
+      "siHex": "0x12",
+      "showName": "disputation (bian)",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:bian"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "辩"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a6269616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "辩"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "disputation (bian)"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "《墨经》：辩者争彼，明是非之分。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "辯"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4c",
-          "siHint": 786506,
-          "siHintHex": "0xc004a"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "辩"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         }
       ]
     },
     {
-      "si": 1310739,
-      "siHex": "0x140013",
-      "showName": "成心",
+      "si": 19,
+      "siHex": "0x13",
+      "showName": "formed mind (chengxin)",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:chengxin"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "成心"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a6368656e6778696e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "成心"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "formed mind (chengxin)"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "庄子：先固之见使是非随立场而生。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "成心"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4c",
-          "siHint": 786506,
-          "siHintHex": "0xc004a"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "成心"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         }
       ]
     },
     {
-      "si": 1310740,
-      "siHex": "0x140014",
-      "showName": "三表",
+      "si": 20,
+      "siHex": "0x14",
+      "showName": "three tests (san biao)",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:sanbiao"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "三表"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a73616e6269616f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "三表"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "three tests (san biao)"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "墨子：立言三标准——本（先王之事）、原（耳目之实）、用（国家百姓之利）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "三表"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4c",
-          "siHint": 786506,
-          "siHintHex": "0xc004a"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "三表"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         }
       ]
     },
     {
-      "si": 1310741,
-      "siHex": "0x140015",
-      "showName": "正名",
+      "si": 21,
+      "siHex": "0x15",
+      "showName": "rectification of names",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:zheng-ming"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "正名"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a7a68656e672d6d696e6700"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "正名"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "rectification of names"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "名不符实则言行不顺；孔子政教纲领。"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "12ff0c",
-          "siHint": 1310730,
-          "siHintHex": "0x14000a"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "正名"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         }
       ]
     },
     {
-      "si": 1310742,
-      "siHex": "0x140016",
-      "showName": "言立三表",
+      "si": 22,
+      "siHex": "0x16",
+      "showName": "speech requires three tests",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:sanbiao"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "言立三表"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a73616e6269616f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "言立三表"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "speech requires three tests"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "判断言说真伪以历史、经验与效用三重依据为准。"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "12ff0f",
-          "siHint": 1310733,
-          "siHintHex": "0x14000d"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "言立三表"
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         }
       ]
     },
     {
-      "si": 1310743,
-      "siHex": "0x140017",
-      "showName": "是非随成心",
+      "si": 23,
+      "siHex": "0x17",
+      "showName": "right/wrong depend on formed mind",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:chengxin-relativism"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "是非随成心"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a6368656e6778696e2d72656c6174697669736d00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "是非随成心"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "right/wrong depend on formed mind"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "庄子：无先无成心则无以判是非，齐物视角消解独断。"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "12ff11",
-          "siHint": 1310735,
-          "siHintHex": "0x14000f"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "是非随成心"
+          "hex": "0f",
+          "siHint": 15,
+          "siHintHex": "0xf"
         }
       ]
     },
     {
-      "si": 1310744,
-      "siHex": "0x140018",
-      "showName": "白马非马",
+      "si": 24,
+      "siHex": "0x18",
+      "showName": "a white horse is not a horse",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:baima"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "白马非马"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a6261696d6100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "白马非马"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "a white horse is not a horse"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "公孙龙：名之指谓依限定成分而别，揭示名实的构成性差异。"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "12ff10",
-          "siHint": 1310734,
-          "siHintHex": "0x14000e"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165841,
+          "qHex": "0x1800011",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "白马非马"
+          "hex": "0e",
+          "siHint": 14,
+          "siHintHex": "0xe"
         }
       ]
     },
     {
-      "si": 1310745,
-      "siHex": "0x140019",
+      "si": 25,
+      "siHex": "0x19",
       "showName": "连接信息",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"65791\":43,\"65913\":2}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 1310724,
-          "qHex": "0x140004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 1310746,
-      "siHex": "0x14001a",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.epistemology:school_chinese:concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"Epi_ChineseClassical_KRS\",\"kbName\":\"认识论先秦知识库\",\"entry\":65937,\"offsetHex\":\"0x140000\",\"objectCount\":27,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论先秦知识库管辖私域段 0x140000，承载 27 个意向性对象。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论先秦知识库\",\"Epi_ChineseClassical_KRS\",\"school_chinese\",\"先秦儒家\",\"墨家与后期墨家\",\"名家\",\"道家\",\"孔子\",\"孟子\",\"荀子\",\"墨子\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论先秦知识库）：负责中国古典认识论（墨家三表法、名实之辨、荀子解蔽、格物致知与知行合一）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"西方形式三段论字节编码\",\"系统服务路由\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(43处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165843,
+          "qHex": "0x1800013",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"65791\":43,\"65913\":2}"
+        }
+      ]
+    },
+    {
+      "si": 26,
+      "siHex": "0x1a",
+      "showName": "范畴信息",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "【自身范畴认识】认识论先秦知识库（Epi_ChineseClassical_KRS，范畴域 dom.epistemology:school_chinese:concept）：认识论与意向性理论专库（认识论先秦知识库）：负责中国古典认识论（墨家三表法、名实之辨、荀子解蔽、格物致知与知行合一）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
         },
         {
-          "q": 1310724,
-          "qHex": "0x140004",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.epistemology:school_chinese:concept"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_ChineseClassical_KRS\",\"kbName\":\"认识论先秦知识库\",\"entry\":65937,\"offsetHex\":\"0x140000\",\"objectCount\":27,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论先秦知识库管辖私域段 0x140000，承载 27 个意向性对象。\"}"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论先秦知识库\",\"Epi_ChineseClassical_KRS\",\"school_chinese\",\"先秦儒家\",\"墨家与后期墨家\",\"名家\",\"道家\",\"孔子\",\"孟子\",\"荀子\",\"墨子\"]}"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论先秦知识库）：负责中国古典认识论（墨家三表法、名实之辨、荀子解蔽、格物致知与知行合一）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"西方形式三段论字节编码\",\"系统服务路由\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(43处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(2处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 27,
+      "siHex": "0x1b",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "03000000000001010000000c"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000021"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "030000000000010100000037"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "030000000000010100000045"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "03000000000001010000000d"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "03000000000001010000000b"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "030000000000010100000023"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000000010100000024"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "03000000000001010000004a"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000000010100000025"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "0300000000007b0100000017"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "0300000000007b010000001e"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "03000000000001010000000f"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "030000000000010100000028"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }

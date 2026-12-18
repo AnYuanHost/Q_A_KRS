@@ -4,8 +4,8 @@
   "name": "版本控制调试知识库",
   "anchoring": {
     "anchorUid": 66248,
-    "isiOffset": "0x760000",
-    "dictSI": 7733251
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 92,
-  "mergedSha256": "c22b28db452cc83bd0e69727544787eb730224292cb855452487314e445c8a4a",
+  "objectCount": 93,
+  "mergedSha256": "7d073c1e4a7d750e8137c075c09098cdeb59ff9e8c05a06bff6818ebb38f64f6",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,14 +33,15 @@
     "KBVersionDispatchUpdate_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
     "spec/sandbox_debug_kb.spec.json",
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

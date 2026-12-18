@@ -4,8 +4,8 @@
   "name": "零轮询机概念知识库",
   "anchoring": {
     "anchorUid": 66191,
-    "isiOffset": "0x380000",
-    "dictSI": 3670019
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -19,8 +19,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 42,
-  "mergedSha256": "7c9e14e61c38b8153b33b96abc924a63f61aa78d02885515d713023b470053a4",
+  "objectCount": 49,
+  "mergedSha256": "4dd57e062b673254fedb70a250be178be22a7cf151de097993b253bf43d0bb21",
   "cppSourceDir": "h.cpp",
   "cppOrigin": "ZeroPolling_Base/h.cpp",
   "cppFiles": [
@@ -40,11 +40,12 @@
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.engine",

@@ -4,8 +4,8 @@
   "name": "ImGui调试知识库",
   "anchoring": {
     "anchorUid": 66212,
-    "isiOffset": "0x650000",
-    "dictSI": 6619139
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -25,8 +25,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 165,
-  "mergedSha256": "7be88b170246e2c984d582f450d7f806b173fef5bfe9b696535028552a484c52",
+  "objectCount": 166,
+  "mergedSha256": "2e1d402eea5e67a4de60588a1f758951f97ce663f82cbe9448bb42a1bc2aaed6",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -44,6 +44,7 @@
     "ListPanel_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -51,8 +52,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

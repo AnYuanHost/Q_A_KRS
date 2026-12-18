@@ -148,6 +148,7 @@ DEBUG_KB_SPECS = [
     ("MapOverview_Debug_KRS", "映射概述调试知识库", "MapOverviewDebugSim", "元模型与概述自省", ["MapOverview_KRS"]),
     ("SolutionOverview_Debug_KRS", "解决方案概述调试知识库", "SolutionOverviewDebugSim", "元模型与概述自省", ["SolutionOverview_KRS"]),
     ("DebugSuite_Debug_KRS", "调试方案群调试知识库", "DebugSuiteDebugSim", "元模型与概述自省", ["DebugSuite_KRS"]),
+    ("DemoCase_Debug_KRS", "演示案例调试知识库", "DemoCaseDebugSim", "元模型与概述自省", ["DemoCase_KRS"]),
 ]
 
 
@@ -663,41 +664,78 @@ def synthesize_debug_suites(sol_ov_by_low, kb_anchors, cat_by_id):
             else:
                 aux_sols_by_kb[kb_id].append(stem)
 
-    def resolve_source_to_parent(stem):
-        rec = sol_files.get(stem.lower())
+    def split_pipe_list(val):
+        if isinstance(val, list):
+            return [str(x).strip() for x in val if str(x).strip()]
+        if isinstance(val, str):
+            return [x.strip() for x in val.split("|") if x.strip()]
+        return []
+
+    def resolve_case_group_parent(c):
+        raw_name = c.get("name") or ""
+        raw_stem = c.get("stem") or raw_name
+        # Multi-branch dispatch group: e.g. name="RealCalc", stem="RealCalcToIntAdd/Sub/Mul/Div/Mod"
+        if raw_name and raw_stem and raw_name != raw_stem:
+            hit_nm = sol_files.get(raw_name.lower())
+            return (hit_nm["stem"] if hit_nm else raw_name), raw_stem, False, True
+
+        rec = sol_files.get(raw_stem.lower())
         if not rec:
-            return stem, False
+            return raw_stem, raw_stem, False, False
         parsed = sot.parse_lan_file(rec["lanPath"])
         graphs = parsed.get("graphs") or []
         g0_nodes = [n for ly in (graphs[0]["layers"] if len(graphs) > 0 else []) for n in ly["nodes"]]
         g1_nodes = [n for ly in (graphs[1]["layers"] if len(graphs) > 1 else []) for n in ly["nodes"]]
-        if len(g0_nodes) == 0 and len(g1_nodes) == 1 and g1_nodes[0]["state"] == "Pending":
+        # Pure empty-Graph1 source
+        if len(g0_nodes) == 0 and len(g1_nodes) == 1 and g1_nodes[0]["state"] in ("Pending", "Untractable"):
             tgt = g1_nodes[0]["op"]
             hit = sol_files.get(tgt.lower())
-            return (hit["stem"] if hit else tgt), True
-        return rec["stem"], False
+            return (hit["stem"] if hit else tgt), rec["stem"], True, False
+        # `*Source` wrapper (Graph1 has `<Parent>Source(DummyIn)`, Graph2 copies constants & throws `<Parent>` Untractable)
+        if rec["stem"].endswith("Source") and g1_nodes and g1_nodes[-1]["state"] in ("Untractable", "Pending"):
+            tgt = g1_nodes[-1]["op"]
+            if tgt != rec["stem"]:
+                hit = sol_files.get(tgt.lower())
+                return (hit["stem"] if hit else tgt), rec["stem"], True, False
+        return rec["stem"], rec["stem"], False, False
 
     suites = []
     for kb_id, kb_name, sim_map, category, target_kbs in DEBUG_KB_SPECS:
         kb_cases = [c for c in all_cases if (c.get("owner") or c.get("debugKB")) == kb_id]
         grouped_cases = collections.OrderedDict()
         entry_by_parent = {}
+        branches_by_parent = collections.defaultdict(list)
+        has_src_by_parent = {}
         for c in kb_cases:
-            entry_st = c.get("stem") or c.get("name") or ""
-            parent_st, is_src = resolve_source_to_parent(entry_st)
+            parent_st, entry_st, is_src, is_branch = resolve_case_group_parent(c)
             grouped_cases.setdefault(parent_st, []).append(c)
-            if is_src or parent_st not in entry_by_parent:
+            if is_src:
+                has_src_by_parent[parent_st] = True
                 entry_by_parent[parent_st] = entry_st
+            elif parent_st not in entry_by_parent:
+                entry_by_parent[parent_st] = entry_st
+            if is_branch and entry_st not in branches_by_parent[parent_st]:
+                branches_by_parent[parent_st].append(entry_st)
 
         used_stub_stems = set()
         groups = []
 
         for parent_st, g_cases in grouped_cases.items():
             entry_st = entry_by_parent.get(parent_st, parent_st)
+            branch_stems = branches_by_parent.get(parent_st, [])
             ov = sol_ov_by_low.get(parent_st.lower()) or sol_ov_by_low.get(entry_st.lower()) or {}
+            if not ov and branch_stems:
+                ov = sol_ov_by_low.get(branch_stems[0].lower()) or {}
             p_file = sol_files.get(parent_st.lower())
-            atomic_maps = list(ov.get("atomicMaps") or [])
-            sub_sols = list(ov.get("subSolutions") or [])
+            atomic_maps = split_pipe_list(ov.get("atomicMaps"))
+            sub_sols = split_pipe_list(ov.get("subSolutions"))
+            if branch_stems and not atomic_maps:
+                seen_am = []
+                for bst in branch_stems:
+                    for m in split_pipe_list((sol_ov_by_low.get(bst.lower()) or {}).get("atomicMaps")):
+                        if m not in seen_am:
+                            seen_am.append(m)
+                atomic_maps = seen_am
 
             # Inspect Graph-2 heuristic nodes + case stubs
             heur_order = []
@@ -757,7 +795,12 @@ def synthesize_debug_suites(sol_ov_by_low, kb_anchors, cat_by_id):
                         heur_order.append(tkey)
 
             heuristic_slots = [heur_map[k] for k in heur_order]
-            pattern_tag = infer_group_pattern(entry_st, parent_st, g_cases, ov)
+            pattern_tag = (
+                "多分支筛选派发"
+                if branch_stems
+                else infer_group_pattern(entry_st if has_src_by_parent.get(parent_st) else parent_st, parent_st, g_cases, ov)
+            )
+            overview_target_stem = branch_stems[0] if (branch_stems and not sol_ov_by_low.get(parent_st.lower())) else parent_st
 
             case_items = []
             for c in g_cases:
@@ -792,10 +835,16 @@ def synthesize_debug_suites(sol_ov_by_low, kb_anchors, cat_by_id):
                     "groupId": f"{kb_id}::{parent_st}",
                     "debugKBId": kb_id,
                     "debugKBName": kb_name,
-                    "title": f"{parent_st} 解决方案群",
+                    "title": (
+                        f"{parent_st} 多分支解决方案群（{len(branch_stems)} 分支）"
+                        if branch_stems
+                        else f"{parent_st} 解决方案群"
+                    ),
                     "patternTag": pattern_tag,
-                    "entryStem": entry_st,
+                    "entryStem": entry_st if has_src_by_parent.get(parent_st) else parent_st,
                     "parentStem": parent_st,
+                    "overviewStem": overview_target_stem,
+                    "branchStems": branch_stems,
                     "ownerKBId": ov.get("ownerKBId") or (target_kbs[0] if target_kbs else kb_id),
                     "ownerKBName": ov.get("ownerKBName") or "",
                     "parentSolutionSI": int(ov.get("solutionEntitySI") or 0),

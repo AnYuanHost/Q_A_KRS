@@ -4,8 +4,8 @@
   "name": "流图维护调试知识库",
   "anchoring": {
     "anchorUid": 66221,
-    "isiOffset": "0x6E0000",
-    "dictSI": 7208963
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 90,
-  "mergedSha256": "28db3fc9abffc8230e9ecf0c82a27cb57f1db8473ed9ee90413cc6cad79ca5d0",
+  "objectCount": 91,
+  "mergedSha256": "f7d98ae5e6a1cee39e1694d63f5ca44c9dc12ccb86f79959e594d14414bea720",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -36,6 +36,7 @@
     "QfmVerifyParentSource"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/map_overview_curated.py",
     "spec/plugin_map_docs_gen.py",
@@ -43,8 +44,8 @@
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

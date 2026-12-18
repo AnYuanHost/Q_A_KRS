@@ -4,8 +4,8 @@
   "name": "词项逻辑知识库",
   "anchoring": {
     "anchorUid": 66166,
-    "isiOffset": "0x300000",
-    "dictSI": 3145731
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 65,
-  "mergedSha256": "d6955984d0ee1b24a9d91f324900020614194f88b6d4d2ed5b305b65f2b097d2",
+  "objectCount": 66,
+  "mergedSha256": "4caa38bd8f6d62f050320195a2f4910cfde65790afa0604f1478e07e70a6e48e",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -31,13 +31,14 @@
   "hasBranchFilters": false,
   "ownedSolutions": [],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py",
     "spec/logic_kb_gen.py",
     "spec/logic_l01_spec.json"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

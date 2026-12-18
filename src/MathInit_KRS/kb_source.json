@@ -4,8 +4,8 @@
   "name": "MathInit_KRS",
   "anchoring": {
     "anchorUid": 66136,
-    "isiOffset": "0x0D0000",
-    "dictSI": 851971
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [],
@@ -15,8 +15,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 679,
-  "mergedSha256": "8af8e61d71a53768c36d30aeb48b9a7da5f4ae3b70809a156bb24c3f1736dd0b",
+  "objectCount": 680,
+  "mergedSha256": "256102b2c951f10dfe17d417ab6d7a68e1d565112d76b390e7a748996c5b5ece",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -30,11 +30,12 @@
     "MathUIntInitB"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/domain_debug_kbs_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.formal",

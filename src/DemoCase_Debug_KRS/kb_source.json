@@ -1,0 +1,50 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "DemoCase_Debug_KRS",
+  "name": "演示案例调试知识库",
+  "anchoring": {
+    "anchorUid": 68141,
+    "isiOffset": "0x000000",
+    "dictSI": 3
+  },
+  "dependencies": {
+    "depends": [
+      68140,
+      66206
+    ],
+    "dependKBIds": [
+      "DemoCase_KRS",
+      "SandboxDebug_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 42,
+  "mergedSha256": "38f45f6bac8894d305ad837256ae839322a74cf2958218635da8067fb61f19ea",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "DemoCaseAuditStep_DbgReplace",
+    "DemoCaseResolveStep_DbgReplace"
+  ],
+  "specFiles": [
+    "spec/debug_suite_tool.py",
+    "spec/demo_case_tool.py",
+    "spec/map_overview_curated.py"
+  ],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.debug",
+    "summary": "演示案例调试知识库：提供 DemoCaseDebugSim 与替换桩检验演示案例知识库父子拆分流程。",
+    "keywordsText": "DemoCase_Debug_KRS 演示案例调试知识库 DemoCaseDebugSim 调试 替换"
+  }
+}

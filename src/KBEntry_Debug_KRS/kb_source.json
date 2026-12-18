@@ -4,8 +4,8 @@
   "name": "条目维护调试知识库",
   "anchoring": {
     "anchorUid": 66242,
-    "isiOffset": "0x710000",
-    "dictSI": 7405571
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 78,
-  "mergedSha256": "514ced0fec6a7b789d8589b3cd0ecab2189476d1b8e68fe77f03605a1599d01d",
+  "objectCount": 79,
+  "mergedSha256": "351e9e0132a851447f58066018b24e2c2c459c849de859d435513731ac576ab4",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,14 +33,15 @@
     "KBEntryAuditStep_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
     "spec/sandbox_debug_kb.spec.json",
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

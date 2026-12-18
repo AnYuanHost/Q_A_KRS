@@ -4,8 +4,8 @@
   "name": "通信调试知识库",
   "anchoring": {
     "anchorUid": 66243,
-    "isiOffset": "0x740000",
-    "dictSI": 7602179
+    "isiOffset": "0x000000",
+    "dictSI": 3
   },
   "dependencies": {
     "depends": [
@@ -21,8 +21,8 @@
   "hasDll": false,
   "dllPath": "",
   "objectsSource": "objects/objects.json",
-  "objectCount": 92,
-  "mergedSha256": "9f0aff20141ea97c10093aebbfe1edabe3520b1049964a17656fbc7422e0f48d",
+  "objectCount": 93,
+  "mergedSha256": "8c40199c43bc1db3f2f38a75d78dde1a2b02140e6775a14dbafdec9684f5c255",
   "cppSourceDir": "",
   "cppOrigin": "",
   "cppFiles": [],
@@ -33,14 +33,15 @@
     "KBCommHandshakeStep_DbgReplace"
   ],
   "specFiles": [
+    "spec/debug_suite_tool.py",
     "spec/kb_lifecycle_suite_gen.py",
     "spec/map_overview_curated.py",
     "spec/sandbox_debug_kb.spec.json",
     "spec/sandbox_debug_kb_gen.py"
   ],
   "version": {
-    "rev": 2,
-    "semver": "1.1.0"
+    "rev": 3,
+    "semver": "1.2.0"
   },
   "evalProfile": {
     "domain": "dom.debug",

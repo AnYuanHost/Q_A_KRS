@@ -1,1437 +1,1644 @@
 {
   "formatVersion": 1,
   "kbId": "Epi_Buddhist_KRS",
-  "isiOffset": "0x160000",
-  "objectCount": 30,
-  "mergedSha256": "2f134adb1b780d2e60d03ad991a4274d0fd89a2c688698431a7e4963edad0f59",
+  "isiOffset": "0x000000",
+  "objectCount": 31,
+  "mergedSha256": "45dca71e2ea4651826d0cec227164c7805b0028d4f0c482d06bb1d0f20e9ddba",
   "objects": [
     {
-      "si": 1441792,
-      "siHex": "0x160000",
+      "si": 0,
+      "siHex": "0x0",
       "showName": "启动信息记录",
       "slots": [
         {
-          "q": 1441794,
-          "qHex": "0x160002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000014ff03"
+          "hex": "010000000100000001"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "启动信息记录"
         }
       ]
     },
     {
-      "si": 1441793,
-      "siHex": "0x160001",
+      "si": 1,
+      "siHex": "0x1",
       "showName": "占用区间记录",
       "slots": [
         {
-          "q": 1441794,
-          "qHex": "0x160002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000014ff030300000014ff020300000014ff07"
+          "hex": "0100000001000000010100000000010000001e"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "占用区间记录"
         }
       ]
     },
     {
-      "si": 1441794,
-      "siHex": "0x160002",
+      "si": 2,
+      "siHex": "0x2",
       "showName": "CannedData（数据质料质性）",
       "slots": [
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "CannedData（数据质料质性）"
         }
       ]
     },
     {
-      "si": 1441795,
-      "siHex": "0x160003",
+      "si": 3,
+      "siHex": "0x3",
       "showName": "信息链记录",
       "slots": [
         {
-          "q": 1441794,
-          "qHex": "0x160002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
-          "hex": "010000000300000014ff020300000014ff1f"
+          "hex": "010000000100000000010000001e"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "信息链记录"
         }
       ]
     },
     {
-      "si": 1441796,
-      "siHex": "0x160004",
+      "si": 4,
+      "siHex": "0x4",
       "showName": "ShowStream（显示名质性）",
       "slots": [
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "ShowStream（显示名质性）"
         },
         {
-          "q": 1441830,
-          "qHex": "0x160026",
+          "q": 38,
+          "qHex": "0x26",
           "kind": "hex",
-          "hex": "14ff02",
-          "siHint": 1441792,
-          "siHintHex": "0x160000"
+          "hex": "00",
+          "siHint": 0,
+          "siHintHex": "0x0"
         },
         {
-          "q": 1441868,
-          "qHex": "0x16004c",
+          "q": 76,
+          "qHex": "0x4c",
           "kind": "hex",
-          "hex": "14ff07",
-          "siHint": 1441797,
-          "siHintHex": "0x160005"
+          "hex": "05",
+          "siHint": 5,
+          "siHintHex": "0x5"
+        },
+        {
+          "q": 33024,
+          "qHex": "0x8100",
+          "kind": "hex",
+          "hex": "1e",
+          "siHint": 30,
+          "siHintHex": "0x1e"
         }
       ]
     },
     {
-      "si": 1441797,
-      "siHex": "0x160005",
+      "si": 5,
+      "siHex": "0x5",
       "showName": "结构对象",
       "slots": [
         {
-          "q": 1441794,
-          "qHex": "0x160002",
+          "q": 2,
+          "qHex": "0x2",
           "kind": "hex",
           "hex": "00000000"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "结构对象"
         }
       ]
     },
     {
-      "si": 1441798,
-      "siHex": "0x160006",
-      "showName": "中观",
+      "si": 6,
+      "siHex": "0x6",
+      "showName": "Madhyamaka",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:madhyamaka"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "中观"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a6d61646879616d616b6100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "中观"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Madhyamaka"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "龙树一系；二谛与缘起视角下的认识问题。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "中观"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441799,
-      "siHex": "0x160007",
-      "showName": "瑜伽行",
+      "si": 7,
+      "siHex": "0x7",
+      "showName": "Yogācāra",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:yogacara"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "瑜伽行"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a796f67616361726100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "瑜伽行"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Yogācāra"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "世亲一系；识、自证与所认识对象的构造。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "瑜伽行"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441800,
-      "siHex": "0x160008",
-      "showName": "量论学派",
+      "si": 8,
+      "siHex": "0x8",
+      "showName": "Pramāṇavāda",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:pramanavada"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "量论学派"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a7072616d616e617661646100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "量论学派"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Pramāṇavāda"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "陈那—法称一系；现量/比量、自证与遮诠。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "量论学派"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441801,
-      "siHex": "0x160009",
-      "showName": "藏传量学",
+      "si": 9,
+      "siHex": "0x9",
+      "showName": "Tibetan pramāṇa tradition",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0e",
-          "siHint": 786444,
-          "siHintHex": "0xc000c"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:trad:tibetan"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "藏传量学"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff04",
+          "siHint": 25165825,
+          "siHintHex": "0x1800001"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a747261643a7469626574616e00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "藏传量学"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Tibetan pramāṇa tradition"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "藏地对法称量论的诠释与争论。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "藏传量学"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441802,
-      "siHex": "0x16000a",
-      "showName": "龙树",
+      "si": 10,
+      "siHex": "0xa",
+      "showName": "Nāgārjuna",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:nagarjuna"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "龙树"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a6e616761726a756e6100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "龙树"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Nāgārjuna"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "中观开宗；缘起性空。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "龙树"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441803,
-      "siHex": "0x16000b",
-      "showName": "世亲",
+      "si": 11,
+      "siHex": "0xb",
+      "showName": "Vasubandhu",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:vasubandhu"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "世亲"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a7661737562616e64687500"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "世亲"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Vasubandhu"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "瑜伽行派要师。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "世亲"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441804,
-      "siHex": "0x16000c",
-      "showName": "陈那",
+      "si": 12,
+      "siHex": "0xc",
+      "showName": "Dignāga",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:dignaga"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "陈那"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a6469676e61676100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "陈那"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Dignāga"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "量论奠基；集量论。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "陈那"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441805,
-      "siHex": "0x16000d",
-      "showName": "法称",
+      "si": 13,
+      "siHex": "0xd",
+      "showName": "Dharmakīrti",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0f",
-          "siHint": 786445,
-          "siHintHex": "0xc000d"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:person:dharmakirti"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "法称"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0b",
+          "siHint": 25165832,
+          "siHintHex": "0x1800008"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706572736f6e3a646861726d616b6972746900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "法称"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "Dharmakīrti"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "量评释论诸品；佛教认识论体系化。"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "法称"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         }
       ]
     },
     {
-      "si": 1441806,
-      "siHex": "0x16000e",
-      "showName": "量",
+      "si": 14,
+      "siHex": "0xe",
+      "showName": "pramāṇa",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:pramana-b"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "量"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a7072616d616e612d6200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "量"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "pramāṇa"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "佛教量论：量者不欺诳之识，指向未曾认识之对象。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "pramāṇa"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4e",
-          "siHint": 786508,
-          "siHintHex": "0xc004c"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         },
         {
-          "q": 786469,
-          "qHex": "0xc0025",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "hex",
-          "hex": "0cff1d",
-          "siHint": 917531,
-          "siHintHex": "0xe001b"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "量"
+          "hex": "007eff11",
+          "siHint": 25165838,
+          "siHintHex": "0x180000e"
         }
       ]
     },
     {
-      "si": 1441807,
-      "siHex": "0x16000f",
-      "showName": "现量",
+      "si": 15,
+      "siHex": "0xf",
+      "showName": "pratyakṣa",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:pratyaksa-b"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "现量"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a7072617479616b73612d6200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "现量"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "pratyakṣa"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "离分别、无错乱之直接认识（法称定义）。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "pratyakṣa"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4e",
-          "siHint": 786508,
-          "siHintHex": "0xc004c"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         },
         {
-          "q": 786469,
-          "qHex": "0xc0025",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "hex",
-          "hex": "0cff1e",
-          "siHint": 917532,
-          "siHintHex": "0xe001c"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "现量"
+          "hex": "007eff12",
+          "siHint": 25165839,
+          "siHintHex": "0x180000f"
         }
       ]
     },
     {
-      "si": 1441808,
-      "siHex": "0x160010",
-      "showName": "自证",
+      "si": 16,
+      "siHex": "0x10",
+      "showName": "svasamvitti",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:svasamvitti"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "自证"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a73766173616d766974746900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "自证"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "svasamvitti"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "识自体同时自明：认识与自知不二。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "svasamvitti"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4e",
-          "siHint": 786508,
-          "siHintHex": "0xc004c"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "自证"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         }
       ]
     },
     {
-      "si": 1441809,
-      "siHex": "0x160011",
-      "showName": "遮诠",
+      "si": 17,
+      "siHex": "0x11",
+      "showName": "apoha",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:apoha"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "遮诠"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a61706f686100"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "遮诠"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "apoha"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "概念依排除他者而得义，不直指实在个体。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "anyāpoha"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4e",
-          "siHint": 786508,
-          "siHintHex": "0xc004c"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "遮诠"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         }
       ]
     },
     {
-      "si": 1441810,
-      "siHex": "0x160012",
-      "showName": "二谛",
+      "si": 18,
+      "siHex": "0x12",
+      "showName": "two truths",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff0d",
-          "siHint": 786443,
-          "siHintHex": "0xc000b"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:sense:two-truths"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "二谛"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff0c",
+          "siHint": 25165833,
+          "siHintHex": "0x1800009"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a73656e73653a74776f2d74727574687300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "二谛"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "two truths"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "世俗谛与胜义谛的区分；不同传统释义不同。"
         },
         {
-          "q": 786467,
-          "qHex": "0xc0023",
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
           "kind": "utf8_z",
           "text": "satya-dvaya"
         },
         {
-          "q": 786468,
-          "qHex": "0xc0024",
+          "q": 25165835,
+          "qHex": "0x180000b",
           "kind": "hex",
-          "hex": "0aff4e",
-          "siHint": 786508,
-          "siHintHex": "0xc004c"
+          "hex": "007eff0f",
+          "siHint": 25165836,
+          "siHintHex": "0x180000c"
         },
         {
-          "q": 786469,
-          "qHex": "0xc0025",
+          "q": 25165837,
+          "qHex": "0x180000d",
           "kind": "hex",
-          "hex": "0cff0e",
-          "siHint": 917516,
-          "siHintHex": "0xe000c"
-        },
-        {
-          "q": 786487,
-          "qHex": "0xc0037",
-          "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "二谛"
+          "hex": "007eff13",
+          "siHint": 25165840,
+          "siHintHex": "0x1800010"
         }
       ]
     },
     {
-      "si": 1441811,
-      "siHex": "0x160013",
-      "showName": "二量说",
+      "si": 19,
+      "siHex": "0x13",
+      "showName": "only two pramāṇas",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:two-pramanas"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "二量说"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff14",
+          "siHint": 25165841,
+          "siHintHex": "0x1800011"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a74776f2d7072616d616e617300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "二量说"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "only two pramāṇas"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "陈那—法称：唯现量与比量为量，喻量并入比量、声量同。（与正理四量说对立）"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "14ff18",
-          "siHint": 1441814,
-          "siHintHex": "0x160016"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "二量说"
+          "hex": "16",
+          "siHint": 22,
+          "siHintHex": "0x16"
         }
       ]
     },
     {
-      "si": 1441812,
-      "siHex": "0x160014",
-      "showName": "自证说",
+      "si": 20,
+      "siHex": "0x14",
+      "showName": "self-awareness (svasamvitti)",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:svasamvitti"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "自证说"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff14",
+          "siHint": 25165841,
+          "siHintHex": "0x1800011"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a73766173616d766974746900"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "自证说"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "self-awareness (svasamvitti)"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "每识必带自知之相，不然认识不能成立记忆与作用。"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "14ff1b",
-          "siHint": 1441817,
-          "siHintHex": "0x160019"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "自证说"
+          "hex": "19",
+          "siHint": 25,
+          "siHintHex": "0x19"
         }
       ]
     },
     {
-      "si": 1441813,
-      "siHex": "0x160015",
-      "showName": "依二谛说法",
+      "si": 21,
+      "siHex": "0x15",
+      "showName": "teaching relies on two truths",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff11",
-          "siHint": 786447,
-          "siHintHex": "0xc000f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "epi:pos:two-truths"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "依二谛说法"
         },
         {
-          "q": 786465,
-          "qHex": "0xc0021",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff14",
+          "siHint": 25165841,
+          "siHintHex": "0x1800011"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a706f733a74776f2d74727574687300"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "依二谛说法"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
           "kind": "utf8_z",
           "text": "teaching relies on two truths"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "龙树：不依世俗谛不得说胜义；对“一切法空”作层次化理解。"
         },
         {
-          "q": 786472,
-          "qHex": "0xc0028",
+          "q": 25165830,
+          "qHex": "0x1800006",
           "kind": "hex",
-          "hex": "14ff0c",
-          "siHint": 1441802,
-          "siHintHex": "0x16000a"
+          "hex": "007eff0a",
+          "siHint": 25165831,
+          "siHintHex": "0x1800007"
         },
         {
-          "q": 786487,
-          "qHex": "0xc0037",
+          "q": 25165842,
+          "qHex": "0x1800012",
           "kind": "hex",
-          "hex": "0aff47",
-          "siHint": 786501,
-          "siHintHex": "0xc0045"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "依二谛说法"
+          "hex": "0a",
+          "siHint": 10,
+          "siHintHex": "0xa"
         }
       ]
     },
     {
-      "si": 1441814,
-      "siHex": "0x160016",
+      "si": 22,
+      "siHex": "0x16",
       "showName": "epi:set:epi:pos:two-pramanas:786472",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff60",
-          "siHint": 786526,
-          "siHintHex": "0xc005e"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:pos:two-pramanas:786472"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff16",
+          "siHint": 25165843,
+          "siHintHex": "0x1800013"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a706f733a74776f2d7072616d616e61733a37383634373200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "two-pramanas·多值集合"
         },
         {
-          "q": 786528,
-          "qHex": "0xc0060",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "hex",
-          "hex": "14ff19",
-          "siHint": 1441815,
-          "siHintHex": "0x160017"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:pos:two-pramanas:786472"
+          "hex": "17",
+          "siHint": 23,
+          "siHintHex": "0x17"
         }
       ]
     },
     {
-      "si": 1441815,
-      "siHex": "0x160017",
+      "si": 23,
+      "siHex": "0x17",
       "showName": "epi:set:epi:pos:two-pramanas:786472#0",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:pos:two-pramanas:786472#0"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "14ff0e",
-          "siHint": 1441804,
-          "siHintHex": "0x16000c"
+          "hex": "007eff18",
+          "siHint": 25165845,
+          "siHintHex": "0x1800015"
         },
         {
-          "q": 786530,
-          "qHex": "0xc0062",
+          "q": 25165826,
+          "qHex": "0x1800002",
           "kind": "hex",
-          "hex": "14ff1a",
-          "siHint": 1441816,
-          "siHintHex": "0x160018"
+          "hex": "6570693a7365743a6570693a706f733a74776f2d7072616d616e61733a373836343732233000"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:pos:two-pramanas:786472#0"
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "18",
+          "siHint": 24,
+          "siHintHex": "0x18"
         }
       ]
     },
     {
-      "si": 1441816,
-      "siHex": "0x160018",
+      "si": 24,
+      "siHex": "0x18",
       "showName": "epi:set:epi:pos:two-pramanas:786472#1",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:pos:two-pramanas:786472#1"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "14ff0f",
-          "siHint": 1441805,
-          "siHintHex": "0x16000d"
+          "hex": "007eff18",
+          "siHint": 25165845,
+          "siHintHex": "0x1800015"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:pos:two-pramanas:786472#1"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a706f733a74776f2d7072616d616e61733a373836343732233100"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         }
       ]
     },
     {
-      "si": 1441817,
-      "siHex": "0x160019",
+      "si": 25,
+      "siHex": "0x19",
       "showName": "epi:set:epi:pos:svasamvitti:786472",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff60",
-          "siHint": 786526,
-          "siHintHex": "0xc005e"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:pos:svasamvitti:786472"
         },
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "007eff16",
+          "siHint": 25165843,
+          "siHintHex": "0x1800013"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a706f733a73766173616d76697474693a37383634373200"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
           "kind": "utf8_z",
           "text": "svasamvitti·多值集合"
         },
         {
-          "q": 786528,
-          "qHex": "0xc0060",
+          "q": 25165844,
+          "qHex": "0x1800014",
           "kind": "hex",
-          "hex": "14ff1c",
-          "siHint": 1441818,
-          "siHintHex": "0x16001a"
-        },
-        {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:pos:svasamvitti:786472"
+          "hex": "1a",
+          "siHint": 26,
+          "siHintHex": "0x1a"
         }
       ]
     },
     {
-      "si": 1441818,
-      "siHex": "0x16001a",
+      "si": 26,
+      "siHex": "0x1a",
       "showName": "epi:set:epi:pos:svasamvitti:786472#0",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:pos:svasamvitti:786472#0"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "14ff0e",
-          "siHint": 1441804,
-          "siHintHex": "0x16000c"
+          "hex": "007eff18",
+          "siHint": 25165845,
+          "siHintHex": "0x1800015"
         },
         {
-          "q": 786530,
-          "qHex": "0xc0062",
+          "q": 25165826,
+          "qHex": "0x1800002",
           "kind": "hex",
-          "hex": "14ff1d",
-          "siHint": 1441819,
-          "siHintHex": "0x16001b"
+          "hex": "6570693a7365743a6570693a706f733a73766173616d76697474693a373836343732233000"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:pos:svasamvitti:786472#0"
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "0c",
+          "siHint": 12,
+          "siHintHex": "0xc"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "1b",
+          "siHint": 27,
+          "siHintHex": "0x1b"
         }
       ]
     },
     {
-      "si": 1441819,
-      "siHex": "0x16001b",
+      "si": 27,
+      "siHex": "0x1b",
       "showName": "epi:set:epi:pos:svasamvitti:786472#1",
       "slots": [
         {
-          "q": 786462,
-          "qHex": "0xc001e",
-          "kind": "hex",
-          "hex": "0aff61",
-          "siHint": 786527,
-          "siHintHex": "0xc005f"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "epi:set:epi:pos:svasamvitti:786472#1"
         },
         {
-          "q": 786529,
-          "qHex": "0xc0061",
+          "q": 25165824,
+          "qHex": "0x1800000",
           "kind": "hex",
-          "hex": "14ff0f",
-          "siHint": 1441805,
-          "siHintHex": "0x16000d"
+          "hex": "007eff18",
+          "siHint": 25165845,
+          "siHintHex": "0x1800015"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "epi:set:epi:pos:svasamvitti:786472#1"
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "6570693a7365743a6570693a706f733a73766173616d76697474693a373836343732233100"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "0d",
+          "siHint": 13,
+          "siHintHex": "0xd"
         }
       ]
     },
     {
-      "si": 1441820,
-      "siHex": "0x16001c",
+      "si": 28,
+      "siHex": "0x1c",
       "showName": "连接信息",
       "slots": [
         {
-          "q": 66170,
-          "qHex": "0x1027a",
-          "kind": "hex",
-          "hex": "01",
-          "siHint": 1,
-          "siHintHex": "0x1"
-        },
-        {
-          "q": 66223,
-          "qHex": "0x102af",
-          "kind": "utf8_z",
-          "text": "{\"65791\":43,\"65913\":3}"
-        },
-        {
-          "q": 786463,
-          "qHex": "0xc001f",
-          "kind": "utf8_z",
-          "text": "ConnInfo"
-        },
-        {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "连接信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "436f6e6e496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "连接信息"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "连接信息：记录本知识库对外依赖的判定结果。槽 66170=意向性依赖类型、66171=脚本语言依赖类型，布尔质料 true 表示满足该依赖；缺槽即不满足。"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
-          "kind": "utf8_z",
-          "text": "连接信息"
-        }
-      ]
-    },
-    {
-      "si": 1441821,
-      "siHex": "0x16001d",
-      "showName": "范畴信息",
-      "slots": [
-        {
-          "q": 66226,
-          "qHex": "0x102b2",
-          "kind": "utf8_z",
-          "text": "dom.epistemology:school_buddhist:concept"
-        },
-        {
-          "q": 66227,
-          "qHex": "0x102b3",
-          "kind": "utf8_z",
-          "text": "{\"kbDir\":\"Epi_Buddhist_KRS\",\"kbName\":\"认识论佛教知识库\",\"entry\":65949,\"offsetHex\":\"0x160000\",\"objectCount\":30,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论佛教知识库管辖私域段 0x160000，承载 30 个意向性对象。\"}"
-        },
-        {
-          "q": 66228,
-          "qHex": "0x102b4",
-          "kind": "utf8_z",
-          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论佛教知识库\",\"Epi_Buddhist_KRS\",\"school_buddhist\",\"中观\",\"瑜伽行\",\"量论学派\",\"藏传量学\",\"龙树\",\"世亲\",\"陈那\",\"法称\"]}"
-        },
-        {
-          "q": 66229,
-          "qHex": "0x102b5",
-          "kind": "utf8_z",
-          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论佛教知识库）：负责佛教因明与量论（陈那、法称现量与比量二分、自相与共相、三分说）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"正理派实在论圣言量独立性\",\"系统线程调度\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(43处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(3处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
-        },
-        {
-          "q": 66230,
-          "qHex": "0x102b6",
+          "q": 25165848,
+          "qHex": "0x1800018",
           "kind": "hex",
           "hex": "01",
           "siHint": 1,
           "siHintHex": "0x1"
         },
         {
-          "q": 786463,
-          "qHex": "0xc001f",
+          "q": 25165849,
+          "qHex": "0x1800019",
           "kind": "utf8_z",
-          "text": "CategoryInfo"
-        },
+          "text": "{\"65791\":43,\"65913\":3}"
+        }
+      ]
+    },
+    {
+      "si": 29,
+      "siHex": "0x1d",
+      "showName": "范畴信息",
+      "slots": [
         {
-          "q": 786464,
-          "qHex": "0xc0020",
+          "q": 4,
+          "qHex": "0x4",
           "kind": "utf8_z",
           "text": "范畴信息"
         },
         {
-          "q": 786466,
-          "qHex": "0xc0022",
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "43617465676f7279496e666f00"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "utf8_z",
+          "text": "范畴信息"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
           "kind": "utf8_z",
           "text": "【自身范畴认识】认识论佛教知识库（Epi_Buddhist_KRS，范畴域 dom.epistemology:school_buddhist:concept）：认识论与意向性理论专库（认识论佛教知识库）：负责佛教因明与量论（陈那、法称现量与比量二分、自相与共相、三分说）的结构化概念、命题关系与跨库引证检索服务。 供给模式=concept，导出原语 0 项，归档方案 0 套，协同委派目标 2 个。"
         },
         {
-          "q": 1441796,
-          "qHex": "0x160004",
+          "q": 25165850,
+          "qHex": "0x180001a",
           "kind": "utf8_z",
-          "text": "范畴信息"
+          "text": "dom.epistemology:school_buddhist:concept"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "utf8_z",
+          "text": "{\"kbDir\":\"Epi_Buddhist_KRS\",\"kbName\":\"认识论佛教知识库\",\"entry\":65949,\"offsetHex\":\"0x160000\",\"objectCount\":30,\"coreTypes\":[],\"coreQualities\":[\"ShowStream（显示名质性）\"],\"summary\":\"认识论佛教知识库管辖私域段 0x160000，承载 30 个意向性对象。\"}"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "utf8_z",
+          "text": "{\"serviceMode\":\"concept\",\"exportedMaps\":[],\"ownedSolutions\":[],\"acceptedTasks\":[],\"conceptTopics\":[\"认识论佛教知识库\",\"Epi_Buddhist_KRS\",\"school_buddhist\",\"中观\",\"瑜伽行\",\"量论学派\",\"藏传量学\",\"龙树\",\"世亲\",\"陈那\",\"法称\"]}"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "utf8_z",
+          "text": "{\"inScope\":\"认识论与意向性理论专库（认识论佛教知识库）：负责佛教因明与量论（陈那、法称现量与比量二分、自相与共相、三分说）的结构化概念、命题关系与跨库引证检索服务。\",\"outOfScope\":[\"正理派实在论圣言量独立性\",\"系统线程调度\"],\"delegatedTo\":{\"Epi_Schema_KRS\":\"认识论模式知识库：意向性概念/类型引用(43处)\",\"Epi_Concepts_KRS\":\"认识论概念知识库：意向性概念/类型引用(3处)\"},\"rejectRule\":\"凡不命中本库导出原语、归档方案、受理任务键及概念主题，且不属于 delegatedTo 协同委派目标的请求，一律判定 OutOfScope(0) 拒绝越界代劳。\"}"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "01",
+          "siHint": 1,
+          "siHintHex": "0x1"
+        }
+      ]
+    },
+    {
+      "si": 30,
+      "siHex": "0x1e",
+      "showName": "跨知识库意向性引用符号表",
+      "slots": [
+        {
+          "q": 4,
+          "qHex": "0x4",
+          "kind": "gbk_z",
+          "text": "跨知识库意向性引用符号表"
+        },
+        {
+          "q": 25165824,
+          "qHex": "0x1800000",
+          "kind": "hex",
+          "hex": "03000000000001010000001e"
+        },
+        {
+          "q": 25165825,
+          "qHex": "0x1800001",
+          "kind": "hex",
+          "hex": "03000000000001010000000c"
+        },
+        {
+          "q": 25165826,
+          "qHex": "0x1800002",
+          "kind": "hex",
+          "hex": "03000000000001010000001f"
+        },
+        {
+          "q": 25165827,
+          "qHex": "0x1800003",
+          "kind": "hex",
+          "hex": "030000000000010100000020"
+        },
+        {
+          "q": 25165828,
+          "qHex": "0x1800004",
+          "kind": "hex",
+          "hex": "030000000000010100000021"
+        },
+        {
+          "q": 25165829,
+          "qHex": "0x1800005",
+          "kind": "hex",
+          "hex": "030000000000010100000022"
+        },
+        {
+          "q": 25165830,
+          "qHex": "0x1800006",
+          "kind": "hex",
+          "hex": "030000000000010100000037"
+        },
+        {
+          "q": 25165831,
+          "qHex": "0x1800007",
+          "kind": "hex",
+          "hex": "030000000000010100000045"
+        },
+        {
+          "q": 25165832,
+          "qHex": "0x1800008",
+          "kind": "hex",
+          "hex": "03000000000001010000000d"
+        },
+        {
+          "q": 25165833,
+          "qHex": "0x1800009",
+          "kind": "hex",
+          "hex": "03000000000001010000000b"
+        },
+        {
+          "q": 25165834,
+          "qHex": "0x180000a",
+          "kind": "hex",
+          "hex": "030000000000010100000023"
+        },
+        {
+          "q": 25165835,
+          "qHex": "0x180000b",
+          "kind": "hex",
+          "hex": "030000000000010100000024"
+        },
+        {
+          "q": 25165836,
+          "qHex": "0x180000c",
+          "kind": "hex",
+          "hex": "03000000000001010000004c"
+        },
+        {
+          "q": 25165837,
+          "qHex": "0x180000d",
+          "kind": "hex",
+          "hex": "030000000000010100000025"
+        },
+        {
+          "q": 25165838,
+          "qHex": "0x180000e",
+          "kind": "hex",
+          "hex": "0300000000007b010000001a"
+        },
+        {
+          "q": 25165839,
+          "qHex": "0x180000f",
+          "kind": "hex",
+          "hex": "0300000000007b010000001b"
+        },
+        {
+          "q": 25165840,
+          "qHex": "0x1800010",
+          "kind": "hex",
+          "hex": "0300000000007b010000000b"
+        },
+        {
+          "q": 25165841,
+          "qHex": "0x1800011",
+          "kind": "hex",
+          "hex": "03000000000001010000000f"
+        },
+        {
+          "q": 25165842,
+          "qHex": "0x1800012",
+          "kind": "hex",
+          "hex": "030000000000010100000028"
+        },
+        {
+          "q": 25165843,
+          "qHex": "0x1800013",
+          "kind": "hex",
+          "hex": "03000000000001010000005e"
+        },
+        {
+          "q": 25165844,
+          "qHex": "0x1800014",
+          "kind": "hex",
+          "hex": "030000000000010100000060"
+        },
+        {
+          "q": 25165845,
+          "qHex": "0x1800015",
+          "kind": "hex",
+          "hex": "03000000000001010000005f"
+        },
+        {
+          "q": 25165846,
+          "qHex": "0x1800016",
+          "kind": "hex",
+          "hex": "030000000000010100000061"
+        },
+        {
+          "q": 25165847,
+          "qHex": "0x1800017",
+          "kind": "hex",
+          "hex": "030000000000010100000062"
+        },
+        {
+          "q": 25165848,
+          "qHex": "0x1800018",
+          "kind": "hex",
+          "hex": "02000000ff010300000000017c"
+        },
+        {
+          "q": 25165849,
+          "qHex": "0x1800019",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b1"
+        },
+        {
+          "q": 25165850,
+          "qHex": "0x180001a",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b4"
+        },
+        {
+          "q": 25165851,
+          "qHex": "0x180001b",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b5"
+        },
+        {
+          "q": 25165852,
+          "qHex": "0x180001c",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b6"
+        },
+        {
+          "q": 25165853,
+          "qHex": "0x180001d",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b7"
+        },
+        {
+          "q": 25165854,
+          "qHex": "0x180001e",
+          "kind": "hex",
+          "hex": "02000000ff01030000000001b8"
         }
       ]
     }
