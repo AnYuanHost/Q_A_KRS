@@ -465,6 +465,7 @@ def query_node_solution_owners():
 
 
 PREFIX_OWNER_RULES = [
+    ("debugsuite", "DebugSuite_KRS"),
     ("solutionoverview", "SolutionOverview_KRS"),
     ("mapoverview", "MapOverview_KRS"),
     ("category", "CategoryService_KRS"),
