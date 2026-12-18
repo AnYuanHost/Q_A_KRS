@@ -6142,6 +6142,59 @@
         "summary": "GitHub网络左翼推演知识库（L2-Left，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubNetLeftCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS', 'GitHubNetHub_KRS']。",
         "keywordsText": "GitHubNetLeft_KRS GitHub网络左翼推演知识库 GitHubNetLeftCompute L2-Left GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
       }
+    },
+    {
+      "kbId": "GitHubNetRight_KRS",
+      "name": "GitHub网络右翼校验知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 68136,
+        "isiOffset": "0xA00000",
+        "dictSI": 10485763
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\GitHubNetRight_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          65618,
+          68134,
+          68000
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "Constant_KRS",
+          "GitHubNetHub_KRS",
+          "GitHubSyncDemo_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 1,
+        "semver": "1.3.0",
+        "manifestSha256": "501f4d7b7f6a35cf1d4cb86eb29039fc63f71b9c745f0bf8892a167e6659befa",
+        "originChannel": "github",
+        "packageSha256": "5f5d37b5298e7180b46e78526ea14197cc2b238bc28810c3677ffc90f6a6e553",
+        "releaseTag": "kb-GitHubNetRight_KRS-v1.3.0-r1",
+        "releaseAssetName": "GitHubNetRight_KRS-v1.3.0-r1.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-GitHubNetRight_KRS-v1.3.0-r1/GitHubNetRight_KRS-v1.3.0-r1.krs.zip",
+        "sourcePath": "src/GitHubNetRight_KRS",
+        "objectsSourcePath": "src/GitHubNetRight_KRS/objects/objects.json"
+      },
+      "evalProfile": {
+        "domain": "dom.github.net.right",
+        "summary": "GitHub网络右翼校验知识库（L2-Right，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubNetRightCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS', 'GitHubNetHub_KRS', 'GitHubSyncDemo_KRS']。",
+        "keywordsText": "GitHubNetRight_KRS GitHub网络右翼校验知识库 GitHubNetRightCompute L2-Right GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
+      }
     }
   ]
 }

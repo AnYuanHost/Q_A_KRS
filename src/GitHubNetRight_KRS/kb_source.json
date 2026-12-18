@@ -1,0 +1,51 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "GitHubNetRight_KRS",
+  "name": "GitHub网络右翼校验知识库",
+  "anchoring": {
+    "anchorUid": 68136,
+    "isiOffset": "0xA00000",
+    "dictSI": 10485763
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      68134,
+      68000
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "GitHubNetHub_KRS",
+      "GitHubSyncDemo_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 25,
+  "mergedSha256": "14688267d01d84c4c70f3a2fb2b20c02f63879924304bf37a285ef61a2e0fe0a",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "GitHubNetRightCompute"
+  ],
+  "specFiles": [
+    "spec/network_node_spec.json"
+  ],
+  "version": {
+    "rev": 1,
+    "semver": "1.3.0"
+  },
+  "evalProfile": {
+    "domain": "dom.github.net.right",
+    "summary": "GitHub网络右翼校验知识库（L2-Right，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubNetRightCompute，上游依赖 ['Bootstrap_KRS', 'Constant_KRS', 'GitHubNetHub_KRS', 'GitHubSyncDemo_KRS']。",
+    "keywordsText": "GitHubNetRight_KRS GitHub网络右翼校验知识库 GitHubNetRightCompute L2-Right GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
+  }
+}
