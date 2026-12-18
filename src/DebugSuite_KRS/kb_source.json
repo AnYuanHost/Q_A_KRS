@@ -1,0 +1,67 @@
+{
+  "sourceFormatVersion": 3,
+  "kbId": "DebugSuite_KRS",
+  "name": "调试方案群知识库",
+  "anchoring": {
+    "anchorUid": 68138,
+    "isiOffset": "0xA20000",
+    "dictSI": 10616835
+  },
+  "dependencies": {
+    "depends": [
+      65595,
+      65618,
+      65623,
+      65638,
+      65633,
+      66231,
+      66206,
+      68132
+    ],
+    "dependKBIds": [
+      "Bootstrap_KRS",
+      "Constant_KRS",
+      "Service_KRS",
+      "Assist_KRS",
+      "Workshop_KRS",
+      "CategoryService_KRS",
+      "SandboxDebug_KRS",
+      "SolutionOverview_KRS"
+    ]
+  },
+  "loadProfile": "SolutionLib",
+  "hasDll": false,
+  "dllPath": "",
+  "objectsSource": "objects/objects.json",
+  "objectCount": 315,
+  "mergedSha256": "f3cfc9035a986f2d3fe6979c042075eff4a74324fb6c14fbe8f3cc342bf61008",
+  "cppSourceDir": "",
+  "cppOrigin": "",
+  "cppFiles": [],
+  "docFiles": [
+    "docs/design/调试方案群知识库与系统调试流程优化方案.md"
+  ],
+  "hasSolutions": true,
+  "hasBranchFilters": false,
+  "ownedSolutions": [
+    "DebugSuiteAuditStep",
+    "DebugSuiteCaseVerify",
+    "DebugSuiteCaseVerifySource",
+    "DebugSuiteGroupInspect",
+    "DebugSuiteGroupInspectSource",
+    "DebugSuiteResolveGroupStep"
+  ],
+  "specFiles": [
+    "spec/debug_suite_tool.py",
+    "spec/solution_overview_tool.py"
+  ],
+  "version": {
+    "rev": 2,
+    "semver": "1.1.0"
+  },
+  "evalProfile": {
+    "domain": "dom.service",
+    "summary": "调试方案群知识库：构建全平台 28 个专属调试知识库的『调试库-80个解决方案群-77条检验案例』意向性元网络。",
+    "keywordsText": "DebugSuite_KRS 调试方案群知识库 DebugSuiteGroupInspect DebugSuiteCaseVerify 调试方案群 子图替换 系统调试"
+  }
+}

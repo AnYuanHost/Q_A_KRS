@@ -6250,6 +6250,68 @@
         "summary": "GitHub网络顶层编排知识库（L3-Top，v1.3.0）：5库4层菱形+跨层跳边依赖网络节点，归档方案 GitHubNetTopSolve，上游依赖 ['Bootstrap_KRS', 'Constant_KRS', 'GitHubNetLeft_KRS', 'GitHubNetRight_KRS', 'GitHubNetHub_KRS']。",
         "keywordsText": "GitHubNetTop_KRS GitHub网络顶层编排知识库 GitHubNetTopSolve L3-Top GitHub Release 复杂依赖网络 拓扑加载 级联卸载"
       }
+    },
+    {
+      "kbId": "DebugSuite_KRS",
+      "name": "调试方案群知识库",
+      "isSeed": false,
+      "autoMount": false,
+      "anchoring": {
+        "anchorUid": 68138,
+        "isiOffset": "0xA20000",
+        "dictSI": 10616835
+      },
+      "artifact": {
+        "storageKind": "merged",
+        "localFolder": "..\\..\\KRS\\DebugSuite_KRS",
+        "relativeEntry": "merged.txt",
+        "hasDll": false,
+        "dllPath": "",
+        "hasSolutions": true,
+        "hasBranchFilters": false,
+        "isLocalized": false,
+        "loadProfile": "SolutionLib"
+      },
+      "dependencies": {
+        "depends": [
+          65595,
+          65618,
+          65623,
+          65638,
+          65633,
+          66231,
+          66206,
+          68132
+        ],
+        "dependKBIds": [
+          "Bootstrap_KRS",
+          "Constant_KRS",
+          "Service_KRS",
+          "Assist_KRS",
+          "Workshop_KRS",
+          "CategoryService_KRS",
+          "SandboxDebug_KRS",
+          "SolutionOverview_KRS"
+        ]
+      },
+      "versionInfo": {
+        "rev": 2,
+        "semver": "1.1.0",
+        "manifestSha256": "c0a80cc20f8115dfa0cb273624c1ac5a1bd2502a0293c8817045d1cdff82dcb6",
+        "originChannel": "github",
+        "packageSha256": "33172bf2b58bc99e6ea3e8e8e630193bdd68c91bed371f0674cedb891f95aa78",
+        "releaseTag": "kb-DebugSuite_KRS-v1.1.0-r2",
+        "releaseAssetName": "DebugSuite_KRS-v1.1.0-r2.krs.zip",
+        "releaseAssetUrl": "https://github.com/AnYuanHost/Q_A_KRS/releases/download/kb-DebugSuite_KRS-v1.1.0-r2/DebugSuite_KRS-v1.1.0-r2.krs.zip",
+        "sourcePath": "src/DebugSuite_KRS",
+        "objectsSourcePath": "src/DebugSuite_KRS/objects/objects.json",
+        "docsPath": "src/DebugSuite_KRS/docs"
+      },
+      "evalProfile": {
+        "domain": "dom.service",
+        "summary": "调试方案群知识库：构建全平台 28 个专属调试知识库的『调试库-80个解决方案群-77条检验案例』意向性元网络。",
+        "keywordsText": "DebugSuite_KRS 调试方案群知识库 DebugSuiteGroupInspect DebugSuiteCaseVerify 调试方案群 子图替换 系统调试"
+      }
     }
   ]
 }
